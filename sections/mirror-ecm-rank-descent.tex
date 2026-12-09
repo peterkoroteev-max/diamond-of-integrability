@@ -1,11 +1,11 @@
 \paragraph{The stationary obstruction in higher rank.}
 \begin{corollary}\label{cor:mirror-ecm-stationary-rank}
-For the interacting elliptic parameters of
-Proposition~\ref{prop:mirror-ecm-stationary-two}, the obstruction holds
-for every $N\ge2$. On an open chamber of distinct real labels no
-nonvanishing scalar factor depending only on the labels turns the
-family $\Phi_A(c)$ into eigenfunctions of the ordinary eCM energy
-operator in $A$. In fact, the conclusion holds for any local
+Fix $N\ge2$, $h>0$, $k>0$ with $k\ne1$, and $M>0$. For
+$0<|\omega|$ sufficiently small depending on $N,h,k,M$, consider
+strictly ordered real labels with $a_1-a_N<M$. On no nonempty open
+subset of this chamber does a nonvanishing scalar factor depending
+only on the labels turn $\Phi_A(c)$ into a family of eigenfunctions
+of the ordinary eCM energy operator in $A$. In fact, the conclusion holds for any local
 Schr\"odinger operator with the same flat kinetic energy and a scalar
 potential independent of $c$. It also holds after removing the center
 of mass.
@@ -13,9 +13,13 @@ of mass.
 
 \begin{proof}
 We show that a stationary equation in $r$ labels would give one in
-$r-1$ labels. Use $\Psi_r(A;c)=\Delta(A)^kF_r(A;c)$ from
+$r-1$ labels. Use $\Psi_r(A;c)=|\Delta(A)|^kF_r(A;c)$ from
 Theorem~\ref{thm:mirror-ecm-heat}. Its ratio to $\Phi_A(c)$ is
-independent of $c$. Write $A'=(a_1,\ldots,a_{r-1})$ and take $c=(z,c')$ with $z\to+\infty$
+independent of $c$. Work on a product neighborhood inside the alleged
+open subset. Every child row, including the corner
+$A'=(a_1,\ldots,a_{r-1})$, has span less than $M$. The same branch
+and nonvanishing normalizers therefore apply at each descent.
+Take $c=(z,c')$ with $z\to+\infty$
 and $c'$ fixed. The minimum of $|A|-|B|$ is $a_r$, attained at the
 upper corner $B=A'$. With $\delta_i=a_i-b_i$ the phase relative to
 this minimum is $z\sum_i\delta_i$. In the recursion for $\Psi_r$ the
@@ -42,7 +46,7 @@ $e^{-z\sum\delta_i}\prod_i\delta_i^{k-1}$ give
 \end{align*}
 
 The expansion inside the parentheses holds with two label derivatives
-on compact subsets of the strict chamber. Near the corner all omitted
+on compact subsets of this neighborhood. Near the corner all omitted
 factors are smooth and the Laplace moments bound the Taylor remainder.
 For the complementary region, divide the full interlacing array into
 cells by ordering all its entries. In each interval between consecutive

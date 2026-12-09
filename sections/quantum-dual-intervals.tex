@@ -146,11 +146,32 @@ In an adjugate term the output indices consist of the entire interval
 with one extra copy of the external output index. The same statement
 holds for the input indices. Thus the sum of the displayed mixed
 moments is fixed. All moments involving a spectral argument are
-fixed by $|\nu|$ and $|\delta|$. The modular bound of
-Section~\ref{sec:dell-rank-three-elliptic} consequently gives a
-finite Laurent polynomial test at each fixed interval, with $\omega$
-as the elliptic parameter. A proof for all intervals still requires
-an argument uniform in the partitions and the rank.
+fixed by $|\nu|$ and $|\delta|$.
+
+For each fixed interval this gives an exact finite test. Write $M$ for
+the common number of theta factors in a term and $G=\sum_v vv^{\mathsf T}$
+for the common Gram matrix of their exponent vectors. It suffices to
+check the Laurent polynomial identities
+\begin{equation}\label{eq:dual-interval-valence}
+ [\omega^k]\,\text{(cleared entry)}=0,\qquad
+ 0\le k\le \left\lfloor\frac{\operatorname{tr}G-M}{12}\right\rfloor .
+\end{equation}
+Indeed, put $\omega=e^{2\pi i\tau}$ and write the multiplicative
+variables as $e^{2\pi i z_j}$. Passing to odd Jacobi theta factors
+multiplies every term by the same exponential in $z$ and by
+$\omega^{M/8}$ times a unit at the cusp. The common $G$ gives the
+same quadratic automorphy factor in every term. If the sum is
+nonzero, successively differentiate in each $z_j$ just enough for
+its restriction to $z_j=0$ to remain nonzero. The order $k_j$ is at
+most $G_{jj}$ by the zero count on the elliptic curve. At each
+restriction the lower derivatives vanish identically, so terms from
+differentiating the automorphy factor drop out. The final derivative
+is a nonzero holomorphic modular form of weight $M/2+\sum_j k_j$
+with the odd theta multiplier. Applying the modular valence formula
+to its twenty-fourth power, which has trivial multiplier, bounds the
+order of the derivative at the cusp by $(M/2+\operatorname{tr}G)/12$. Subtracting $M/8$
+gives \eqref{eq:dual-interval-valence}. The all-rank proof below
+uses branching to treat all intervals at once.
 If the cancellation holds on every connected interval, the block
 factorization gives it on every interval. Each matrix entry of a
 triangular commutator can be read on the interval between its input

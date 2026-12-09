@@ -148,7 +148,7 @@ columns and then by rows. On the corresponding zero-weight module
 with Cartan coefficients, the $\mathfrak{gl}_k$ KZB connection on
 $n$ points and the $\mathfrak{sl}_n$ elliptic Casimir connection
 at the parameters of \cite[Theorem~6.9]{MirrorTLY} differ by an explicit
-closed abelian one-form. This identifies the two connections for arbitrary
+closed Abelian one-form. This identifies the two connections for arbitrary
 $k$ and $n$. A particle interpretation at ovals~4 and~6 would have to
 recover the marked eCM levels described above. Its quantum form would
 also have to produce a scalar wave satisfying both particle equations.
@@ -196,9 +196,10 @@ variables and a normalization of the energy, even in rank two. The
 classical formula above gives no stationary bispectral kernel for the
 quantum KS pencil. Theorem~\ref{thm:dell-full-quantum} gives commuting
 left-normalized quantum KS modes in every rank at generic coupling,
-as a formal identity in $\omega$ with $p$ fixed. Quantum bispectrality
-would also require a common wave and the operators acting on its
-spectral parameters.
+as a formal identity in $\omega$ with $p$ fixed.
+Theorem~\ref{thm:dell-all-rank-laumon} supplies a formal joint wave
+in the position variables. Bispectrality also requires a family of
+operators acting on the spectral labels of that wave.
 
 Zotov makes this distinction explicit in his introduction
 \cite[\S1]{ZotovKS2026}. He proves Poisson commutativity in every rank
@@ -281,7 +282,7 @@ interpretation of the dual frame using a periodic brane web
 directions of the web, hence the electric and magnetic parameters.
 In that paper the coupling is inverted as well. This exchange
 is distinct from a Fourier transform within either frame. Already
-for $U(2)$ the rotated web is a two-node abelian quiver with a
+for $U(2)$ the rotated web is a two-node Abelian quiver with a
 decoupled diagonal $U(1)$ \cite[\S1.1.1]{KS}.
 A rectangular web can exchange particle number with spin multiplicity.
 Their example exchanges four particles of spin $\tfrac12$ with two
@@ -308,9 +309,9 @@ eigenfunction on specified representations.
 
 The oper gives a geometric test for either proposal. In the
 compactified gauge theory the spectral curve lies on a polarized
-abelian surface whose two periods can mix \cite{IntroBGOR,HistBH}.
+Abelian surface whose two periods can mix \cite{IntroBGOR,HistBH}.
 For the KS current \cite{KS,GZ} a centered configuration $Z\subset S$
-determines the support curve on the dual abelian surface
+determines the support curve on the dual Abelian surface
 \[
  \bigl\{\alpha\in\widehat S\mid
        H^0(S,I_Z\otimes M\otimes\mathcal P_\alpha)\ne0\bigr\}.
@@ -324,9 +325,11 @@ therefore be tested on both $O_1/O_0$ and $O_2/O_0$ and on the
 length-two scheme cut out by the retained columns. To transport the
 oper it must also recover the ordered flag with its marked starting row.
 For a spin target this comparison requires a specified symplectic leaf
-and any reduction used to match the particle dimensions. On the quantum
-side a proposed kernel must specialize to both Ruijsenaars problems.
-A stationary specialization of the proposed elliptic affine Laumon
-function \cite{LaumonELS} must in particular satisfy the mixed
-$p\omega$ test following Proposition~\ref{prop:outlook-first-order},
-including the contribution from the denominator of the KS Hamiltonian.
+and any reduction used to match the particle dimensions. For the stationary affine Laumon wave \cite{LaumonELS}, the mixed
+$p\omega$ identity in the position variables already follows by taking
+that coefficient of the pencil in Theorem~\ref{thm:dell-all-rank-laumon}.
+In particular, the first variation includes $E_r^{(0)}D_0^{(1)}$ from
+its zero mode. The open quantum question is to construct operators in
+the spectral labels for which the same wave, or a specified transform
+of it, also satisfies the dual equations and specializes to both
+Ruijsenaars problems.

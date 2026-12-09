@@ -1,0 +1,123 @@
+% Supplement to Section 4 of The Diamond of Integrability.
+% Cross-references and notation are those of the current manuscript.
+\subsection*{Finite commutator checks and the Fourier realization}
+For three particles, the direct additive calculation in the ancillary
+files independently verifies the commutator through order five in
+$\omega$. At that order it checks
+$25$ orbits of shifts and the full cleared polynomials in the two
+position differences and the coupling.
+
+The block argument of Proposition~\ref{prop:dell-coupling-rank-reduction} also gives a reduction in rank. After conjugation by $\Delta(c)$ its pair factor is
+\[
+ 1+(g-h)\frac{n_i-n_j}{c_i-c_j+h(n_i-n_j)} .
+\]
+Around $g=0$ the unconjugated current has denominator $c_i-c_j$.
+Setting interblock parameters to zero factors either current. Thus the terms through degree three about $g=h$ and $g=0$
+reduce, coefficientwise in $\omega$, to commutators in ranks at most
+four. This reduction alone does not verify the lower-rank coefficients
+to all orders in $\omega$.
+
+\paragraph{The Fourier representation and its three-particle determinant.}
+Corollary~\ref{cor:dual-cm-ordered} has a differential realization
+in every rank. Take $h\ne0$ and realize
+$c_i=-h\partial_{u_i}$, $U_i=e^{u_i}$, which preserves
+$U_i c_i=(c_i+h)U_i$. Set $f_i=\Theta_\omega(ze^{u_i})$ and
+$\alpha=1-g/h$. Before division by $\Delta(c)$ the column with
+staircase power $j$ in \eqref{eq:qup-dualcm} has entries
+\[
+ (-h)^j\sum_{l=0}^j\binom jl\alpha^l f_i^{(l)}\partial_{u_i}^{\,j-l}.
+\]
+Indeed $(c_i+gn)^j U_i^n$ becomes
+$(-h)^j e^{nu_i}(\partial_{u_i}+\alpha n)^j$.
+In rank three write $A(z)=\Delta(c)\mathcal C_{\omega,g,h}(z)$,
+$A_0=[z^0]A(z)$. On a chart where the powers of $f_i$ are defined,
+the reversed staircase gives
+\[
+ A(z)=h^3\Bigl(\prod_i f_i^{1-\alpha}\Bigr)
+ \det_{1\le i\le3}
+ \left[\,1,\ \partial_{u_i},\
+ \partial_{u_i}^2+\alpha(\alpha-1)\partial_{u_i}^2\log f_i\,\right]
+ \Bigl(\prod_i f_i^\alpha\Bigr).
+\]
+Each determinant term uses one entry from each row. Expanding the
+right multiplication by $f_i^\alpha$ recovers the three columns
+above. The last potential is a translate of the negative Weierstrass
+$\wp$ function times $\alpha(\alpha-1)$, up to a constant that drops
+out of the determinant. The resulting Fourier identity is
+\[
+ A(z)A_0^{-1}A(w)=A(w)A_0^{-1}A(z).
+\]
+Here the algebra is localized at the image of $\Delta(c)$, so
+$A_0^{-1}$ exists formally in $\omega$. The two outside multiplication
+operators depend on the spectral argument. Both enter the Fourier
+identity, along with the inverse zero mode.
+
+\subsection*{Polynomial states and the separate one-row limit}
+The current \eqref{eq:qup-dualcm} preserves the degree filtration on
+symmetric polynomials in $c$. Indeed, for $f$ of degree $m$ the
+coefficient of any power of $\omega$ in
+$\Delta(c)\mathcal C_{\omega,g,h}(z)f$ is alternating and has degree
+at most $m+\binom N2$. After division by $\Delta(c)$ its highest
+homogeneous part is
+\[
+ \bigl(\mathcal C_{\omega,g,h}(z)f\bigr)_{[m]}
+     =\Theta_\omega(z)^N f_{[m]}.
+\]
+In the top degree the translations of both $\Delta$ and $f$ leave
+their leading terms fixed. In particular $1$ is an exact wave at
+every coupling, and $e^{\sigma\sum_i c_i}$ has exact scalar current
+$\Theta_\omega(ze^{h\sigma})^N$. Every joint eigenpolynomial at
+trivial central character has the normalized eigenvalue tuple of $1$
+when the zero mode is invertible. The same argument on the associated
+graded applies to a formal deformation of uniformly bounded degree.
+If instead a wave obeys $U^n\Psi/\Psi\to\prod_i s_i^{n_i}$ as the
+coordinate differences tend to infinity along a regular ray, its
+normalized scalar current must be
+$\prod_i\Theta_\omega(zs_i)/[z^0]\prod_i\Theta_\omega(zs_i)$.
+Here the limit is taken at each $\omega$ degree and the zero mode is
+assumed nonzero. An analytic limit also requires control of the
+series. This condition alone gives no existence assertion.
+
+
+The following direct asymptotic calculation gives a second derivation of
+Proposition~\ref{prop:dual-cm-moment-wave}.
+In Proposition~\ref{prop:dual-rs-one-row} take a row of length $m$
+and divide its polynomial by its value at $(1,\ldots,1)$. Set
+$\epsilon=K/m$, $x_i=e^{-\epsilon c_i}$, $Q=e^{-\epsilon h}$,
+$t=e^{-\epsilon g}$. The shift $x_i\mapsto Qx_i$ is then exactly
+$c_i\mapsto c_i+h$. The one-variable weights factor as
+\[
+ b_l=\frac{(k)_l}{l!}\prod_{j=1}^l
+           \frac{B(\epsilon(j-1+k))}{B(\epsilon j)} .
+\]
+For $l\le m$ the product differs from $B(Kl/m)^{k-1}$ by
+$O(m^{-1})$ in each coefficient of $K$, uniformly in $l$. In fact,
+on expanding $\log B$ the coefficient of degree $r\ge1$ uses
+\[
+ m^{-r}\sum_{j=1}^l\bigl((j-1+k)^r-j^r\bigr)
+     =(k-1)(l/m)^r+O(m^{-1}).
+\]
+This follows by summing powers and applies coefficientwise in $\omega$.
+
+For real $k>0$ normalize the weights $\prod_i(k)_{\alpha_i}/\alpha_i!$
+on $|\alpha|=m$ by $(Nk)_m/m!$. Their factorial moments satisfy
+\[
+ \mathbb E_m\!\left[\prod_i\alpha_i^{\underline{\nu_i}}\right]
+    =m^{\underline{|\nu|}}M_k(v^\nu)
+\]
+by the binomial series, where the underline denotes a falling factorial.
+Consequently $\mathbb E_m[F(\alpha/m)]\to M_k(F)$ for every
+polynomial $F$. The uniform product estimate applies separately to
+the numerator and the denominator in the wave normalized at $c=0$,
+giving precisely $\Phi_K$. At each bidegree the limiting expressions
+are rational in $k$, so the identity extends to the stated regular
+complex parameters.
+
+At fixed order of $\omega$ only finitely many translations occur.
+The individual Vandermonde ratios tend to
+$\Delta(c+gn)/\Delta(c)$ on distinct $c_i$, and the one-row
+spectral product tends to $d_K(z)$ since $Q^m=e^{-Kh}$. Passing to
+the limit in the cross-multiplied pencil proves the identity there,
+and polynomiality extends it across the diagonals. The degree bound
+and the central translation character follow from the exponential
+and the relation $\sum_i v_i=1$.

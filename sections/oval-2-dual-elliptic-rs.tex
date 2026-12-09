@@ -38,39 +38,35 @@ with a particular lattice transfer matrix requires matching these
 boundary data.
 
 \par\smallskip\noindent\textbf{Summary of the results.}
-Fix the translation, the ordered flat lines, and the principal Wronskians
-as theta sections with prescribed degrees and characteristics.
-Proposition~\ref{prop:mon-dual-inverse} shows that on the simple,
-nonresonant locus the nested Bethe equations are necessary and
-sufficient for a unique ordered cyclic vector of the split elliptic
-Miura oper. At degree one the normalized Fourier coefficients of its
-top Wronskian give the $N$ magnetic integrals of
-Zotov's integrability theorem (Theorem~\ref{thm:zotov-oval2}),
-including the Abel product. On the regular chart,
-Proposition~\ref{prop:oval2-wronskian-integrability} gives an oper
-proof of involution by constructing momenta conjugate to the ordered
-Wronskian zeros. The kernel lines give the ordinary elliptic
-Ruijsenaars matrix (Proposition~\ref{prop:oval-two-kernel-lax}).
-Proposition~\ref{prop:mirror-ers-electric-levels} expresses each
-electric Hamiltonian in the marked dual data.
+In rank two the elliptic difference oper relates the scalar Bethe
+equations of the dynamical XYZ model to the classical dual elliptic
+Ruijsenaars system. The flat coefficient line of the Bethe vector gives
+the Felder-Varchenko parameter, and a nontorsion translation enforces
+zero auxiliary weight (Theorem~\ref{thm:oval-two-weight}).
+Section~\ref{sec:dual-ers-periodic-xyz} matches the four eigenlines
+of the periodic two-site XYZ transfer matrix with their Bloch data.
+Characterizing the generic oper data that realize a prescribed vertex
+boundary remains open.
 
-For $N=2$, fixing the Abel product leaves a single Fourier ratio
-$\Omega_1/\Omega_0$. For a nontorsion translation the total site weight is twice
-the degree of the Bethe divisor (Theorem~\ref{thm:oval-two-weight}).
-Varying the flat line over the Picard curve yields the dynamical
-parameter in the Felder-Varchenko equation. For two fundamental sites we
-compare the period conditions with the periodic XYZ transfer matrix
-on the special levels of Section~\ref{sec:dual-ers-periodic-xyz}.
-An identification with prescribed vertex boundary conditions remains
-open at generic coupling, even for two sites. In higher rank it also
-requires a descent from the dynamical Cartan variables.
+In every rank the nested Bethe equations reconstruct the split oper
+from its normalized principal Wronskians on the nonresonant chart
+with simple admissible roots (Proposition~\ref{prop:mon-dual-inverse}).
+For degree-one columns the top Wronskian gives all $N$ Hamiltonians
+of the magnetic, dual elliptic Ruijsenaars system. Its zeros and
+their conjugate momenta give an oper proof of Zotov's Liouville
+integrability theorem (Theorem~\ref{thm:zotov-oval2} and
+Proposition~\ref{prop:oval2-wronskian-integrability}). The same
+zeros give the electric particle positions at oval~3. On the regular
+marked chart the kernel lines there recover the ordinary elliptic Ruijsenaars
+matrix and determine all its Hamiltonians
+(Propositions~\ref{prop:oval-two-kernel-lax}
+and~\ref{prop:mirror-ers-electric-levels}).
 
-For generic $Q,t$, Theorem~\ref{thm:dual-all-rank-pieri} proves the
-Pieri identities in every rank. The branching polynomials form a joint
-eigenbasis in each homogeneous degree. The current eigenvalue is the
-theta product divided by its zero Fourier coefficient, and the
-left-normalized Hamiltonians commute as difference operators to
-every order in $\omega$.
+For the quantized magnetic system at generic shift and coupling,
+Theorem~\ref{thm:dual-all-rank-pieri} proves that the normalized
+Hamiltonians commute to every order in the momentum elliptic
+parameter. Its Pieri rule gives a joint polynomial eigenbasis in
+each homogeneous degree for any number of particles.
 
 \subsection{The elliptic difference oper and its two flags}
 \label{sec:dual2-reconstruction}\label{sec:diamond-elliptic-difference}
@@ -454,9 +450,12 @@ specify the characteristic level on the nonzero constant-mode chart.
 We compute these coefficients below.
 The matrix is an explicit determinant presentation with spectral
 parameter. Its whole ordinary characteristic polynomial at each
-fixed $z$ is a different invariant question. The canonical
-transformation to ordinary elliptic RS and the identification of
-the physical vertex eigenlines require additional maps.
+fixed $z$ is a different invariant question. On the regular marked chart the kernels at the determinant zeros
+give the local symplectic transformation to ordinary elliptic
+Ruijsenaars (Propositions~\ref{prop:oval-two-kernel-lax}
+and~\ref{prop:oval2-wronskian-integrability}). Identifying physical
+vertex eigenlines requires a choice of boundary and compatible
+period data as in Section~\ref{sec:dual-ers-periodic-xyz}.
 
 For two colors,
 \[
@@ -1434,8 +1433,9 @@ symmetric functions of each fixed degree, with diagonal $d_\lambda(z)$
 divisible by $\Delta$. Its maximal dominant exponent comes from pairing
 the ordered powers $\lambda_a$ with the ordered staircase $N-a$;
 all other pairings give dominated partitions after division.
-For a triangular joint eigenvector with leading term $m_\lambda$,
-\eqref{eq:qup-dell-pencil} consequently forces
+The current is expanded in powers of $-z$, so $[(-z)^r]d_\lambda(z)
+=(-1)^r[z^r]d_\lambda(z)$. For a triangular joint eigenvector with
+leading term $m_\lambda$, \eqref{eq:qup-dell-pencil} consequently forces
 \[
  E_r(\lambda)=
  \frac{[(-z)^r]d_\lambda(z)}{[z^0]d_\lambda(z)}
@@ -1664,7 +1664,6 @@ $(m+l,l)$ to obtain the last assertion.
 \input{sections/dual-four-tail-two-box}
 \input{sections/quantum-dual-pieri}
 \input{sections/quantum-dual-period}
-\input{sections/quantum-dual-ordered}
 
 \paragraph{Comparison with the partition array.}
 Theorem~\ref{thm:dual-all-rank-pieri} fixes the monic polynomial
@@ -1672,4 +1671,5 @@ wave uniquely for every partition of length at most $N$. For example,
 at $N=3$ the partition $(3,2,0)$ has joint spectral weights $t^2Q^3,tQ^2,1$. Identifying another
 proposed array with this monic wave requires comparing its
 coefficients or its branching rule. The commutativity proof is
-independent of this identification.
+independent of this identification. The ancillary files give direct checks
+of the commutators in ranks three and four.

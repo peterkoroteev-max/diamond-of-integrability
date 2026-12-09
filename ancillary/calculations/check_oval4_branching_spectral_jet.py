@@ -2,6 +2,7 @@
 
 Run with Python 3.9+ and SymPy. All signed Laurent modes, spectral degrees 0--4,
 and momentum elliptic degrees 0--2 are compared over the rational numbers.
+A coalesced one-row case uses the direct Dirichlet moments at k=-1/2.
 The quartic jet detects the elliptic tilt. No finite-mesh branching is used.
 """
 from fractions import Fraction as F
@@ -52,9 +53,9 @@ def vandermonde(c):
     return prod(c[i]-c[j] for i in range(3) for j in range(i+1,3))
 
 
-def verify(a, c, h, k):
+def verify(a, c, h, k, moments=corners_moments):
     u_max, w_max = 4, 2
-    m = corners_moments(a,k)
+    m = moments(a,k)
     sq = sum(m(*(2 if n==i else 0 for n in range(3))) for i in range(3))
     # Covariance with sum of squared increments. The top-row square norm is
     # constant, hence drops out of the normalized wave.
@@ -111,3 +112,10 @@ def verify(a, c, h, k):
 if __name__ == '__main__':
     for coupling in (F(3,5), F(1), F(7,4), F(-2,5)):
         verify((3,1,-2), (F(-3,2),F(1,5),F(7,4)), F(2,3), coupling)
+
+    # The full-array moments can have a pole at 2k=-1. On the one-row
+    # locus (1,0,0) only (3k)_j occurs in the denominator.
+    def one_row_dirichlet(a, k):
+        assert a == (1,0,0)
+        return lambda i,j,l: F(rising(k,i)*rising(k,j)*rising(k,l), rising(3*k,i+j+l))
+    verify((1,0,0), (F(-3,2),F(1,5),F(7,4)), F(2,3), F(-1,2), one_row_dirichlet)

@@ -16,6 +16,23 @@ is nonzero at $Q$. Thus it suffices to compare $J_m$ and $J_0$ by the
 determinant of these two evaluations. Its terms of degrees zero and one
 in $p$ vanish by Proposition~\ref{prop:dell-laumon-first-position}.
 
+Let $(d_1,d_2)$ be the cyclic bidegree of a fixed point and set
+$S=d_1+d_2$, $m=d_1-d_2$. At finite rotation $\kappa$ the product
+of all denominator monomials in the elliptic genus is
+\begin{equation}\label{eq:dell-period-tangent-det}
+ \prod M=\kappa^{-S} a^m Q^{-S-m^2}.
+\end{equation}
+Indeed the character of these monomials in the diagonal Ext
+calculation of Theorem~\ref{thm:ers-laumon-stationary} has quadratic
+part $(1-Q^{-1})\sum_i V_i(V_{i-1}^*-V_i^*)$, with
+$\dim V_i=d_i$. Its determinant is
+$Q^{\sum_i d_i(d_{i-1}-d_i)}=Q^{-m^2}$.
+For the framing terms $V_i/u_i^2+u_{i+1}^2 V_i^*/Q$ the factors
+$\det V_i$ cancel. The remaining determinant is the product of
+$(u_{i+1}^2/(Q u_i^2))^{d_i}$.
+Here $u_i^2=\kappa^{-i}/s_i$, with periodic $s_i$. This gives
+the other three powers in \eqref{eq:dell-period-tangent-det}.
+
 At degree two there are four boundary modes $m=-2,-1,1,2$ and one
 expression for $m\ge3$. In the latter, removing the common one-row
 weight leaves a finite list of theta factors in the independent variable

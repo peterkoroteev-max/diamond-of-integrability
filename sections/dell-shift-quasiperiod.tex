@@ -1,0 +1,20 @@
+\paragraph{Quasiperiodicity in the quantum shift.}
+Fix $0<|p|<1$. Let $c_{rs;k,l}(Q;x)$ be the coefficient of
+$\omega^k T^l$ in $[H_r,H_s]$, with $T^l$ retained as a shift label.
+Put $|n|=\sum_i n_i$ and
+$B(m,n)=\sum_{i<j}(m_i-m_j)(n_i-n_j)=N\sum_i m_i n_i-|m|\,|n|$.
+Then
+\begin{equation}\label{eq:dell-q-period-commutator}
+ c_{rs;k,l}(pQ;x)=
+ t^{Nk+\{N(r+s)-r^2-s^2-B(l,l)\}/2}\,c_{rs;k,l}(Q;x).
+\end{equation}
+Indeed, expand each $D_0^{-1}$ geometrically. In a word with successive
+shifts $n_j$, the $n_j$ sum to $l$, their windings sum to $k$, and their
+degrees are $r,s$ and zeros. Theta quasiperiodicity of the shifted
+position factors in \eqref{eq:qup-dell-current} gives the multiplier
+$t^{-\sum_{i<j}B(n_i,n_j)}$ under $Q\mapsto pQ$. Since
+$\sum_j B(n_j,n_j)=N(2k+r+s)-r^2-s^2$, bilinearity gives
+\eqref{eq:dell-q-period-commutator}. The multiplier is independent of
+$Q$, so the coefficient is a meromorphic section of degree zero on
+the elliptic curve of shifts. Left multiplication by $D_0$ gives the
+same multiplier, since each shift in $D_0$ has total degree zero.

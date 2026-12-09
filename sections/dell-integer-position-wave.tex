@@ -1,94 +1,3 @@
-\paragraph{The two-particle wave at \texorpdfstring{$t=Q^{-r}$}{integer coupling}.}
-Keep the framing ratio $a$ generic. There is a second family of integer
-couplings at which the particle equation closes on finitely many modes.
-For $t=Q^{-r}$ with $r\ge1$, write $f_m=[y^m]f$ for the normalized
-particle wave, so $f_0=1$.
-\begin{proposition}\label{prop:dell-integer-particle-translation}
-There is a unit $\mu=\mu(p)$ such that
-\begin{equation}\label{eq:dell-integer-position-translation}
- f_{m+r}=\mu p^m f_m,\qquad
- f_{i+lr}=\mu^l p^{li+rl(l-1)/2} f_i
- \quad(0\le i<r,\ l\in\mathbb Z).
-\end{equation}
-Thus $f(py)=\mu^{-1}y^{-r}f(y)$ in the formal theta expansion.
-Both elliptic parameters are retained. The coefficients $f_1,\ldots,f_{r-1}$,
-the multiplier $\mu$, and the spectral zero $Z_*$ are determined by $r+1$
-equations. The stationary genus has the same support bound and the
-same coefficient at the lowest possible winding of every mode.
-\end{proposition}
-
-\begin{proof}
-Put $d_j=j(j-1)/2$. First impose
-\eqref{eq:dell-integer-position-translation} as an ansatz, writing $f_r=\mu$.
-The exponents in its second formula are nonnegative and, at mode $m<0$,
-are at least $-m$. Thus it defines a chamber wave for arbitrary formal
-$f_1,\ldots,f_{r-1}$ and invertible $\mu$. The cleared current
-\eqref{eq:dell-rank-two-root-recurrence} now has coefficients
-\[
- J_m(Z)=\sum_{j\in\mathbb Z}(-1)^j p^{d_j}
-              F_Z(Q^{m-(r+1)j}) f_{m-j},\qquad
- J_{m+r+1}(Z)=-\mu p^m J_m(Z).
-\]
-The second equality follows by replacing $j$ by $j+1$ and using
-$d_{j+1}=d_j+j$. Negative powers in such translation formulas may
-be read in Laurent series in $p$. It suffices to set
-$J_m(Z_*)=0$ for $0\le m\le r$. At $p=0$ these equations, in order,
-are
-\[
- F_Z(1)=0,\qquad
- F_Z(Q^m) f_m-F_Z(Q^{m-r-1}) f_{m-1}=0
-                \quad(1\le m\le r).
-\]
-Choose the simple vacuum root $Z=1$. In the variables
-$Z,f_1,\ldots,f_{r-1},\mu$ the Jacobian is triangular, with diagonal
-$\partial_ZF_Z(1)|_{Z=1},F_1(Q),\ldots,F_1(Q^r)$.
-Each entry is already nonzero at $\omega=0$ for generic $a,Q$.
-The vacuum values $c_i=f_i|_{p=0}$ are the one-row coefficients and
-$c_r\ne0$. The formal implicit function theorem gives the unique lift
-over $\mathbb C(a,Q)[[\omega]][[p]]$. Every $J_m$ now has the same
-spectral zero. Lemma~\ref{lem:dell-two-particle-spectral-line} gives the full pencil,
-and Proposition~\ref{prop:dell-unique-chamber} identifies this solution
-with the normalized particle wave.
-
-For the genus take $\beta=Q^{r+1}$ before the stationary limit.
-A row drop of size $d$ supplies the self factors $h(Q^{-s})$ for
-$1\le s\le d$, where $h(v)=\Theta_\omega(\beta v)/\Theta_\omega(v)$.
-The factor at $s=r+1$ vanishes, so each column height has
-multiplicity at most $r$. At fixed $m\ge0$ the least winding is
-obtained by taking the shortest odd columns of the first partition,
-up to $r$ of each height, with no even columns or columns of the
-second partition. Indeed an odd column of height $2j+1$ contributes
-$(m,k)=(1,j)$ in the first partition and $(-1,j+1)$ in the second.
-An even column raises the winding at fixed $m$. This gives a unique
-minimizing pair. For $m=i+lr$ its winding is $li+rl(l-1)/2$.
-
-Its stationary weight is computed by the row-interval products in
-\eqref{eq:ers-laumon-integer-edge}. To see why that calculation
-applies with the second elliptic parameter, raising $m$ by $r$ prepends
-two rows of lengths $m+r,m$. The new self weights paired with the old
-drops have arguments $v,1/(\beta v)$ even at finite rotation.
-Theta inversion gives $h(v)h(1/(\beta v))=\beta$.
-Their product is $\beta^m\prod_{s=1}^r h(Q^{-s})$.
-The mixed weights are regular at generic framing and give
-$\beta^m\prod_{s=1}^r h(aQ^{-s})$ at stationarity by the same pairing.
-Including the scalar $\beta^{-2m-r}$ for the added boxes gives
-$c_r$. For $0\le i<r$ the unique minimizing diagram is the single
-row of weight $c_i$. Position-constant division leaves its leading
-coefficient unchanged in each mode. Exchanging the colors gives the
-negative modes, using $c_{r-i}(a^{-1})=c_i(a)/c_r(a)$ by theta inversion.
-Consequently the stationary genus and the particle wave both have
-coefficient $c_i c_r^l$ at this winding for every $m=i+lr$.
-\end{proof}
-
-\input{sections/dell-integer-representative}
-\input{sections/dell-integer-frozen-rows}
-\input{sections/dell-integer-charge-geometry}
-\input{sections/dell-integer-charge-translation}
-\subsubsection{Translation in every winding and interpolation to generic coupling}
-\label{sec:dell-integer-wave-all-r}
-For \(r\ge1\), selecting boxes in strings of length at most \(r\)
-replaces the single optional boxes of the \(r=1\) calculation.
-The resulting theta identities determine all representative modes.
 \input{sections/dell-integer-fused-geometry}
 \input{sections/dell-integer-fused-string}
 \input{sections/dell-integer-full-wave}
@@ -97,7 +6,7 @@ The resulting theta identities determine all representative modes.
 \begin{theorem}\label{thm:dell-rank-two-laumon}
 For two particles, generic framing and generic \(Q,t\), the stationary
 full-flag affine Laumon elliptic genus satisfies the KS spectral pencil
-of Conjecture~\ref{conj:apex-laumon-state} to all orders in the cyclic
+\eqref{eq:qup-dell-pencil} to all orders in the cyclic
 degrees and in \(\omega\). After its position-constant normalization it
 equals the unique formal DELL chamber eigenfunction. The bulk-normalized
 series has the same spectral current.
@@ -109,30 +18,22 @@ Form $J_m$ from the position-constant-normalized
  [p^k]\bigl(J_m(1)J_0(Q)-J_m(Q)J_0(1)\bigr)
  \qquad(k\ge0,\ m+k\ge0).
 \end{equation}
-For fixed generic $Q,a$ and $0<|\omega|<1$ this expression is a
-holomorphic theta section of degree $2(m+2k)$ in $\beta$. Indeed
-every fixed diagram has theta denominators independent of $\beta$.
-Position-constant division in a fixed degree forms a finite polynomial
-in the raw coefficients since the vacuum term is one. Taking the
-stationary Laurent coefficient only differentiates these finite
-products. These operations introduce no poles in $\beta\in\mathbb C^\times$.
-Under $\beta\mapsto\omega\beta$, put $C=Q\beta^{-2}\omega^{-1}$.
-By Proposition~\ref{prop:dell-coupling-period}, $[p^h]J_m$ acquires
-the factor $C^{m+2h}a^{-m}Q^{m^2}$. Both products in
-\eqref{eq:dell-integer-coupling-test} therefore have multiplier
-$C^{m+2k}a^{-m}Q^{m^2}$, as asserted.
-
-It follows that $2(m+2k)+1$ distinct coupling values on
-$\mathbb C^\times/\omega^{\mathbb Z}$ suffice to test this coefficient.
-For generic $Q$ one can take $\beta=Q^{r+1}$ with distinct $r\ge1$.
-At every such point Theorem~\ref{thm:dell-integer-geometric-wave}
-places all $J_m$ on the same spectral line. The coefficient
-\eqref{eq:dell-integer-coupling-test} therefore vanishes at every
-point of this family, hence identically. At fixed bidegree the finite
-stationary Laurent coefficients used above are meromorphic in \(\omega\)
-on the punctured disk, with their indicated expansions at zero.
-The interpolation consequently proves the formal identity in \(\omega\)
-in every cyclic bidegree.
+Fix the framing ratio \(a\) and the common spectral scale as
+\(\beta=Q/t\) varies. For each fixed coefficient of \(\omega\),
+\eqref{eq:dell-integer-coupling-test} is a Laurent polynomial in
+\(\beta\) over the generic framing and shift field. Indeed a fixed
+diagram has denominators independent of \(\beta\), and at a given
+\(\omega\)-order its numerator contains only finitely many Laurent
+powers of \(\beta\). In cyclic bidegree \((m+k,k)\), division by the
+position-constant series with vacuum one uses finitely many products
+of diagram weights. Extracting their stationary Laurent coefficient
+at \(\kappa=1\) preserves Laurent polynomial dependence. For the cleared current, only finitely many position
+shifts contribute to a given cyclic bidegree in
+\eqref{eq:dell-rank-two-root-recurrence}, and either spectral theta
+factor has finite support in its exponent at fixed \(\omega\)-order.
+Theorem~\ref{thm:dell-integer-geometric-wave} makes the determinant
+vanish at \(\beta=Q^{r+1}\) for every \(r\ge1\). These values are
+distinct at generic \(Q\), so each Laurent polynomial is zero.
 
 Evaluation at \(Z=1,Q\) determines a degree-two section with multiplier
 \(1/(aZ^2)\) at generic \(a,Q\). Indeed a nonzero section vanishing

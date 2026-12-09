@@ -76,8 +76,7 @@ finite Fourier support. The geometric coefficients on each input slice
 also have finite support at fixed cyclic transverse degrees by the row
 drop bound. This justifies the rearrangement.
 
-The space \(V_r^+(c')\) has dimension \(r+1\) by the even elliptic
-function calculation preceding Proposition~\ref{prop:dell-integer-mode-section}.
+The space \(V_r^+(c')\) has dimension \(r+1\) by the parity decomposition of the theta sections above.
 Since \(\lambda_i=d_i-d_{i-1}\), passage to \(Q^{d_i}\) multiplies the
 center by \(Q^{2d_{i-1}}\), giving the cyclic formula.
 For the affine root use \(x'=(x_2,\ldots,x_N,x_1/p)\), rotating \(b\)
@@ -87,34 +86,3 @@ multiplied by \(p^{\lambda_1}\) in the new cut, both for the wave and
 for the cleared current. This is precisely the change of winding from
 \(d_N\) to \(d_1\).
 \end{proof}
-
-The geometric translations give a finite count of representative
-current coefficients. Put \(h_i=Ne_i-\sum_j e_j\). Under
-\(x_i\mapsto p x_i\) the position denominator has multiplier
-\((-1)^{N-1}p^{-(i-1)}x^{-h_i}\), so
-\[
- C_{\delta+h_i}=(-1)^{N-1}p^{\delta_i+i-1}C_\delta .
-\]
-Write the corresponding input translation in the form
-\(f_{\gamma+rh_i}=\mu_i p^{\gamma_i+r(i-1)}f_\gamma\).
-Indeed the \(j\)th translation vector in
-\eqref{eq:dell-N-relative-translations} is \(\sum_{a=1}^j h_a\)
-in particle exponents. Dividing two successive translation laws
-gives the displayed formula, with \(\mu_i\) the ratio of their
-multipliers and the zeroth and \(N\)th multipliers equal to one.
-Translating \(\delta\) by \(h_i\) in
-\eqref{eq:dell-many-cleared-slice-current} leaves the momentum arguments
-unchanged and gives
-\[
- J_{\lambda+(r+1)h_i}=(-1)^{N-1}
-       \mu_i p^{\lambda_i+(r+1)(i-1)}J_\lambda .
-\]
-The \(h_i\) span a sublattice of index \(N^{N-2}\) in the root
-lattice. Indeed deleting the last coordinate identifies the root
-lattice with \(\mathbb Z^{N-1}\), in which \(h_1,\ldots,h_{N-1}\)
-have matrix \((N\delta_{ij}-1)_{i,j=1}^{N-1}\) with determinant
-\(N^{N-2}\). Thus there are \(N^{N-2}(r+1)^{N-1}\) current
-classes. At \(N=3,r=1\) there are three wave classes and twelve
-current classes. In the simple-root basis \(h_1\) and \(h_1+h_2\)
-give the two translations \((2,1)\) and \((1,2)\) in
-\eqref{eq:dell-N-relative-translations}.

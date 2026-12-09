@@ -12,15 +12,14 @@ at the first four powers of the position elliptic parameter \(p\).
 The momentum elliptic parameter \(\omega\) is retained throughout.
 The zero mode also gives the next coefficient of the spectral current.
 The proof in every winding is in
-Sections~\ref{sec:dell-integer-wave-proof} and~\ref{sec:dell-integer-wave-all-r}.
+Section~\ref{sec:dell-integer-wave-proof}.
 
 \subsection{The first winding and the one-instanton Wilson observable}
 \label{sec:dell-first-position-winding}
 % Original source fragment: sections/dell-laumon-first-position.tex
 \begin{proposition}\label{prop:dell-laumon-first-position}
 For two particles with generic framing and generic $Q,t$, the
-bulk-normalized stationary affine Laumon wave of
-Conjecture~\ref{conj:apex-laumon-state} exists modulo $p^2$ and
+bulk-normalized stationary affine Laumon wave exists modulo $p^2$ and
 satisfies the full spectral pencil modulo $p^2$. This holds to every
 order in the momentum elliptic parameter $\omega$ and in every
 relative position mode.
@@ -224,6 +223,24 @@ the remaining scalar.
 
 \subsection{The second and third windings}
 \label{sec:dell-verify-windings-two-three}
+\paragraph{The tangent determinant.}
+Let $(d_1,d_2)$ be the cyclic bidegree of a fixed point and set
+$S=d_1+d_2$, $m=d_1-d_2$. At finite rotation $\kappa$ the product
+of all denominator monomials in the elliptic genus is
+\begin{equation}\label{eq:dell-period-tangent-det}
+ \prod M=\kappa^{-S} a^m Q^{-S-m^2}.
+\end{equation}
+Indeed the character of these monomials in the diagonal Ext
+calculation of Theorem~\ref{thm:ers-laumon-stationary} has quadratic
+part $(1-Q^{-1})\sum_i V_i(V_{i-1}^*-V_i^*)$, with
+$\dim V_i=d_i$. Its determinant is
+$Q^{\sum_i d_i(d_{i-1}-d_i)}=Q^{-m^2}$.
+For the framing terms $V_i/u_i^2+u_{i+1}^2 V_i^*/Q$ the factors
+$\det V_i$ cancel. The remaining determinant is the product of
+$(u_{i+1}^2/(Q u_i^2))^{d_i}$.
+Here $u_i^2=\kappa^{-i}/s_i$, with periodic $s_i$. This gives
+the other three powers in \eqref{eq:dell-period-tangent-det}.
+
 % Original source fragment: sections/dell-second-winding-modular.tex
 \paragraph{The complete second winding.}
 \begin{theorem}\label{thm:dell-laumon-second-winding}
@@ -395,6 +412,34 @@ Proposition~\ref{prop:dell-unique-chamber} and
 the construction in Proposition~\ref{prop:dell-folded-wilson} give the
 claimed agreement with the residue wave.
 \end{proof}
+\paragraph{A determinant test for a single spectral line.}
+Use the notation of \eqref{eq:dell-rank-two-root-recurrence}.
+\begin{lemma}\label{lem:dell-two-particle-determinant}
+Write \(d_j=j(j-1)/2,\ f_m=[y^m]f\), and set
+\(\Delta(X,Y)=Y\,T(X/Y)T(a/(XY))\). The current takes values on a
+single spectral line through winding \(K\) if and only if, for every
+\(m\) and \(0\le k\le K\),
+\begin{equation}\label{eq:dell-winding-determinant}
+ [p^k]\sum_{j,l\in\mathbb Z}(-1)^{j+l}p^{d_j+d_l}
+       \Delta(Q^m\beta^{-j},\beta^{-l})f_{m-j}f_{-l}=0 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Evaluate \(J_m,J_0\) at two generic spectral parameters \(Z,Z'\).
+As a function of \(X\), the determinant of the columns
+\((F_Z(X),F_{Z'}(X))\) and \((F_Z(Y),F_{Z'}(Y))\) vanishes
+at \(Y,a/Y\) and has the multiplier of \(F_1(X)\).
+Its ratio to \(\Delta(X,Y)\) is therefore independent of \(X\).
+Both expressions are antisymmetric, so the ratio is independent of
+\(Y\) as well. Substitution of \eqref{eq:dell-rank-two-root-recurrence}
+gives \eqref{eq:dell-winding-determinant}.
+The two evaluations identify the space of sections with a
+two-dimensional vector space at generic parameters. One evaluation
+of \(J_0\) has nonzero vacuum value and remains a unit modulo
+\(p^{K+1}\). Thus vanishing of all the displayed determinants is
+equivalent to proportionality to \(J_0\) in this quotient.
+\end{proof}
+
 % Original source fragment: sections/dell-winding-two-residues.tex
 \paragraph{The second and third position windings at generic coupling.}
 \begin{proposition}\label{prop:dell-winding-two-residues}

@@ -20,7 +20,7 @@ coefficients and recovered the classical integrals through their
 symbols \cite{QEllRuij}. The nonrelativistic limit relates these
 Hamiltonians to elliptic Calogero-Moser. A second route to the
 particle equations came from Krichever and Zabrodin. They identified
-elliptic pole dynamics of the nonabelian two-dimensional Toda chain
+elliptic pole dynamics of the non-Abelian two-dimensional Toda chain
 with spin Ruijsenaars dynamics and integrated it by spectral curves
 and theta functions \cite{KricheverZabrodinRS}. The spinless system
 inherits the Baker-Akhiezer description used below.
@@ -40,43 +40,37 @@ rank \cite{FVB,HSY}. Zhang derived Baxter relations for
 $\mathfrak{sl}_N$ from asymptotic representations \cite{ZhangBaxter}.
 
 \par\smallskip\noindent\textbf{Summary of the results.}
-We call the finite spectral problem the \emph{Felder permutation model}.
-A basis vector assigns each color to one site. The site transports are
-inverse cyclic products of Felder's face matrices
-\eqref{eq:felder-permutation-observables}. Chalykh's elliptic Cherednik
-substitution gives the particle level equations
-\cite{HistFelder,Ch,ArchiveECM}. For generic source data and target
-positions the transports have $N!$ distinct joint eigenvalue tuples.
-The degree count in Section~\ref{sec:ers-spectral-coefficients} shows
-that these tuples exhaust the reduced classical fiber.
+The joint spectrum of the Felder permutation model gives the classical
+elliptic Ruijsenaars momenta at fixed particle positions in arbitrary
+rank. Fix a source configuration $(t,V)$ and target positions $z$.
+On $\mathbb C[S_N]$, where each color occurs once, the inverse cyclic
+transports of Felder's face matrix commute. Chalykh's substitution
+identifies their joint eigenvalues $Y$ with solutions of
+$H_k(z,Y)=H_k(t,V)$ for all $k$ \cite{HistFelder,Ch,ArchiveECM}.
+For generic data the $N!$ eigenvalue tuples exhaust the classical
+fiber (Section~\ref{sec:ers-spectral-coefficients}).
 
-All points of this fiber have the same characteristic cover. On the
-nonspecial Abel chart the spectral line of each point determines an
-unordered divisor of degree $N$ on that cover. Ordering its points
-gives a horizontal flag. Successive translates of the source
-Baker-Akhiezer section give the oper flag. The zeros of the cleared
-top Wronskian recover the target positions, and the proper minors give
-the $QQ$-system \eqref{eq:ers-ba-qq}. Theorem~\ref{thm:oval-three-sites}
-computes the graded site divisors where the cleared proper wedges
-are nowhere zero. Corollary~\ref{cor:oval-three-bethe} gives the Bethe
-equations at separated simple roots. Their twists depend on the
-marked divisor. The open problem is to construct Bethe vectors or
-Baxter operators on this same permutation space which recover these
-minors and account for the marking.
-
-For $N=2$ the fixed-position equations reduce to a quadratic in one
-momentum. Its two generic solutions give two spectral lines on the same
-genus-two cover. Section~\ref{sec:amsreader-picard} reconstructs the
-two-point Abel divisor for each line and compares its norm with the
-dynamical Picard parameter of oval~2.
+Each joint eigenline thus selects a particle point with a spectral line
+on the common characteristic cover. On the nonspecial Abel chart this
+line determines an unordered divisor of degree $N$. Ordering its points
+fixes the horizontal flag. Evaluating the source Baker-Akhiezer section
+at those points and taking successive translates gives the oper flag
+(Definition~\ref{def:oval-three-ba-oper}). The zeros of the cleared top
+Wronskian recover the target positions. The proper Wronskians satisfy the
+$QQ$ relations~\eqref{eq:ers-ba-qq} and give the Bethe equations at
+admissible simple roots, with twists determined by the marking
+(Corollary~\ref{cor:oval-three-bethe}). Constructing the permutation
+eigenvectors directly from those roots remains open.
 
 For the quantized particles, Theorem~\ref{thm:ers-laumon-all-ranks}
-proves the stationary affine Laumon eigenfunction equation in the
-homogeneous cyclic chamber at generic shift, coupling, and ordered
-spectral weights, as proposed in \cite[Conjecture~1.14]{QEllShiraishi}.
-Theorem~\ref{thm:ers-wilson-all-ranks} identifies the normalized
-stationary full Wilson polynomial at the same framing with the entire
-joint energy polynomial, coefficientwise in $p$, for every $N\ge2$.
+identifies the normalized stationary affine Laumon series, with its
+leading character restored, as the formal joint eigenfunction of the
+elliptic Ruijsenaars Hamiltonians. This holds in every cyclic degree
+of the homogeneous cyclic chamber for every $N\ge2$ and generic shift,
+coupling, and ordered spectral weights. At the same framing,
+Theorem~\ref{thm:ers-wilson-all-ranks} identifies all joint energies
+with the coefficients of the normalized stationary full Wilson
+polynomial to every order in $p$.
 
 \subsection{Fixed sites and the spectral cover}
 \label{sec:diamond-ers}
@@ -920,7 +914,7 @@ This cannot give even the first energy at generic coupling, as
 \eqref{eq:ers-empty-partition-energy} shows. Replacing $W$ by
 $\mathcal E_F$ gives the fundamental insertion used in joint work with
 Bullimore and Kim \cite[(4.31)]{QEllBKK}. The
-fundamental $SU(N)$ loop in that paper divides the $U(N)$ insertion by the abelian
+fundamental $SU(N)$ loop in that paper divides the $U(N)$ insertion by the Abelian
 factor \cite[(4.33)--(4.35)]{QEllBKK}
 \[
  \mathcal A_1=

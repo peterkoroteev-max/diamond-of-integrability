@@ -1,3 +1,31 @@
+\paragraph{A determinant test for a single spectral line.}
+Use the notation of \eqref{eq:dell-rank-two-root-recurrence}.
+\begin{lemma}\label{lem:dell-two-particle-determinant}
+Write \(d_j=j(j-1)/2,\ f_m=[y^m]f\), and set
+\(\Delta(X,Y)=Y\,T(X/Y)T(a/(XY))\). The current takes values on a
+single spectral line through winding \(K\) if and only if, for every
+\(m\) and \(0\le k\le K\),
+\begin{equation}\label{eq:dell-winding-determinant}
+ [p^k]\sum_{j,l\in\mathbb Z}(-1)^{j+l}p^{d_j+d_l}
+       \Delta(Q^m\beta^{-j},\beta^{-l})f_{m-j}f_{-l}=0 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Evaluate \(J_m,J_0\) at two generic spectral parameters \(Z,Z'\).
+As a function of \(X\), the determinant of the columns
+\((F_Z(X),F_{Z'}(X))\) and \((F_Z(Y),F_{Z'}(Y))\) vanishes
+at \(Y,a/Y\) and has the multiplier of \(F_1(X)\).
+Its ratio to \(\Delta(X,Y)\) is therefore independent of \(X\).
+Both expressions are antisymmetric, so the ratio is independent of
+\(Y\) as well. Substitution of \eqref{eq:dell-rank-two-root-recurrence}
+gives \eqref{eq:dell-winding-determinant}.
+The two evaluations identify the space of sections with a
+two-dimensional vector space at generic parameters. One evaluation
+of \(J_0\) has nonzero vacuum value and remains a unit modulo
+\(p^{K+1}\). Thus vanishing of all the displayed determinants is
+equivalent to proportionality to \(J_0\) in this quotient.
+\end{proof}
+
 \paragraph{The second and third position windings at generic coupling.}
 \begin{proposition}\label{prop:dell-winding-two-residues}
 For two particles at generic $Q,t,s_1/s_2$ the stationary full-flag

@@ -1,0 +1,771 @@
+% Ancillary material for The Diamond of Integrability.
+% To typeset with the manuscript, input this file immediately before
+% the bibliography. It uses the manuscript's macros and cross-references.
+\section{Special couplings and relative translations for the DELL wave}
+The integer-coupling proof in Section~\ref{sec:dell-integer-wave-proof}
+works for every positive integer \(r\). Here we record its independent
+one-gap derivation, exact period translates, the first variation at
+\(t=1\), and the count of translation classes.
+
+
+\paragraph{All position windings to first order in the coupling at $t=1$.}
+Write $\theta=\Theta_\omega$, with $\theta'(1)$ the derivative with
+respect to its argument. For $a\ne b$ in $\{1,2\}$ put
+\[
+ B_M(a,b)=\frac{\theta'(1)}{\theta(Q^M)}
+           \frac{\theta(s_a/s_b)}{\theta(Q^{-M}s_a/s_b)} .
+\]
+\begin{proposition}\label{prop:dell-laumon-linear}
+At fixed $s_1,s_2$, modulo $(t-1)^2$, the position-constant-normalized
+stationary elliptic genus and the stripped particle wave both equal
+\[
+ 1+(t-1)\sum_{M\ge1}
+  \frac{B_M(1,2)y^M+B_M(2,1)(p/y)^M}{1-p^M}.
+\]
+In this quotient $E=A_1(1)/A_0(1)$, with no restriction on either
+elliptic degree.
+\end{proposition}
+\begin{proof}
+At each fixed cyclic bidegree and $\omega$-degree the localization
+coefficients before the stationary limit are Laurent polynomials in
+$\beta$ with denominators independent of $t$. This property persists
+after division by the position-constant series since its empty
+coefficient is one. Thus the coefficientwise cancellation of stationary
+poles at generic $t$ also permits specialization and differentiation
+at $t=1$.
+
+Each positive row drop supplies a zero $\theta(1/t)$. To first order
+only one rectangle of width $M$ and height $L$ survives. For a block
+of initial weight $C$ the products at $t=1$ telescope to
+$R(C)=\theta(Q^M C)/\theta(C)$. The interior blocks pair to
+$R(C)R(Q^{-M}/C)=Q^M$ by theta inversion. In the exceptional
+self block the linear coefficient is $-\theta'(1)/\theta(Q^{-M})$.
+The last block and the scalar per box are as in the rectangle calculation
+of Proposition~\ref{prop:ers-laumon-linearized}. For odd $L$, after
+multiplication by $Q^{-ML}$ the result is $B_M(a,b)$ with $b$ the
+other color. The position-constant term removes every even height.
+Summing the heights $L=2j+1$ gives the asserted denominator.
+
+For the particle calculation the stripped position factor in a summand
+of shift difference $h=n_1-n_2$ is
+$\Theta_p(t^h y)/\Theta_p(y)$. Its first variation at $t=1$ on $1$ is
+$h\,y\partial_y\log\Theta_p(y)$, where
+\[
+ y\partial_y\log\Theta_p(y)
+ =-\sum_{M\ge1}\frac{y^M-(p/y)^M}{1-p^M}.
+\]
+The free pencil is diagonal in $y^m$. Its diagonal gap is independent
+of $p$. There is no constant term in the variation, so the first
+variation of $E$ vanishes. Each positive Fourier amplitude is its
+$p=0$ value multiplied by $1/(1-p^M)$. To identify that value, at
+$p=0$ the one-row recursion gives successive coefficients in ratio
+\[
+ \beta^{-1}
+ \frac{\theta(\beta Q^{-m})\theta(\beta Q^{-m}s_1/s_2)}
+      {\theta(Q^{-m})\theta(Q^{-m}s_1/s_2)},\qquad m\ge1 ,
+\]
+as in \cite[(4.17), version 3]{KS}. This follows also by factoring
+$A_1(u)-E|_{p=0} A_0(u)$ into the two theta factors with zeros
+$1,s_1/s_2$. Differentiating the triangular recursion at $t=1$
+gives the positive rectangular coefficient already computed. For
+the negative modes interchange the two framings. Indeed
+$A_j(u;s_2,s_1)=A_j(1/u;s_1,s_2)$, so the free gaps are interchanged
+and the forcing changes sign through $h\mapsto-h$. This accounts for
+the coefficient of $(p/y)^M$ and completes the proof.
+\end{proof}
+
+
+\paragraph{Translating the coupling by a momentum period.}
+We now fix $0<|\omega|<1$. The following symmetry leaves the
+framing ratio $a=s_1/s_2$ and $Q$ fixed. It involves negative
+powers of $\omega$, so the specialization is made separately in
+each cyclic degree. Write $f_{\beta,m}(p)=[y^m]f$ for the
+position-constant-normalized stationary genus at $\beta=Q/t$.
+
+\begin{proposition}\label{prop:dell-coupling-period}
+For every integer $r$, put $C=Q^r\beta^{-2r}\omega^{-r^2}$.
+In rank two the geometric coefficients obey
+\[
+ f_{\omega^r\beta,m}(p)
+   =C^m a^{-rm}Q^{rm^2} f_{\beta,m}(C^2p).
+\]
+The two-particle spectral pencil obeys the same change of coupling
+and position parameter. In particular at $Q/t=\omega^r$ its
+bulk-normalized affine Laumon wave solves the pencil to all orders
+in $p$ at generic framing. The spectral parameter in the following
+formula is $Z=zQ^{\ell_1}$. At this coupling the scalar current is
+\[
+ \mathcal E_a(z)=
+ \frac{\Theta_\omega(Z)\Theta_\omega(a Z)}
+      {[z^0]\,\Theta_\omega(Z)\Theta_\omega(a Z)}.
+\]
+\end{proposition}
+
+\begin{proof}
+Let $(d_1,d_2)$ be the cyclic bidegree of a fixed point and set
+$S=d_1+d_2$, $m=d_1-d_2$. At finite rotation $\kappa$ the product
+of all denominator monomials in the elliptic genus is
+\begin{equation}\label{supplement:eq:dell-period-tangent-det}
+ \prod M=\kappa^{-S} a^m Q^{-S-m^2}.
+\end{equation}
+Indeed the character of these monomials in the diagonal Ext
+calculation of Theorem~\ref{thm:ers-laumon-stationary} has quadratic
+part $(1-Q^{-1})\sum_i V_i(V_{i-1}^*-V_i^*)$, with
+$\dim V_i=d_i$. Its determinant is
+$Q^{\sum_i d_i(d_{i-1}-d_i)}=Q^{-m^2}$.
+For the framing terms $V_i/u_i^2+u_{i+1}^2 V_i^*/Q$ the factors
+$\det V_i$ cancel. The remaining determinant is the product of
+$(u_{i+1}^2/(Q u_i^2))^{d_i}$.
+Here $u_i^2=\kappa^{-i}/s_i$, with periodic $s_i$. This gives
+the other three powers in \eqref{supplement:eq:dell-period-tangent-det}.
+Under $\beta\mapsto\omega^r\beta$ each theta numerator is
+multiplied by $(-\beta M)^{-r}\omega^{-r(r-1)/2}$.
+There are $2S$ numerators and the scalar per box changes by
+$\omega^{-r}$. The whole weight is therefore multiplied by
+\[
+   (\kappa^r C)^S a^{-rm} Q^{rm^2}.
+\]
+This factor is common to every diagram of the bidegree. In division
+by the position-constant series its balanced terms, with
+$d_1=d_2=j$, rescale $p^j$ by $(\kappa^r C)^{2j}$. The claimed
+identity follows upon taking the stationary limit. At each bidegree
+the stationary coefficients are meromorphic in $\omega$ on the
+punctured disk for generic parameters by taking the finite parts
+of a finite sum of meromorphic fixed-point weights. Thus one can also apply this argument to the special
+couplings away from other poles.
+
+For the particle calculation recall $u=1/\beta$ and
+$F_Z(x)=\Theta_\omega(Zx)\Theta_\omega(Za/x)$ from
+\eqref{eq:dell-rank-two-root-recurrence}. Under the change of
+coupling, with $x=Q^m$, theta quasi-periodicity gives
+\[
+ F_Z(x u^j\omega^{-rj})
+ =\omega^{-r^2j^2}(x^2u^{2j}/a)^{rj}F_Z(xu^j).
+\]
+Insert the transformed $f_{\omega^r\beta,m-j}$ into
+\eqref{eq:dell-rank-two-root-recurrence}. The factor independent of
+$j$ is $C^m a^{-rm}Q^{rm^2}$. The remaining factor is
+$C^{j^2-j}$, which replaces $p$ by $C^2p$. This holds for every
+spectral parameter and identifies the two pencils, including their
+spectral zeros, after this substitution.
+
+For the explicit family take $\beta=1$ before the translation.
+In this case every fixed-point weight is regular at $\kappa=1$.
+With $C=Q^r\omega^{-r^2}$, the bulk-normalized relative wave at
+$Q/t=\omega^r$ has coefficients
+\[
+ C^m a^{-rm}Q^{rm^2}
+ [v^m]\prod_{h\ge0}
+ \frac{1}{(1-(C^2p)^h v)(1-(C^2p)^{h+1}/v)}.
+\]
+To verify the bulk factor, a bulk diagram of charge $j$ has $4j$
+denominator monomials. By the ADHM tangent character their product
+at $\kappa=1$ is $Q^{-2j}$. Its weight at $Q/t=\omega^r$ is
+therefore $C^{2j}$. Division by the uninserted bulk sum removes
+the balanced row factors as in
+Proposition~\ref{prop:dell-equal-shift-laumon}, with $p$ replaced
+by $C^2p$. The root $Z=1$ of the equal-coupling pencil persists by
+the preceding calculation, giving the stated spectral current.
+\end{proof}
+
+All the couplings $\beta=\omega^r$ represent the same point of
+$\mathbb C^\times/\omega^{\mathbb Z}$. The proposition consequently
+supplies a family of exact specializations, but these translates
+alone give no interpolation in the elliptic coupling.
+
+\paragraph{Finite theta interpolation at integer coupling.}
+There is a different reduction at $\beta=Q^{-r}$, $r\ge1$.
+It applies to the continued position \emph{mode} $x=Q^m$.
+For $d\ge1$ let the two spaces of holomorphic theta sections
+in the following calculation be specified by
+\[
+ P(\omega x)=\omega^{-d}c^d x^{-2d}P(x),
+ \qquad P(c/x)=\pm P(x).
+\]
+Denote them here by $V_d^\pm(c)$. Their dimensions are $d+1$ and
+$d-1$, respectively. Indeed, divide $P$ by the $d$th power of
+$\Theta_\omega(x/\sqrt c)\Theta_\omega(\sqrt c/x)$. The result is
+an even or odd elliptic function with a single possible pole, of
+order at most $2d$, at the origin after translating by $\sqrt c$.
+Even functions are spanned by the powers of $\wp$ through degree
+$d$, and odd functions by $\wp'\wp^j$ with $3+2j\le2d$.
+
+\begin{proposition}\label{prop:dell-integer-mode-section}
+For fixed spectral parameter $Z$ and generic $Q$ the operator
+\[
+ P(x)\longmapsto
+ \sum_{j\in\mathbb Z}(-1)^j p^{j(j-1)/2}
+        F_Z(xQ^{rj})P(xQ^{-j})
+\]
+maps $V_r^+(aQ^{-r-1})[[p]]$ onto
+$V_{r+1}^-(aQ^{-r})[[p]]$. Its kernel is a free line over
+the formal power series in $p$. A generator specializes at $p=0$ to
+\[
+ P_0(x)=\prod_{l=1}^r F_Z(xQ^l).
+\]
+\end{proposition}
+\begin{proof}
+Write $c=aQ^{-r-1}$ and $c'=Qc$. Since
+$F_Z(\omega x)=a\omega^{-1}x^{-2}F_Z(x)$, the order-$2$ multiplier
+of the first factor cancels the $j$-dependent part of the multiplier
+of the second factor. Their product has multiplier
+$\omega^{-r-1}(c')^{r+1}x^{-2r-2}$.
+Under $x\mapsto c'/x$, the identity $F_Z(a/x)=F_Z(x)$ and the
+symmetry of $P$ exchange indices $j$ and $1-j$. They carry the
+same power of $p$ and opposite signs. This proves the image assertion
+at the level of the two spaces. For the displayed generator the
+product multiplier is
+$a^r\omega^{-r}Q^{-r(r+1)}x^{-2r}=\omega^{-r}c^r x^{-2r}$.
+Under $x\mapsto c/x$ the factors pair by $l\mapsto r+1-l$.
+Its quotient by $P_0(x/Q)$ is $F_Z(xQ^r)/F_Z(x)$, which is the
+kernel equation at $p=0$. For any other solution the quotient by
+$P_0$ is a meromorphic elliptic function invariant under
+$x\mapsto x/Q$. Since $Q$ is nontorsion it is constant. Hence the
+map at $p=0$ from a space of dimension $r+1$ to one of dimension
+$r$ is onto. A nonzero maximal minor stays invertible in formal
+power series, proving both claims about the full map.
+\end{proof}
+
+At $Z=1$ the initial single-row coefficient is
+$c_m=P_0(Q^m)/P_0(1)$. At positive winding the proposition supplies
+the line solving the continued equation in the mode variable, for
+\emph{each} $Z$. Theorem~\ref{thm:dell-rank-two-laumon} obtains the stationary
+wave by interpolation from $t=Q^{-r}$. A direct finite-dimensional
+construction at the opposite integer specialization considered here
+would additionally have to show that the stable elliptic fixed-point sum at each
+winding is a holomorphic section of the indicated degree and parity,
+identify it with the kernel section at the root $Z_*(p)$ selected
+by the constant mode, and match the finitely many modes where the
+long row is shorter than its proposed tail. In the ordinary Euler
+characteristic the Ext trace gives the corresponding Laurent
+polynomial bound (Theorem~\ref{thm:ers-laumon-rank-two}). An
+elliptic genus with a tangent theta factor at every weight requires
+a separate argument for this bound and for its boundary values.
+
+
+\paragraph{The two-particle wave at \texorpdfstring{$t=Q^{-r}$}{integer coupling}.}
+Keep the framing ratio $a$ generic. There is a second family of integer
+couplings at which the particle equation closes on finitely many modes.
+For $t=Q^{-r}$ with $r\ge1$, write $f_m=[y^m]f$ for the normalized
+particle wave, so $f_0=1$.
+\begin{proposition}\label{prop:dell-integer-particle-translation}
+There is a unit $\mu=\mu(p)$ such that
+\begin{equation}\label{eq:dell-integer-position-translation}
+ f_{m+r}=\mu p^m f_m,\qquad
+ f_{i+lr}=\mu^l p^{li+rl(l-1)/2} f_i
+ \quad(0\le i<r,\ l\in\mathbb Z).
+\end{equation}
+Thus $f(py)=\mu^{-1}y^{-r}f(y)$ in the formal theta expansion.
+Both elliptic parameters are retained. The coefficients $f_1,\ldots,f_{r-1}$,
+the multiplier $\mu$, and the spectral zero $Z_*$ are determined by $r+1$
+equations. The stationary genus has the same support bound and the
+same coefficient at the lowest possible winding of every mode.
+\end{proposition}
+
+\begin{proof}
+Put $d_j=j(j-1)/2$. First impose
+\eqref{eq:dell-integer-position-translation} as an ansatz, writing $f_r=\mu$.
+The exponents in its second formula are nonnegative and, at mode $m<0$,
+are at least $-m$. Thus it defines a chamber wave for arbitrary formal
+$f_1,\ldots,f_{r-1}$ and invertible $\mu$. The cleared current
+\eqref{eq:dell-rank-two-root-recurrence} now has coefficients
+\[
+ J_m(Z)=\sum_{j\in\mathbb Z}(-1)^j p^{d_j}
+              F_Z(Q^{m-(r+1)j}) f_{m-j},\qquad
+ J_{m+r+1}(Z)=-\mu p^m J_m(Z).
+\]
+The second equality follows by replacing $j$ by $j+1$ and using
+$d_{j+1}=d_j+j$. Negative powers in such translation formulas may
+be read in Laurent series in $p$. It suffices to set
+$J_m(Z_*)=0$ for $0\le m\le r$. At $p=0$ these equations, in order,
+are
+\[
+ F_Z(1)=0,\qquad
+ F_Z(Q^m) f_m-F_Z(Q^{m-r-1}) f_{m-1}=0
+                \quad(1\le m\le r).
+\]
+Choose the simple vacuum root $Z=1$. In the variables
+$Z,f_1,\ldots,f_{r-1},\mu$ the Jacobian is triangular, with diagonal
+$\partial_ZF_Z(1)|_{Z=1},F_1(Q),\ldots,F_1(Q^r)$.
+Each entry is already nonzero at $\omega=0$ for generic $a,Q$.
+The vacuum values $c_i=f_i|_{p=0}$ are the one-row coefficients and
+$c_r\ne0$. The formal implicit function theorem gives the unique lift
+over $\mathbb C(a,Q)[[\omega]][[p]]$. Every $J_m$ now has the same
+spectral zero. Lemma~\ref{lem:dell-two-particle-spectral-line} gives the full pencil,
+and Proposition~\ref{prop:dell-unique-chamber} identifies this solution
+with the normalized particle wave.
+
+For the genus take $\beta=Q^{r+1}$ before the stationary limit.
+A row drop of size $d$ supplies the self factors $h(Q^{-s})$ for
+$1\le s\le d$, where $h(v)=\Theta_\omega(\beta v)/\Theta_\omega(v)$.
+The factor at $s=r+1$ vanishes, so each column height has
+multiplicity at most $r$. At fixed $m\ge0$ the least winding is
+obtained by taking the shortest odd columns of the first partition,
+up to $r$ of each height, with no even columns or columns of the
+second partition. Indeed an odd column of height $2j+1$ contributes
+$(m,k)=(1,j)$ in the first partition and $(-1,j+1)$ in the second.
+An even column raises the winding at fixed $m$. This gives a unique
+minimizing pair. For $m=i+lr$ its winding is $li+rl(l-1)/2$.
+
+Its stationary weight is computed by the row-interval products in
+\eqref{eq:ers-laumon-integer-edge}. To see why that calculation
+applies with the second elliptic parameter, raising $m$ by $r$ prepends
+two rows of lengths $m+r,m$. The new self weights paired with the old
+drops have arguments $v,1/(\beta v)$ even at finite rotation.
+Theta inversion gives $h(v)h(1/(\beta v))=\beta$.
+Their product is $\beta^m\prod_{s=1}^r h(Q^{-s})$.
+The mixed weights are regular at generic framing and give
+$\beta^m\prod_{s=1}^r h(aQ^{-s})$ at stationarity by the same pairing.
+Including the scalar $\beta^{-2m-r}$ for the added boxes gives
+$c_r$. For $0\le i<r$ the unique minimizing diagram is the single
+row of weight $c_i$. Position-constant division leaves its leading
+coefficient unchanged in each mode. Exchanging the colors gives the
+negative modes, using $c_{r-i}(a^{-1})=c_i(a)/c_r(a)$ by theta inversion.
+Consequently the stationary genus and the particle wave both have
+coefficient $c_i c_r^l$ at this winding for every $m=i+lr$.
+\end{proof}
+
+
+
+\paragraph{A scalar theta equation at \(t=Q^{-1}\).}
+\begin{lemma}\label{lem:dell-integer-scalar-equation}
+At $r=1$ the particle wave has coefficients $f_m=p^{d_m}\mu^m$,
+where $d_m=m(m-1)/2$. The multiplier is the unique formal solution of
+\begin{equation}\label{supplement:eq:dell-one-gap-scalar}
+ \sum_{h\in\mathbb Z}p^{d_h}(Q\mu)^{-h}
+                       \Theta_\omega(aQ^{2h-1})=0,\qquad
+ \mu(0)=-\frac{\Theta_\omega(aQ)}{Q\Theta_\omega(a/Q)} .
+\end{equation}
+\end{lemma}
+\begin{proof}
+To eliminate the spectral zero from the two representative equations,
+take the determinant of $J_1$ and $J_0$ with the kernel $\Delta$ in
+\eqref{eq:dell-winding-determinant}. Their respective summands are
+\[
+ (-1)^j p^{j(j-1)}\mu^{1-j}F_Z(Q^{1-2j}),\qquad
+ (-1)^l p^{l^2}\mu^{-l}F_Z(Q^{-2l}).
+\]
+Put $h=j+l$ and $d=j-l$. Their parities agree. The summand of the
+determinant is
+\[
+ (-1)^h\mu^{1-h}p^{d_h+d_d}Q^{d-h}
+   \Theta_\omega(Q^{1-2d})\Theta_\omega(aQ^{2h-1}).
+\]
+Under $d\mapsto1-d$ the factor
+$p^{d_d}Q^d\Theta_\omega(Q^{1-2d})$ changes sign by theta inversion.
+The odd $d$ sum is the negative of the even $d$ sum. This cancels
+the parity sign of $h$. The common even sum has vacuum value
+$\Theta_\omega(Q)$, a unit at generic $Q$, which proves
+\eqref{supplement:eq:dell-one-gap-scalar}. Its vacuum equation contains only
+$h=0,1$ and has a simple root. Equivalently, expanding the second
+theta function gives the double series, up to an invertible factor,
+\[
+ \sum_{h,n\in\mathbb Z}(-1)^n p^{d_h}\omega^{d_n}
+          (Q\mu)^{-h}(a/Q)^nQ^{2hn}=0 .
+\]
+
+\end{proof}
+
+Changing $h$ to $1-m$ in \eqref{supplement:eq:dell-one-gap-scalar} gives a
+linear identity in the position coefficients,
+\begin{equation}\label{eq:dell-one-gap-linear}
+ \sum_{m\in\mathbb Z} Q^m\Theta_\omega(aQ^{1-2m}) f_m=0 .
+\end{equation}
+The parabolic support makes this a finite sum at every winding. At
+$\omega=0$ it reads $f(Q)=aQ f(Q^{-1})$. For generic $\omega$
+its Fourier expansion involves $f(Q^{1-2n})$ for every integer $n$.
+
+\paragraph{The translated evaluations.}
+At $t=Q^{-1}$ one can characterize the particle wave by linear
+equations without a multiplier. For a series with
+$[p^k]f_m=0$ whenever $k<d_m$, and with $f_0=1$, the full set of tests is
+\begin{equation}\label{eq:dell-one-gap-affine-tests}
+ \sum_{m\in\mathbb Z} p^{hm}Q^m
+          \Theta_\omega(aQ^{1-2h-2m}) f_m=0
+              \qquad(h\in\mathbb Z).
+\end{equation}
+The negative powers of $p$ are bounded below for each fixed $h$.
+For the particle solution, reindex by $m+h$ and use
+$p^{hm} f_m=\mu^{-h}p^{-d_h} f_{m+h}$ to reduce every test to
+\eqref{eq:dell-one-gap-linear}. Conversely, compare two solutions by
+induction on $d=k-d_m$. At the power
+$p^{d+\min_m(d_m+hm)}$ the two consecutive modes $m=-h,1-h$
+are the only ones that can differ at depth $d$. Every other mode
+contributes a coefficient at smaller depth. Denote by $e_m$ the
+difference of the coefficients at depth $d$. The test gives
+\[
+ \Theta_\omega(aQ)e_{-h}
+        + Q\Theta_\omega(a/Q)e_{1-h}=0 .
+\]
+Thus $e_{m+1}=\mu(0)e_m$ for all $m$. The position-constant
+normalization gives $e_0=0$, and the vacuum unit $\mu(0)$ gives
+equality for every $m$. Theorem~\ref{thm:dell-one-gap-geometric-wave}
+below identifies the stationary geometric series with this solution.
+If the left side is denoted by $A_h(a)$, color exchange and theta
+inversion give
+\[
+                A_{1-h}(a^{-1})=-a^{-1}Q^{2h-1}A_h(a).
+\]
+The unshifted test therefore gives its neighbor $h=1$.
+
+
+\paragraph{The representative equation from the Laumon fixed points.}
+At $t=Q^{-1}$ let $B_{m,k}(\kappa)$ denote the raw coefficient of
+$p^ky^m$, with framing ratio $a$.
+\begin{lemma}\label{lem:dell-integer-one-gap-moment}
+The following identity holds at finite
+rotation and generic $Q,a,\kappa$, with the full dependence on the
+momentum elliptic parameter.
+\begin{equation}\label{eq:dell-one-gap-frozen-evaluation}
+ \sum_m Q^m\Theta_\omega\bigl((a/\kappa)Q^{1-2m}\bigr)
+ B_{m,k}(\kappa)=0,\qquad k\ge0.
+\end{equation}
+It continues to hold when one restricts the sum to any prescribed pair
+of alternating row sequences in the two partitions. Dividing the generating
+series by its position-constant term preserves the identity in every
+winding. Passing to the stationary limit proves the representative
+evaluation \eqref{eq:dell-one-gap-linear} for the geometric wave.
+\end{lemma}
+
+\begin{proof}
+Use zero-based row indices. In the first partition retain rows $2i+1$,
+of lengths $s_i$, and in the second retain rows $2i$, of lengths $t_i$.
+Their sum of lengths is $k$. Write $R=\kappa^2$, $V=a/\kappa$,
+$[d]_Q=(1-Q^d)/(1-Q)$ and $H(v)=Q^{-1}\Theta_\omega(Q^2v)/\Theta_\omega(v)$.
+Each row drop is at most one, so the gaps in each retained sequence
+are $0,1,2$. Between successive retained lengths $l\ge l'$ the
+intervening row has length in $[l',l'+1]\cap[l-1,l]$. Thus a gap
+of one gives an optional box, a gap of two gives a forced box above
+the lower length, and equal lengths force the intervening row.
+The top row of the first partition has the additional option of length
+$s_0+1$. Pad both sequences by zeros.
+
+Put $\alpha=Q^{s_0}$, $b=VQ^{t_0}$.
+Let $U$ be the sum of all optional box characters, including the top
+character $\alpha$, and $D$ the sum of the forced box characters from
+gaps of two. In an interval ending at index $i\ge1$ the character of
+the box above the lower length is $R^iQ^{s_i}$ in the first partition
+and $VR^iQ^{t_i}$ in the second. In particular all the characters
+of $U$ are distinct at generic weights. If $X$ is the sum of a subset
+of $U$, the two tautological characters are $S$, which is fixed, and
+$W=W_0+X$. Directly subtracting the retained rows from the intervening
+rows at their minimum gives
+\[
+ W_0-S=D-V[t_0]_Q,\qquad
+ W_0-RS=[s_0]_Q-(U-\alpha)-QD .
+\]
+Here $S=\sum_{i\ge0}R^i([s_i]_Q+V[t_i]_Q)$.
+In particular the minimum relative mode is $m_0=\dim D-t_0$.
+If $n=\dim U$ then $n-1+2\dim D=s_0+t_0$, whence
+$VQ^{1-2m_0}=Q^n b/\alpha$.
+
+Let $J=1-Q^{-1}$ and let star invert the characters. For these two colors
+the diagonal Ext character of \cite[(4.20)]{QEllNegut} is
+\[
+ J(WS^*/R-WW^*+SW^*-SS^*)+(V/Q)W^*+W+S^*/(RQ)+S/V .
+\]
+Substituting $W_0+X$ and subtracting its value at $W_0$ gives
+\[
+ Q^{-1}X/\alpha+(b/Q)X^*+JX(U-X)^*
+                 +J\bigl(Q^{-1}XD^*-DX^*\bigr).
+\]
+The last two monomials inside the parentheses, with factor $J$, pair
+under $v\mapsto Q^{-2}/v$ and give one under multiplicative evaluation
+by $H$. Label the optional characters $w_1=\alpha,w_2,\ldots,w_n$.
+Writing $I$ for the chosen subset of labels, its raw weight divided by
+the minimum weight is therefore
+\[
+ \prod_{i\in I}
+  \frac{H(w_i/(Q\alpha))}{H(w_i/(Qb))}
+ \prod_{i\in I,\ j\notin I}v(w_i/w_j),
+ \qquad v(z)=\frac{H(z)}{H(z/Q)}.
+\]
+All identities in independent optional characters used below
+specialize wherever these ratios are regular. In the present row list
+two different optional characters in one framing have different powers
+of $R$. This avoids their collision and any ratio $Q^{\pm1}$.
+Factors also have their original finite-rotation interpretation.
+
+It remains to prove that the sum over $I$ of these products times
+$Q^{|I|}\Theta_\omega(Q^{n-2|I|}b/\alpha)$ vanishes.
+For a list of $n$ independent characters let
+$E_j=\sum_{|I|=j}\prod_{i\in I,l\notin I}v(w_i/w_l)$.
+The ordinary elliptic Ruijsenaars operators with shift $Q$ and coupling
+$Q^2$ give $E_j=E_{n-j}$ by taking the coefficient of the simultaneous
+shift of all $n$ variables in the commutator of orders $j$ and $n-j$
+\cite{QEllRuij}.
+Indeed $H(z)H(1/(Qz))=v(z)$ and the two shift sets must be complementary.
+Consequently at $b=\alpha$ our sum vanishes, even for an arbitrary
+list of $w_i$, by pairing $j,n-j$ and using theta inversion.
+For the empty list at $b=\alpha$ its value is $\Theta_\omega(1)=0$.
+
+For the sum with $w_1=\alpha$ proceed by induction on $n\ge1$.
+As a function of $b$ its multiplier under $b\mapsto\omega b$ is
+$-\alpha/(Q^n b)$, and its possible poles are simple and lie at
+$b=Qw_l$ modulo the elliptic period. Only subsets containing $l$
+contribute to this residue. After removing $l$ from the list and
+factoring out the common residue and $\prod_{i\ne l} v(w_l/w_i)$,
+the remaining sum is the same one for $n-1$ and $b'=w_l$. This follows
+from
+\[
+ v(w_l/w_i)=\frac{H(w_i/(Qw_l))}{H(w_i/(Q^2w_l))}.
+\]
+For $l\ne1$ the remaining list contains $\alpha$ and the induction
+hypothesis applies. For $l=1$ use the centered evaluation $b'=\alpha$
+just proved. This covers $n=1$ as well. Thus the sum is holomorphic
+of degree one and proportional to $\Theta_\omega(Q^n b/\alpha)$.
+Its value at $b=\alpha$ vanishes and $\Theta_\omega(Q^n)\ne0$,
+so it vanishes identically. Multiplying back the minimum weight and
+$Q^{m_0}$ proves \eqref{eq:dell-one-gap-frozen-evaluation}.
+\end{proof}
+
+
+\paragraph{The minimum and maximum weights under exchange of the retained rows.}
+The normalization can be compared on one fixed point in each group of
+retained rows. Let \(W\) be the original minimum and \(W'\) the exchanged
+maximum, with the exchanged characters rescaled by \(V\). Then \(S,D\)
+are unchanged and the two row formulas above give
+\[
+ W=S+D-\frac{V-b}{1-Q},\qquad
+ W'=RS-QD+\frac{V-Qb}{1-Q}.
+\]
+Indeed the exchanged minimum is \(S+D-[s_0]_Q\), since the two
+framing characters are now \(V,1\) in this common scale.
+Its optional list is \(U-\alpha+b\). Adding this list and using
+\(U-\alpha=[s_0]_Q-QD-W+RS\) gives
+\(W'=RS-QD+V[t_0]_Q+b\), as claimed.
+For framing characters \(u,v\), write the diagonal Ext character as
+\[
+ T(W;u,v)=(1-Q^{-1})(WS^*/R-WW^*+SW^*-SS^*)
+       +vW^*/Q+W/u+uS^*/(RQ)+S/v .
+\]
+Substitution of \(W,W'\) gives
+\[
+ T(W;1,V)-T(W';V,1)-V/Q
+ =Q^{-2}\bigl(T(W;1,V)-T(W';V,1)-V/Q\bigr)^* .
+\]
+This equality uses only \(S,D,b,V,R,Q\) and their duals, so it also
+holds when one of the retained sequences is empty. Under multiplicative
+evaluation by \(H\), the monomials on the left therefore cancel in
+pairs \(z,Q^{-2}/z\), except at the fixed monomial \(Q^{-1}\).
+Its multiplicity is odd since both tangent dimensions are even and
+\(V/Q\) has been subtracted. As \(H(Q^{-1})=-1\), we obtain the
+following identity independently of the retained rows.
+\begin{equation}\label{eq:dell-retained-rows-extreme-ratio}
+ \frac{\text{weight of the original minimum}}
+      {\text{weight of the exchanged maximum}}=-H(V/Q).
+\end{equation}
+
+
+\paragraph{Translation of the Laumon coefficients at \texorpdfstring{$t=Q^{-1}$}{integer coupling}.}
+\begin{theorem}\label{thm:dell-one-gap-geometric-wave}
+For two particles, $t=Q^{-1}$, and generic $a,Q$, the normalized
+stationary Laumon wave satisfies $f_{m+1}=p^m f_1 f_m$ for every
+$m\in\mathbb Z$. Its multiplier $f_1$ solves
+\eqref{supplement:eq:dell-one-gap-scalar}. Consequently the KS eigenfunction equation~\eqref{eq:qup-dell-pencil}
+holds at this coupling to all orders in both elliptic parameters.
+\end{theorem}
+\begin{proof}
+The reflection of the raw coefficients at finite rotation is
+\begin{equation}\label{eq:dell-one-gap-horizontal}
+ B_{m,k}(a,\kappa)=-H\bigl(a/(\kappa Q)\bigr)
+                      B_{1-m,k}(\kappa^2/a,\kappa).
+\end{equation}
+We prove it with the same retained rows as in \eqref{eq:dell-one-gap-frozen-evaluation}.
+Exchange the two retained sequences and the framings $1,V$. In the common
+scale the optional list $x=(\alpha,w_2,\ldots,w_n)$ becomes
+$y=(b,w_2,\ldots,w_n)$. The minimum modes on the two sides
+are $\dim D-t_0$ and $\dim D-s_0$. Their sum plus $n$ is one, so
+the two desired modes use complementary numbers of optional boxes.
+
+We give the elliptic kernel identity that compares their sums. For
+independent lists $x,y$ of size $n$ and $0\le j\le n$,
+\begin{align*}
+ &\sum_{|I|=j}\;
+ \prod_{i\in I,l\notin I} H(x_i/x_l)
+ \prod_{i\in I,k}H(y_k/(Qx_i))\\
+ &\hspace{12mm}=
+ \sum_{|J|=j}\;
+ \prod_{i\in J,l\notin J} H(y_l/y_i)
+ \prod_{i\in J,k}H(y_i/(Qx_k)).
+\end{align*}
+This is the ordinary elliptic Ruijsenaars kernel identity
+\cite{KajiharaNoumi}. For a direct proof, induct on $n$ and regard both
+sides as functions of $y_n$. Residues at $y_n=y_l$ on the right cancel
+between subsets interchanging $n,l$, since the two simple poles have
+opposite logarithmic residues. At $y_n=Qx_i$, take $i$ in the chosen
+left subset and $n$ in the chosen right subset. Removing them gives
+the identity at $(n-1,j-1)$ times the same residue and the common
+products $\prod_{l\ne i}H(x_i/x_l)\prod_{k<n}H(y_k/(Qx_i))$.
+This accounts for every pole modulo the period. The holomorphic
+difference has constant multiplier $Q^{-2j}$ in $y_n$. For generic
+$Q$ and $j>0$ this is a nontrivial degree-zero line on the momentum
+elliptic curve, so the difference vanishes. At $j=0$ both sides
+equal one.
+
+Specialize to the two lists of optional boxes and write
+$u(z)=H(z/(Q\alpha))/H(z/(Qb))$. In a left summand replace $y$ by
+$x$ in the double product and multiply by $\prod_{i\in I}u(x_i)$ to
+restore the original summand. For two selected indices the two
+factors cancel by $H(z/Q)H(1/(Qz))=1$. The diagonal gives $(-1)^j$,
+and between a selected and an unselected index the two products
+give $v(x_i/x_l)$. The right summands likewise give $(-1)^j$ times
+$\prod_{i\in J}u(y_i)\prod_{i\in J,l\notin J}v(y_l/y_i)$.
+Here $u(b)=u(\alpha)$ by inversion, so the products of $u$ on the
+two complete lists agree. On taking complements on the right and
+dividing by this complete product, the factors become the optional
+weights for the exchanged rows, whose one-box mass is $1/u$.
+Thus the original sum relative to its minimum equals the exchanged
+sum relative to its maximum. Formula~\eqref{eq:dell-retained-rows-extreme-ratio}
+compares those two extrema. Summing over retained sequences proves
+\eqref{eq:dell-one-gap-horizontal}.
+
+Put $B_m(a,\kappa;p)=\sum_k p^k B_{m,k}(a,\kappa)$.
+Color rotation gives $B_{-m}(a,\kappa;p)=p^m B_m(1/a,\kappa;p)$.
+Composing it with \eqref{eq:dell-one-gap-horizontal} yields
+\[
+ B_{m+1}(a,\kappa;p)=-H(a/(\kappa Q))\,p^m B_m(a/R,\kappa;p).
+\]
+The case $m=0$ fixes its normalization. Dividing by $B_0(a,\kappa;p)$
+gives the finite-rotation normalized coefficient in mode $m+1$ as the
+product of $p^m$, the normalized mode one at $a$, and the normalized
+mode $m$ at $a/R$. These coefficients are regular at $\kappa=1$
+by Proposition~\ref{prop:dell-stationary-elliptic-genus}; at fixed
+cyclic degree the raw denominators are independent of the coupling,
+so regularity specializes to $t=Q^{-1}$ at generic framing.
+Substitution of $a/R$ preserves coefficientwise regularity since
+$R=\kappa^2$ and $a$ is generic. This proves the translation law.
+
+Since $f_0=1$, it gives $f_m=p^{m(m-1)/2}f_1^m$.
+Now \eqref{eq:dell-one-gap-frozen-evaluation} at stationarity becomes
+\eqref{eq:dell-one-gap-linear}, which for these modes is precisely
+\eqref{supplement:eq:dell-one-gap-scalar}. The simple vacuum root determines $f_1$
+uniquely. Both representative spectral equations and the full pencil
+follow as in \eqref{eq:dell-integer-position-translation}.
+\end{proof}
+
+
+\paragraph{Translation classes in higher rank.}
+Use the normalized reflection \eqref{eq:dell-N-normalized-framing-reflection}. Put
+\(\gamma_{ij}=N\min(i,j)-ij\), and denote column \(j\) by
+\(\gamma_j\). Then
+\begin{equation}\label{eq:dell-N-relative-translations}
+              f_{m+r\gamma_j}=p^{m_j}f_{r\gamma_j} f_m,
+              \qquad 1\le j<N .
+\end{equation}
+In particular in three particles at \(t=Q^{-1}\),
+\[
+ f_{(m_1+2,m_2+1)}=p^{m_1}f_{(2,1)}f_{(m_1,m_2)},\qquad
+ f_{(m_1+1,m_2+2)}=p^{m_2}f_{(1,2)}f_{(m_1,m_2)}.
+\]
+These translations leave three classes of modes, indexed by
+\(m_1+m_2\bmod 3\).
+
+To derive the formulas put \(k=d_N\), \(h_i=d_i-d_{i-1}\),
+\(d_0=d_N\). A finite simple reflection acts on
+\((h_i,h_{i+1})\) by \((h_{i+1}+r,h_i-r)\); equivalently it
+permutes \(h_i+r(i-1)\) and \(h_{i+1}+ri\).
+Apply the finite permutation moving the first \(j\) entries to the
+end, followed by the inverse cyclic relabeling of the degrees and
+framings. The finite permutation fixes \(k\). Its first \(N-j\)
+differences are \(h_{i+j}+rj\), so the relabeling sends
+\[
+     (m,k)\longmapsto
+       (m-r\gamma_j,\ k-m_j+rj(N-j)).
+\]
+The net framing shift multiplies the first \(j\) entries by
+\(\kappa^{-(N-j)}\) and the others by \(\kappa^j\). Its product
+of framing factors in \eqref{eq:dell-N-frozen-reflection} is
+independent of degree. Apply the identity with input mode
+\(m+r\gamma_j\) and sum in \(k\). Since
+\((\gamma_j)_j=j(N-j)\), the other winding is \(k-m_j\).
+Dividing by the same formula with \(m=0\) cancels the framing
+factors and gives \eqref{eq:dell-N-relative-translations} at finite
+rotation with the shifted framings on the last factor.
+Proposition~\ref{prop:dell-stationary-elliptic-genus} allows the
+stationary limit at generic framing, including these shifts.
+Specialization to \(\beta=Q^{r+1}\) preserves this regularity since
+the raw denominators in each bidegree are independent of \(\beta\).
+The multipliers \(f_{r\gamma_j}\) are units since the finite-rotation
+reflection factors at winding zero are nonzero at generic framing.
+
+
+The geometric translations give a finite count of representative
+current coefficients. Put \(h_i=Ne_i-\sum_j e_j\). Under
+\(x_i\mapsto p x_i\) the position denominator has multiplier
+\((-1)^{N-1}p^{-(i-1)}x^{-h_i}\), so
+\[
+ C_{\delta+h_i}=(-1)^{N-1}p^{\delta_i+i-1}C_\delta .
+\]
+Write the corresponding input translation in the form
+\(f_{\gamma+rh_i}=\mu_i p^{\gamma_i+r(i-1)}f_\gamma\).
+Indeed the \(j\)th translation vector in
+\eqref{eq:dell-N-relative-translations} is \(\sum_{a=1}^j h_a\)
+in particle exponents. Dividing two successive translation laws
+gives the displayed formula, with \(\mu_i\) the ratio of their
+multipliers and the zeroth and \(N\)th multipliers equal to one.
+Translating \(\delta\) by \(h_i\) in
+\eqref{eq:dell-many-cleared-slice-current} leaves the momentum arguments
+unchanged and gives
+\[
+ J_{\lambda+(r+1)h_i}=(-1)^{N-1}
+       \mu_i p^{\lambda_i+(r+1)(i-1)}J_\lambda .
+\]
+The \(h_i\) span a sublattice of index \(N^{N-2}\) in the root
+lattice. Indeed deleting the last coordinate identifies the root
+lattice with \(\mathbb Z^{N-1}\), in which \(h_1,\ldots,h_{N-1}\)
+have matrix \((N\delta_{ij}-1)_{i,j=1}^{N-1}\) with determinant
+\(N^{N-2}\). Thus there are \(N^{N-2}(r+1)^{N-1}\) current
+classes. At \(N=3,r=1\) there are three wave classes and twelve
+current classes. In the simple-root basis \(h_1\) and \(h_1+h_2\)
+give the two translations \((2,1)\) and \((1,2)\) in
+\eqref{eq:dell-N-relative-translations}.
+
+
+\paragraph{The twelve representative equations for three particles.}
+At \(t=Q^{-1}\) the two columns \((2,1),(1,2)\) in
+\eqref{eq:dell-N-relative-translations} generate the wave translations.
+For the cleared current the columns are \((4,2),(2,4)\). Thus one can
+take \(0\le m_1<6,\ 0\le m_2<2\) as representatives. All twelve coefficients have the same normalized spectral dependence by
+Theorem~\ref{thm:dell-all-rank-laumon}.
+
+
+
+In three particles, fix the two transverse degrees \(b,c\) and put
+\(M=\max(b,c)\). Once all coefficients with smaller sum of the
+two smallest degrees are known, reflection confines the undetermined
+coefficients on this slice to
+\[
+              M\le n\le 2+b+c-M .
+\]
+If \(b\ne c\) there are at most two. The two even theta evaluations
+on the slice distinguish these coefficients. If \(b=c=M\), there
+are three, at \(M,M+1,M+2\). The first is the balanced coefficient
+in \eqref{eq:dell-N-balanced-current}, leaving exactly two for the
+same evaluations. This explains why fixing the spectral normalization
+is necessary at the intersection of the two walls.
+
+
+
+\paragraph{The first momentum coefficient of the bulk residue wave.}
+One can read the first correction to this identity directly from the
+coefficient of $\omega$ at each position winding. A fixed-point
+summand acquires, relative to its $K$-theory value, the coefficient
+\[
+ (1-\beta)\sum_M \big(M-\beta^{-1}M^{-1}\big)
+\]
+from its elliptic Euler factors, where $M$ runs over the reciprocal
+tangent weights with multiplicity. Division by the normalizing series
+subtracts its corresponding insertion. In two particles $D_1^{(1)}=0$
+in \eqref{eq:qup-dell-current}, since no shift of total degree one
+has $d(n)=1$. Consequently the normalized
+tangent insertion $\Psi^{(1)}$ satisfies
+\[
+ (D_1^{(0)}-E^{(0)})\Psi^{(1)}
+   =(E^{(1)}+E^{(0)}D_0^{(1)})\Psi^{(0)}
+\]
+at every winding. The eRS theorem supplies $\Psi^{(0)}$.
+
+Appendix~\ref{app:dell-winding-checks} compares the two waves through the fourth
+winding with the momentum elliptic parameter exact. The ancillary calculations
+also verify the tangent insertion through $p^3$ in every position mode.

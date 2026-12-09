@@ -1,0 +1,48 @@
+\section{The two-site Floquet section and its Baxter residues}
+\label{app:oval-four-baxter}
+Consider the two-site solution $e^{cx}\theta_1(x-t)$ of
+Section~\ref{amsframe:gaudin-floquet}. Its A-cycle Fourier exponents
+lie on $w\in c+\pi i+2\pi i\mathbb Z$. Multiplication by
+$e^{2\pi ijx}$ shifts its Fourier coefficient from $w$ to $w-2\pi ij$.
+After clearing the two site theta factors, the transformed scalar
+equation has the form
+\[
+ \sum_{j\in\mathbb Z}B_j(w)\Psi(w-2\pi ij)=0
+\]
+with $B_j$ quadratic in $w$. Multiplying the two site series and
+collecting their Fourier indices gives even and odd sums with modulus
+$2\tau$ and Gaussian factor $e^{\pi i\tau j^2/2}$
+\cite{StandaloneECM}. The shift range is generally infinite at
+finite modulus. Three shifts survive in the trigonometric normalization.
+
+Write $z=z_1-z_2$. The transformed XXX problem has sites $\pm c$,
+step $-2\pi i$, and one Bethe root $u$ satisfying
+\[
+ \frac{(u-c-\pi i)(u+c-\pi i)}{(u-c+\pi i)(u+c+\pi i)}
+       =e^{2\pi iz}.
+\]
+For $e^{2\pi iz}\ne1$ and nonzero denominators, clearing the fractions
+gives $u^2+2\pi\cot(\pi z)u-(c^2+\pi^2)=0$. On the trigonometric
+CM level $c^2=p^2-\pi^2/\sin^2(\pi z)$ its discriminant is $4p^2$.
+On the branch $u=-p-\pi\cot(\pi z)$ a meromorphic Baxter solution is
+\[
+ \Psi(w)=e^{-z_1w}
+   \frac{w-u}{[(w+\pi i)^2-c^2][(w-\pi i)^2-c^2]} .
+\]
+At generic $c$ only $c\pm\pi i$ are poles on the chosen Fourier
+lattice. The ratio of the two residues, in order of positive over
+negative shift, is
+\[
+ -e^{-2\pi iz_1}
+  \frac{(c-u+\pi i)(c-\pi i)}{(c-u-\pi i)(c+\pi i)}
+        =-e^{-2\pi it}.
+\]
+Indeed, put $A=c-(c^2+\pi^2)/u$. The rational factor is
+$(A-\pi i)/(A+\pi i)$. The quadratic equation and the chosen branch
+give $A=c+p-\pi\cot(\pi z)=\pi\cot(\pi(t-z_1))$, using the nodal
+two-site equation for the last equality. The ratio therefore agrees
+with that of the two Fourier coefficients of $e^{cx}\sin\pi(x-t)$.
+This transform takes Fourier coefficients in the A-cycle of a
+two-site section. The one-puncture folded-instanton equation in
+Section~\ref{sec:oval6} uses a different Fourier variable and has
+a first-order difference operator in its fixed-coupling nodal limit.

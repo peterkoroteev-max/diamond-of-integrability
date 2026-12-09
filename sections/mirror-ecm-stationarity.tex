@@ -8,16 +8,22 @@ remaining wave is $I(x,s)/I(x,0)$, where
 \begin{equation}\label{eq:mirror-ecm-relative-integral}
  I(x,s)=\int_0^x [T(v)T(x-v)]^m e^{s(v-x/2)}\,dv .
 \end{equation}
-The powers use the branch of the interlacing integral.
+The powers use the branch of \eqref{eq:oval-four-branch-tilt} continued
+from $\omega=0$. For a fixed bound $M$ on the label span and
+$|\omega|$ sufficiently small for that bound, this branch is defined
+throughout every interlacing array and $F_N(A;0)\ne0$, as in
+Section~\ref{sec:oval-four-joint-wave}. In rank two this gives
+$I(x,0)\ne0$ for $0<x<M$.
 A scalar gauge for the family is a nonvanishing multiplier in the
 labels, independent of $c$. It may depend on $h,k,\omega$.
 A factor depending only on $c$ has no effect on a label equation.
 
 \begin{proposition}\label{prop:mirror-ecm-stationary-two}
-Let $h>0$, $k>0$, $k\ne1$, and fix a sufficiently small nonzero
-$\omega$. On no open interval of distinct real labels can a scalar
-gauge turn the relative wave into a family of eigenfunctions of
-$-\partial_x^2+V(x)$ with energy depending only on $s$.
+Fix $h>0$, $k>0$ with $k\ne1$, and $M>0$. For all sufficiently
+small nonzero $|\omega|$, depending on $h,k,M$, no nonempty open
+subinterval of $0<x=a_1-a_2<M$ admits a scalar gauge turning the
+relative wave into a family of eigenfunctions of $-\partial_x^2+V(x)$
+with energy depending only on $s$.
 In particular this fails for the stationary elliptic Calogero-Moser
 Hamiltonian, for any choice of its additive energy constant.
 \end{proposition}
@@ -56,8 +62,9 @@ independent of $x$. It is
  =\frac{k m^2}{2}\left(\frac{T''}{T}\right)'-2d k m L'.
 \end{equation}
 Here $T''/T$ is even and regular at zero, whereas
-$L'(x)=-x^{-2}+O(1)$. Meromorphic continuation to zero first forces
-$d=0$. Oddness then forces $(T''/T)'=0$. This is impossible on the
+$L'(x)=-x^{-2}+O(1)$. Only the meromorphic identity
+\eqref{eq:mirror-ecm-relative-obstruction} for these theta quotients
+needs to be continued to zero, where its double pole forces $d=0$. Oddness then forces $(T''/T)'=0$. This is impossible on the
 elliptic curve. Indeed, $P=-\log(\omega)/h$ satisfies
 $T(x+P)=\mathrm{const}\, e^{hx}T(x)$ by theta quasiperiodicity.
 Translation by $P$ adds $2hL+h^2$ to $T''/T$, and $L$ has a pole.

@@ -1,6 +1,6 @@
 """Exact theta certificates for the connected three-particle interval 410 to 221.
 
-Use independent indeterminates Q,t and the modular bound from Section 1.
+Use independent indeterminates Q,t and the modular valence bound for dominance intervals in Section 2.
 The signed theta [a,b]=(Q^a t^b)^(-1/2) Theta(Q^a t^b) is odd.
 All coefficients of each required elliptic order are integer Laurent polynomials.
 """

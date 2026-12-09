@@ -17,7 +17,7 @@ conjugate momentum \cite{DualCMBMMM}. The self-duality in this construction
 concerns one relative degree of freedom \cite{QUpMM}. The momentum modulus varies with
 the position and the coupling. Braden, Gorsky, Odesskii and Rubtsov
 gave an algebraic realization of the two-body dynamics
-\cite{IntroBGOR}. An abelian surface entered the many-particle problem
+\cite{IntroBGOR}. An Abelian surface entered the many-particle problem
 through a different construction. Braden and Hollowood placed the
 Seiberg-Witten curve of a torus-compactified six-dimensional gauge
 theory inside such a surface \cite{HistBH}. Aminov, Braden, Mironov,
@@ -70,19 +70,10 @@ They conjecture the affine Laumon partition function as its solution
 with both elliptic parameters is stated in Section~\ref{sec:quantum-1}.
 
 \par\smallskip\noindent\textbf{Summary of the results.}
-For $N>2$, if the dual polarization admits a smooth irreducible
-member, Corollary~\ref{cor:dell-centered-integrability} proves
-classical Liouville integrability on the centered particle chart.
-The $N-1$ ratios $O_r/O_0$ are functionally independent and Poisson
-commute on a dense open set. Their generic common levels are locally
-the Lagrangian fibers of the support map on a generalized Kummer
-variety. Proposition~\ref{prop:dell-theta-support} identifies the top
-Wronskian of the cyclic flag with the evaluation determinant on the
-dual abelian surface. Its coefficients give the classical DELL
-current of \cite{GZ,KS}. For $N=2$ one sees the geometry directly.
-The point $(2q_2+\eta,P_2^{-1})$ determines a member of the theta
-pencil away from its base locus, and the regular level of the single
-ratio $O_1/O_0$ is a Lagrangian curve.
+We prove classical Liouville integrability of the centered DELL system
+on the regular particle chart. The top Wronskian of the cyclic flag is
+the evaluation determinant on the dual Abelian surface. Its coefficients
+give the classical DELL current of \cite{GZ,KS}.
 
 The proper Wronskians depend on the ordered columns and the initial
 row. Their divisorial orders give the regular-singularity data of
@@ -95,9 +86,8 @@ For every $N\ge2$, Theorem~\ref{thm:dell-retained-darboux} identifies
 the particle symplectic form in the coordinates of this scheme.
 On the reduced regular chart its ordered points give the separated
 canonical pairs $(z_i,\lambda_i^{-1})$. Requiring the support curve
-to contain them determines the Hamiltonian ratios where $O_0\ne0$.
-Corollary~\ref{cor:dell-minor-separation} thereby also proves that
-the ratios are generically independent and in involution on this chart. A microscopic lattice
+to contain them determines the Hamiltonian ratios where $O_0\ne0$
+(Corollary~\ref{cor:dell-minor-separation}). A microscopic lattice
 model for these Bethe equations remains to be constructed.
 
 Theorem~\ref{thm:dell-full-quantum} proves that the left-normalized
@@ -113,8 +103,26 @@ commuting translations gives the wave explicitly
 (Theorem~\ref{thm:dell-quantum-equal-shift} and
 Proposition~\ref{prop:dell-equal-shift-laumon}).
 
-\subsection{Cyclic difference opers on the abelian surface}
+\subsection{Cyclic difference opers on the Abelian surface}
 \label{sec:diamond-dell}
+The oper lives on an Abelian surface $A$ with a translation $\sigma$ of
+order $N$. This translation generates the deck group of the cover
+$A\to X=A/\langle\sigma\rangle$. Each particle determines a flat line
+bundle on $A$, and their direct sum is a rank-$N$ bundle equivariant
+under this cyclic deck group. The lift of $\sigma$ transports fibers
+around each orbit and returns to the
+identity after $N$ steps. It preserves the Miura flag given by the
+ordered summands. To obtain the oper flag, choose a covector with values
+in the principal theta line and mark it as the first row. Evaluate it
+at each point of the orbit and pull the rows back to the initial fiber.
+Where the rows are independent, their successive common kernels form a
+complete flag, and one step of transport induces isomorphisms between
+successive graded lines. The choice of first row marks the flag on $A$.
+At base points the graph closure of the flags and their translates
+carries the limiting subbundle flags. The determinant of all $N$ rows
+is the top Wronskian, which descends as a theta section on $X$ and cuts out
+the DELL spectral curve.
+
 Fix the rank $N\ge2$, ordered additive particle positions $q_a\in\mathbb C$
 and multiplicative momenta $P_a\in\mathbb C^\times$, $1\le a\le N$.
 Take $\sum_a q_a=0$ and $\prod_aP_a=1$. The elliptic moduli are
@@ -172,7 +180,7 @@ theta sections therefore give a pencil of genus-three curves.
 
 \par\smallskip\noindent\textbf{The Braden-Hollowood surface.}
 In the compactified six-dimensional gauge theory, Braden and Hollowood
-place the Seiberg-Witten curve on a $(1,N)$-polarized abelian surface
+place the Seiberg-Witten curve on a $(1,N)$-polarized Abelian surface
 $Q$. A circuit of one torus shifts the coordinate on the other by
 the adjoint mass $m$. To compare their conventions with
 \eqref{eq:dell-spectral-lattice}, use
@@ -534,7 +542,7 @@ surface $X$. Hence there is an exact sequence
  \longrightarrow V\otimes\bar F_1^{-1}
  \xrightarrow{\ \wedge\ } I_B\otimes L\longrightarrow0 .
 \]
-Nontrivial degree-zero lines on an abelian variety have vanishing
+Nontrivial degree-zero lines on an Abelian variety have vanishing
 cohomology. By the finite projection formula the middle term has the
 cohomology of $\mathcal M_A\otimes\pi^*\bar F_1^{-1}$, an ample
 principal theta line up to flat twist. Its only cohomology is
@@ -553,7 +561,7 @@ would have first Chern class represented by a nonzero effective
 divisor. Its slope would be at least $H^2/(N-1)$, exceeding
 $\mu_H(V)=H^2/N$. This contradicts semistability. Equivalently the
 length calculation gives $\int_X c_2(V)=N-1$, since
-$H^2=2N$ and $\chi(V)=\chi(\mathcal M_A)=1$ on an abelian surface.
+$H^2=2N$ and $\chi(V)=\chi(\mathcal M_A)=1$ on an Abelian surface.
 
 Thus the $N-1$ conditions on $W$ are independent even when some
 points of $B$ coalesce. For $N=3$ two distinct points of $B$ give two independent
@@ -638,13 +646,13 @@ of Section~\ref{sec:apexnew-edges}.
 On an elliptic curve the top Wronskian specifies an effective divisor of
 points. At the double-elliptic oval it specifies a curve. To test whether
 the corresponding particle levels are Lagrangian, we use all $N$ particle
-columns. They give a length-$N$ configuration on the abelian surface on
+columns. They give a length-$N$ configuration on the Abelian surface on
 which Zotov writes his evaluation determinant \cite[\S7.2]{ZotovKS2026}.
 On the dual surface, retaining $N-1$ columns gives the scheme $B$ of
 Proposition~\ref{prop:surface-finite-completion}, which reconstructs
 the missing column.
 Braden and Hollowood described the reduced integrable system of a
-compactified gauge theory in terms of curves on a polarized abelian
+compactified gauge theory in terms of curves on a polarized Abelian
 surface and their Jacobians \cite[\S3]{HistBH}. For the particle
 variables of the KS current, one can identify the map to the curve explicitly.
 
@@ -799,7 +807,7 @@ $2\pi i N\,d\bar q\wedge d\bar\nu$. The central character supplies
 the $N$th independent commuting integral on the full local chart.
 
 The smooth-member hypothesis holds, for example, on an indecomposable
-abelian surface \cite[Remark~1.4]{GulbrandsenKummer}. The argument
+Abelian surface \cite[Remark~1.4]{GulbrandsenKummer}. The argument
 uses the dense open set on which the rational fibration is defined.
 It identifies the classical levels without specifying a full marked
 oper over a singular support curve.
@@ -807,7 +815,7 @@ oper over a singular support curve.
 \subsection{Separated coordinates from the retained Wronskian minors}
 \label{sec:dell-minor-separation}
 Braden and Hollowood describe separation for a family of curves on an
-abelian surface by requiring a curve to pass through $N-1$ points
+Abelian surface by requiring a curve to pass through $N-1$ points
 \cite[\S3, (3.5)--(3.13)]{HistBH}. Ganguli, Ganor and Gill
 compute commuting theta-minor ratios from such points
 \cite[\S5]{GGGSeparated}. The Hilbert-scheme description of
@@ -1806,24 +1814,31 @@ give the corresponding boundary values of the marked rows.
 
 \subsection{Quantum DELL and the affine Laumon eigenvalue problem}
 \label{sec:quantum-1}
-The marked surface oper determines the classical Hamiltonian level. To
-pass to the quantum problem one must also specify the space on which
-the Hamiltonians act and construct their joint eigenfunctions.
-Algebraic geometry and representation theory each supply part of this
-dictionary at the double-elliptic oval. A second version will address
-the correspondence between marked flags, affine Laumon
-classes and quantum states, including its specialization to the two
-Ruijsenaars ovals.
+The marked surface oper determines a classical Hamiltonian level. In
+the quantum problem, the double-elliptic current contains shifts of
+arbitrarily large order, and even its zero mode is a difference operator
+that must be inverted to define the Hamiltonians. We prove commutativity
+one order at a time in the momentum elliptic parameter. For a commutator
+with the first Hamiltonian, we bound the poles of each possible shift
+coefficient on the elliptic curve of quantum shifts. Commutativity in lower
+rank forces a zero of higher order than the total pole order, so the
+coefficient vanishes. The simple spectrum of the first Macdonald operator
+then gives commutativity for every pair. To identify the joint wave, we
+use exchanges of neighboring framings and theta identities to prove the
+eigenvalue equations for the stationary affine Laumon series when the
+coupling is a negative integral power of the quantum shift. Interpolation
+in the coupling then gives the normalized formal
+wave at generic parameters in the full-flag chamber.
 
-In the position representation let $T_a$ replace $x_a$ by $q_{\rm s}x_a$
-and leave the other coordinates fixed. Thus $T_ax_b=q_{\rm s}^{\delta_{ab}}x_bT_a$.
+Let $Q=q_{\rm s}$ be the quantum shift. In the position representation
+$T_a$ replaces $x_a$ by $Qx_a$ and fixes the other coordinates. Thus $T_ax_b=Q^{\delta_{ab}}x_bT_a$.
 The deformation parameters are the interaction $t$ and the elliptic
 parameters $p$ and $\omega$ for the positions and momenta, respectively.
 It is convenient to use the Fourier normalization
 $\Theta_s(v)=\sum_{k\in\mathbb Z}(-v)^k s^{k(k-1)/2}$, so that
 $\Theta_0(v)=1-v$. A constant factor in this theta function cancels in
 every position quotient below. For $n=(n_1,\ldots,n_N)$ put $d(n)=\sum_a n_a(n_a-1)/2$
-and $|n|=\sum_a n_a$. Define
+and $|n|=\sum_a n_a$. Write $T^n=\prod_aT_a^{n_a}$. The current is
 \begin{align}
  \mathcal D_{p,\omega}(z)
  &=\sum_{n\in\mathbb Z^N}(-z)^{|n|}
@@ -1833,7 +1848,7 @@ and $|n|=\sum_a n_a$. Define
  \,T_1^{n_1}\cdots T_N^{n_N}
  =\sum_{r\in\mathbb Z}(-z)^r D_r .\label{eq:qup-dell-current}
 \end{align}
-To compare with \cite[(3.2)--(3.3), version 3]{KS}, write
+Denote the product over pairs $a<b$ by $F(n;x)$. To compare with \cite[(3.2)--(3.3), version 3]{KS}, write
 $\widehat{\mathcal O}(z)=\sum_r z^r\widehat{\mathcal O}_r$ for the KS current.
 Fix square roots and let
 $\vartheta_p(X)=X^{-1/2}\Theta_p(X)$ and
@@ -1864,16 +1879,10 @@ genus \cite[\S8]{LaumonELS}. Divide its fixed-point series at nonzero
 $\epsilon_2$ by the bulk partition function, normalize the degree-zero
 term, and take $\epsilon_2\to0$.
 
-\begin{conjecture}[Shakirov and the author, {\cite[Conjecture~1.2]{KS}}]\label{conj:apex-laumon-state}
-In this chamber the stationary series $\Psi_a=\mathcal Z_a$ satisfies
-\[
- \mathcal D_{p,\omega}(z)\Psi_a=\mathcal E_a(z)D_0\Psi_a,\qquad
- T_{\rm tot}\Psi_a=\chi_{\rm KS}\Psi_a ,
-\]
-where the coefficients of $\mathcal E_a(z)$ are independent of position.
-\end{conjecture}
-Theorem~\ref{thm:dell-all-rank-laumon} below proves this historical
-conjecture in the stated formal chamber. Translating every $n_a$ by one gives
+In joint work with Shakirov we conjectured that, in this chamber and
+at fixed central character, $\mathcal Z_a$ is a joint wave with a
+position-independent scalar current \cite[Conjecture~1.2]{KS}.
+Translating every $n_a$ by one gives
 $D_{r+N}=\omega^r t^{N(N-1)/2}D_rT_{\rm tot}$.
 The spectral problem is therefore determined by the $N-1$ ratios
 \begin{equation}
@@ -1881,9 +1890,8 @@ The spectral problem is therefore determined by the $N-1$ ratios
  H_r=D_0^{-1}D_r,\qquad 1\le r<N .
  \label{eq:qup-dell-pencil}
 \end{equation}
-\noindent\begin{minipage}{\linewidth}
-\begin{dellstatement}{proof:dell-full-quantum}\label{thm:dell-full-quantum}
-Let $Q=q_{\rm s}$. For every $N$ and generic independent $Q,t$, the
+\begin{theorem}\label{thm:dell-full-quantum}
+For every $N$ and generic independent $Q,t$, the
 left-normalized Hamiltonians of \eqref{eq:qup-dell-pencil} satisfy
 \[
  [H_r,H_s]=0,\qquad 1\le r,s<N .
@@ -1893,23 +1901,28 @@ coefficientwise in $\omega$ and meromorphic in the positions and in
 $p$ for $0<|p|<1$. It extends to $p=0$ at regular positions.
 The normalized currents at any two spectral arguments consequently
 commute in the same formal expansion.
-\end{dellstatement}
-\begin{dellstatement}{proof:dell-all-rank-laumon}\label{thm:dell-all-rank-laumon}
-In the full-flag cyclic chamber of Conjecture~\ref{conj:apex-laumon-state},
-the normalized stationary affine Laumon elliptic genus satisfies the
-KS spectral pencil in every rank for generic framing and generic
-\(Q,t\), coefficientwise to all orders in both elliptic parameters.
+\end{theorem}
+\begin{theorem}\label{thm:dell-all-rank-laumon}
+In the full-flag cyclic chamber with central character $\chi_{\rm KS}$,
+the normalized stationary affine Laumon elliptic genus satisfies
+$\mathcal D_{p,\omega}(z)\mathcal Z_a=\mathcal E_a(z)D_0\mathcal Z_a$
+with position-independent $\mathcal E_a(z)$. This holds in every rank at
+generic framing and generic $Q,t$, coefficientwise in both elliptic parameters.
 It is the unique formal chamber wave with the prescribed leading
 character once the position-constant term of the relative series is
 normalized to one.
 It satisfies the same pencil at each \(t=Q^{-r}\), \(r\ge1\),
 for generic framing and \(Q\).
-\end{dellstatement}
-\end{minipage}\par\smallskip
-The \hyperref[proof:dell-full-quantum]{commutativity proof} begins
-with the shift $(2,1,0,0)$ in four particles. The
-\hyperref[proof:dell-all-rank-laumon]{eigenfunction proof} uses
-the framing reflections at integer coupling and interpolation in $Q/t$.
+\end{theorem}
+In the proof of Theorem~\ref{proof:dell-full-quantum}, consider
+$[H_1,H_s]$ with $2\le s<N$ at the first possible nonzero order in
+$\omega$. Reduction to smaller ranks forces a zero of order at least
+$N-1$ at $Q=t$. A shift with a doubled entry has at most $N-s$ simple
+moving poles, so its coefficient vanishes. The remaining shifts have
+no moving poles and vanish by the same count. The simple spectrum of
+the first Macdonald operator then gives commutativity for every pair.
+For Theorem~\ref{proof:dell-all-rank-laumon} we use the framing
+reflections at $t=Q^{-r}$ for every $r\ge1$ and interpolate in $Q/t$.
 
 All inverses here may be read as formal series. To compare the symbol
 of \eqref{eq:qup-dell-current} with the surface determinant of
@@ -1952,11 +1965,15 @@ Grekov derives elliptic Lax matrices from instanton observables
 
 \subsubsection{The formal spectrum, the Laumon series, and analytic boundary conditions}
 \label{sec:dell-spectral-questions}
+A partition fixes the initial Macdonald eigenline. A generic framing
+instead specifies the leading character of a chamber series. We explain
+how these data enter the formal problem and what further conditions
+an analytic wave must satisfy.
 
 \paragraph{Does a formal joint wave exist?}
-Put $Q=q_{\rm s}$ and take generic $Q,t$. For every dominant integral
+Take generic $Q,t$. For every dominant integral
 weight $\lambda=(\lambda_1,\ldots,\lambda_N)$, the proof of
-Theorem~\ref{thm:dell-full-quantum} constructs a joint eigenline
+Theorem~\ref{proof:dell-full-quantum} constructs a joint eigenline
 over formal series in $(p,\omega)$ with initial vector the Macdonald
 polynomial $P_\lambda(x;Q,t)$, allowing a determinant power for a
 Laurent weight. Each coefficient is a symmetric Laurent polynomial of
@@ -1967,7 +1984,9 @@ formal wave when the coefficient of the initial Macdonald vector is
 fixed to one. Commutativity makes this wave a joint eigenvector.
 
 At $p=0$ the Pieri branching of Theorem~\ref{thm:dual-all-rank-pieri}
-gives its entire spectral current. With $s_i=t^{N-i}Q^{\lambda_i}$,
+gives its entire spectral current. For a Laurent series in $z$, $[z^r]$
+extracts the coefficient of $z^r$. In particular, $[z^0]$ extracts the
+constant term. With $s_i=t^{N-i}Q^{\lambda_i}$,
 the left normalization in \eqref{eq:qup-dell-pencil} gives
 \[
  \sum_{r\in\mathbb Z}(-z)^r E_r(\lambda;0,\omega)
@@ -1975,12 +1994,8 @@ the left normalization in \eqref{eq:qup-dell-pencil} gives
  \frac{\displaystyle\prod_{i=1}^N\Theta_\omega(zs_i)}
       {\displaystyle[z^0]\prod_{i=1}^N\Theta_\omega(zs_i)} .
 \]
-Here $[z^0]$ takes the constant Laurent coefficient in $z$.
 Thus $E_0=1$, and at $\omega=0$ the eigenvalues for $0\le r\le N$
-reduce to $e_r(s_1,\ldots,s_N)$. The first variations away from
-$\omega=0$ are given by \eqref{eq:quantum-dell-first-modes},
-\eqref{eq:quantum-dell-first-ratios} and
-Proposition~\ref{prop:outlook-first-order}.
+reduce to $e_r(s_1,\ldots,s_N)$.
 
 \paragraph{Does the geometric series give the joint wave?}
 To compare the chamber wave of Theorem~\ref{thm:dell-all-rank-laumon}
@@ -2011,9 +2026,7 @@ For two particles, the normalization $\operatorname{CT}_y f=1$ also
 identifies the elliptic genus with the residue wave of
 Proposition~\ref{prop:dell-folded-wilson}. In this rank the bulk elliptic
 $qq$-character gives the energy explicitly, and its folded residues give
-the individual wave coefficients. The principal-part calculations through
-$p^4$ in \eqref{eq:dell-fourth-winding-agreement} provide independent
-checks at generic coupling.
+the individual wave coefficients.
 
 \paragraph{Which waves satisfy analytic boundary conditions?}
 For fixed elliptic parameters, a spectral problem on the position
@@ -2029,232 +2042,69 @@ coupling we have formal eigenlines. Their convergence, the selection
 by prescribed analytic boundary conditions, and completeness in a
 chosen domain remain separate questions.
 
-\subsubsection{The first momentum-elliptic modes}
-\label{sec:quantum-dell-first-order}
-Let $F(n;x)$ denote the product of position factors in
-\eqref{eq:qup-dell-current}. Write $T^n=\prod_a T_a^{n_a}$ and $e_I=\sum_{i\in I}e_i$. For every integer
-$r$ the coefficient of $\omega$ in $D_r$ is
-\begin{align}
- D_r^{(1)}={}&
- \sum_a\sum_{\substack{a\notin I\\ |I|=r+1}}
-    F(e_I-e_a;x)\,T^{e_I-e_a} \nonumber\\
- &+\sum_a\sum_{\substack{a\notin I\\ |I|=r-2}}
-    F(e_I+2e_a;x)\,T^{e_I+2e_a},
- \label{eq:quantum-dell-first-modes}
-\end{align}
-The two summands come from the only vectors of $d(n)=1$. One entry is
-$-1$ or $2$ and all
-other entries are $0$ or $1$. In particular,
-$D_0^{(1)}=\sum_{a\ne b}F(e_b-e_a;x)T_bT_a^{-1}$. Inverting the zero
-mode on the left gives
-\begin{equation}
- H_r=D_r^{(0)}+\omega K_r+O(\omega^2),\qquad
- K_r=D_r^{(1)}-D_0^{(1)}D_r^{(0)} .
- \label{eq:quantum-dell-first-ratios}
-\end{equation}
-The product in the second term shifts its right coefficient. Explicitly,
-$(a(x)T^n)(b(x)T^m)=a(x)b(q_{\rm s}^n x)T^{n+m}$, where
-$(q_{\rm s}^n x)_j=q_{\rm s}^{n_j}x_j$.
-
-\begin{proposition}\label{prop:outlook-first-order}
-Fix the elliptic position parameter $p$ and the central character.
-Suppose $\Psi$ and $E_r$ solve $D_r\Psi=E_rD_0\Psi$ to first order
-in $\omega$. Write $D_j=D_j^{(0)}+\omega D_j^{(1)}+O(\omega^2)$,
-with the same convention for $E_j$ and $\Psi$. Then $\Psi^{(0)}$
-solves the ordinary eRS equations, and for $1\le r<N$,
-\[
+For comparison with the two elliptic boundaries, at $\omega=0$ only
+subset shifts survive, giving the ordinary elliptic Ruijsenaars modes
+of Section~\ref{sec:oval3}. At $p=0$ the normalized energies are
+the Pieri eigenvalues above. Scaling the coupling as well gives the
+double Inozemtsev limits of \cite{QUpInoz}. At fixed $p$, write a superscript $(j)$
+for the coefficient of $\omega^j$. Taking the first coefficient of
+\eqref{eq:qup-dell-pencil} gives
+\begin{equation}\label{eq:dell-pencil-first-variation}
  (D_r^{(0)}-E_r^{(0)})\Psi^{(1)}
- =\bigl(E_r^{(1)}+E_r^{(0)}D_0^{(1)}-D_r^{(1)}\bigr)\Psi^{(0)} .
-\]
-\end{proposition}
-\begin{proof}
-Since $D_0^{(0)}=1$, the constant term of the pencil gives
-$D_r^{(0)}\Psi^{(0)}=E_r^{(0)}\Psi^{(0)}$. Equating the coefficients
-of $\omega$ and collecting the terms in $\Psi^{(1)}$ gives the
-displayed identity.
-\end{proof}
-The term $E_r^{(0)}D_0^{(1)}$ comes from the denominator of the DELL
-Hamiltonian. Formula~\eqref{eq:quantum-dell-first-modes} expresses
-the forcing term as a finite sum of shifts at fixed $p$, together with
-the scalar energy correction. The affine Laumon proposal can thus be
-tested by extracting $\Psi^{(1)}$ and $E_r^{(1)}$ from the normalized
-genus and substituting the ordinary eRS eigenfunction for $\Psi^{(0)}$.
-At $p=0$ this reduces to a Macdonald eigenfunction \cite{KS,QEllLNS}.
-Taking the coefficient of $p$ in this first-order equation tests the
-mixed $p\omega$ term of the pencil on the same state.
-The operator identity of Theorem~\ref{thm:dell-full-quantum} is
-independent of this test. Completeness for a choice of analytic
-boundary conditions is a further spectral question.
+   =(E_r^{(1)}+E_r^{(0)}D_0^{(1)}-D_r^{(1)})\Psi^{(0)} .
+\end{equation}
+The term $E_r^{(0)}D_0^{(1)}$ is the contribution of the zero mode.
+The coefficient of $p$ gives the mixed $p\omega$ identity, in particular
+for the stationary wave of Theorem~\ref{thm:dell-all-rank-laumon}.
 
 \input{sections/quantum-dell-schur}
 \input{sections/quantum-dell-laumon-special}
-\input{sections/quantum-dell-coupling-translate}
+
+At resonant framing the order of specialization matters. For $N=2$ and
+$p=0$, removing the leading monomial from the generic $t=Q$ wave gives
+$(1-x_1/x_2)^{-1}$. If one first imposes $a_1/a_2=tQ^J$ with
+$J\ge0$, the series terminates and its $t\to Q$ limit is
+$\sum_{k=0}^J(x_1/x_2)^k$ \cite[(4.17)]{KS}.
+
 \input{sections/quantum-dell-deformation}
-\input{sections/quantum-dell-midpoint}
-\input{sections/quantum-dell-resonances}
+\input{sections/dell-shift-quasiperiod}
 \input{sections/quantum-dell-full-commutativity}
-\input{sections/quantum-dell-momentum-shift}
-\input{sections/quantum-dell-third-order}
-\input{sections/quantum-dell-coupling-trees}
-\input{sections/quantum-dell-first-position-commutator}
+
+The ancillary files give independent low-order commutator calculations
+and exact specializations of the current.
+
 \input{sections/dell-elliptic-laumon}
-
-\subsubsection{Other specializations of the quantum pencil}
-The two elliptic boundaries give further checks of the pencil. At $\omega=0$ the vectors $n$
-are subset indicators, and the coefficient $D_r$ becomes
-\[
- t^{r(r-1)/2}\!
- \sum_{|I|=r}\prod_{a\in I,\,b\notin I}
-       \frac{\Theta_p(tx_a/x_b)}{\Theta_p(x_a/x_b)}
-       \prod_{a\in I}T_a .
-\]
-Each internal pair in $I$ contributes one $t$; reversing an external pair
-uses $\Theta_p(v^{-1})=-v^{-1}\Theta_p(v)$. This gives the ordinary
-elliptic RS eigenvalue problem of Section~\ref{sec:oval3}. At $p=0$
-with $\omega$ fixed we obtain the other upper edge, developed in
-Section~\ref{sec:quantum-2}. A different scaling, where the interaction
-also diverges, gives the double Inozemtsev limits of \cite{QUpInoz}.
-
-\subsubsection{Calculations in two and three particles}
-\label{sec:dell-finite-rank-checks}
-The proofs above hold for arbitrary $N$. We now evaluate the
-first momentum correction, compare two specializations in rank two,
-and give independent checks of the three-particle commutator.
-
-\paragraph{The first momentum correction.}
-For $N=2$, $D_1^{(1)}=0$. At $p=0$ there are two immediate tests with
-$\Psi=1$ and $\Psi=x_1+x_2$, and with $u=t$ and $u=tq_{\rm s}$,
-respectively. Their central characters are $1$ and $q_{\rm s}$.
-The zeroth-order mode $D_1^{(0)}$ has eigenvalue $1+u$.
-The two terms of $D_0^{(1)}$ have coefficients
-$(t-t^{-1}X_{12})/(1-X_{12})$ and
-$(t^{-1}-tX_{12})/(1-X_{12})$, with shifts $T_1^{-1}T_2$
-and $T_1T_2^{-1}$, respectively. Substituting either $\Psi$ gives
-$D_0^{(1)}\Psi=(u+u^{-1})\Psi$, hence
-\[
- E_1= (1+u)\bigl(1-\omega(u+u^{-1})\bigr)+O(\omega^2).
-\]
-At $p=\omega=0$ the $(1,0)$ state has monic energy $1+tQ$.
-Its coefficient in the KS convention is $-t^{-1/2}(1+tQ)$ by
-\eqref{eq:qup-dell-gauge}. At generic coupling its first correction
-in $p$ contains both $x_1^2/x_2$ and $x_2^2/x_1$
-\cite[(4.20), version 3]{KS}.
-
-In rank three, the first commutator test is
-$[D_1^{(0)},K_2]+[K_1,D_2^{(0)}]$. Grouping by shifts tests each
-coefficient independently, including the shifts from the left
-normalization. The ancillary calculation performs this test in ranks
-three and four at trigonometric and elliptic positions. These evaluations complement
-the perturbative checks of \cite[\S1.4]{KS}.
-An exact theta identity for three particles is proved in
-Section~\ref{sec:dell-rank-three-elliptic}.
-
-\paragraph{Specializing the framing at $t=Q$.}
-The order of specialization matters at a partition weight. For example,
-at $N=2$ and $p=0$ the generic equal-coupling branch divided by its
-leading monomial is $(1-x_1/x_2)^{-1}$. If the framing is first
-specialized at generic $t$ to $a_1/a_2=tQ^J$, $J\ge0$, the
-coefficient ratio in \cite[(4.17)]{KS} terminates at degree $J$.
-Sending $t$ to $Q$ afterwards gives $\sum_{k=0}^J(x_1/x_2)^k$.
-For $\ell_2-\ell_1=J$, multiplying this finite wave, including
-$x^\ell$, by $\Delta_0$ gives
-\[
- x_1^{\ell_2+1}x_2^{\ell_1}-x_1^{\ell_1}x_2^{\ell_2+1}.
-\]
-Both monomials have the same unordered shift characters. Thus the
-partition wave also solves the full momentum-elliptic pencil on this
-rank-two boundary. The apparent $0/0$ at degree $J+1$ distinguishes
-the two limits.
-
-\paragraph{A nontrivial torsion shift.}
-Translation by $p^\ell$ acts trivially on the position elliptic
-curve. A nontrivial torsion translation already changes the calculation.
-For example, take $N=2$ and $X=x_1/x_2$. In the products of the
-summands with $m=(1,0)$ and $n=(-1,0)$, in the two orders, the
-coefficients are
-\[
- \frac{\Theta_p(tX)\Theta_p(t^{-1}QX)}
-      {\Theta_p(X)\Theta_p(QX)},\qquad
- \frac{\Theta_p(t^{-1}X)\Theta_p(tQ^{-1}X)}
-      {\Theta_p(X)\Theta_p(Q^{-1}X)} .
-\]
-At $X=t^{-1}$ the first vanishes and the second is generically
-nonzero whenever $Q\notin p^{\mathbb Z}$. This includes points with
-$Q^b\in p^{\mathbb Z}$, $b>1$, for which the elementary shift has
-order $b$ on the elliptic curve when $b$ is minimal. At such points
-any commutator proof using the full modes has to account for
-cancellations between different summands.
-
-\paragraph{The three-vertex tree contribution.}
-For three vertices with Fourier exponents $(a,b,-a-b)$, $a,b>0$,
-in increasing order of radii, the basic identity is
-\[
- \frac{1}{(1-u)(1-v)}
- =\frac{1}{(1-u)(1-uv)}+\frac{v}{(1-v)(1-uv)},
- \qquad u=p^a,\quad v=p^b .
-\]
-It combines the two trigonometric chambers in which the third
-particle is last. At cubic coupling degree, a tree on four vertices
-therefore requires no new calculation. In three particles repeated
-edges and the triangle can occur. On a cycle the edge frequencies
-are no longer uniquely prescribed by $\alpha$ and the integer edge
-heights must satisfy an additional compatibility condition. The proof
-above does not dispose of those terms.
-
-\input{sections/quantum-dell-rank-three-elliptic}
-\input{sections/quantum-dell-boundary-rank-three}
-\input{sections/quantum-dell-cubic-poles}
-
-\subsubsection{The rank-two Fourier equation}
-\label{sec:night-fourier}
-Use the monic normalization of \eqref{eq:qup-dell-current}.
-In the sector of trivial central character write $X_{12}=x_1/x_2$
-and $Tf(X_{12})=f(q_{\rm s}X_{12})$. Multiplying on the left by the
-common denominator $\Theta_p(X_{12})$ and extracting the signed
-mode $s=0,1$ gives
-\[
- \mathcal O_s=\sum_{n\in\mathbb Z}\omega^{b_s(n)} t^{s-n}
-   \Theta_p(t^{2n-s}X_{12})T^{2n-s},\qquad
- b_0(n)=n^2,\quad b_1(n)=n(n-1).
-\]
-Here $n_1=n$, $n_2=s-n$. The factor $t^{s-n}$ therefore survives
-even when $T_{\rm tot}$ acts trivially.
-For a Laurent wavefunction $f(X_{12})=\sum_j f_j X_{12}^j$, take the coefficient
-of $X_{12}^m$ in $(\mathcal O_1-E\mathcal O_0)f=0$.
-A theta coefficient $X_{12}^k$ acts on the input $f_{m-k}$ after the
-shift has supplied $q_{\rm s}^{(2n-s)(m-k)}$. Grouping terms gives the exact
-formal lattice equation
-\begin{align*}
- 0&=\sum_{k\in\mathbb Z}(-1)^k p^{k(k-1)/2}
-          V_E\big(q_{\rm s}^m(t/q_{\rm s})^k\big)f_{m-k},\\
- V_E(U)&=\sum_{n\in\mathbb Z}\omega^{n(n-1)} t^{1-n}U^{2n-1}
-        - E\sum_{n\in\mathbb Z}\omega^{n^2}t^{-n}U^{2n}.
-\end{align*}
-The calculation is coefficientwise in the two elliptic parameters on Laurent
-polynomials, or analytic when the displayed sums can be interchanged.
-Here $E=E_1=-t^{1/2}\lambda^{\rm KS}_1$ is the monic eigenvalue. Recovering a
-dual transfer matrix from the surface Bethe data requires an independent
-representation, boundary conditions and an eigenvector map.
-The surface transport has finite order, while $T$ has infinite
-order for generic $q_{\rm s}$. The formal identity alone supplies no
-identification of these transports.
-
 \input{sections/dell-elliptic-chamber-two}
 \input{sections/dell-rank-two-spectral-pencil}
-\input{sections/dell-folded-wilson}
 
 \subsubsection{Integer-coupling identities for the two-particle Laumon wave}
 \label{sec:dell-integer-wave-proof}
-The proof uses the coupling-period law to bound the degree of the
-spectral determinant in \(\beta=Q/t\). At \(t=Q^{-r}\) the position
-modes reduce to finitely many representatives. We first derive their
-translation from the fixed points at \(r=1\), then prove the identities
-for every \(r\) in Section~\ref{sec:dell-integer-wave-all-r}.
+At integer coupling the two-particle fixed points give identities for
+moments and complementary subsets. They determine the rank-two pencil
+and, on each pair of neighboring colors, enter the proof in arbitrary
+rank. We first establish these identities at $t=Q^{-r}$ for every
+$r\ge1$ and then interpolate coefficientwise in $Q/t$.
 \input{sections/dell-elliptic-period-wave}
 \input{sections/dell-integer-position-wave}
 
-\subsubsection{Three particles and the full-flag eigenfunction in arbitrary rank}
+\subsubsection{The full-flag eigenfunction in arbitrary rank}
 \label{sec:dell-many-color-wave}
 \input{sections/dell-three-color-reflections}
 \input{sections/dell-three-color-current}
 \input{sections/dell-three-color-pencil}
+
+\subsubsection{The two-particle energies from the bulk observable}
+The joint wave determines its spectral current in every rank by
+\eqref{eq:dell-N-balanced-current}. For two particles a bulk observable
+computes this current independently and gives the normalized wave
+coefficients by residues.
+\input{sections/dell-folded-wilson}
+
+Appendix~\ref{app:dell-winding-checks} gives independent checks of the
+first position windings. In higher rank the formal chamber theorem
+does not identify the scalar current with an independent bulk
+observable. Selection of joint waves by analytic period conditions
+also remains open at generic coupling.
+It remains to identify the quantum state in the affine Laumon
+construction associated to a given marked surface-oper flag and to
+determine how that assignment specializes in the two Ruijsenaars limits.

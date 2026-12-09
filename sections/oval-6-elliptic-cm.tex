@@ -27,36 +27,35 @@ the dynamical elliptic Bethe algebra to pairs of theta polynomials
 with prescribed Wronskian \cite{TV}.
 
 \par\smallskip\noindent\textbf{Summary of the results.}
-Fix a source elliptic Calogero-Moser matrix and $N$ target positions.
-The joint eigenvalues of the color-exchange operators
-\eqref{eq:ecm-color-exchange} on $\mathbb C[S_N]$ give all $N!$
-momentum tuples in the generic fiber. We call this the
-\emph{Kronecker permutation model}. On the nonspecial Abel chart the
-resulting spectral line determines an evaluation divisor. Ordering
-its points selects the horizontal flag, and the jets of the
-Baker-Akhiezer section give the oper flag. The top Wronskian records
-the target positions. If the source and target divisors are reduced
-and disjoint and the retained vector has nonzero residues, the source
-sites have color $1$ and the target sites have color $N-1$
-(Proposition~\ref{prop:ecm-graded-sites}).
-Proposition~\ref{prop:ecm-marked-qq} gives the
-differential $qq$-system for the proper Wronskians and its Bethe
-equations. For nontrivial relative characters these equations and the
-prescribed period multipliers recover the adjacent minors. Constructing
-the permutation eigenvectors directly from
-admissible roots with these markings remains open
-(Section~\ref{sec:ecm-marked-eigenlines}).
+The Kronecker permutation model gives a quantum/classical correspondence
+for elliptic Calogero-Moser in every rank. Fix a source particle
+configuration and prescribe the target positions. The joint eigenvalues of the commuting color-exchange
+operators~\eqref{eq:ecm-color-exchange} on $\mathbb C[S_N]$ give all
+$N!$ target momentum tuples on the generic level of the source Hamiltonians.
+These operators are the first-order terms of the normalized inverse Felder transports at oval~3
+(Section~\ref{sec:diamond-transport-limit}).
 
-We also treat the one-point oper at positive integral coupling. There
-the nested Bethe equations are equivalent to cancellation of the
-apparent poles of the scalar Miura operator at simple separated roots
-(Proposition~\ref{prop:ecm-one-point-apparency}). For the quantized
-particles we recall the commuting elliptic differential operators
-\eqref{eq:quantum-ecm-family} and the formal elliptic deformation of a
-Jack state on an isolated nonresonant branch \cite{QEllOshima,QEllLang}.
-In the mirror comparison, the oval~4 wave gives a solution of a
-nonstationary equation with this quadratic Hamiltonian acting in the
-spectral labels (Theorem~\ref{thm:mirror-ecm-heat}).
+Each momentum tuple determines a spectral line. On the nonspecial Abel
+chart, ordering its divisor fixes the horizontal flag, and successive
+derivatives of the Baker-Akhiezer section give the oper flag. The top
+Wronskian records the target positions. The proper minors satisfy the
+differential $qq$ relations and give the nested elliptic Gaudin Bethe
+equations at admissible simple roots (Propositions~\ref{prop:ecm-graded-sites}
+and~\ref{prop:ecm-marked-qq}). Constructing the permutation eigenvectors
+directly from admissible Bethe roots remains open. For the separate
+one-point oper at positive integral coupling, the Bethe equations
+express the cancellation of the apparent poles
+(Proposition~\ref{prop:ecm-one-point-apparency}).
+
+For the quantum particles we recall the commuting elliptic differential
+operators and the deformation of a Jack state on an isolated nonresonant
+branch \cite{QEllOshima,QEllLang}. In the mirror comparison, the wave of
+the dual elliptic Calogero-Moser system at oval~4, after conjugation,
+satisfies a heat equation with the ordinary quadratic Hamiltonian acting
+in its spectral labels (Theorem~\ref{thm:mirror-ecm-heat}). The affine
+Laumon integral also obeys a nonstationary equation
+\eqref{eq:quantum-ecm-laumon}. Identifying its normalized stationary limit with the joint
+particle eigenfunction at fixed elliptic modulus remains open.
 
 \subsection{The one-point oper and the elliptic Calogero-Moser level}
 Fix $\mathcal E_\tau=\mathbb C/(\mathbb Z+\tau\mathbb Z)$,
@@ -519,7 +518,7 @@ A-multiplier remains a separate question.
 
 \subsubsection{Recovering a Kronecker permutation eigenline}
 \label{sec:ecm-marked-eigenlines}
-For the converse, fix the source $(t,h)$, target positions $z$, modulus
+For the converse on the permutation space, fix the source $(t,h)$, target positions $z$, modulus
 and coupling. Given a solution of the elliptic Gaudin root equations
 \eqref{eq:ecm-ba-bethe}, one would like to construct a simultaneous
 eigenvector of the $B_i$ in \eqref{eq:ecm-color-exchange}. In rank two
@@ -539,9 +538,10 @@ account for the ordering of their Abel divisors, and match their marked
 Wronskians. A complementary problem is to construct operators on the
 permutation space by a trace over an auxiliary representation, with the
 partial theta minors as their eigenvalues.
-The Felder permutation eigenlines of Section~\ref{sec:ers-marked-eigenlines}
-must specialize to the Kronecker eigenlines in a way that respects the
-small-step limit of each site operator in Section~\ref{sec:diamond-transport-limit}.
+At a simple joint spectrum, Section~\ref{sec:diamond-transport-limit}
+proves that the Felder spectral projectors specialize locally to the
+Kronecker projectors. A construction from Bethe vectors would also have
+to recover the marked Wronskians in this limit.
 
 \subsection{Differential reconstruction from the principal minors}
 \label{sec:ecm-differential-reconstruction}
@@ -603,7 +603,7 @@ In its Laurent expansion at $x=t_i$ the residue is $-e^{\gamma t_i}v_i$. The con
 This monic scalar equation has $\partial_x$ coefficient $-(\log\operatorname{Wr})'$. Multiplying each solution by $\operatorname{Wr}^{-1/2}$ gives a local determinant-one lift; at a simple zero or pole its central character is $-1$. In rank $N$ the multiplier is $\operatorname{Wr}^{-1/N}$ with a chosen local root. Taking one minor instead of two singles out the ordered horizontal line. Taking the determinant of multiplication on the pushforward recovers the particle curve and both signs of $p$ at a target $z$.
 \subsection{From the Felder to the Kronecker permutation model}
 \label{sec:diamond-transport-limit}
-The degeneration $3\to6$ preserves the permutation state space. The normalized observables of the Felder permutation model yield the Hamiltonians of the Kronecker permutation model to first order in the step. Take distinct site positions $z_i$ and distinct color positions $t_a$ on the elliptic curve in fixed lifts, away from all the poles below. Fix $h_a$ and $\nu$, set $\eta=\nu\epsilon$, and use $-t_a$ for the \emph{auxiliary eRS positions}. On the permutation sector at oval~3 let $Y_i^{\rm op}(\epsilon)$ be the ordered inverse transport of Section~\ref{sec:diamond-ers}, with diagonal inverse twist
+The degeneration $3\to6$ preserves the permutation state space. The normalized observables of the Felder permutation model yield the Hamiltonians of the Kronecker permutation model to first order in the step. Take distinct site positions $z_i$ and distinct color positions $t_a$ on the elliptic curve in fixed lifts, away from all the poles below. Fix $h_a$ and $\nu$, set $\eta=\nu\epsilon$, and use $-t_a$ for the \emph{auxiliary eRS positions}. On the permutation sector at oval~3 let $Y_i^{\rm op}(\epsilon)$ be the ordered inverse transport of \eqref{eq:felder-permutation-observables}, with diagonal inverse twist
 \[
  (K^{-1})_{aa}
  =\exp\!\left(\epsilon\Big[h_a+

@@ -1,0 +1,1202 @@
+% Supplement to Section 1.8. Secondary identities and finite-order checks.
+% This source excerpt preserves the labels of the 297-page draft. It is not a build input.
+% The companion dell-quantum-section-long-version.pdf gives the original typeset arguments.
+
+\subsubsection{The first momentum-elliptic modes}
+\label{sec:quantum-dell-first-order}
+Let $F(n;x)$ denote the product of position factors in
+\eqref{eq:qup-dell-current}. Write $T^n=\prod_a T_a^{n_a}$ and $e_I=\sum_{i\in I}e_i$. For every integer
+$r$ the coefficient of $\omega$ in $D_r$ is
+\begin{align}
+ D_r^{(1)}={}&
+ \sum_a\sum_{\substack{a\notin I\\ |I|=r+1}}
+    F(e_I-e_a;x)\,T^{e_I-e_a} \nonumber\\
+ &+\sum_a\sum_{\substack{a\notin I\\ |I|=r-2}}
+    F(e_I+2e_a;x)\,T^{e_I+2e_a},
+ \label{eq:quantum-dell-first-modes}
+\end{align}
+The two summands come from the only vectors of $d(n)=1$. One entry is
+$-1$ or $2$ and all
+other entries are $0$ or $1$. In particular,
+$D_0^{(1)}=\sum_{a\ne b}F(e_b-e_a;x)T_bT_a^{-1}$. Inverting the zero
+mode on the left gives
+\begin{equation}
+ H_r=D_r^{(0)}+\omega K_r+O(\omega^2),\qquad
+ K_r=D_r^{(1)}-D_0^{(1)}D_r^{(0)} .
+ \label{eq:quantum-dell-first-ratios}
+\end{equation}
+The product in the second term shifts its right coefficient. Explicitly,
+$(a(x)T^n)(b(x)T^m)=a(x)b(q_{\rm s}^n x)T^{n+m}$, where
+$(q_{\rm s}^n x)_j=q_{\rm s}^{n_j}x_j$.
+
+\begin{proposition}\label{prop:outlook-first-order}
+Fix the elliptic position parameter $p$ and the central character.
+Suppose $\Psi$ and $E_r$ solve $D_r\Psi=E_rD_0\Psi$ to first order
+in $\omega$. Write $D_j=D_j^{(0)}+\omega D_j^{(1)}+O(\omega^2)$,
+with the same convention for $E_j$ and $\Psi$. Then $\Psi^{(0)}$
+solves the ordinary eRS equations, and for $1\le r<N$,
+\[
+ (D_r^{(0)}-E_r^{(0)})\Psi^{(1)}
+ =\bigl(E_r^{(1)}+E_r^{(0)}D_0^{(1)}-D_r^{(1)}\bigr)\Psi^{(0)} .
+\]
+\end{proposition}
+\begin{proof}
+Since $D_0^{(0)}=1$, the constant term of the pencil gives
+$D_r^{(0)}\Psi^{(0)}=E_r^{(0)}\Psi^{(0)}$. Equating the coefficients
+of $\omega$ and collecting the terms in $\Psi^{(1)}$ gives the
+displayed identity.
+\end{proof}
+The term $E_r^{(0)}D_0^{(1)}$ comes from the denominator of the DELL
+Hamiltonian. Formula~\eqref{eq:quantum-dell-first-modes} expresses
+the forcing term as a finite sum of shifts at fixed $p$, together with
+the scalar energy correction. The affine Laumon proposal can thus be
+tested by extracting $\Psi^{(1)}$ and $E_r^{(1)}$ from the normalized
+genus and substituting the ordinary eRS eigenfunction for $\Psi^{(0)}$.
+At $p=0$ this reduces to a Macdonald eigenfunction \cite{KS,QEllLNS}.
+Taking the coefficient of $p$ in this first-order equation tests the
+mixed $p\omega$ term of the pencil on the same state.
+The operator identity of Theorem~\ref{thm:dell-full-quantum} is
+independent of this test. Completeness for a choice of analytic
+boundary conditions is a further spectral question.
+
+% quantum-dell-coupling-translate.tex
+\subsubsection{Translation of the coupling by the momentum period}
+In the full current a change $t\mapsto\omega^m t$ also changes the
+position elliptic parameter. This gives two families of solvable
+couplings in every rank. We fix $0<|\omega|<1$ and expand in $p$
+on homogeneous symmetric Laurent polynomials. Each coefficient in $p$
+has finite Laurent support. As before $Q=q_{\rm s}$, $M=\binom N2$,
+and the unnormalized alternant is
+$A_{p,\omega}(z;t)=\Delta_p\mathcal D_{p,\omega}(z;t)$.
+Write $R_r$ for the coefficient of $(-z)^r$ in the free current
+$R(z)=\prod_i\Theta_\omega(zT_i)$.
+
+\begin{proposition}\label{prop:dell-full-coupling-translate}
+For every integer $m$, set
+\[
+ p'=p\bigl(\omega^{-m^2}Q^m t^{-2m}\bigr)^N,\qquad
+ \Gamma_m x^\beta=Q^{-m\sum_i\binom{\beta_i}{2}}x^\beta .
+\]
+There is a scalar unit $C$ in the formal $p$ expansion, independent
+of $z$ and of the input, such that
+\begin{equation}\label{eq:dell-full-coupling-translate}
+ A_{p,\omega}(z;\omega^m t)
+   = C(-z)^{-mM}\Gamma_m A_{p',\omega}(z;t)\Gamma_m^{-1}.
+\end{equation}
+At $t=\omega^m$ the normalized modes of the full current are
+$R_{mM}^{-1}R_{r+mM}$. At $t=Q\omega^m$ they are simultaneously
+conjugate to these same operators. In particular the normalized
+modes commute to every order in $p$ at both families of couplings
+for generic $Q,\omega$.
+\end{proposition}
+
+\begin{proof}
+The change in $p$ comes from the Fourier expansion
+$\Delta_p(x)=\sum_\alpha c_\alpha(p)x^\alpha$ on $|p|<1$. All
+its exponents have total degree $M$. Put $Y=\prod_i x_i$ and let
+$\mathbf{u}=(1,\ldots,1)$. In the variable $x_i$, theta
+quasiperiodicity multiplies $\Delta_p$ by $(-1)^{N-1}Y/x_i^N$
+under $x_i\mapsto px_i$. Comparing coefficients gives
+\[
+ c_{\alpha+Ne_i-\mathbf{u}}(p)=(-1)^{N-1}p^{\alpha_i}c_\alpha(p).
+\]
+For $\delta=(N-1,\ldots,0)$ write
+$w(\alpha)=(\sum_i\alpha_i^2-\sum_i\delta_i^2)/(2N)$.
+Under this same translation $w$ increases by $\alpha_i$.
+The quotient $p^{-w(\alpha)}c_\alpha(p)$ is therefore invariant
+under $\alpha\mapsto\alpha+N(e_i-e_j)$. If two residues
+$\alpha_i,\alpha_j$ agree modulo $N$, exchanging the two exponents
+is such a translation by an integer multiple. Alternation then forces
+$c_\alpha=0$. Otherwise $\alpha=\sigma\delta+Nk$ for a permutation
+$\sigma$ and $\sum_i k_i=0$. We obtain
+\[
+ c_\alpha(p)=\operatorname{sgn}(\sigma)c_\delta(p)p^{w(\alpha)} .
+\]
+Here $c_\delta(0)=1$ and $w(\alpha)$ is a nonnegative integer on this
+support. Integrality follows by expanding the square and using
+$\sum k_i=0$. For nonnegativity, sort the distinct exponents and
+subtract $\delta$. The resulting weakly decreasing tuple has sum
+zero and nonnegative inner product with $\delta$.
+
+On $x^\beta$, the term of the alternant with exponent $\alpha$ gives
+$c_\alpha(p)x^{\alpha+\beta}\prod_i\Theta_\omega(zt^{\alpha_i}Q^{\beta_i})$.
+Translating $t$ by $\omega^m$ contributes
+\[
+ (-z)^{-mM}
+ \prod_i \omega^{-\binom{m\alpha_i}{2}}
+         t^{-m\alpha_i^2}Q^{-m\alpha_i\beta_i}.
+\]
+Conjugation by $\Gamma_m$ supplies the factor
+$\prod_i Q^{-m\binom{\alpha_i}{2}-m\alpha_i\beta_i}$.
+After this is removed, the dependence on $\alpha$ relative to
+$\delta$ is exactly $(\omega^{-m^2}Q^m t^{-2m})^{Nw(\alpha)}$.
+The Fourier formula for $c_\alpha$ absorbs it by $p\mapsto p'$,
+leaving common scalar
+\[
+ C=\frac{c_\delta(p)}{c_\delta(p')}
+      \prod_{j=0}^{N-1}\omega^{-\binom{mj}{2}}
+              t^{-mj^2}Q^{m\binom j2}.
+\]
+This proves \eqref{eq:dell-full-coupling-translate} coefficientwise
+in $p$ for arbitrary integer $m$.
+
+At coupling $1$ the alternant is multiplication by $\Delta_{p'}$
+followed on its right by $R(z)$. At coupling $Q$ the order of these
+two factors is reversed, by \eqref{eq:dell-equal-shift-conjugation}.
+The operator $\Gamma_m$ commutes with the free modes. Thus if
+$S=\Gamma_m\Delta_{p'}\Gamma_m^{-1}$, the coefficient of $(-z)^r$
+on the left of \eqref{eq:dell-full-coupling-translate} is respectively
+$CS R_{r+mM}$ and $CR_{r+mM}S$. In the second formula $p'$ is evaluated
+at $t=Q$, and in the first at $t=1$.
+Multiplication by $\Delta$ identifies symmetric Laurent polynomials
+with alternating Laurent polynomials of the correspondingly shifted
+degree. Since $\Delta_{p'}/\Delta$ is a symmetric scalar series
+with constant term one, $S$ is an isomorphism of these two
+$p$-completed spaces. The free mode $R_{mM}$ acts diagonally and its
+eigenvalues are nonzero for generic parameters. Indeed they are sums
+of positive terms at $0<Q,\omega<1$ in the signed mode convention.
+The zero mode of the alternant is thus invertible between these
+spaces, and the left ratios have the asserted forms. In the second
+case the conjugation on the source is explicitly
+$S^{-1}R_{mM}^{-1}R_{r+mM}S$.
+\end{proof}
+At $m=0$ these are the original free and equal-shift cases. The
+translated couplings require the summed momentum current. They
+do not give separate zeros of a coefficient at prescribed order
+in $\omega$ with $t$ kept independent.
+
+% quantum-dell-midpoint.tex
+\subsubsection{The semiclassical commutator at generic coupling}
+\label{sec:dell-quantum-midpoint}
+There is a second expansion which keeps the classical coupling and both
+elliptic parameters. Put $Q=e^\hbar$, take $X_a=\log x_a$, and write
+$V(X)=\Delta_p(e^X)$. Multiplying every mode on the left by $V$ gives
+$A_r=V D_r$, with $A_0^{-1}A_r=H_r$. In logarithmic coordinates let
+$\xi_a$ be conjugate to $X_a$, with $\{\xi_a,X_b\}=\delta_{ab}$.
+For a single translation use the Weyl convention
+\[
+ \operatorname{Op}_{\hbar}\big(f(X)e^{n\cdot\xi}\big)
+       =f(X+\tfrac12\hbar n)T^n .
+\]
+
+\begin{proposition}\label{prop:dell-quantum-midpoint}
+On the regular classical chart of
+Corollary~\ref{cor:dell-centered-integrability}, at generic fixed
+coupling $t$ the Weyl symbol of $[H_r,H_s]$ is $O(\hbar^3)$ for all
+$r,s$. The identity is local off the poles and coefficientwise in
+the momentum elliptic parameter. For two particles the normalized
+modes already commute by the central-shift recurrence.
+\end{proposition}
+\begin{proof}
+First hold $\nu$ fixed and put $t=\exp(\nu+\hbar/2)$. The Weyl symbol
+of $A_r$ is then independent of $\hbar$ and is exactly
+\[
+ a_r(X,\xi;\nu)=\sum_{|n|=r}\omega^{d(n)}
+                      V(X+\nu n)e^{n\cdot\xi}.
+\]
+Here $|n|=\sum_i n_i$ as in \eqref{eq:qup-dell-current}.
+Denote the Weyl product by $\star_\hbar$. Changing $\hbar$ to
+$-\hbar$ reverses this product, as follows directly on two elementary
+translations from the displayed Weyl convention. In particular the
+symbol $b$ of $A_0^{-1}$, the two-sided $\star_\hbar$-inverse of
+$a_0$, is even in $\hbar$. It exists locally since $a_0=V+O(\omega)$.
+The Weyl symbol of $A_0[H_r,H_s]$ is therefore odd in $\hbar$:
+\[
+ a_r\star_\hbar b\star_\hbar a_s
+       -a_s\star_\hbar b\star_\hbar a_r .
+\]
+Its linear coefficient is $a_0\{a_r/a_0,a_s/a_0\}$. The two
+quotients are precisely the classical symbols in
+\eqref{eq:qup-dell-symbol} at $t=e^\nu$. Their bracket vanishes on the
+regular centered chart by Corollary~\ref{cor:dell-centered-integrability}.
+This also holds before fixing the center. The quotients are invariant
+under simultaneous translation of all $X_i$, and a common translation
+of all $\xi_i$ multiplies each quotient by a constant. Thus the center
+pair contributes nothing to the bracket and its relative part is the
+centered bracket up to scalar factors. Oddness now removes the quadratic
+term. Undoing the left multiplication by $A_0$ preserves $O(\hbar^3)$.
+Finally substitute $\nu=\log t-\hbar/2$ in this identity at generic
+$\nu$ to recover the assertion at fixed $t$.
+\end{proof}
+At fixed $\nu$, parity and classical involution give the cubic
+coefficient as the first one requiring a quantum argument.
+Theorem~\ref{thm:dell-full-quantum} shows that it and all subsequent
+coefficients vanish.
+
+% quantum-dell-resonances.tex
+\subsubsection{Translation by a position period}
+\label{sec:dell-quantum-period}
+There is an exact specialization with arbitrary coupling and both
+elliptic parameters present. Fix $0<|p|<1$. All difference operators
+below act on meromorphic functions on the multiplicative cover.
+Write $F(n;x)$ for the position factor in
+\eqref{eq:qup-dell-current} and put
+\[
+ B(m,n)=\sum_{a<b}(m_a-m_b)(n_a-n_b)
+       =N\sum_a m_a n_a-|m|\,|n| .
+\]
+Here $|m|=\sum_a m_a$ as in the current.
+
+\begin{proposition}\label{prop:dell-quantum-period}
+For $Q=q_{\rm s}=p^\ell$, $\ell\in\mathbb Z$, the operators
+$F(n;x)T^n$, $n\in\mathbb Z^N$, commute pairwise at arbitrary $t$.
+Consequently all the raw modes and all the left-normalized Hamiltonians
+commute to every order in $\omega$.
+\end{proposition}
+\begin{proof}
+Theta quasiperiodicity gives
+\[
+ F(n;p^{\ell m}x)=t^{-\ell B(m,n)}F(n;x).
+\]
+Indeed, in each quotient the numerator and denominator are translated by
+$p^{\ell(m_a-m_b)}$. Their quotient picks up
+$t^{-\ell(m_a-m_b)(n_a-n_b)}$. The coefficient of $T^{m+n}$ in the
+ordered product is therefore $F(m;x)F(n;x)t^{-\ell B(m,n)}$,
+which is symmetric in $m,n$. Summing at each power of $\omega$
+proves the assertion, since the commuting zero mode has a formal inverse.
+\end{proof}
+
+Translation by $p^\ell$ acts trivially on the position elliptic curve.
+For a nontrivial torsion translation the individual summands can fail
+to commute, as the two-particle example in
+Section~\ref{sec:dell-finite-rank-checks} shows.
+
+There is a covariance of the commutator at arbitrary $Q$. Write
+$c_{rs;k,l}(Q;x)$ for the coefficient of $\omega^k T^l$ in
+$[H_r,H_s]$, with $T^l$ kept as a formal shift label. For $1\le r,s<N$
+one has
+\begin{equation}\label{eq:dell-q-period-commutator}
+ c_{rs;k,l}(pQ;x)=
+ t^{Nk+\{N(r+s)-r^2-s^2-B(l,l)\}/2}\,c_{rs;k,l}(Q;x).
+\end{equation}
+To prove this, expand each $D_0^{-1}$ geometrically. In each resulting
+word the shift indices $n_i$ sum to $l$ and $\sum_i d(n_i)=k$.
+Their total degrees are $r,s$ and zeros. Replacing $Q$ by $pQ$ in
+the shifted coefficients multiplies the word by
+$t^{-\sum_{i<j}B(n_i,n_j)}$. Now use bilinearity and
+\(
+ \sum_i B(n_i,n_i)=N(2k+r+s)-r^2-s^2.
+\)
+This proves \eqref{eq:dell-q-period-commutator} term by term. In
+particular, on the elliptic curve of shifts the values $Q=p^\ell$
+all test the same point. To deduce generic vanishing by interpolation
+one would have to control the remaining poles and zeros of this
+meromorphic coefficient.
+
+There is also a reflection of the coupling. The anti-involution of the
+shift algebra which sends $x_i$ to $x_i^{-1}$ and fixes $T_i$ and $Q$
+preserves $T_i x_i=Qx_iT_i$. Denote it by $\sigma$, put $t'=Q/t$,
+and set $A_r(t)=\Delta_p(x)D_r(t)$. Since
+\[
+ \Delta_p(y^{-1})=(-1)^{\binom N2}
+          \Big(\prod_i y_i\Big)^{-(N-1)}\Delta_p(y),
+\]
+moving $T^n$ back to the right after applying $\sigma$ gives
+\[
+ \sigma(A_r(t))=(-1)^{\binom N2}
+       Y^{-(N-1)}(t')^{-(N-1)r}A_r(t'),\qquad Y=\prod_a x_a.
+\]
+It follows that
+$\sigma(H_r(t))=(t')^{-(N-1)r}G H_r(t')G^{-1}$ with
+$G=Y^{-(N-1)}A_0(t')$. Thus commutativity at $t$ and at $Q/t$
+are equivalent. This reflection exchanges the two couplings $1$ and $Q$.
+
+In the coupling variable the same commutator has a finite interpolation
+bound. For generic $x,Q$, define $L=2Nk+r(N-r)+s(N-s)$ and let
+$Y=\prod_a x_a$, $x^l=\prod_a x_a^{l_a}$. At fixed $k,l$ the
+coefficient $c(t)=c_{rs;k,l}(Q;x)$ is holomorphic in
+$t\in\mathbb C^\times$ and obeys
+\begin{equation}\label{eq:dell-coupling-degree}
+ c(pt)=(-1)^{(N-1)(r+s)}
+ \frac{Y^{r+s}}{(x^l)^N}\,
+ p^{((N-1)(r+s)-L)/2}Q^{(L-B(l,l))/2}t^{-L}c(t).
+\end{equation}
+Indeed all denominators in the word expansion come from position
+theta factors at shifted arguments. None depends on $t$. Applying
+theta quasiperiodicity to a single unshifted position factor gives
+\[
+ \frac{F(n;x)|_{t\mapsto pt}}{F(n;x)}
+ =(-1)^{(N-1)|n|}
+  \frac{Y^{|n|}}{(x^n)^N}
+  p^{((N-1)|n|-B(n,n))/2}\,t^{-B(n,n)}.
+\]
+In a word one must also shift each monomial in this ratio by the
+preceding powers of $Q$. Their joint contribution is
+$Q^{-\sum_{i<j}B(n_i,n_j)}$. The identities used in
+\eqref{eq:dell-q-period-commutator} now give
+\eqref{eq:dell-coupling-degree}. Thus $c$ is a degree-$L$ theta
+section on $\mathbb C^\times/p^{\mathbb Z}$. More than $L$ zeros,
+counted with multiplicity on that curve, suffice to prove $c=0$.
+This reduces each coefficient identity to a finite interpolation
+problem, with a bound increasing with the momentum elliptic order $k$.
+
+Together with the coupling reflection this gives a finite test at the
+Schur specialization for each momentum-elliptic coefficient.
+Suppose the commutator vanishes through order $\omega^{k-1}$
+identically in $t$. If every net-shift coefficient at order $\omega^k$
+has a zero of order $m$ at $t=Q$, reflection gives the same order at
+$t=1$. Indeed at this first possible order the common conjugation in
+the reflection only uses the invertible zeroth-order multiplier.
+For $Q\notin p^{\mathbb Z}$ the two points are distinct, so $2m>L$
+forces every coefficient to vanish identically.
+
+\paragraph{The central factor in determinant interpolation.}
+For $a\ne0$ choose a basis $\phi_j$ of degree-$N$ theta sections with
+the multiplier for which the elliptic alternant identity reads
+\[
+ \det[\phi_j(y_i)]
+ ={\rm const}\,\Theta_p\!\left(a\prod_i y_i\right)\Delta_p(y).
+\]
+Indeed both sides have the same one-variable multipliers, and after
+dividing out the pair diagonals the remaining degree-one factor has
+the displayed zero divisor. Expanding the determinant of the
+rowwise shifts $\sum_n(-z)^n\omega^{n(n-1)/2}\phi_j(t^n x_i)T_i^n$
+then gives its $r$th signed coefficient as
+\[
+ {\rm const}\,\Delta_p(x)\Theta_p(at^rY)\,D_r,\qquad Y=\prod_i x_i.
+\]
+The raw zero mode commutes with $Y$ because all its shifts have
+total degree zero. Consequently the ratio with zero mode on the
+left is $R_r(Y)H_r$, where $R_r(Y)=\Theta_p(at^rY)/\Theta_p(aY)$.
+For $r\ne s$, comparing the two orders of these ratios introduces
+$R_r(Y)R_s(Q^rY)$ and $R_s(Y)R_r(Q^sY)$, respectively. These
+functions generally have different divisors. At $t=Q$ both products
+telescope to $R_{r+s}(Y)$. Thus a proof by separated determinants
+at generic parameters must also handle translation of this central
+coordinate. Moreover the construction gives Fourier coefficients of
+one determinant. Applying a theorem on commuting ratios of maximal
+minors \cite[\S1]{DellER} would require realizing the relevant modes as minors of one
+rectangular matrix with commuting distinct rows.
+
+% quantum-dell-momentum-shift.tex
+\subsubsection{A quantum shift equal to a momentum period}
+There is a second specialization at arbitrary coupling on which the
+normalized modes commute. Here it is natural to fix $0<|\omega|<1$
+and to use formal series in the position elliptic parameter $p$.
+The coefficients of a wave of degree $d$ will be symmetric Laurent
+polynomials, homogeneous of total degree $d$. In particular their
+individual exponents can have either sign.
+
+\begin{proposition}\label{prop:dell-quantum-momentum-period}
+Let $Q=\omega^\ell$ for an integer $\ell$. For every particle number
+and generic $t$, all the left-normalized KS modes commute on the
+space just described, to every order in $p$. On each homogeneous
+degree one diagonal change of the Laurent monomial basis takes the
+modes to multiplication by symmetric Laurent series in $p$.
+\end{proposition}
+
+\begin{proof}
+Write $A(z)=\Delta_p\mathcal D_{p,\omega}(z)$ and expand
+$\Delta_p(x)=\sum_\alpha c_\alpha(p)x^\alpha$. Each $p$ coefficient
+has finite support and every $\alpha$ has total degree
+$M=\binom N2$. Summing the momentum indices first on a monomial gives
+\[
+ A(z)x^\beta
+  =\sum_\alpha c_\alpha(p)x^{\alpha+\beta}
+     \prod_{i=1}^N\Theta_\omega(zt^{\alpha_i}Q^{\beta_i}) .
+\]
+At $Q=\omega^\ell$ the product in this formula equals
+\[
+ (-z)^{-\ell d}\omega^{-\sum_i\binom{\ell\beta_i}{2}}
+ t^{-\ell\sum_i\alpha_i\beta_i}
+ \prod_i\Theta_\omega(zt^{\alpha_i}),\qquad d=\sum_i\beta_i .
+\]
+Introduce the diagonal maps
+\[
+ \Gamma x^\beta=t^{-\ell\sum_i\binom{\beta_i}{2}}x^\beta,
+ \qquad Sx^\beta=\omega^{-\sum_i\binom{\ell\beta_i}{2}}x^\beta .
+\]
+Both are invertible on Laurent polynomials and respect symmetry and
+alternation. Define the alternating function
+\[
+ \Phi(z,x)=\sum_\alpha c_\alpha(p)x^\alpha\,
+     t^{\ell\sum_i\binom{\alpha_i}{2}}
+     \prod_i\Theta_\omega(zt^{\alpha_i}) .
+\]
+The binomial identity for $\alpha_i+\beta_i$ now gives, on degree $d$,
+\[
+ A(z)=\Gamma\,M_{(-z)^{-\ell d}\Phi(z,x)}\,\Gamma^{-1}S ,
+\]
+where $M_f$ means multiplication by $f$. The scalar functions
+in this multiplication identity can be divided before conjugating.
+Indeed, at $p=0$ the exponents in $\Delta$ are the permutations of
+$(N-1,\ldots,0)$. Hence $[z^0]((-z)^{-\ell d}\Phi)$ has leading
+term a nonzero scalar times $\Delta$. The relevant Fourier coefficient
+of $\prod_{j=0}^{N-1}\Theta_\omega(zt^j)$ is nonzero for generic
+parameters, since for $0<\omega,t<1$ its summands have one sign.
+Every alternating Laurent polynomial is divisible by $\Delta$ in
+the Laurent polynomial ring. After division, the leading scalar is
+a unit in the formal $p$ expansion.
+
+The normalized current $A_0^{-1}A(z)$ on degree $d$ is consequently
+the conjugate by $\Gamma^{-1}S$ of multiplication by
+\[
+ \frac{(-z)^{-\ell d}\Phi(z,x)}
+      {[z^0]\bigl((-z)^{-\ell d}\Phi(z,x)\bigr)} .
+\]
+Its coefficients commute, as asserted.
+\end{proof}
+At $\ell=0$ all translations are the identity. For $\ell\ne0$
+the translations generally have infinite order on the position
+elliptic curve, and the assertion uses the left normalization.
+It is an identity for the current summed in the momentum variable.
+Substituting $Q=\omega^\ell$ in the coefficients changes their
+$\omega$ orders, so this specialization alone does not settle any
+given order at independent $Q$.
+
+% quantum-dell-third-order.tex
+\subsubsection{A recurrence for the boundary of the full commutator}
+\label{sec:dell-omega-boundary}
+We keep both elliptic parameters. Put $d(n)=\sum_i n_i(n_i-1)/2$
+as in \eqref{eq:qup-dell-current}, and use the raw modes with the
+Fourier signs removed. Write
+\[
+ R=D_1D_0^{-1}D_s-D_sD_0^{-1}D_1=D_0[H_1,H_s],
+ \qquad 1\leq s<N .
+\]
+The inverse $D_0^{-1}$ introduces arbitrarily long products as the
+order in $\omega$ increases. Near an extreme net shift one can use
+$D_1$ in its place and obtain a finite calculation valid at every
+order in $\omega$. This gives an independent check on
+Theorem~\ref{thm:dell-full-quantum}. It also explains why direct
+expansion near the boundary of the set of shifts requires only
+a bounded number of winding coefficients.
+
+\begin{proposition}\label{prop:dell-boundary-pivot}
+Choose two distinct particle indices, numbered $1$ and $N$.
+For a contribution $\omega^kT^m$ to $R$ put
+$e=2k+2-(m_1-m_N)$. All contributions have $e\geq0$.
+Fix $b\geq0$. If every coefficient with $e\leq b$ and $k\leq b+1$
+vanishes, then every coefficient with $e\leq b$ vanishes for
+arbitrary $k$. The same assertion holds for $[H_1,H_s]$.
+\end{proposition}
+
+\begin{proof}
+Introduce a formal variable $u$. Replace $\omega$ by $u^2\omega$,
+$T_1$ by $u^{-1}T_1$, and $T_N$ by $uT_N$. Also multiply each of
+the two nonzero modes by $u$. Denote the resulting modes $D_0,D_1,D_s$
+by $X,Y,Z$, respectively. The power of $u$ in
+$YX^{-1}Z-ZX^{-1}Y$ is precisely $e$. In a nonzero mode a raw
+summand has $u$-degree $j=2d(n)+1-(n_1-n_N)$ and hence $d(n)\leq j$.
+Indeed $d(n)\geq n_1-n_N-1$ follows from
+$n_1(n_1-1)/2-n_1\geq-1$ and $n_N(n_N-1)/2+n_N\geq0$.
+For the zero mode the same bound gives $d(n)\leq j+1$.
+Its summands also have $j\geq0$, since $n=0$ is the only zero-mode
+shift with $d(n)=0$.
+
+The $u^0$ coefficient of $Y$ has $d(n)=0$, $|n|=1$ and $n_1-n_N=1$.
+Thus it is a single invertible meromorphic multiplier times $T_1$.
+Consequently $Y^{-1}$ exists as a series in $u$, and its coefficient
+of $u^j$ is a polynomial in $\omega$ of degree at most $j$. This
+follows recursively by taking coefficients in $YY^{-1}=1$.
+The inverse of $X$ exists in the joint completion, since its constant
+term in $\omega$ is one. Now exchange the two denominators:
+\[
+ X Y^{-1} Z-ZY^{-1}X
+ = - X Y^{-1}\bigl(YX^{-1}Z-ZX^{-1}Y\bigr)Y^{-1}X .
+\]
+The coefficient of $u^j$ on the left is a polynomial of degree at
+most $j+1$ in $\omega$. By hypothesis the right side vanishes
+modulo $(u^{b+1},\omega^{b+2})$. The degree bound makes the left
+side zero modulo $u^{b+1}$ without any restriction on $\omega$.
+Undoing the invertible factors proves the assertion for $R$.
+Multiplication by $X$ or $X^{-1}$ preserves both truncations, which
+proves it for the normalized commutator as well.
+\end{proof}
+
+A second expansion relates opposite extreme shifts and improves the
+cutoff when all net coefficients are known through a given order.
+
+\begin{proposition}\label{prop:dell-two-winding}
+Suppose $[H_1,H_s]=O(\omega^{K+1})$ as a meromorphic operator
+identity. At every higher order $k$, its coefficient at $T^m$ is
+zero whenever
+\[
+                   \max_i m_i-\min_i m_i\ \geq\ 2k+2-2K .
+\]
+In particular, the inductive step from order $K$ to order $K+1$
+only involves shifts of spread at most three.
+\end{proposition}
+\begin{proof}
+Put $\alpha=e_1-e_N$ and write $F(n;x)=\Delta_p(t^n x)/\Delta_p(x)$.
+In independent formal parameters $a,b$ set
+\[
+ P_r^\alpha(a,b;x)=\sum_{|n|=r}a^{d(n)}b^{d(n-\alpha)}F(n;x)T^n .
+\]
+Both exponents are nonnegative, and their difference is controlled by
+$d(n-\alpha)=d(n)+1-(n_1-n_N)$. The constant term of $P_1^\alpha$
+is the single summand $n=e_1$, so $P_1^\alpha$ is invertible in the
+ring of formal series in $a,b$ with difference-operator coefficients.
+For $-\alpha$ the corresponding summand is $n=e_N$.
+Consider the regular series
+\[
+ P_0^\alpha(P_1^\alpha)^{-1}P_s^\alpha-
+ P_s^\alpha(P_1^\alpha)^{-1}P_0^\alpha .
+\]
+At $(a,b)=(\omega u,u)$ it is $u$ times the left side of the pivot
+identity in Proposition~\ref{prop:dell-boundary-pivot}. Since the
+original commutator vanishes through $\omega^K$, this implies
+divisibility by $a^{K+1}$. Indeed a monomial $a^i b^j$ becomes
+$\omega^i u^{i+j}$, so no two coefficients are identified.
+
+For the other parameter, translate $n$ by $\alpha$ in every mode.
+The resulting identity of difference operators is
+\[
+ P_r^\alpha(a,b;x)=F(\alpha;x)T^\alpha
+                 P_r^{-\alpha}\bigl(b,a;(t/Q)^\alpha x\bigr).
+\]
+Here the argument changes only the coefficient functions inside
+$P_r^{-\alpha}$. The shift $T^\alpha$ translates those coefficients
+by $Q^\alpha$, so the two position factors multiply exactly to
+$F(n;x)$. The same left multiplier therefore factors from the
+three-mode difference, including its middle inverse. Applying the
+first divisibility statement with the opposite ordered pair and
+the translated positions proves divisibility by $b^{K+1}$ as well.
+After substituting $(\omega u,u)$ and dividing by $u$, the pivot
+difference has $u$-order at least $2K+1$. Undoing the two invertible
+factors preserves this order. Permuting the chosen pair proves the
+claim for the largest spread.
+
+The first cancellation in this argument can be seen directly.
+At $b=0$, the surviving shifts are $n=\alpha+e_I$, $|I|=r$.
+The common left factor is $a F(\alpha;x)T^\alpha$.
+After dividing by it the modes are the ordinary eRS modes at
+$(t/Q)^\alpha x$ with twists $T_i\mapsto a^{\alpha_i}T_i$.
+The zero mode is one, so their ordinary commutation theorem gives
+the vanishing at $b=0$ in the Laurent series field in $a$.
+\end{proof}
+
+% quantum-dell-coupling-trees.tex
+\subsubsection{The coupling expansion on trees}
+\label{sec:dell-coupling-trees}
+The Pieri theorem at oval~2 gives an exact cancellation in the full
+double-elliptic current. Write $t=e^\epsilon$ for the moment and keep
+the momentum elliptic parameter $\omega$ formal. In the expansion in
+the pair parameters $\epsilon_{ij}$ of
+Proposition~\ref{prop:dell-coupling-rank-reduction}, a connected
+graph on $m$ particles first occurs at degree $m-1$. Its edges at
+that degree form a tree. Its position dependence can be recovered
+from the trigonometric calculation in the different orders of
+$|x_1|,\ldots,|x_m|$.
+
+\begin{proposition}\label{prop:dell-quantum-tree-jet}
+For every particle number and every pair of modes,
+\[
+ [H_r,H_s]\big|_{t=e^\epsilon}=O(\epsilon^3),\qquad
+ [H_r,H_s]\big|_{t=Qe^\epsilon}=O(\epsilon^3).
+\]
+These are identities to every order in $\omega$, meromorphic in the
+positions and in $p$ for $0<|p|<1$. More generally, for $d\ge2$,
+commutativity through coupling degree $d$ in ranks at most $d$
+implies commutativity through that degree in all ranks, in either
+expansion.
+\end{proposition}
+
+\begin{proof}
+Fix an order in $\omega$ and a net shift. All products in the
+normalized commutator then have finitely many terms. At $t=1$ every
+pair factor is one. Its first derivative, for a step $n$ preceded by
+a shift $l$, is
+\[
+ n_j+(n_i-n_j)h_p(Q^{l_i-l_j}x_i/x_j),\qquad
+ h_p(X)=X\partial_X\log\Theta_p(X).
+\]
+Take $|Q|=1$ and generic $Q$ initially. Choose distinct radii $|x_i|$
+within a factor of $|p|^{-1}$, and order them increasingly. All
+preceding shifts preserve this chamber. In $|p|<|X|<1$ the theta
+product gives the absolutely convergent series
+\[
+ h_p(X)=-\sum_{k\ne0}\frac{X^k}{1-p^k},\qquad
+ h_p(X^{-1})=1-h_p(X).
+\]
+We may subtract the constant Fourier coefficient of the entire pair
+derivative in this chamber. Indeed it is linear in $n_i,n_j$.
+Multiplying each step by the exponential of minus the sum of these
+linear forms times $\epsilon_{ij}$ is a change
+$T_i\mapsto a_iT_i$ by invertible scalars independent of position.
+It is an automorphism of the difference algebra and of its formal
+completion. It preserves commutation and the order of vanishing of
+commutators. With parameters restricted to blocks it is the
+corresponding change on those blocks. We make this change separately
+in each chamber, for $p\ne0$ and also at $p=0$.
+
+Fix a set of $m\ge2$ vertices. Group all the monomials of coupling
+degree $m-1$ whose edges connect exactly these vertices, with any
+remaining particles isolated. Each term uses each edge of a spanning
+tree exactly once. Thus only the displayed first derivatives occur.
+Fix a Fourier monomial $x^\alpha$ on these vertices. Its total
+exponent is zero, and on each tree it determines the edge
+frequencies uniquely by taking the sum of $\alpha_i$ on either side
+of each cut. Discard a tree with a zero frequency, since the constant
+Fourier coefficient was removed. Orient each remaining edge $i\to j$
+so that its frequency $k_e$ in $x_i/x_j$ is positive. Write
+$[i>j]$ for the indicator that $|x_i|>|x_j|$ in the chosen chamber.
+Apart from the sign, the position Fourier coefficient on this edge is
+\[
+ \frac{p^{k_e[i>j]}}{1-p^{k_e}}.
+\]
+Reversing the order originally used for a pair reverses both the
+nonconstant part of $h_p$ and its prefactor $n_i-n_j$. In directed
+coordinates the other factors are therefore
+$-(n_i-n_j)Q^{k_e(l_i-l_j)}$. After summing the words for a given
+oriented tree $T$, all dependence on $p$ and on the chamber is in
+\[
+ W_T=\prod_{e=(i\to j)}\frac{p^{k_e[i>j]}}{1-p^{k_e}} .
+\]
+Denote its remaining coefficient by $K_T$. This includes the signs
+of the inverse factors and any spectator shifts. In the trigonometric
+calculation, the same $K_T$ occurs in every order in which the source
+of each edge precedes its target. In all other orders this directed
+Fourier coefficient is zero.
+
+For any order $\sigma$ extending the directed tree, put
+$a_j=\sum_{i=1}^j\alpha_{\sigma(i)}$ for $1\le j<m$. Every $a_j$
+is positive, since it counts the outgoing flow across a nontrivial
+cut and $T$ is connected. The following finite identity expresses
+the elliptic weight in terms of these orders:
+\begin{equation}\label{eq:dell-tree-chambers}
+ W_T=\sum_{\sigma\text{ extending }T}
+       \prod_{j=1}^{m-1}
+        \frac{p^{a_j[\sigma(j)>\sigma(j+1)]}}{1-p^{a_j}} .
+\end{equation}
+To see this, expand the edge factors in geometric series. For an
+edge $i\to j$ its summation index can be written $b_i-b_j\ge[i>j]$.
+Because the edges form a tree, the vertex integers $b_i$ are
+determined up to a common translation and impose no further
+conditions. The resulting power of $p$ is $\sum_i\alpha_i b_i$.
+Sort the $b_i$ in decreasing order, breaking ties by increasing
+$|x_i|$. The resulting order extends $T$. The successive gaps in that
+order are independent nonnegative integers, strictly positive at
+each descent in the original ordering of the radii. Summing over the
+gaps gives \eqref{eq:dell-tree-chambers}. This proof also applies
+when a vertex has zero charge or a proper subset has total charge
+zero. Orders with a nonpositive prefix cannot extend a contributing
+tree.
+
+At $p=0$ the sum of $K_T$ over the trees compatible with any one
+order is zero. To isolate this sum, first set all pair parameters
+outside the chosen set of vertices to zero. For every partition of
+that set keep just the intrablock parameters, all equal to
+$\epsilon$. Each block has commuting normalized modes by
+Theorem~\ref{thm:dual-all-rank-pieri}. The block factorization of
+Proposition~\ref{prop:dell-coupling-rank-reduction} gives commutativity
+of the normalized product, including the spectators and the constant
+changes of shifts above. Subtract the sums for proper component
+partitions, starting with the finest partition. At degree $m-1$ this
+leaves exactly the connected tree sum. Taking its Fourier coefficient
+in the stated order gives $\sum_T K_T=0$ for the compatible trees.
+Now multiply each such chamber identity by its weight on the right
+of \eqref{eq:dell-tree-chambers} and sum. The result is
+$\sum_T K_T W_T=0$ at $p\ne0$ for every Fourier monomial in the
+original chamber. The expansions converge there. Meromorphic
+continuation in $x,Q$ proves the cancellation without the initial
+restriction on $|Q|$.
+
+Finally assume the rank hypothesis through degree $d$ at $p\ne0$.
+As in Proposition~\ref{prop:dell-coupling-rank-reduction}, all groups
+whose components have size at most $d$ vanish upon summing the terms
+at each degree up to $d$. The only other possibility is a tree on
+$d+1$ vertices in degree $d$, with isolated spectators. Its group
+vanishes by the preceding calculation. Undo the change of shifts
+after setting all pair parameters equal. The exact coupling reflection
+$t\mapsto Q/t$ in Section~\ref{sec:dell-quantum-period} gives the
+same reduction at $t=Q$. In particular the rank hypothesis for $d=2$
+holds at every $\omega$ by the two-particle central-shift relation.
+\end{proof}
+
+% quantum-dell-first-position-commutator.tex
+\subsubsection{The first position elliptic correction in arbitrary rank}
+\label{sec:dell-first-position-commutator}
+The Pieri rule at oval~2 gives an expansion of the full current in
+the other direction. At the first position elliptic order every
+off-diagonal matrix entry changes two spectral characters. The
+one-variable spectral factor left after the others have been removed
+is a section of degree two.
+
+\begin{proposition}\label{prop:dell-first-position-commutator}
+For every particle number and generic independent $Q,t$ the
+left-normalized full KS Hamiltonians satisfy
+\[
+ [H_r,H_s]=O(p^2)
+\]
+to every order in $\omega$. Each monic joint Laurent polynomial wave of oval~2
+extends to a joint wave modulo $p^2$. Its correction can be
+chosen as a sum of waves whose dominant weights differ from the
+original weight by a single root.
+\end{proposition}
+\begin{proof}
+The one-particle statement is immediate. For $N\geq2$ write
+$\delta=(N-1,\ldots,0)$, $Y=\prod_i x_i$, and let $A_h(z)$ denote
+the alternant with decreasing integer column powers $h$. Put
+$A(z)=\Delta_p\mathcal D_{p,\omega}(z)$. At $p=0$ this is
+$A_\delta(z)$. For this calculation use the Fourier normalization
+$\Theta_p(v)=\sum_{k\in\mathbb Z}(-v)^kp^{k(k-1)/2}$. A scalar unit in
+$\Delta_p$ cancels from the normalized pencil. Then
+\[
+ \frac{\Delta_p(x)}{\Delta(x)}
+ =1-p\left(\binom N2+\sum_{i\ne j}x_i/x_j\right)+O(p^2).
+\]
+The Weyl alternant of highest weight $e_1-e_N$, divided by $\Delta$,
+is the adjoint character $(N-1)+\sum_{i\ne j}x_i/x_j$.
+Each monomial $x^\alpha$ in the position alternant contributes
+$x^\alpha\prod_i\Theta_\omega(zt^{\alpha_i}T_i)$ to the current.
+Consequently
+\begin{equation}\label{eq:dell-adjoint-first-position}
+ [p]A(z)=\left(N-1-\binom N2\right) A_\delta(z)
+                 - A_{\delta+e_1-e_N}(z).
+\end{equation}
+
+We use the ordinary pencil and Pieri operators $B_r$ of
+Theorem~\ref{thm:dual-all-rank-pieri}. The formulas extend to dominant
+integral weights by multiplying by powers of $Y$. In particular
+$P_{\mu+(1,\ldots,1)}=YP_\mu$ and $G_{\mu+(1,\ldots,1)}=YG_\mu$. Indeed
+$A_\delta(z)Y=YA_\delta(Qz)$ and
+$d_{\mu+(1,\ldots,1)}(z)=d_\mu(Qz)$.
+On these waves one has
+\begin{equation}\label{eq:dell-adjoint-minor-pieri}
+ A_{\delta+e_1-e_N}(z)
+   =Y^{-1}A_\delta(z/t)\bigl(B_{N-1}(z/t)B_1(z)-B_N(z)\bigr).
+\end{equation}
+To verify this, multiply the row relation \eqref{eq:dual-pieri-row}
+at $z$ by $x_a$. The result has column powers $N+1,\ldots,1$ with
+spectral argument $z/t$. Contract against the cofactors of the
+decreasing list of powers $N-1,\ldots,2,0$ (only $0$ for $N=2$).
+Only powers $N+1,N,1$ survive. Inserting power $1$ into its place
+introduces $(-1)^{N-2}$, which cancels its row sign $(-1)^N$.
+The column of power $N$ gives the alternant omitting $1$, hence
+$A_\delta(z/t)B_{N-1}(z/t)$ by \eqref{eq:dual-pieri-cofactor}.
+Dividing out the common power $Y$ from the raised columns proves
+\eqref{eq:dell-adjoint-minor-pieri} with the stated order.
+
+A path in the first product raises a row $i$ and then raises every
+row except $j$. After division by $Y$ its target is
+$G_\rho$ with $\rho=\mu+e_i-e_j$. The second term gives only
+$G_\mu$. Write $V_k=t^{N-k}Q^{\mu_k}$ and $\Theta=\Theta_\omega$.
+For $i\ne j$, let $V'_i=QV_i$, $V'_k=V_k$ otherwise. The
+$z$-dependent factors of the path, in their order of application, are
+\[
+ \frac{\Theta(ztV_i)}{\Theta(zQV_i)},\qquad
+ \prod_{k\ne j}\frac{\Theta(zV'_k)}{\Theta(zQV'_k/t)},\qquad
+ \Theta(zV_j/t)\prod_{k\ne j}\Theta(zQV'_k/t).
+\]
+The remaining Pieri weights are constants in $z$.
+After cancellation the coefficient is a constant times
+\[
+ \prod_{k\ne i,j}\Theta(zV_k)\,
+       \Theta(ztV_i)\Theta(zV_j/t).
+\]
+An inadmissible path contributes zero. Divide out the common product
+over $k\ne i,j$. The remaining sections for $d_\mu$ and $d_\rho$
+are $\Theta(zV_i)\Theta(zV_j)$ and
+$\Theta(zQV_i)\Theta(zV_j/Q)$, respectively. They have the same
+multiplier as $\Theta(ztV_i)\Theta(zV_j/t)$ and distinct zero
+divisors at generic parameters, even if some parts of $\mu$ coincide.
+They form a basis of this degree-two theta space. The coefficients of
+the expansion are regular at $\omega=0$ for generic $Q,t$, as one
+sees by evaluating at $z=1/V_i$ and $z=1/(QV_i)$.
+
+It follows that for constants $a_{\mu\rho},b_{\mu\rho}$ independent
+of $z$ and a diagonal coefficient $e_\mu(z)$ we have
+\[
+ [p]A(z)P_\mu=e_\mu(z)G_\mu+
+ \sum_{\rho\ne\mu}
+       \bigl(a_{\mu\rho}d_\mu(z)+b_{\mu\rho}d_\rho(z)\bigr)G_\rho .
+\]
+The sums are finite. With $P_\mu$ replaced by
+$P_\mu-p\sum_{\rho\ne\mu} b_{\mu\rho}P_\rho$, the full pencil has
+spectral factor $d_\mu(z)+p e_\mu(z)$ and fixed output
+$G_\mu+p\sum_{\rho\ne\mu}a_{\mu\rho}G_\rho$ modulo $p^2$.
+Its scalar zero mode is invertible since $[z^0]d_\mu(z)=1+O(\omega)$.
+These corrected inputs are a basis modulo $p^2$ because the change
+of basis is the identity modulo $p$ with finitely many entries in
+each column. Taking the zero mode on the left therefore diagonalizes
+all the normalized modes modulo $p^2$. At each fixed power of
+$\omega$, a finite sum of shifts which annihilates every symmetric
+Laurent polynomial vanishes by interpolation at the shifted unordered
+configurations. This proves the operator assertion.
+\end{proof}
+
+The same calculation gives a criterion at each subsequent order.
+Choose the input, output and scalar through $p^{j-1}$ and take the
+$p^j$ coefficient of the difference between the two sides of the
+pencil. In the $G_\rho$ coordinate with $\rho\ne\mu$ the two new
+basis corrections supply precisely the span of $d_\mu$ and $d_\rho$.
+Membership in this span for every such $\rho$ is therefore necessary
+and sufficient for continuing that wave. The diagonal coordinate
+fixes the scalar correction once the normalizations are chosen.
+At $j=1$ the two changed characters prove the membership. Higher
+orders can change additional characters, so the dimension argument
+alone does not establish the membership there.
+
+\subsubsection{Calculations in two and three particles}
+\label{sec:dell-finite-rank-checks}
+The proofs above hold for arbitrary $N$. We now evaluate the
+first momentum correction, compare two specializations in rank two,
+and give independent checks of the three-particle commutator.
+
+\paragraph{The first momentum correction.}
+For $N=2$, $D_1^{(1)}=0$. At $p=0$ there are two immediate tests with
+$\Psi=1$ and $\Psi=x_1+x_2$, and with $u=t$ and $u=tq_{\rm s}$,
+respectively. Their central characters are $1$ and $q_{\rm s}$.
+The zeroth-order mode $D_1^{(0)}$ has eigenvalue $1+u$.
+The two terms of $D_0^{(1)}$ have coefficients
+$(t-t^{-1}X_{12})/(1-X_{12})$ and
+$(t^{-1}-tX_{12})/(1-X_{12})$, with shifts $T_1^{-1}T_2$
+and $T_1T_2^{-1}$, respectively. Substituting either $\Psi$ gives
+$D_0^{(1)}\Psi=(u+u^{-1})\Psi$, hence
+\[
+ E_1= (1+u)\bigl(1-\omega(u+u^{-1})\bigr)+O(\omega^2).
+\]
+At $p=\omega=0$ the $(1,0)$ state has monic energy $1+tQ$.
+Its coefficient in the KS convention is $-t^{-1/2}(1+tQ)$ by
+\eqref{eq:qup-dell-gauge}. At generic coupling its first correction
+in $p$ contains both $x_1^2/x_2$ and $x_2^2/x_1$
+\cite[(4.20), version 3]{KS}.
+
+In rank three, the first commutator test is
+$[D_1^{(0)},K_2]+[K_1,D_2^{(0)}]$. Grouping by shifts tests each
+coefficient independently, including the shifts from the left
+normalization. The ancillary calculation performs this test in ranks
+three and four at trigonometric and elliptic positions. These evaluations complement
+the perturbative checks of \cite[\S1.4]{KS}.
+An exact theta identity for three particles is proved in
+Section~\ref{sec:dell-rank-three-elliptic}.
+
+\paragraph{Specializing the framing at $t=Q$.}
+The order of specialization matters at a partition weight. For example,
+at $N=2$ and $p=0$ the generic equal-coupling branch divided by its
+leading monomial is $(1-x_1/x_2)^{-1}$. If the framing is first
+specialized at generic $t$ to $a_1/a_2=tQ^J$, $J\ge0$, the
+coefficient ratio in \cite[(4.17)]{KS} terminates at degree $J$.
+Sending $t$ to $Q$ afterwards gives $\sum_{k=0}^J(x_1/x_2)^k$.
+For $\ell_2-\ell_1=J$, multiplying this finite wave, including
+$x^\ell$, by $\Delta_0$ gives
+\[
+ x_1^{\ell_2+1}x_2^{\ell_1}-x_1^{\ell_1}x_2^{\ell_2+1}.
+\]
+Both monomials have the same unordered shift characters. Thus the
+partition wave also solves the full momentum-elliptic pencil on this
+rank-two boundary. The apparent $0/0$ at degree $J+1$ distinguishes
+the two limits.
+
+\paragraph{A nontrivial torsion shift.}
+Translation by $p^\ell$ acts trivially on the position elliptic
+curve. A nontrivial torsion translation already changes the calculation.
+For example, take $N=2$ and $X=x_1/x_2$. In the products of the
+summands with $m=(1,0)$ and $n=(-1,0)$, in the two orders, the
+coefficients are
+\[
+ \frac{\Theta_p(tX)\Theta_p(t^{-1}QX)}
+      {\Theta_p(X)\Theta_p(QX)},\qquad
+ \frac{\Theta_p(t^{-1}X)\Theta_p(tQ^{-1}X)}
+      {\Theta_p(X)\Theta_p(Q^{-1}X)} .
+\]
+At $X=t^{-1}$ the first vanishes and the second is generically
+nonzero whenever $Q\notin p^{\mathbb Z}$. This includes points with
+$Q^b\in p^{\mathbb Z}$, $b>1$, for which the elementary shift has
+order $b$ on the elliptic curve when $b$ is minimal. At such points
+any commutator proof using the full modes has to account for
+cancellations between different summands.
+
+\paragraph{The three-vertex tree contribution.}
+For three vertices with Fourier exponents $(a,b,-a-b)$, $a,b>0$,
+in increasing order of radii, the basic identity is
+\[
+ \frac{1}{(1-u)(1-v)}
+ =\frac{1}{(1-u)(1-uv)}+\frac{v}{(1-v)(1-uv)},
+ \qquad u=p^a,\quad v=p^b .
+\]
+It combines the two trigonometric chambers in which the third
+particle is last. At cubic coupling degree, a tree on four vertices
+therefore requires no new calculation. In three particles repeated
+edges and the triangle can occur. On a cycle the edge frequencies
+are no longer uniquely prescribed by $\alpha$ and the integer edge
+heights must satisfy an additional compatibility condition. The proof
+above does not dispose of those terms.
+
+% quantum-dell-rank-three-elliptic.tex
+\subsubsection{The rank-three commutator through order \texorpdfstring{$\omega^2$}{omega squared}}
+\label{sec:dell-rank-three-elliptic}
+\begin{proposition}\label{prop:dell-rank-three-elliptic}
+For three particles and independent $Q=q_{\rm s}$ and $t$, the
+normalized KS Hamiltonians satisfy
+\[
+ [H_1,H_2]=O(\omega^3).
+\]
+Each of its first two corrections vanishes identically as a meromorphic
+function of the positions, $Q,t$, and the position elliptic parameter
+$p$ for $0<|p|<1$. The identity also holds at $p=0$.
+\end{proposition}
+
+\begin{proof}
+Multiply the commutator on the left by $D_0$. Its constant term
+vanishes by the ordinary eRS commutation theorem. Write $A=D_1^{(0)}$,
+$B=D_2^{(0)}$, $A'=D_1^{(1)}$, $B'=D_2^{(1)}$, and $C=D_0^{(1)}$.
+The coefficient at first order is
+\begin{equation}\label{eq:dell-rank-three-six}
+ AB'-B'A+A'B-BA'-ACB+BCA .
+\end{equation}
+Write $X=(x_1/x_2,x_2/x_3,Q,t)$ and $p=e^{2\pi i\tau}$.
+A term in a product in \eqref{eq:dell-rank-three-six} specifies
+successive shifts $n$, with total $m$. Just before applying the factor
+indexed by $n$, denote the sum of the preceding shifts by $l$.
+For each pair $i<j$ with $n_i\ne n_j$, put
+\[
+ v=(\delta_{i,1},\delta_{j,3},l_i-l_j,0).
+\]
+Here $\delta_{i,j}$ is the Kronecker delta. The pair contributes $\Theta_p(X^{v+(n_i-n_j)e_4})/\Theta_p(X^v)$,
+where $X^v=\prod_i X_i^{v_i}$. All monomial factors of $t$ in the
+product together give $t^{\sum_{i<j}m_j}$, common to this net shift.
+Take the maximum multiplicity of every denominator factor over its
+terms to obtain a common denominator. Clearing it gives a signed sum
+of products $\prod_{v\in V}\Theta_p(X^v)$ with multiplicities in $V$.
+
+For a fixed $m$, the lists $V$ have common length $M$, sum of vectors,
+and Gram matrix $G=\sum_{v\in V}vv^{\mathsf T}$. These assertions can
+be checked during enumeration. To see why the quadratic index agrees,
+start each list at the common denominator and replace each used
+denominator vector by its numerator vector. The sums linear in
+$n_i-n_j$ are fixed by $m$. The new squared fourth components sum to
+\[
+ \sum_{n}\sum_{i<j}(n_i-n_j)^2
+ =3\sum_n\|n\|^2-\sum_n |n|^2,\qquad
+ \sum_n\|n\|^2=2+|m|,\quad \sum_n |n|^2=1^2+2^2 .
+\]
+The sums here are over the successive shifts of the term, with
+$|n|=\sum_i n_i$. The mixed entry in the third and fourth components
+is the sum of the products $(l_i-l_j)(n_i-n_j)$. Twice this sum is
+$\sum_{i<j}(m_i-m_j)^2$ minus the preceding squared sum.
+These identities apply at any fixed order $\omega^k$ and between any
+two modes $r,s$, with $N$ in place of $3$, $2k+|m|$ in place of
+$2+|m|$, and $r^2+s^2$ in place of $1^2+2^2$.
+
+Here is a finite bound on the required expansion in $p$. Take
+$X_i=e^{2\pi iz_i}$ and replace each factor by the odd Jacobi theta
+function $\vartheta(v\cdot z\mid\tau)$. The replacement multiplies
+every summand by the same factor, a constant times
+$p^{M/8}\exp(-\pi i\sum_{v\in V}v\cdot z)$ in the Fourier convention
+of \eqref{eq:qup-dell-current}. Let $F$ be the resulting sum.
+Each term has the same elliptic and modular transformation laws.
+Its degree in $z_i$ with the other variables fixed is $G_{ii}$.
+If $F$ is nonzero, differentiate first in $z_1$ until the restriction
+at $z_1=0$ is nonzero as a function of the remaining variables and
+$\tau$. At most $G_{11}$ derivatives are needed, by the zero count on
+the elliptic curve. Proceed through the variables in order. At each
+restriction, derivatives falling on an automorphy factor multiply
+earlier vanishing derivatives. Thus the restricted function retains
+the theta transformation law in its remaining variables, and the
+final nonzero derivative at $z=0$ is a holomorphic modular form of
+weight $M/2+\sum_i k_i$, with $k_i\le G_{ii}$, up to the finite
+multiplier of the odd theta function. Its twenty-fourth power has
+trivial multiplier on $\mathrm{SL}_2(\mathbb Z)$. The valence formula
+bounds the order of this derivative at the cusp by
+$(M/2+\operatorname{tr}G)/12$. Consequently it suffices to verify
+that the cleared multiplicative theta identity has zero coefficients
+from $p^0$ through
+\[
+ p^{\left\lfloor(\operatorname{tr}G-M)/12\right\rfloor}.
+\]
+
+For example, the first-order net shift $m=(2,1,0)$ has $M=14$
+and $\operatorname{diag}G=(9,9,23,10)$, so the bound requires
+coefficients through $p^3$. This is the largest order needed among
+the five first-order shift orbits.
+For reproducibility, begin each product with $a_{0,0}=1$ and all other
+$a_{j,b}=0$. For each vector $v$ in its list replace the array by
+\[
+ a'_{j,b}=\sum_{n(n-1)/2\le j}(-1)^n
+                  a_{j-n(n-1)/2,b-nv},
+ \qquad b\in\mathbb Z^4 .
+\]
+Adding the arrays with the signs of \eqref{eq:dell-rank-three-six}
+gives zero for each orbit through its bound.
+
+At order $\omega^2$ expand the middle inverse in
+$D_1D_0^{-1}D_2-D_2D_0^{-1}D_1$ by the formal geometric series.
+A term with $h$ interior factors has sign $(-1)^h$, in addition to
+the sign of the ordering of the two end factors. Distribute total
+order two among the factors, assigning positive order to each
+interior factor. This accounts also for products of two first-order
+terms. Collect identical terms and divide out theta factors common
+to all numerators before computing the Gram matrix. Of the eight shift orbits, one cancels in identical pairs. For the
+others the largest bound is nine, attained at $m=(1,1,1)$. The same
+integer recurrence gives zero through the bound in each case.
+The ancillary files give the orbit tables and the exact coefficient
+calculation. The valence bound extends both identities to every $p$
+in the stated domain.
+\end{proof}
+
+% quantum-dell-boundary-rank-three.tex
+\subsubsection{Boundary shifts and the cubic coefficient in three particles}
+The block argument also works after truncation in $\omega$.
+Proposition~\ref{prop:dell-rank-three-elliptic} proves the rank-three
+commutator identity modulo $\omega^3$ at arbitrary coupling. Applying
+Proposition~\ref{prop:dell-coupling-rank-reduction} with $d=2$ therefore
+gives, in every rank,
+\[
+ [H_r,H_s]\equiv0\pmod{(\epsilon^3,\omega^3)}
+\]
+both for $t=Qe^\epsilon$ and for $t=e^\epsilon$.
+
+\begin{corollary}\label{cor:dell-rank-three-boundary}
+For three particles each coefficient of $\omega^kT^m$ in
+$[H_1,H_2]$ vanishes at generic coupling, identically in $p$, if
+$\max_i m_i-\min_i m_i\geq 2k-2$.
+The cubic calculation of Theorem~\ref{thm:dell-cubic-poles}
+improves this bound to $2k-4$.
+\end{corollary}
+\begin{proof}
+Apply Proposition~\ref{prop:dell-two-winding} with $K=2$
+using Proposition~\ref{prop:dell-rank-three-elliptic}. The improved
+claim follows from Theorem~\ref{thm:dell-cubic-poles} by taking $K=3$.
+\end{proof}
+
+There is also an independent cubic verification of the weaker bound
+$\max_i m_i-\min_i m_i\geq 2k$ that only uses the first pivot.
+By permutation symmetry take $m_1\geq m_2\geq m_3$. Use
+Proposition~\ref{prop:dell-boundary-pivot} with $b=2$.
+Proposition~\ref{prop:dell-rank-three-elliptic} gives all coefficients
+through $\omega^2$. At $k=3$ the following are the only net shifts
+with spread at least six in the expansion of $R$.
+\[
+\begin{array}{c|r|r|c|c}
+ m&\text{words}& M&\operatorname{diag}G&\text{order in }p\\\hline
+ (3,3,-3)  &16&20&(14,12,50,10)&5\\
+ (4,1,-2)  &48&26&(17,17,95,21)&10\\
+ (4,2,-3)  &10&17&(12,10,48,8)&5\\
+ (5,-1,-1) &16&20&(12,14,50,10)&5\\
+ (5,0,-2)  &10&17&(12,10,48,8)&5\\
+ (5,1,-3)  &2 &\multicolumn{3}{c}{\text{identical products of opposite sign}}
+\end{array}
+\]
+The table uses the denominator clearing and valence bound of
+Proposition~\ref{prop:dell-rank-three-elliptic}. Before the Laurent
+expansion change the basis of the four theta characters by an integral
+matrix of determinant one. For instance at $(4,1,-2)$ the new
+components of a factor vector $v$ are
+$(v_1,v_2,v_3-v_1-v_2,v_4-v_2)$. This reduces the required position
+order from $17$ to $10$. The ancillary files give the five basis
+changes and compute the cleared Laurent polynomials over the
+integers. All their coefficients vanish through the bounds displayed.
+This proves the six identities for every regular $p$ and completes
+the finite input to the recurrence.
+Proposition~\ref{prop:dell-two-winding} covers all cubic shifts with
+spread at least four directly from the quadratic result. The four
+sorted triples of smaller spread are $(1,1,1)$, $(2,1,0)$,
+$(2,2,-1)$ and $(3,0,0)$. Theorem~\ref{thm:dell-cubic-poles}
+supplies a separate cubic verification, while
+Theorem~\ref{thm:dell-full-quantum} treats all ranks and windings.
+
+% quantum-dell-cubic-poles.tex
+\paragraph{An independent check of the cubic coefficient.}
+For $N=3$, $r=1$ and $s=2$, Proposition~\ref{prop:dell-rank-three-elliptic}
+gives vanishing below $k=3$. At $k=3$ the coupling degree
+in \eqref{eq:dell-coupling-degree} is $22$, so vanishing of the first
+twelve Taylor coefficients at $t=Q$ for each net shift would already
+suffice by reflection. The following calculation uses the poles in
+$Q$ instead.
+\begin{theorem}\label{thm:dell-cubic-poles}
+For three particles the full coefficient of $\omega^3$ in
+$[H_1,H_2]$ vanishes identically in $p$. This coefficient can also be
+verified using only the shifted-diagonal pole bound and finite
+Laurent polynomial identities.
+\end{theorem}
+\begin{proof}
+There are thirteen permutation orbits of net shifts in
+$[\omega^3]R_{12}$. The six orbits of spread at least six are
+checked directly in the preceding table. For the others, use
+Lemma~\ref{lem:dell-shift-collision-pole} to clear one theta factor for
+each remaining possible divisor. At each step retain a divisor only
+if the reflected shift still belongs to an unverified orbit.
+The order of the checks matters. The table gives the new number
+$M$ of factors, the diagonal of the resulting theta index after an
+integral shear, and the last position order needed by the valence
+bound of Proposition~\ref{prop:dell-rank-three-elliptic}.
+\[
+\begin{array}{c|r|c|c}
+m&M&\operatorname{diag}G&\text{order in }p\\\hline
+(4,0,-1)&10&(9,6,16,13)&2\\
+(3,2,-2)&10&(6,9,16,13)&2\\
+(3,1,-1)&8&(6,6,8,16)&2\\
+(3,0,0)&6&(6,3,4,16)&1\\
+(2,2,-1)&6&(3,6,4,16)&1\\
+(2,1,0)&4&(3,3,1,19)&1\\
+(1,1,1)&0&(0,0,0,22)&1
+\end{array}
+\]
+In computing $G$, add the sum of $vv^{\mathsf T}$ for the simple
+divisors to the difference between the numerator and denominator
+indices of any original path. The holomorphic section after
+cancellation has weight $M/2$ and this index. Indeed, one can
+first use the original common denominator and then divide out
+the redundant theta factors after summing. The pole bound removes
+them along each generic divisor, and holomorphic extension across
+intersections follows by removability in codimension at least two.
+At the cusp one may take generic small circles in the elliptic
+variables avoiding the trigonometric denominator divisors and apply
+Cauchy's formula to obtain the same order bound for derivatives.
+For the finite integer calculations themselves the ancillary files
+use the original common denominator. Its trigonometric constant
+term is nonzero at generic positions, so the vanishing to each
+tabulated order is unchanged. All seven checks give zero. The
+linear and quadratic results then identify this with the cubic
+coefficient of the normalized commutator.
+\end{proof}
+
+There is a short continuation of this calculation in rank three.
+If $k\ge4$ were the first failing order, Proposition~\ref{prop:dell-two-winding}
+with $K=k-1$ would leave only shifts of spread at most three. Their
+sorted representatives are $(3,0,0),(2,2,-1),(2,1,0),(1,1,1)$.
+Take the lexicographically greatest surviving representative $m$.
+Restrict the theta characters to the elliptic direction in which
+$x_i,Q,t$ have exponents $-m_i,2,1$, respectively, starting from a
+generic point. Write $d=m_i-m_j$ for a pair. A simple denominator
+with shift $a$ then contributes degree $(2a-d)^2$. Its reflected
+difference $d'=2a-d$ has the parity of $d$, with $|d'|\le|d|$ by
+maximality of $m$ and $d'\ne d$. Thus a pair with $d=0,1,2,3$
+contributes at most $0,1,4,11$, respectively. The total is at most
+$22$ on the four listed triples. For a word of net shift $m$ its
+theta numerator degree minus its denominator degree along this
+direction is $-(6k+4)$. Indeed, writing $l$ for a preceding shift
+and $n$ for the next step, its pair contribution is
+$2(2(l_i-l_j)-d)(n_i-n_j)+(n_i-n_j)^2$.
+Summing along the word gives $-\sum_n(n_i-n_j)^2$ and summing over
+pairs gives the claimed degree. The cleared section therefore has
+degree at most $22-(6k+4)<0$ on this elliptic curve. This excludes
+a first failure in every higher order. The argument gives a
+second derivation of the three-particle statement, starting at the
+cubic coefficient and using the signed shift recurrence.
+
+\subsubsection{The rank-two Fourier equation}
+\label{sec:night-fourier}
+Use the monic normalization of \eqref{eq:qup-dell-current}.
+In the sector of trivial central character write $X_{12}=x_1/x_2$
+and $Tf(X_{12})=f(q_{\rm s}X_{12})$. Multiplying on the left by the
+common denominator $\Theta_p(X_{12})$ and extracting the signed
+mode $s=0,1$ gives
+\[
+ \mathcal O_s=\sum_{n\in\mathbb Z}\omega^{b_s(n)} t^{s-n}
+   \Theta_p(t^{2n-s}X_{12})T^{2n-s},\qquad
+ b_0(n)=n^2,\quad b_1(n)=n(n-1).
+\]
+Here $n_1=n$, $n_2=s-n$. The factor $t^{s-n}$ therefore survives
+even when $T_{\rm tot}$ acts trivially.
+For a Laurent wavefunction $f(X_{12})=\sum_j f_j X_{12}^j$, take the coefficient
+of $X_{12}^m$ in $(\mathcal O_1-E\mathcal O_0)f=0$.
+A theta coefficient $X_{12}^k$ acts on the input $f_{m-k}$ after the
+shift has supplied $q_{\rm s}^{(2n-s)(m-k)}$. Grouping terms gives the exact
+formal lattice equation
+\begin{align*}
+ 0&=\sum_{k\in\mathbb Z}(-1)^k p^{k(k-1)/2}
+          V_E\big(q_{\rm s}^m(t/q_{\rm s})^k\big)f_{m-k},\\
+ V_E(U)&=\sum_{n\in\mathbb Z}\omega^{n(n-1)} t^{1-n}U^{2n-1}
+        - E\sum_{n\in\mathbb Z}\omega^{n^2}t^{-n}U^{2n}.
+\end{align*}
+The calculation is coefficientwise in the two elliptic parameters on Laurent
+polynomials, or analytic when the displayed sums can be interchanged.
+Here $E=E_1=-t^{1/2}\lambda^{\rm KS}_1$ is the monic eigenvalue. Recovering a
+dual transfer matrix from the surface Bethe data requires an independent
+representation, boundary conditions and an eigenvector map.
+The surface transport has finite order, while $T$ has infinite
+order for generic $q_{\rm s}$. The formal identity alone supplies no
+identification of these transports.

@@ -1,21 +1,9 @@
 \paragraph{Simple reflections of the full-flag genus.}
 Use \(y_i=x_i/x_{i+1}\) for \(i<N\) and \(y_N=p x_N/x_1\) in the
 KS order. In the fixed-point formula \(s_i\) denotes the framing of
-color \(i\), namely \(a_i\) of Conjecture~\ref{conj:apex-laumon-state}
+color \(i\), namely \(a_i\) in the full-flag specialization of \eqref{eq:qup-dell-pencil}
 up to a common factor. Thus \(s_i t^{i-1}Q^{\ell_i}\) is independent
-of \(i\). For three particles at \(t=Q^{-1}\), freeze colors two and three.
-If \(d_2,d_3\) are their degrees, exchanging the first two framings
-pairs degree \(d_1\) with \(1+d_2+d_3-d_1\). Inside the same
-slice the elliptic root equation reads
-\[
- \sum_{d_1\ge0}Q^{d_1}
-  \Theta_\omega\bigl((s_1/(\kappa s_2))Q^{1+d_2+d_3-2d_1}\bigr)
-   B_{(d_1,d_2,d_3)}(s,\kappa)=0 ,
-\]
-where \(B\) denotes the raw fixed-point coefficient and \(\kappa\)
-is the rotation taken to \(1\) in the stationary limit. Cyclic
-permutation gives the other two equations. The following proof treats
-every cyclic color and every integer \(r\).
+of \(i\).
 Work at \(t=Q^{-r}\), \(\beta=Q^{r+1}\), with \(r\ge1\). Let
 \(B_{\mathbf d}(s,\kappa)\) be the raw elliptic genus in cyclic degree
 \(\mathbf d=(d_1,\ldots,d_N)\), with value zero for a negative degree.
@@ -162,7 +150,7 @@ vary regularly with the center. Taking \(\kappa\to1\) gives all
 stationary moments with center \((s_i/s_{i+1})Q^{r+D}\).
 \end{proof}
 
-\paragraph{Translations in the relative position modes.}
+\paragraph{The normalized framing reflection.}
 After setting \(p=\prod_i y_i\), write \(m_j=d_j-d_N\)
 for \(1\le j<N\), and let \(f_m\) be the stationary Laumon
 coefficient with the position-constant series divided out. In these
@@ -178,45 +166,4 @@ exchanged side. Dividing by this identity at finite rotation expresses
 the quotient solely in normalized coefficients at \(s'\); the vacuum
 of the denominator is a nonzero one-row weight. This gives the
 stationary formula without taking a limit of a ratio of two raw
-series separately. Put
-\(\gamma_{ij}=N\min(i,j)-ij\), and denote column \(j\) by
-\(\gamma_j\). Then
-\begin{equation}\label{eq:dell-N-relative-translations}
-              f_{m+r\gamma_j}=p^{m_j}f_{r\gamma_j} f_m,
-              \qquad 1\le j<N .
-\end{equation}
-In particular in three particles at \(t=Q^{-1}\),
-\[
- f_{(m_1+2,m_2+1)}=p^{m_1}f_{(2,1)}f_{(m_1,m_2)},\qquad
- f_{(m_1+1,m_2+2)}=p^{m_2}f_{(1,2)}f_{(m_1,m_2)}.
-\]
-These translations leave three classes of modes, indexed by
-\(m_1+m_2\bmod 3\).
-
-To derive the formulas put \(k=d_N\), \(h_i=d_i-d_{i-1}\),
-\(d_0=d_N\). A finite simple reflection acts on
-\((h_i,h_{i+1})\) by \((h_{i+1}+r,h_i-r)\); equivalently it
-permutes \(h_i+r(i-1)\) and \(h_{i+1}+ri\).
-Apply the finite permutation moving the first \(j\) entries to the
-end, followed by the inverse cyclic relabeling of the degrees and
-framings. The finite permutation fixes \(k\). Its first \(N-j\)
-differences are \(h_{i+j}+rj\), so the relabeling sends
-\[
-     (m,k)\longmapsto
-       (m-r\gamma_j,\ k-m_j+rj(N-j)).
-\]
-The net framing shift multiplies the first \(j\) entries by
-\(\kappa^{-(N-j)}\) and the others by \(\kappa^j\). Its product
-of framing factors in \eqref{eq:dell-N-frozen-reflection} is
-independent of degree. Apply the identity with input mode
-\(m+r\gamma_j\) and sum in \(k\). Since
-\((\gamma_j)_j=j(N-j)\), the other winding is \(k-m_j\).
-Dividing by the same formula with \(m=0\) cancels the framing
-factors and gives \eqref{eq:dell-N-relative-translations} at finite
-rotation with the shifted framings on the last factor.
-Proposition~\ref{prop:dell-stationary-elliptic-genus} allows the
-stationary limit at generic framing, including these shifts.
-Specialization to \(\beta=Q^{r+1}\) preserves this regularity since
-the raw denominators in each bidegree are independent of \(\beta\).
-The multipliers \(f_{r\gamma_j}\) are units since the finite-rotation
-reflection factors at winding zero are nonzero at generic framing.
+series separately.

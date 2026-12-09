@@ -51,6 +51,14 @@ in finitely many raw coefficients in each bidegree. Substitution of
 the asserted translation, with unit \(\mu=f_r\) by the nonzero
 single-row coefficient at \(p=0\).
 
+For the cleared current at this coupling the same translation gives
+\[
+ J_{m+r+1}(Z)=-\mu p^m J_m(Z),\qquad \mu=f_r.
+\]
+Indeed, in \eqref{eq:dell-rank-two-root-recurrence} replace \(j\) by
+\(j+1\) on the left. The argument \(Q^{m-(r+1)j}\) of \(F_Z\) is
+unchanged, and the two multipliers are \(-p^j\) and \(\mu p^{m-j}\).
+
 It remains to show that the representatives share one spectral zero.
 Put \(c=aQ^r\), \(c'=aQ^{r+1}\), and \(d_j=j(j-1)/2\).
 For an even theta section \(E\in V_r^+(c')\), change indices to
@@ -69,8 +77,9 @@ Under \(x\mapsto\omega x\) it has multiplier
 and \(F_Z(a/x)=F_Z(x)\) exchange \(j\) and \(1-j\), with opposite
 signs. The vanishing in \eqref{eq:dell-integer-adjoint-test} now
 follows coefficientwise from Proposition~\ref{prop:dell-integer-frozen-moments}.
-The position translation gives quadratic growth of the least winding
-in both directions, so all rearrangements are finite in each power of \(p\).
+Indeed \(f_{i+lr}=\mu^lp^{li+rl(l-1)/2}f_i\) for \(0\le i<r\)
+and \(l\in\mathbb Z\). This quadratic growth in both directions makes
+all rearrangements finite in each power of \(p\).
 
 The equation \(J_0(Z)=0\) has a unique root \(Z_*(p)\) near \(1\),
 since \(J_0(Z)|_{p=0}=F_Z(1)\) has a simple zero there. At this
@@ -97,3 +106,15 @@ so division by its constant spectral coefficient gives the full
 pencil by Lemma~\ref{lem:dell-two-particle-spectral-line}.
 Proposition~\ref{prop:dell-unique-chamber} identifies its normalized wave.
 \end{proof}
+
+For example, at \(r=1\) the translation gives
+\(f_m=p^{m(m-1)/2}\mu^m\). The odd test with
+\(P(x)=x\Theta_\omega(aQ/x^2)\) then reduces, on setting \(m=1-h\),
+to the scalar equation
+\begin{equation}\label{eq:dell-one-gap-scalar}
+ \sum_{h\in\mathbb Z}p^{h(h-1)/2}(Q\mu)^{-h}
+                 \Theta_\omega(aQ^{2h-1})=0,\qquad
+ \mu(0)=-\frac{\Theta_\omega(aQ)}{Q\Theta_\omega(a/Q)} .
+\end{equation}
+The terms \(h=0,1\) give a simple vacuum root. The formal implicit
+function theorem determines the multiplier in every winding.

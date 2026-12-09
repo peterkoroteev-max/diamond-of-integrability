@@ -1,12 +1,4 @@
-\paragraph{The twelve representative equations for three particles.}
-At \(t=Q^{-1}\) the two columns \((2,1),(1,2)\) in
-\eqref{eq:dell-N-relative-translations} generate the wave translations.
-For the cleared current the columns are \((4,2),(2,4)\). Thus one can
-take \(0\le m_1<6,\ 0\le m_2<2\) as representatives. We show that
-all twelve coefficients have the same normalized spectral dependence.
-The argument also gives the representative equations when the number
-of particles or the integer \(r\) increases.
-
+\paragraph{The constant term and the induction on cyclic degrees.}
 Let \(J(z)\) be the current applied to the normalized geometric wave,
 with the leading character removed and the position denominators
 cleared as in \eqref{eq:dell-many-cleared-slice-current}. Write
@@ -26,22 +18,10 @@ Lemma~\ref{lem:dell-many-cleared-slice-moments}. Indeed a shift by
 and \(E(Q^h x)\) has center \(Q^{-2h}\) times the output center.
 The proof below uses these identities on \(U_s\).
 
-In three particles, fix the two transverse degrees \(b,c\) and put
-\(M=\max(b,c)\). Once all coefficients with smaller sum of the
-two smallest degrees are known, reflection confines the undetermined
-coefficients on this slice to
-\[
-              M\le n\le 2+b+c-M .
-\]
-If \(b\ne c\) there are at most two. The two even theta evaluations
-on the slice distinguish these coefficients. If \(b=c=M\), there
-are three, at \(M,M+1,M+2\). The first is the balanced coefficient
-in \eqref{eq:dell-N-balanced-current}, leaving exactly two for the
-same evaluations. This explains why fixing the spectral normalization
-is necessary at the intersection of the two walls.
-
-\refstepcounter{theorem}\label{proof:dell-all-rank-laumon}
+\dellproofanchor{thm:dell-all-rank-laumon}{proof:dell-all-rank-laumon}
 \begin{proof}[Proof of Theorem~\ref{thm:dell-all-rank-laumon}]
+For \(N=1\) all degrees are balanced, so the prescribed central character
+and position-constant normalization leave only the leading wave.
 Theorem~\ref{thm:dell-rank-two-laumon} gives the two-particle statement.
 Fix \(N\ge3\) and \(t=Q^{-r}\). At any framing permutation write
 \(d=(d_1,\ldots,d_N)\) for the cyclic degrees and define

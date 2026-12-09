@@ -3,10 +3,11 @@
 Let $h>0$, $k=g/h>0$, and let $A=(a_1,\ldots,a_r)$ be a strictly
 decreasing real row. Write $|A|=\sum_i a_i$. A row $B=(b_1,\ldots,b_{r-1})$
 interlaces $A$, written $B\prec A$, if $a_i\ge b_i\ge a_{i+1}$.
-Use the Dixon-Anderson probability kernel
+We use the absolute Vandermonde in the Dixon-Anderson probability kernel
+for these decreasing real rows,
 \[
  L_k(A,dB)=\frac{\Gamma(rk)}{\Gamma(k)^r}
- \frac{\Delta(B)}{\Delta(A)^{2k-1}}
+ \frac{|\Delta(B)|}{|\Delta(A)|^{2k-1}}
  \prod_{i=1}^r\prod_{j=1}^{r-1}|a_i-b_j|^{k-1}
  \,dB,\qquad B\prec A ,
 \]
@@ -15,8 +16,7 @@ interlacing arrays \cite{OvalFourCorners}. Interlacing integrals also
 occur in the trigonometric degeneration to Heckman-Opdam functions
 \cite{OvalFourSun}. Here the elliptic branching coefficients of
 Theorem~\ref{thm:dual-all-rank-pieri} supply an additional factor
-at each transition. Use the even normalization of the factor in
-Proposition~\ref{prop:dual-cm-moment-wave},
+at each transition. Define the even function
 \[
  b(s)=\frac{e^{hs/2}\Theta_\omega(e^{-hs})}
  {s\,\left.\frac{d}{du}\Theta_\omega(e^{-hu})\right|_{u=0}},
@@ -29,11 +29,14 @@ and set
  {\prod_{i<j}b(a_i-a_j)\prod_{i<j}b(b_i-b_j)}
  \right)^{k-1}.
 \end{equation}
-Evenness follows by theta inversion. At $\omega=0$,
-$b(s)=2\sinh(hs/2)/(hs)>0$ on the real axis. On the bounded interval
-of differences in the array, $b$ therefore has a logarithm continued
-from its real value to a common disk about $\omega=0$. This is the
-branch used in \eqref{eq:oval-four-branch-tilt}.
+Evenness follows by theta inversion. Fix a bound $M>0$ on the span
+of the top row before choosing $\omega$. Every difference in an interlacing
+array lies in $[-M,M]$. At $\omega=0$ one has
+$b(s)=2\sinh(hs/2)/(hs)>0$ there, so for sufficiently small $|\omega|$
+the real logarithm continues to a single branch of $\log b(s)$ throughout
+this interval. We use this branch in \eqref{eq:oval-four-branch-tilt}.
+The span bound matters already for real $0<\omega<1$. The theta
+product gives the first positive zero of $b(s)$ at $s=-\log(\omega)/h$.
 
 Set $F_1((a);c)=e^{-ac}$ and, for $r\ge2$, define
 \begin{align}
@@ -43,13 +46,22 @@ Set $F_1((a);c)=e^{-ac}$ and, for $r\ge2$, define
  \Phi_A(c)&=\frac{F_N(A;c)}{F_N(A;0)}\qquad (r=N).
  \label{eq:oval-four-interlacing-wave}
 \end{align}
-Only the final integral is normalized. Its denominator is positive at
-$\omega=0$ and stays nonzero on a possibly smaller disk.
+Only the final integral is normalized. At $c=0$ the integrand at
+$\omega=0$ is positive. As $\omega\to0$, the ratio of each factor
+$R$ to its value at zero tends uniformly to one on arrays of span at
+most $M$. The same holds for the product over the at most $N-1$
+transitions. Integrating against the positive weight at $\omega=0$
+therefore gives $F_r(A;0)/\bigl(F_r(A;0)\vert_{\omega=0}\bigr)\to1$ uniformly
+for strictly ordered rows of every length $r\le N$ and span at most
+$M$. All these normalizers are nonzero on a common disk depending on
+$N,h,k,M$.
 
 \begin{theorem}\label{thm:oval-four-joint-wave}
-For every $N$, $h>0$, $g/h>0$, and $a_1>\cdots>a_N$ real,
-$\Phi_A$ is symmetric and entire in $c$, holomorphic for sufficiently
-small $|\omega|$, and $\Phi_A(0)=1$. With
+Fix $N$, $h>0$, $k=g/h>0$, and a bound $M$ on the span of the
+strictly ordered real row $A$. On a disk in $\omega$ about zero
+depending on $N,h,k,M$, the wave $\Phi_A$ is holomorphic in
+$\omega$, symmetric and entire in $c$, and satisfies $\Phi_A(0)=1$.
+With
 \[
  d_A(z)=\prod_{i=1}^N\Theta_\omega(ze^{-ha_i}),\qquad
  d_{A,0}=[z^0]d_A(z)=1+O(\omega),
@@ -65,7 +77,8 @@ identity for small $|\omega|$, $z\in\mathbb C^\times$, at distinct $c_i$.
 For the formally left-normalized Hamiltonians $C_0^{-1}C_r$ the
 eigenvalues are the coefficients of $(-z)^r$ in $d_A(z)/d_{A,0}$.
 At fixed total translation character these eigenvalues have $N-1$
-locally independent parameters.
+locally independent parameters near each strictly ordered $A$ for
+sufficiently small $|\omega|$.
 \end{theorem}
 
 \begin{proof}
@@ -86,9 +99,10 @@ factor at argument $d$, and the corresponding Jack factor, are
       {\Theta_\omega(e^{-\epsilon h(\alpha+l+k)})},
  \qquad f_{J,\alpha}(d)=\frac{(\alpha+1)_d}{(\alpha+k)_d}.
 \]
+Here $(u)_d=\prod_{l=0}^{d-1}(u+l)$, with $(u)_0=1$.
 The initial values cancel within each quadruple. The finite formulas
-are regular for every $k>0$ on a common sufficiently small disk in
-$\omega$: after removing the simple zero at the origin in additive
+are regular for every fixed $k>0$ on a sufficiently small disk in
+$\omega$. After removing the simple zero at the origin in additive
 coordinates, the remaining $e^{-hs/2}b(s)$ has no zero on the bounded interval
 in use. Indeed $\alpha+l+k>0$ and the bounded values of
 $\epsilon(\alpha+l+k)$ stay in that interval. The finite, cross-multiplied
@@ -130,7 +144,7 @@ interlacing limiting rows, divide the transition mass by
 $\epsilon^{r-1}$ and use $\Gamma(x+a)/\Gamma(x+b)\sim x^{a-b}$.
 The mixed differences contribute $\prod_{i,j}|a_i-b_j|^{k-1}$.
 The same-row factors and the evaluation quotient give
-$\Delta(B)/\Delta(A)^{2k-1}$. In a quadruple with $i<j$ the four
+$|\Delta(B)|/|\Delta(A)|^{2k-1}$. In a quadruple with $i<j$ the four
 gamma constants cancel. The $r-1$ diagonal quadruples each contribute
 $1/\Gamma(k)$, and the evaluation quotient contributes
 $\Gamma(rk)/\Gamma(k)$. This gives the displayed kernel $L_k$.
@@ -142,7 +156,7 @@ $(V_1,\ldots,V_r)$ with parameters $(k,\ldots,k)$. The roots of
 \end{equation}
 interlace $A$. Evaluation at $a_i$ gives the inverse transformation
 $V_i=\prod_j(a_i-b_j)/\prod_{l\ne i}(a_i-a_l)$. Its absolute Jacobian
-in $r-1$ simplex coordinates is $\Delta(B)/\Delta(A)$, by the Cauchy
+in $r-1$ simplex coordinates is $|\Delta(B)|/|\Delta(A)|$, by the Cauchy
 determinant. Substitution in the Dirichlet density gives $L_k$.
 
 Spread each discrete array mass uniformly over its half-open mesh cube.
@@ -222,18 +236,5 @@ identity in the labels and $h$ and rational identity in $k$ at every
 bidegree. A common label shift restores the central exponential.
 \end{proof}
 
-At $k=1$ the additional factors are all one. Taking the Schur
-alternant limit gives Proposition~\ref{prop:oval-four-free-shifts}
-with normalization at $c=0$ and labels $k_i=-a_i$. The Dirichlet
-description also extends continuously to a repeated real parent row.
-For $(u,0,\ldots,0)$ the child has just one possibly nonzero entry
-$v=u(1-V_1)$, by \eqref{eq:oval-four-dirichlet-root}. The factor
-\eqref{eq:oval-four-branch-tilt} reduces to
-$[b(u-v)b(v)/b(u)]^{k-1}$. Starting at $(K,0,\ldots,0)$, these
-factors telescope. The successive removed fractions have distributions
-$\operatorname{Beta}(k,(r-1)k)$, so the increments divided by $K$
-form a Dirichlet vector with all parameters $k$. Normalizing cancels
-the top-row scalar and recovers Proposition~\ref{prop:dual-cm-moment-wave}.
-The theorem constructs a family of joint waves. A spectral decomposition
-would additionally require a function space, boundary conditions,
-and a completeness theorem.
+Choosing boundary conditions that select the spectral labels, and proving
+completeness in the resulting space of functions, remain open.
