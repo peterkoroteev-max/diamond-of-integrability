@@ -1,0 +1,78 @@
+\paragraph{An independent check of the cubic coefficient.}
+For $N=3$, $r=1$ and $s=2$, Proposition~\ref{prop:dell-rank-three-elliptic}
+gives vanishing below $k=3$. At $k=3$ the coupling degree
+in \eqref{eq:dell-coupling-degree} is $22$, so vanishing of the first
+twelve Taylor coefficients at $t=Q$ for each net shift would already
+suffice by reflection. The following calculation uses the poles in
+$Q$ instead.
+\begin{theorem}\label{thm:dell-cubic-poles}
+For three particles the full coefficient of $\omega^3$ in
+$[H_1,H_2]$ vanishes identically in $p$. This coefficient can also be
+verified using only the shifted-diagonal pole bound and finite
+Laurent polynomial identities.
+\end{theorem}
+\begin{proof}
+There are thirteen permutation orbits of net shifts in
+$[\omega^3]R_{12}$. The six orbits of spread at least six are
+checked directly in the preceding table. For the others, use
+Lemma~\ref{lem:dell-shift-collision-pole} to clear one theta factor for
+each remaining possible divisor. At each step retain a divisor only
+if the reflected shift still belongs to an unverified orbit.
+The order of the checks matters. The table gives the new number
+$M$ of factors, the diagonal of the resulting theta index after an
+integral shear, and the last position order needed by the valence
+bound of Proposition~\ref{prop:dell-rank-three-elliptic}.
+\[
+\begin{array}{c|r|c|c}
+m&M&\operatorname{diag}G&\text{order in }p\\\hline
+(4,0,-1)&10&(9,6,16,13)&2\\
+(3,2,-2)&10&(6,9,16,13)&2\\
+(3,1,-1)&8&(6,6,8,16)&2\\
+(3,0,0)&6&(6,3,4,16)&1\\
+(2,2,-1)&6&(3,6,4,16)&1\\
+(2,1,0)&4&(3,3,1,19)&1\\
+(1,1,1)&0&(0,0,0,22)&1
+\end{array}
+\]
+In computing $G$, add the sum of $vv^{\mathsf T}$ for the simple
+divisors to the difference between the numerator and denominator
+indices of any original path. The holomorphic section after
+cancellation has weight $M/2$ and this index. Indeed, one can
+first use the original common denominator and then divide out
+the redundant theta factors after summing. The pole bound removes
+them along each generic divisor, and holomorphic extension across
+intersections follows by removability in codimension at least two.
+At the cusp one may take generic small circles in the elliptic
+variables avoiding the trigonometric denominator divisors and apply
+Cauchy's formula to obtain the same order bound for derivatives.
+For the finite integer calculations themselves the ancillary files
+use the original common denominator. Its trigonometric constant
+term is nonzero at generic positions, so the vanishing to each
+tabulated order is unchanged. All seven checks give zero. The
+linear and quadratic results then identify this with the cubic
+coefficient of the normalized commutator.
+\end{proof}
+
+There is a short continuation of this calculation in rank three.
+If $k\ge4$ were the first failing order, Proposition~\ref{prop:dell-two-winding}
+with $K=k-1$ would leave only shifts of spread at most three. Their
+sorted representatives are $(3,0,0),(2,2,-1),(2,1,0),(1,1,1)$.
+Take the lexicographically greatest surviving representative $m$.
+Restrict the theta characters to the elliptic direction in which
+$x_i,Q,t$ have exponents $-m_i,2,1$, respectively, starting from a
+generic point. Write $d=m_i-m_j$ for a pair. A simple denominator
+with shift $a$ then contributes degree $(2a-d)^2$. Its reflected
+difference $d'=2a-d$ has the parity of $d$, with $|d'|\le|d|$ by
+maximality of $m$ and $d'\ne d$. Thus a pair with $d=0,1,2,3$
+contributes at most $0,1,4,11$, respectively. The total is at most
+$22$ on the four listed triples. For a word of net shift $m$ its
+theta numerator degree minus its denominator degree along this
+direction is $-(6k+4)$. Indeed, writing $l$ for a preceding shift
+and $n$ for the next step, its pair contribution is
+$2(2(l_i-l_j)-d)(n_i-n_j)+(n_i-n_j)^2$.
+Summing along the word gives $-\sum_n(n_i-n_j)^2$ and summing over
+pairs gives the claimed degree. The cleared section therefore has
+degree at most $22-(6k+4)<0$ on this elliptic curve. This excludes
+a first failure in every higher order. The argument gives a
+second derivation of the three-particle statement, starting at the
+cubic coefficient and using the signed shift recurrence.

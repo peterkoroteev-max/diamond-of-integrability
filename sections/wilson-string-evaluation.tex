@@ -1,0 +1,149 @@
+\paragraph{Specializing the particle eigenfunction.}
+We produce a solution of the separated equation directly from the
+particle operators. Put $b=Q/t$ and $m=N-1$. Write $E_r=E_r(s;p)$
+for the chamber energies, with $E_0=1$ and $E_N=\prod_i s_i$.
+At fixed $s$, the energies at particle couplings $b$ and $t$ agree
+by \cite[Theorem~2.9, (2.56)]{QEllLNS}. First take a partition
+$\lambda$ of length at most $N$ and set $s_i=b^{N-i}Q^{\lambda_i}$.
+Let $P_\lambda(X;p)$ be the symmetric elliptic deformation of the
+Macdonald polynomial at coupling $b$. Its eigenvalues are the
+specializations of the chamber energies
+\cite[Theorems~2.2, 2.6 and the discussion following (2.50)]{QEllLNS}.
+
+Restrict $P_\lambda$ to $(1,b,\ldots,b^{m-1},y)$ and call the result
+$F(y)$. In the particle operator \eqref{eq:quantum-ers-family}
+at coupling $b$, a subset that shifts $b^i$ while leaving $b^{i+1}$
+unshifted has a zero factor $\Theta_p(1)$. Thus the shifted positions
+in the progression form a terminal segment. For $0\le r\le m$, let
+$F_r(y)$ be the same evaluation with the last $r$ entries of the
+progression multiplied by $Q$, so $F_0=F$. Set
+\[
+ C_r=\frac{\prod_{k=m-r+1}^m\Theta_p(b^k)}
+              {\prod_{k=1}^r\Theta_p(b^k)},\qquad
+ G_r(y)=b^{r(r+1)/2}C_r F_r(y),\qquad G_{-1}=G_N=0 .
+\]
+The subscripts on $F_r$ specify only shifts of the progression.
+In particular the variable $y$ is still free in $F_m$.
+At generic $b$, all denominators internal to the progression are
+units as formal series in $p$. Since each coefficient of $P_\lambda$
+is a Laurent polynomial, this evaluation gives identities in $y$.
+
+The equations of the commuting family reduce to
+\begin{equation}\label{eq:wilson-fused-tail}
+ E_r\Theta_p(b^{r-m}y) F(y)
+   =\Theta_p(b^{-m}y)G_r(y)+\Theta_p(by)G_{r-1}(Qy),
+ \qquad 0\le r\le N .
+\end{equation}
+Indeed, for a terminal segment of length $r$ the internal theta
+quotients telescope to $C_r$. If the free position is unshifted, its
+interaction is
+$\Theta_p(b^m/y)/\Theta_p(b^{m-r}/y)
+ =b^r\Theta_p(b^{-m}y)/\Theta_p(b^{r-m}y)$.
+If it is shifted, the terminal segment has length $r-1$ and the
+remaining interaction is $\Theta_p(by)/\Theta_p(b^{r-m}y)$.
+Including the factor $b^{\binom r2}$ gives the displayed equations.
+The endpoints are respectively $G_0=F$ and the common shift of
+all $N$ positions.
+
+For three particles the progression consists of $1,b$.
+The two noncentral equations and the central shift are
+\[
+\begin{aligned}
+ E_1\Theta_p(y/b)F(y)&=\Theta_p(y/b^2)G_1(y)+\Theta_p(by)F(Qy),\\
+ E_2\Theta_p(y)F(y)&=\Theta_p(y/b^2)G_2(y)+\Theta_p(by)G_1(Qy),\\
+ G_2(Qy)&=E_3F(y).
+\end{aligned}
+\]
+Thus the two intermediate evaluations can be eliminated while
+retaining both $E_1$ and $E_2$.
+In general, evaluate the $r$th equation at $Q^{-r}y$, multiply it by
+\[
+ (-1)^r\prod_{j=1}^r
+      \frac{\Theta_p(b^{-m}Q^{1-j}y)}{\Theta_p(bQ^{-j}y)}
+\]
+and sum over $0\le r\le N$. Every $G_r$ cancels with its occurrence
+in the next equation. Set $Y=b^m/y$. Using
+$\Theta_p(z^{-1})=-z^{-1}\Theta_p(z)$ gives
+\[
+ \sum_{r=0}^N(-1)^r b^{-mr}E_r\,\Theta_p(t^rY)
+  \prod_{j=1}^r\frac{\Theta_p(Q^{j-1}Y)}{\Theta_p(Q^jY/b^N)}
+  F\!\left(\frac{b^m}{Q^rY}\right)=0 .
+\]
+Choose a unit $g(Y)$ in the cyclic chamber $[[Y,p/Y]]$ satisfying
+\[
+ \frac{g(QY)}{g(Y)}=\frac{\Theta_p(Y)}{\Theta_p(QY/b^N)} .
+\]
+The logarithm of the theta quotient has zero $Y$-constant term by
+the Jacobi product. Dividing the coefficient of each nonzero mode
+$Y^n$ by $Q^n-1$ gives $\log g$, with zero constant mode.
+Since $s_1=b^m Q^{\lambda_1}$, the series
+$h(Y)=Y^{\lambda_1}g(Y)F(b^m/Y)$ satisfies
+\begin{equation}\label{eq:wilson-particle-separated}
+  \sum_{r=0}^N(-s_1^{-1})^r E_r\,\Theta_p(t^rY)h(Q^rY)=0 .
+\end{equation}
+Expanding $\Theta_p$ by the Jacobi series and writing
+$h(Y)=\sum_n h_n(p)Y^n$ gives exactly the folded recurrence on
+the orbit $Q^n/s_1$, with $\sum_r(-w)^rE_r$ as its polynomial.
+
+The support condition follows from the dominance bound
+\cite[(2.20)]{QEllLNS}. At order $p^k$ the largest exponent of any
+one position in $P_\lambda$ is at most $\lambda_1+k$.
+Hence $Y^{\lambda_1}F(b^m/Y)$ belongs to $[[Y,p/Y]]$, as does $h$.
+The coefficient $h_0(0)$ is nonzero for generic parameters.
+Indeed at $p=0$ it is the coefficient of $y^{\lambda_1}$ in
+$P_\lambda(1,b,\ldots,b^{m-1},y)$ times a nonzero scalar.
+This rational function of $Q,b$ is nonzero already at $b=Q$ with
+$0<Q<1$, where the Schur polynomial has nonnegative coefficients and
+contains the monomial of highest exponent $\lambda_1$ in $y$.
+The specialization here tests just this coefficient of the ordinary
+Macdonald polynomial. Thus the entire series $h_0(p)$ is a unit,
+and division by it fixes $h_0(p)=1$ in the separated equation.
+
+It remains to pass from integral $\lambda$ to arbitrary framings.
+For a fixed candidate polynomial with coefficients $E_r$, solve the
+separated recurrence away from mode zero and set $h_0(p)=1$. At
+each degree and mode this only involves rational operations on finitely
+many coefficients. The diagonal divisor at mode $n\ne0$ is
+$\prod_i(1-s_iQ^n/s_1)$, which is nonzero on the partition
+specializations at generic $Q,b$. The residual at mode zero at each
+degree is therefore a rational function of $s$ over
+$\mathbb Q(Q,b)$. Equation~\eqref{eq:wilson-particle-separated}
+shows it vanishes on all the specializations above. They are Zariski
+dense because the successive ratios of the $s_i$ and $s_N$ are
+fixed nonzero multiples of independent $Q^{\lambda_i-\lambda_{i+1}}$
+and $Q^{\lambda_N}$, with all exponents ranging independently over
+the nonnegative integers. Thus every residual vanishes identically.
+Finally the chamber energies are invariant under cyclic rotation of
+the framing by \cite[Theorem~2.8, (2.54)]{QEllLNS}.
+Cycling $s$ in this result yields the required solution on every
+orbit $Q^n/s_a$ with the same energy polynomial.
+
+\begin{proof}[Proof of Theorem~\ref{thm:ers-wilson-all-ranks}]
+The residues of the full line give normalized solutions of
+\eqref{eq:wilson-orbit-reconstruction} with polynomial
+$\sum_r(-w)^r\mathcal L_r$. The restriction of the joint
+particle eigenfunction just proved gives solutions of the same
+equations with $\sum_r(-w)^rE_r$. These polynomials have
+the same vacuum, constant and leading coefficients. Applying
+Lemma~\ref{lem:wilson-orbit-uniqueness} gives $E_r(s;p)=\mathcal L_r(s;p)$
+for every $r$. Taking ratios at two framings proves the stated
+Wilson-loop comparison. The order-one exterior coefficient also
+obeys \eqref{eq:wilson-fundamental-exact-factor}.
+\end{proof}
+
+The argument identifies the eigenvalues in the formal chamber.
+Constructing an inverse map on arbitrary scalar solutions and imposing
+real spectral quantization conditions are separate problems. It also implies that the energies at generic
+framing are invariant under every permutation of the $s_i$, since
+permuting the ordinary framing colors and the corresponding partitions
+leaves the normalized full line unchanged.
+
+The ancillary files give a second derivation of the particle orbit
+equations using the Wronskian identity of Noumi and Sano
+\cite[Theorem~1.2]{WilsonNoumiSano}. They also compare the two
+noncentral coefficients in rank three with the joint chamber recursion
+through $p^3$ over the rational function field in
+$Q,t,s_1/s_3,s_2/s_3$. At $(Q,t)=(1/2,1/3)$ and $s=(5,11,29)$
+both calculations agree with the normalized full-line fixed-point
+sum through $p^8$. These checks are independent of the restriction
+argument above.

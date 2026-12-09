@@ -1,0 +1,53 @@
+\paragraph{The wave equation on the boundary of the cyclic chamber.}
+Put $y_i=X_{i+1}/X_i$ for $i<N$ and $y_N=pX_1/X_N$.
+Write $y^d=\prod_i y_i^{d_i}$, so $p=\prod_i y_i$.
+Remove the leading character from the eRS chamber wave and choose its
+position-independent term to be one as a series in $p$. For generic
+$Q,t,s$, the stationary limit of Shiraishi's normalized Laumon series
+exists and agrees with this wave in every coefficient $[y^d]$ with
+$\min_i d_i=0$. The other exponents can be arbitrarily large. The
+joint equations also hold at $d=(1,\ldots,1)$ with the first energy
+corrections in \eqref{eq:wilson-first-pieri}.
+
+To see this, first set $y_N=0$. Proposition~4.8 of
+\cite{QEllShiraishi} identifies the restricted partition sum, before
+taking $\kappa\to1$, with the finite Macdonald series at spectral
+weights $\kappa^{-\delta}s$ and interaction $t$. Indeed the last
+argument of the affine series is $Q/t$, and the spectral argument in
+that proposition is $\kappa^\delta$ times that of the finite series.
+The constant-term divisor of the affine series restricts to one on this
+face. The finite Macdonald coefficients are regular at $\kappa=1$
+for generic $s$, and Proposition~4.3 of the same paper gives the
+trigonometric first eigenvalue $\sum_i s_i$. The eRS wave restricted
+to $y_N=0$ solves that same equation. Both series have leading term
+one and the nonresonant trigonometric recurrence determines each
+coefficient uniquely.
+
+This argument applies on every face. For $i\ne j$ denote the cyclic
+product $y_i\cdots y_{j-1}$ by $b_{ij}$, so $b_{ij}b_{ji}=p$.
+Conjugating \eqref{eq:quantum-ers-family} by the leading character
+gives the following action on a chamber monomial:
+\[
+ y^d\sum_{|I|=r}\prod_{i\in I}\bigl(s_i Q^{d_{i-1}-d_i}\bigr)
+ \prod_{i\in I,\,j\notin I}
+      \frac{\Theta_p(b_{ij}/t)}{\Theta_p(b_{ij})},
+ \qquad d_0=d_N .
+\]
+For $i<j$ the change to $b_{ij}$ contributes a factor $t$, and for
+$i>j$ one uses $\Theta_p(p/v)=\Theta_p(v)$. The total power of $t$
+cancels against the character and $t^{\binom r2}$ in the operator.
+The formula is invariant under simultaneous cyclic permutation of the
+$y_i$ and $s_i$, as is Shiraishi's fixed-point sum
+\cite[Definition~1.2]{QEllShiraishi}. Uniqueness and the chosen
+normalization give the same covariance for the eRS wave. Rotating
+$y_N=0$ now proves the coefficient identity on every $y_j=0$.
+
+Finally, $[y_1\cdots y_N]$ of the normalized Laumon wave is zero
+already at finite $\kappa$ by constant-term division. The eRS wave
+has the same coefficient by normalization. In the equation at this
+degree all proper monomial divisors lie on the faces just treated.
+Consequently it gives $[p]E_r$ from these boundary coefficients,
+with the value calculated in \eqref{eq:wilson-first-pieri}. The
+same argument covers every $d_i\in\{0,1\}$. The first equations
+which depend on a new elliptic wave coefficient are those for
+$p y_j$.

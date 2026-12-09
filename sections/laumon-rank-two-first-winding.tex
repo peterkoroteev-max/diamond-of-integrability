@@ -1,0 +1,202 @@
+\paragraph{The stationary two-particle Laumon eigenfunction.}
+\begin{theorem}\label{thm:ers-laumon-rank-two}
+Let $N=2$, $y=X_2/X_1$, $a=s_1/s_2$, and let $Q,t,a$ be generic.
+Divide Shiraishi's affine Laumon series by its position-constant
+term before taking $\kappa\to1$, and restore the character $X^\lambda$
+as in Section~\ref{sec:ers-laumon-wave-proof}. The resulting wave
+$X^\lambda f(y,p)$ is a joint eigenfunction of the stationary eRS
+Hamiltonians to all orders in the formal chamber with cyclic variables
+$y$ and $p/y$. Every coefficient is included, also at the boundary.
+With the same affine numerator and the uninserted ADHM denominator
+specified below the wave spans the same eigenline. The energies are
+\[
+ E_1=s_1+s_2+
+ p\,s_2\frac{a(a+1)(Q-t)^2(t-1)^2}{t^2(a-Q)(aQ-1)}
+ +s_2\sum_{k\ge2}p^k\epsilon_k,\qquad E_2=s_1s_2 ,
+\]
+where the position-constant equation determines each $\epsilon_k$.
+The identities specialize to $t=Q^{r+1}$ for every $r\ge1$
+at generic $Q,a$.
+\end{theorem}
+
+\begin{proof}
+The all-orders argument is given in
+Proposition~\ref{prop:ers-laumon-framing-induction}. Its inputs are
+the Ext trace, the exchange of the bounded rows in
+\eqref{eq:ers-laumon-pure-framing}, and continuation to the boundary.
+The bulk denominator gives the same line by
+Theorem~\ref{thm:ers-laumon-stationary}. The second Hamiltonian is
+the total shift, which acts by $s_1s_2$. We give the first coefficient
+and the recurrence explicitly, with independent fixed-point checks in
+low degrees.
+The cyclic variables are $y$ and $p/y$. Write
+\[
+ f(y,p)=\sum_{m\ge0}c_m y^m+p\sum_{m\ge-1}b_m y^m+O(p^2),
+ \qquad c_0=1,\quad b_0=0 .
+\]
+Use the factor $h(v)=(1-\beta v)/(1-v)$ with $\beta=Q/t$, and put
+$d(v)=vh'(v)/h(v)$. At charge $(m,0)$ the only pair of partitions
+is $((m),\varnothing)$. Its weight is
+\[
+ c_m(\kappa)=\beta^{-m}\prod_{j=1}^m h(Q^{-j})h(aQ^{-j}/\kappa).
+\]
+In particular $c_m=c_m(1)$ and
+$c_m/c_{m-1}=R(Q^m)$ with $R(x)=h(1/x)h(a/x)/\beta$.
+At charge $(0,1)$ the single box of the other color gives
+$b_{-1}=h(1/Q)h(1/(aQ))/\beta$.
+
+For $m\ge1$, the term $p y^m$ has charge $(m+1,1)$. Counting the
+boxes of the second color leaves four pairs of partitions. Their
+weights, divided by $c_m(\kappa)h(1/Q)/\beta^2$, are as follows,
+where $x=Q^m$. Each row follows by canceling the common factors of
+the length-$m$ row in Shiraishi's Definitions~1.1--1.2
+\cite{QEllShiraishi}.
+\[
+\renewcommand{\arraystretch}{1.4}
+\begin{array}{c|l}
+ ((m+1),(1)) &
+ h(a/\kappa)h(1/(Qx))h(x/(a\kappa)) \\
+ ((m),(1,1)) &
+ h(\kappa^{-2})h(a/\kappa)h(1/(aQ\kappa))
+ \,h(a\kappa/x)/h(a/(x\kappa)) \\
+ ((m+1,1),\varnothing) &
+ h(a/(Qx\kappa))h(x/\kappa^2)h(\kappa/a) \\
+ ((m,1,1),\varnothing) &
+ h(\kappa^{-2})h(a/(Q\kappa^3))h(\kappa/a)
+ \,h(\kappa^2/x)/h(1/x).
+\end{array}
+\]
+Constant-term division subtracts $c_m(\kappa)$ times the raw weight
+of charge $(1,1)$. In the units $h(1/Q)/\beta^2$, that raw weight
+is
+\begin{align*}
+ &h(1/Q)h(1/(a\kappa))h(a/\kappa)\\
+ &\quad+h(\kappa^{-2})\big[
+ h(a\kappa)h(1/(aQ\kappa))+h(\kappa/a)h(a/(Q\kappa))\big].
+\end{align*}
+The coefficient of $h(\kappa^{-2})$ in the difference vanishes at
+$\kappa=1$. This proves pole cancellation for every $m$.
+Putting $\kappa=e^v$ and using
+$h(e^{-2v})=(1-\beta)/(2v)+O(1)$ gives $b_m=c_m g(Q^m)$, where
+\begin{align*}
+ \frac{\beta^2 g(x)}{h(1/Q)}
+ &=h(a)h(1/(Qx))h(x/a)+h(a/(Qx))h(x)h(1/a)\\
+ &\quad-h(1/Q)h(1/a)h(a)\\
+ &\quad+(1-\beta)h(a)h(1/(aQ))\big[d(a/x)-d(a)\big]\\
+ &\quad+(1-\beta)h(a/Q)h(1/a)\big[d(1/x)-d(a/Q)\big].
+\end{align*}
+
+It remains to apply the particle operator. Put
+$A_j(x)=a t^j/x+t^{-j}x-a-1$. After removing $s_2 X^\lambda$
+and multiplying by $\Theta_p(y)$, the equation is
+\[
+ a\Theta_p(y/t) f(y/Q,p)+\Theta_p(ty) f(Qy,p)
+   =(E_1/s_2)\Theta_p(y) f(y,p).
+\]
+Use $(p;p)_\infty\Theta_p(y)=1-y+p(y^2-y^{-1})+O(p^3)$.
+The order-zero equation is $A_0(x)R(x)=A_{-1}(x/Q)$.
+At order one let $e=[p]E_1/s_2$. At $y^{-1}$ the equation is
+$A_0(1/Q)b_{-1}=A_1(1)$, and the coefficient of $y^0$ gives
+\[
+ e=-A_{-1}(1/Q)b_{-1}-A_1(Q)R(Q)
+ =\frac{a(a+1)(Q-t)^2(t-1)^2}{t^2(a-Q)(aQ-1)}.
+\]
+For $m\ge2$ the coefficient of $p y^m$, divided by $c_m$, is the
+following rational identity at $x=Q^m$:
+\begin{align*}
+ A_0(x)\big[g(x)-g(x/Q)\big]
+ &= A_1(Qx)R(Qx)
+ -\frac{A_{-2}(x/Q^2)}{R(x)R(x/Q)}
+ +e\big(1-1/R(x)\big).
+\end{align*}
+Substituting the displayed expression for $g$ and
+$d(v)=(1-\beta)v/((1-v)(1-\beta v))$ and clearing denominators
+gives zero for the difference in $\mathbb Q(a,Q,t,x)$.
+At $m=1$ the same substitution, with $b_0=c_{-1}=0$, gives
+\[
+ A_0(Q)R(Q)g(Q)=A_1(Q^2)R(Q^2)R(Q)+e(R(Q)-1).
+\]
+The ancillary files verify both polynomial identities over the
+rational function field. There are no terms of degree less than
+$-1$ in $y$ at order $p$.
+
+At degree two write $f_{k,m}=[p^k y^m]f$. Cyclically interchanging
+the two colors gives $f_{k,-m}(a)=f_{k-m,m}(a^{-1})$ for $m>0$.
+The $y^0$ coefficient of the equation determines the second energy.
+\[
+ \epsilon_2=-A_{-1}(1/Q)b_1(a^{-1})-A_1(Q)b_1(a)
+               +e\big(b_{-1}+c_1\big),
+\]
+where $b_1(a)=R(Q)g(Q)$ and $b_1(a^{-1})$ means the same expression
+after inverting $a$.
+
+For $m\ge0$, let $H_{k,m}$ be the raw weight at
+$(m+k,k)$ divided by $c_m(\kappa)$. The quadratic coefficient,
+in the same units and before the stationary limit, is
+\[
+ H_{2,m}-H_{2,0}-H_{1,0}(H_{1,m}-H_{1,0}).
+\]
+This subtraction uses the linear term in $\log\kappa$ of
+$H_{1,m}-H_{1,0}$. The ancillary calculations evaluate the finite
+part and compare it with the particle equation, including the
+exceptional row lengths.
+
+For the recurrence in arbitrary winding, put
+$f_{k,m}=[p^k y^m]f$, $\epsilon_k=[p^k]E_1/s_2$, and
+$h_j=j(j-1)/2$. Coefficients with negative $p$-degree are zero.
+The Jacobi triple product in the theta-cleared equation gives, in every degree,
+\begin{equation}\label{eq:ers-laumon-theta-recursion}
+ \sum_{j:\,h_j\le k}(-1)^j\!
+ \left[
+ \big(a t^{-j}Q^{j-m}+t^j Q^{m-j}\big) f_{k-h_j,m-j}
+ -\sum_{\ell=0}^{k-h_j}\epsilon_\ell f_{k-h_j-\ell,m-j}
+ \right]=0 .
+\end{equation}
+Only $j=0,1,-1,2$ occur for $k=1,2$. The normalized constant terms
+are $f_{0,0}=1$ and $f_{k,0}=0$ for $k>0$.
+
+\input{sections/laumon-rank-two-third-winding}
+\end{proof}
+
+\input{sections/laumon-rank-two-bulk-normalization}
+\input{sections/laumon-stationary-regularity}
+
+\paragraph{An all-orders recurrence in rank two.}
+In rank two this argument gives a finite algebraic test at any
+\emph{fixed} instanton degree $k$. For charge $(m+k,k)$, every
+first-color box outside the top row of the first partition is paired
+with the second-color box directly above it. There are at most $k$
+such pairs. The top row therefore has length $m+j$ with
+$0\le j\le k$, and the two remaining diagrams have at most $2k$
+boxes in total. For $m\ge k$ the admissible tails are independent of
+$m$. In the Nekrasov products of Definition~1.1 the only strings of
+unbounded length arise from the difference of the first and second
+row lengths of the first partition. They have the arguments of the
+two products in $c_m(\kappa)$, with their beginning and end shifted
+by bounded integers. Dividing by $c_m(\kappa)$ cancels the common
+strings. The other factors depend on $m$ only through $Q^m$. Thus
+each fixed tail contributes a rational function of $x=Q^m$ and
+$\kappa$. Constant-term division involves the same relative exponent
+$m$ at lower instanton degrees. By Theorem~\ref{thm:ers-laumon-stationary}
+the quotient is regular at $\kappa=1$ for each $m$. A negative Laurent
+coefficient of the stable expression is rational in $x$ and vanishes
+at infinitely many $Q^m$. It therefore vanishes identically.
+
+We now apply \eqref{eq:ers-laumon-theta-recursion} in arbitrary degree.
+The number of stable partition pairs at winding $k$ is the coefficient
+of $v^k$ in $\prod_{d\ge1}(1-v^d)^{-4}$. Indeed the tail below the
+first row of the first partition and the entire second partition both
+start their columns in the second color. A column of height $2d-1$ or
+$2d$ contributes $d$ boxes of that color. The two diagrams therefore
+give four independent column multiplicities for each $d$. The counts
+through degree four are $1,4,14,40,105$, starting at degree zero.
+
+\input{sections/laumon-uniform-induction}
+\input{sections/laumon-rank-two-macdonald-induction}
+
+\input{sections/laumon-rank-two-fourth-winding}
+\input{sections/laumon-integer-bloch}
+\input{sections/laumon-integer-geometry}
+\input{sections/laumon-integer-boundary}
+\input{sections/laumon-rank-two-fifth-winding}
+\input{sections/laumon-integer-support}

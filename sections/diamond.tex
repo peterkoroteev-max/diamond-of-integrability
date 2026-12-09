@@ -1,0 +1,784 @@
+\subsection{The coordinates of the diamond}
+\label{sec:framework}\label{amsframe:section}
+Consider $N$ particles with distinct positions and an ordering of their labels.
+Locally on phase space choose additive coordinates $u_a,v_a$ and the
+holomorphic symplectic form $\sum_a du_a\wedge dv_a$. A Hamiltonian can
+depend rationally on $u_a$, rationally on an exponential of $u_a$, or
+elliptically on $u_a$. The same three possibilities occur for $v_a$.
+We denote these types of dependence by $A,T,\mathcal{E}$. For example, in the ordinary
+elliptic Ruijsenaars-Schneider model the interaction is elliptic in position
+differences, while the momenta enter through $Y_a=e^{v_a}$. Its local
+two-form is $\sum_a du_a\wedge d\log Y_a$. In the rational
+Calogero-Moser model both types are additive. This convention classifies
+the functions on an open phase space. The period lifts, central reduction,
+and behavior along the collision divisors enter into the construction of
+the phase space itself.
+
+\begin{table}[htbp]
+\caption{From a marked oper to a particle level in the magnetic frame.
+The oval numbers link to the hypotheses on the flags, divisors and particle positions.}
+\label{tab:oval-dictionary}
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\newcolumntype{J}{>{\raggedright\arraybackslash}X}
+\begin{tabularx}{\textwidth}{@{}r J J J@{}}\toprule
+Oval & Oper and its flag & Bethe or spectral data & Classical particle level \\ \midrule
+\ref{sec:oval1} & The initial row on the abelian cover and its translates give a flag of kernels on the graph modification.
+& The proper minors satisfy surface $QQ$. With $N-1$ columns marked, completion tests vanishing on their rank-drop scheme.
+& The normalized coefficients of the top determinant fix the centered DELL level. \\ \addlinespace
+\ref{sec:oval2} & Translates of a cyclic line in a split elliptic difference bundle.
+& The theta $QQ$ equations recover the components at nonresonance. An XYZ comparison also uses the boundary multipliers.
+& In degree one the top section fixes the dual eRS level. Its kernels at its zeros give an electric eRS matrix. \\ \addlinespace
+\ref{sec:oval3} & Order the evaluation divisor on the spectral cover and translate the Baker-Akhiezer sections.
+& The proper minors satisfy shift $QQ$. The inverse Felder transports act on the $N!$ color assignments.
+& At fixed positions their joint eigenvalues give the multiplicative momenta on the ordinary eRS level. \\ \addlinespace
+\ref{sec:oval4} & Jets of theta sections with fixed Floquet characters give the differential flag.
+& The differential $qq$ equations impose the dynamical elliptic Gaudin root conditions.
+& In degree one the top Wronskian fixes the magnetic dual eCM level. The one-puncture connection records the period data. \\ \addlinespace
+\ref{sec:oval5} & Multiplicative translates of affine cyclic components with diagonal twist.
+& The roots of the principal minors are the nested XXZ roots for fundamental sites.
+& At the twist positions, constant terms recover the momenta. The tRS characteristic roots are the sites. \\ \addlinespace
+\ref{sec:oval6} & Jets at an ordered Baker-Akhiezer divisor. A second construction uses a one-point oper with Bloch data.
+& The jets give differential $qq$. The Kronecker operators act on color assignments. In rank two the one-point problem gives Hermite-Bethe roots.
+& The color spectrum gives the momenta on the fixed-position eCM fiber. In rank two the Lam\'e accessory parameter gives the relative energy. \\ \addlinespace
+\ref{sec:oval7} & Logarithmic jets on $\mathbb C^\times$ with exponents at zero.
+& The residues at apparent poles give the trigonometric Gaudin equations.
+& Interpolation at the shifted exponents gives the rRS matrix with the prescribed site polynomial. \\ \addlinespace
+\ref{sec:oval8} & Additive translates on $\mathbb C$ with multiplicative twist eigenvalues.
+& At a root and its backward translate the adjacent minors give the XXX equations.
+& Differentiation at the twist nodes gives the tCM matrix. Its characteristic polynomial is the top Wronskian. \\ \addlinespace
+\ref{sec:oval9} & Ordinary jets on $\mathbb C$ after removing the twist exponentials.
+& Cancellation of residues at the apparent poles gives the rational Gaudin equations.
+& Differentiation at the additive twist nodes gives the rCM matrix and its rank-one commutator relation. \\
+\bottomrule\end{tabularx}
+\end{table}
+
+\par\smallskip\noindent\textbf{The oper correspondence in arbitrary rank.}
+For each oval, the proper Wronskians of the two flags give the geometric
+Bethe equations. The classical level in Table~\ref{tab:oval-dictionary}
+has a different description according to the base of the oper. At
+ovals~5, 7, 8 and~9 the canonical polynomial opers, their Bethe data
+and the particle level give presentations of the same localized
+coordinate algebra \cite[Theorems 2.12, 3.24, 2.17 and 3.20]{Zoo}.
+At ovals~2 and~4 the normalized principal theta sections reconstruct
+the ordered cyclic components on the split, nonresonant chart with
+simple separated roots. For degree-one components their top Wronskian
+fixes the magnetic level of dual elliptic Ruijsenaars or dual elliptic
+Calogero-Moser, respectively
+(Propositions~\ref{prop:mon-dual-inverse} and~\ref{prop:mon-diff-completion},
+\eqref{eq:diamond-abel-ell} and Proposition~\ref{prop:oval-four-magnetic-determinant}).
+Zotov's Theorems~\ref{thm:zotov-oval2} and~\ref{thm:zotov-oval4}
+give the dimension of these levels. On the full particle space
+the $N$ normalized modes Poisson commute and have generic differential
+rank $N$ \cite[\S7.1]{ZotovKS2026}. Each regular common level is
+therefore Lagrangian. One of the $N$ integrals fixes the Abel
+characteristic.
+
+At ovals~3 and~6, fix the source particle configuration and the target
+positions. On the smooth split spectral chart, a target point of the
+isospectral fiber gives a spectral line. Abel inversion recovers its
+unordered evaluation divisor on the nonspecial locus. Ordering the
+divisor gives the horizontal flag, and translates or jets of the source
+Baker-Akhiezer section give the oper flag. The top Wronskian recovers
+the target divisor. Multiplication by the spectral eigenvalue on the
+direct image of the target line recovers the particle matrix. The
+local equations for the zeros of the proper Wronskians give necessary
+conditions. The marked points must lie on the specified cover, the
+theta characteristics must agree, and the successive row spans must
+give the prescribed flag. At oval~6 the source momenta also fix the
+first two Laurent coefficients of each wave relative to one another
+(Sections~\ref{sec:oval3} and~\ref{sec:oval6}).
+At oval~1 the regular centered particle level is a Lagrangian fiber
+of the top Wronskian under the hypotheses of
+Corollary~\ref{cor:dell-centered-integrability}. With the initial row marked,
+$N-1$ columns fixed and the missing flat characteristic prescribed,
+the top section completes the columns precisely when it vanishes on
+their rank-drop scheme of length $N-1$ on the finite, nonresonant
+chart (Proposition~\ref{prop:surface-finite-completion}). At distinct
+points of this scheme the surface coordinates give separated
+canonical pairs by \eqref{eq:dell-separated-canonical}.
+
+Number the ovals by the convention of \cite{Diamond}. Reading
+Figure~\ref{amsframe:diamond} from its top, a step to the left decreases
+the type of the position dependence, $\mathcal{E}_x\to T_x\to A_x$. A step to
+the right decreases the momentum dependence, $\mathcal{E}_p\to T_p\to A_p$. The
+letter preceding RS or CM records the position dependence in the ordinary
+particle presentation. Thus tRS at the center is trigonometric
+Ruijsenaars-Schneider, and eCM on the right is elliptic Calogero-Moser.
+The left elliptic ovals are named by reflection from their ordinary
+partners. The central column has equal types in the two coordinates.
+
+The plate on page~\pageref{plate:diamond} writes the one-particle coordinate
+curves in blue, in the order momentum times position used in~\cite{Diamond}.
+For example, rRS has $\mathbb C^\times\times\mathbb C$ and its reflection
+tCM has $\mathbb C\times\mathbb C^\times$. At the central oval, fixing a tRS
+characteristic polynomial gives a classical level. At the same oval the
+roots of the proper Wronskians specify a state of an XXZ chain. Quantizing
+the particle coordinates leads to a third object, the double affine Hecke
+algebra (DAHA), whose spherical part contains the Macdonald difference
+operators. As the particle number varies, the stable spherical algebra
+has an elliptic Hall algebra realization \cite{AtlasSV}. The two algebra
+entries in each oval refer to the finite and large particle-rank pictures.
+Where a chain is specified, the spin entry refers to its sites, weights
+and boundary conditions. At the double-elliptic apex it refers to the
+geometric Bethe equations of the cyclic theta model.
+
+One can follow a single edge in all these descriptions. Along $5\to8$ the
+multiplicative shift becomes additive. The XXZ Bethe equations become
+XXX equations and the tRS characteristic pencil becomes a trigonometric
+Calogero-Moser pencil. At large rank the corresponding algebras are the
+quantum toroidal algebra $\DiamondToroidal$ at~5 and its additive
+counterpart, the affine Yangian $\DiamondYangian$, at~8~\cite{IntroReview,AtlasTsy}.
+At~7 we write \emph{dual} $\DiamondYangian$ for the rational difference
+realization. Section~\ref{sec:oval7-yangian} identifies its commuting
+operators with the rational Ruijsenaars Hamiltonians.
+
+Table~\ref{tab:oval-dictionary} gives the oper and its two spectral
+interpretations at each oval. Figure~\ref{amsframe:diamond} follows the
+two-body current of~\cite[\S3]{KS} to its two elliptic boundaries.
+Figure~\ref{amsframe:spin} gives the Bethe equations. Along $2\to5\to8$
+one passes from XYZ through XXZ to XXX, whereas $2\to4\to7\to9$ takes
+the Gaudin limit first. Figure~\ref{fig:oper-diamond} specifies the action
+on the cyclic sections that produces each Wronskian.
+Figure~\ref{fig:eigenfunction-diamond} summarizes the quantum particle
+eigenfunctions. At ovals~5 and~8 the vertex series have polynomial
+truncations, giving Macdonald and Jack polynomials, respectively.
+Figure~\ref{fig:mirror-diamond} compares the two polarizations. We return
+to their geometric and spectral interpretations in
+Section~\ref{sec:mirror-bispectral}.
+
+\input{figures/oval-diagram}
+\begin{figure}[!p]
+\phantomsection\label{plate:diamond}
+\input{figures/portrait-atlas}
+\end{figure}
+\input{figures/particle-hamiltonians}
+\input{figures/spin-diamond}
+\input{figures/oper-diamond}
+\input{figures/eigenfunction-diamond}
+\input{figures/mirror-diamond}
+
+
+\subsection{Degenerations and their fixed parameters}
+Write $\mathcal{E}_\tau=\mathbb C/(\mathbb Z+\tau\mathbb Z)$ with
+$\operatorname{Im}\tau>0$, $p=e^{2\pi i\tau}$, and $X=e^{2\pi i u}$.
+The same curve in multiplicative coordinates is $\mathbb C^*/p^{\mathbb Z}$.
+In the two-body Hamiltonian diagram the letter $p$ stands for
+$e^{\pi i\tau}$, whose square is the parameter used here and in the
+quantum particle operators.
+In the portrait diagram the subscripts on $\mathcal{E}_x$ and
+$\mathcal{E}_p$ specify the position and momentum factors, respectively.
+The multiplicative theta function and its nodal limit can be normalized by
+\[
+ \theta_p(X)=(1-X)\prod_{m\ge1}(1-p^mX)(1-p^m/X),
+ \qquad \theta_0(X)=1-X.
+\]
+An odd additive theta function $\vartheta(u)$ has leading term proportional
+to $\sin\pi u$. The normalization-independent Kronecker section
+\[
+ \Phi(v,u)=\frac{\vartheta'(0)\vartheta(v+u)}
+                   {\vartheta(v)\vartheta(u)}
+ \quad\longrightarrow\quad \pi(\cot\pi v+\cot\pi u)
+\]
+retains the spectral parameter after the degeneration. Both limits are
+locally uniform on compact sets of finite lifts away from the poles. To
+follow a point approaching the node one needs a second local coordinate.
+
+\phantomsection\label{atlas:position-limits}%
+There are four elementary operations in the diagram. Degenerating the
+\emph{elliptic parameter of the positions} with the momentum parameter fixed gives the edges
+$1\to2$, $3\to5$, and $6\to8$. In the last two cases the substitution
+above acts directly on the kernel of the particle Lax matrix.
+\phantomsection\label{atlas:momentum-limits}%
+Degenerating the \emph{elliptic parameter of the momenta} gives $1\to3$, $2\to5$, and
+$4\to7$. At the apex the discrete Fourier mode $n\in\mathbb Z$ of one
+particle has the weight $\omega^{n(n-1)/2}$. Exactly $n=0,1$ survive
+at $\omega=0$. The product over $N$ particles consequently becomes a
+sum over subsets of $\{1,\ldots,N\}$, which is the source of the
+ordinary Ruijsenaars Hamiltonians at that edge \cite{KS,GZ}.
+
+The operation $T_x\to A_x$ occurs on $2\to4$, $5\to7$, and $8\to9$.
+In the cyclic flag it is a confluence of transports. Suppose a shift
+$T_\delta$ has infinitesimal generator $D$, and the twist of color $a$
+is $e^{\delta c_a}$. Then the $j$th divided difference has limit
+\[
+ \delta^{-j}(e^{\delta c_a}T_\delta-1)^j s_a
+       \longrightarrow (D+c_a)^j s_a .
+\]
+For the multiplicative shift $z\mapsto e^\delta z$ one obtains
+$D=z\partial_z$. An additive translation gives $D=\partial_z$. The
+change from powers of transport to powers of transport minus the identity
+is triangular with diagonal entries one. Performing it before taking a
+determinant explains the precise power of $\delta$ that divides each minor.
+
+The operation $T_p\to A_p$ occurs on $3\to6$, $5\to8$, and $7\to9$.
+Here one expands the multiplicative particle momenta at the identity.
+For instance $z=1+\epsilon u$ and $q=1+\epsilon h$ give
+$\epsilon^{-1}(qz-1)=u+h+O(\epsilon)$. Thus a multiplicative shift
+induces a finite additive shift in the new variable at $5\to8$.
+At the ordinary elliptic edge the expansion also changes the spectral
+frame. If $L_R(u,\epsilon)=I+\epsilon M(u)+O(\epsilon^2)$,
+the polynomial to retain is
+\[
+ \epsilon^{-N}\det\big((1+\epsilon w)I-L_R(u,\epsilon)\big)
+     \longrightarrow\det(wI-M(u)).
+\]
+The scalar part of $M$ shifts $w$. The matrix calculation in the elliptic
+section determines that shift as well as the momentum normalization.
+
+Two successive operations can be made in either order on four faces,
+with intermediate ovals $\{2,3\}$, $\{4,5\}$, $\{5,6\}$ and $\{7,8\}$,
+respectively. One way to compare the orders is to exhibit a single
+holomorphic two-parameter family after choices of local frames. Restriction
+to the two coordinate axes then determines a common value at the origin.
+For a flag this argument requires a nonvanishing minor of each proper
+rank in the limiting frame. For a quantum eigenline it requires an
+extension of its projector, for example by a resolvent contour which
+separates a simple eigenvalue throughout a neighborhood. Such conditions
+specify the geometric object which actually reaches the corner.
+
+\subsubsection{Following a flag along an edge}
+\label{sec:geometric-edges}
+Start at the apex of Figure~\ref{fig:oper-diamond}. In the chart
+$z=\tau/2+z_0$, pinching the position torus ($e^{2\pi i\tau}\to0$)
+leaves, after the row normalization of
+Proposition~\ref{prop:apexnew-rows}, the entries
+$\xi_a^j\theta_\omega(P_a t^j v)$. These are translates of one theta
+section on the surviving momentum curve. Pinching the momentum torus
+instead ($\omega\to0$) retains just the modes $n=0,1$. The surface
+matrix becomes a pencil. Its cokernel on the spectral curve gives a
+line; on the nonspecial chart, Abel inversion of that line gives the
+evaluation points of the flag at~3 (Section~\ref{sec:apexnew-edges}).
+Thus the two outgoing arrows retain different data from the same matrix.
+
+On the face $2,4,5,7$ the two operations act on different parts of a
+row. A node on the elliptic curve replaces a degree-one theta section
+by an affine polynomial on its multiplicative normalization.
+A small step $h$ with twist $e^{h c_a}$ replaces translates by
+divided differences tending to $(\partial_u+c_a)^j s_a$. In the nodal
+coordinate $Z=e^{2\pi i u}$, this derivative becomes
+$2\pi i Z\partial_Z+c_a$. This accounts for the logarithmic jets
+at~7 and the rescaling of their exponents. Section~\ref{sec:oval4}
+performs both operations on the minors in a common theta frame.
+
+On the smooth marked chart of $3\to6$ reflect both the spectral
+coordinate and the Baker-Akhiezer argument. Reflect the ordered site
+lifts as in Section~\ref{sec:limit-3-5}. The eRS translation
+$x_R\mapsto x_R-\eta$ then acts as $x_C\mapsto x_C+\eta$, with
+multiplier $\lambda_{R,a}=1+\eta\gamma_a+O(\eta^2)$, where
+$\gamma_a=\lambda_{C,a}/\nu+\zeta_A(u_a^C)$. Its forward
+difference limits to $\partial_{x_C}+\gamma_a$.
+The adjacent root equation uses the difference of the two exponents.
+The starred nodal edges out of~3
+and~6 require more care. At a node the two fibers on the normalization
+are identified by a gluing scalar. This scalar survives the limit and
+enters the Baker-Akhiezer interpolation, as seen in
+\eqref{eq:apexnew-abelnodal}. At~5 or~8 one can recover an affine cyclic
+generator on the regular polynomial chart from the limiting particle
+data. Identifying all its proper minors with the original marked
+Baker-Akhiezer minors additionally requires matching their characters
+and evaluation divisors (Sections~\ref{sec:oval1} and~\ref{sec:oval6}).
+
+Finally the lower square has an affine chart in which the four flag
+limits can be checked before taking any determinant. With
+$z=1+au$, $q=1+abh$ and $\xi_i=1+bc_i$, transport on an affine row
+has normalized difference $(\xi_i T-1)/b=
+c_i+h(1+bc_i)(1+au)\partial_u$. Setting $a=0$ makes the step in $u$
+additive; setting $b=0$ first gives the logarithmic jet in $z$.
+Both routes end at $c_i+h\partial_u$. Formula~\eqref{eq:lower-whole-square}
+gives the same limiting minor for every choice of rows.
+
+\input{sections/particle-limits}
+\input{sections/spin-limits}
+
+\subsection{Opers, Miura flags and relative Wronskians}
+\label{sec:flag-oper-conventions}
+Let $C$ be a smooth curve and $V$ a vector bundle of rank $N$ with a
+complete flag of subbundles $0=V_0\subset V_1\subset\cdots\subset V_N=V$,
+where $\operatorname{rk}V_i=i$. Write $G_i=V_i/V_{i-1}$. We first give
+the definitions on the open set where transport is regular. In type
+$\mathrm{SL}(N)$ we also fix a trivialization of $\det V$ preserved by
+transport. Keeping the determinant line gives the $\mathrm{GL}(N)$ convention.
+
+A \emph{differential oper} carries a connection $\nabla$ satisfying
+$\nabla V_i\subset V_{i+1}\otimes K_C$. Its component transverse to
+$V_i$ induces an isomorphism of lines
+$\beta_i:G_i\longrightarrow G_{i+1}\otimes K_C$ for $1\le i<N$.
+This component is linear over functions because the term $df\otimes s$
+in $\nabla(fs)$ projects to zero for $s\in V_i$. For a
+\emph{difference oper}, let $T:C\to C$ be an automorphism and fix
+inverse transport $A:T^*V\dashrightarrow V$, invertible meromorphically.
+At a point $z$ it sends $V_{Tz}$ to $V_z$. The oper conditions are
+$A(T^*V_i)\subset V_{i+1}$ and the isomorphisms
+$\beta_i:T^*G_i\longrightarrow G_{i+1}$. In both cases the flag
+and transport are taken up to a bundle isomorphism intertwining the data
+\cite{IntroBD,IntroKSZ,IntroFKSZ,Zoo}.
+
+The cyclic line is $V_1$. Take a local generator $s$ and write
+$\mathcal D=\nabla_D$ for a nonvanishing local vector field $D$, or
+$\mathcal D s=A(T^*s)$ in the difference case. On the common domain of
+the iterates the oper conditions give
+\[
+ V_i=\langle s,\mathcal Ds,\ldots,\mathcal D^{i-1}s\rangle .
+\]
+Indeed $\beta_i$ supplies the next direction modulo $V_i$.
+Conversely, if these spans have the indicated ranks, they define an
+oper there. Replacing a generator by a unit times $s$ gives an
+invertible triangular change of the derivative rows, or rescales each
+translated row by the corresponding translated unit.
+
+To prescribe \emph{oper singularities}, fix the extension of the
+bundle and flag at the marked points. At an ordinary point of transport
+use holomorphic frames for the graded lines. A site of multiplicity
+$m_i$ in color $i$ means that $\beta_i$ is a unit times the $m_i$th
+power of a local parameter. The site factors $\Lambda_i$ record these
+effective divisors in the chosen color order. On a smooth curve the
+saturation of a generically cyclic span extends its subbundle across a
+point. In Pl\"ucker coordinates this amounts to dividing by their common
+local factor. This factor records the loss of rank of the original
+rows. At a pole of a differential connection we specify its polar type
+separately. A regular singular connection admits a logarithmic lattice,
+in which $\nabla$ takes values in $V\otimes K_C(D_{\rm pole})$ for a
+reduced pole divisor $D_{\rm pole}$. In a difference problem one fixes
+the poles and zeros of the transport and the frames on the required
+translates before reading the graded divisors. The finite base scheme
+at oval~1 requires the surface construction of Section~\ref{sec:oval1}.
+
+A \emph{Miura oper} adds a second complete flag $F_\bullet$. It is
+horizontal, meaning $\nabla F_j\subset F_j\otimes K_C$, or
+$A(T^*F_j)=F_j$ on the regular locus. A \emph{twist} fixes the
+meromorphic gauge class of the transport. For example, inverse
+transport is $Z$-twisted when a meromorphic change of frame $g$
+gives $A(z)=g(z)Zg(Tz)^{-1}$, with $Z$ a fixed diagonal matrix in
+the split frame. On the polynomial charts the gauge is meromorphic
+on $\mathbb P^1$, so its matrix entries are rational functions.
+On an elliptic curve a gauge must respect the transition functions
+of the chosen bundles. The differential models use $d+Z\,dz$ or
+$d+Z\,dz/z$ in the rational and logarithmic coordinates, respectively.
+For the initial minors below, order the
+summands so that $F_{N-i}$ consists of the last $N-i$ directions.
+Taking the determinant of $V_i\longrightarrow V/F_{N-i}$ gives
+the relative Wronskian of the two flags. Away from prescribed sites
+it vanishes exactly where $V_i$ meets $F_{N-i}$.
+With inverse
+parallel transport $\operatorname{diag}(x_1,\ldots,x_N)$, define the
+raw initial minors, for an ordered set $I$, by
+\[
+ D_I(z)=\det\big[x_a^j s_a(T^jz)\big]_{0\le j<|I|,\ a\in I},
+ \qquad D_i=D_{\{1,\ldots,i\}},\quad D_0=1.
+\]
+For example, in rank two the top wedge is $s\wedge\mathcal Ds$.
+At a zero of the first projected component of $s$, the cyclic line
+meets the complementary Miura line. The top wedge can remain nonzero
+there. This is how a Bethe root can move while the oper singularities
+stay fixed.
+
+One identity explains the passage from an oper to a Bethe equation.
+Write $E_i$ for the minor obtained from $D_i$ by replacing color $i$
+with $i+1$. Condensation of the $(i+1)$-row block gives
+\begin{equation}
+ x_{i+1}D_i\, T E_i-x_i(TD_i)E_i=D_{i+1}\,T D_{i-1},
+ \qquad (Tf)(z)=f(Tz).
+ \label{amsframe:rawqq}
+\end{equation}
+Indeed the determinant formed by dropping the first row of a block is
+the translated determinant multiplied by the product of the twists of
+its columns. In the condensation identity all twists common to the two
+column sets cancel. For a simple zero $u$ of $D_i$, evaluation at $u$
+and $T^{-1}u$ eliminates the same unknown $E_i(u)$. On the separated
+locus one obtains
+\begin{equation}
+ \frac{D_{i+1}(u)D_{i-1}(Tu)}
+      {D_{i+1}(T^{-1}u)D_{i-1}(u)}
+ =-\frac{x_i}{x_{i+1}}
+       \frac{D_i(Tu)}{D_i(T^{-1}u)} .
+ \label{amsframe:root}
+\end{equation}
+Factoring out the common singularity divisors in
+\eqref{amsframe:rawqq} inserts the site functions into
+\eqref{amsframe:root}. The differential version follows by confluence.
+There the equation at a moving root kills the residue of a meromorphic
+one-form, and a local primitive reconstructs a neighboring Wronskian.
+Global reconstruction also imposes the prescribed period multipliers
+or the polynomial boundary condition of the oval. This
+provides a common geometric origin for the polynomial, trigonometric and
+theta-function root interactions in the sections that follow \cite{Zoo,KZell}.
+
+Degrees already contain information about the quantum space. On the
+elliptic curve suppose the two normalized minors $Q_i^\pm$ have the
+same degree $n_i$, with $n_0=n_N=0$, and the remaining source
+$\Lambda_i$ has degree $k_i$. Translation preserves degree, so the
+two sides of the normalized adjacent identity give
+\[
+ k_i=2n_i-n_{i-1}-n_{i+1},\qquad
+ \sum_{i=1}^{N-1} k_i\varpi_i=\sum_{i=1}^{N-1}n_i\alpha_i .
+\]
+Here $\alpha_i$ and $\varpi_i$ are the simple roots and fundamental
+weights of $A_{N-1}$. The second equality follows by pairing with each
+simple coroot. For $N=2$ it says that total site weight $K$ requires
+$K/2$ lowering operations. For a general line section on an elliptic
+curve one also fixes the Abel sum of its zeros. Thus the root count
+and the period characteristic are distinct geometric data. Their
+respective roles in the zero-weight condition and the dynamical Bethe
+equation are computed in Section~\ref{sec:oval2} \cite{FVB,KZrank}.
+
+\subsection{The classical fiber and the meaning of a duality}
+On the canonical polynomial charts every component of the cyclic
+generator is affine in the spectral coordinate. After a scalar
+normalization the top matrix takes the form $zB-C$, with $B$ invertible.
+Prescribing its normalized determinant amounts to the full set of
+classical level equations
+\begin{equation}
+ \frac{\det(zB-C)}{\det B}
+    =\det(zI-CB^{-1})=\prod_{j=1}^N(z-a_j).
+ \label{amsframe:pencil}
+\end{equation}
+Thus the same singularity data which supply the site factors on the
+Bethe side prescribe all characteristic coefficients on the particle
+side. Given positions, a solution assigns momenta. Varying the
+positions lets these solutions move on an isospectral leaf. On an
+elliptic curve the top wedge is a theta section and its characteristic
+has to agree with the prescribed section before the coefficients can
+be compared. On an ordinary elliptic spectral cover an eigenline is
+also needed to reconstruct the particle matrix: multiplication by the
+spectral eigenvalue on the direct image of that line gives the
+endomorphism in the particle bundle. At the apex a determinant current
+with two spectral parameters replaces the polynomial pencil \cite{GZ}.
+
+In the sense of \cite{Zoo}, \emph{quantum/classical duality via opers}
+relates the geometric Bethe data of a flagged oper to the classical
+fiber at fixed external parameters. The marking and the scope of the
+converse at each oval are specified after Table~\ref{tab:oval-dictionary}.
+A further representation-theoretic question is to realize these data
+in a lattice model with a prescribed representation, weight sector and
+boundary character, and to construct its eigenvectors from the roots.
+Sections~\ref{sec:ers-marked-eigenlines} and~\ref{sec:ecm-marked-eigenlines}
+formulate this question for the Felder and Kronecker permutation models,
+respectively. On a generic
+reduced fiber, one may describe the correspondence on points, or on
+joint eigenlines when the joint spectrum is simple. At a multiple
+solution, the local algebra of functions records the multiplicity. A
+comparison over that locus requires maps of the local algebras, or an
+equivalent family of schemes. In particular, the ordering of the
+horizontal flag, the ordering of an evaluation divisor, and the number
+of momentum solutions of \eqref{amsframe:pencil} are separate choices
+or counts.
+
+Reflection through the central column in Figure~\ref{fig:mirror-diamond}
+interchanges the position and
+momentum types. The pairs of distinct ovals are $(2,3)$, $(4,6)$
+and $(7,8)$. In a mirror description one asks for an identification of
+the varying reduced symplectic spaces and for its action on the
+Hamiltonians. Even after a change of coordinates preserves the
+two-form, one must compute which isospectral levels it sends to which
+levels. For example, fixing period characters of a flat connection
+and fixing the characteristic curve of its associated particle
+matrix impose different equations on a family. The downward arrows of
+Figures~\ref{amsframe:diamond} and~\ref{amsframe:spin} specialize one
+coordinate while preserving the other. The mirror arrows relate ovals
+on the same row. The reflection $7\leftrightarrow8$ can also be
+read on the spin side. For the special trigonometric Gaudin and XXX models
+of Mukhin, Tarasov and Varchenko, a bispectral integral transform relates
+solutions of their Bethe equations in the matching weight spaces
+\cite{MirrorMTV}. On the elliptic row the two Ruijsenaars sections treat
+the two boundary problems of a single double-elliptic current.
+
+\subsection{Quantizing the particle coordinates}
+\label{sec:quantum-dictionary}
+For a Nakajima quiver variety $X$, the K\"ahler variables $z_i$ record
+the degrees of curves. Choose line bundles $L_i$ with divisor classes
+$D_i=c_1(L_i)$, and write $d_i=\int_d D_i$ for the degree of a curve
+class $d$ in the $i$th direction. Its contribution to a generating
+series has weight $z^d=\prod_i z_i^{d_i}$. In equivariant quantum
+cohomology a divisor insertion measures this degree. The corresponding
+quantum differential equation for a flat section $\Phi$ is
+\[
+  \kappa z_i\frac{\partial\Phi}{\partial z_i}
+       =(D_i\star_z)\Phi .
+\]
+Here $D_i\star_z$ denotes quantum multiplication by $D_i$ and
+$\kappa$ is the connection parameter. The Yangian action on
+equivariant cohomology gives a formula for these divisor operators
+\cite{IntroMO}.
+
+In equivariant $K$-theory the source curve $\mathbb P^1$ carries a
+rotation of character $q_{\rm s}$. On a line of degree $d_i$ the
+characters of its fibers at $0$ and $\infty$ differ by $q_{\rm s}^{d_i}$
+in the chosen orientation. Multiplying a degree-$d$ term by this
+character replaces $z_i$ by $q_{\rm s}z_i$. Gluing quasimaps at a
+marked point realizes this shift as transport on $K_T(X)$. More
+precisely, let $\Psi(z)$ be the capping operator, the two-point
+quasimap series with a relative condition at $0$ and a nonsingularity
+condition at $\infty$. For a tautological determinant line $L_i$ one has
+\[
+  \Psi(z_1,\ldots,q_{\rm s}z_i,\ldots)\,L_i
+       =M_{L_i}(z)\,\Psi(z).
+\]
+On the left $L_i$ acts by tensor product. On the right $M_{L_i}(z)$ is
+the operator obtained from two relative marked points with the
+determinant insertion \cite[Theorem~2.12]{IntroKPSZ}. This is the
+quantum $K$-theory difference equation for the capping operator. For
+the cotangent bundle of the full flag variety, the normalized vertex
+functions are joint eigenfunctions of the trigonometric Ruijsenaars
+operators at oval~5 \cite{IntroKPSZ,IntroQKZ}.
+
+A second construction uses the finite Laumon spaces for the full flag
+variety. A point of the based Laumon space of
+multidegree $\mathbf d$ is a chain of locally free subsheaves on
+$\mathbb P^1$,
+\[
+  0\subset\mathcal F_1\subset\cdots\subset\mathcal F_{N-1}
+     \subset\mathcal O_{\mathbb P^1}^{\oplus N},\qquad
+  \operatorname{rk}\mathcal F_i=i,\qquad \deg\mathcal F_i=-d_i .
+\]
+Near $\infty$ these are subbundles and their fibers at $\infty$ form
+the prescribed standard flag. Away from $\infty$ the quotients may
+have torsion. Such a point is called a \emph{based quasiflag}. Where
+the quotients are locally free it defines a map to the full flag
+variety, and the torsion records its defects. The degree series of
+equivariant integrals of the tangent Chern polynomial, with the prefactor
+of \cite[Theorem~7.5]{QLowNegut}, gives a Calogero-Sutherland
+eigenfunction at oval~8.
+
+Along $1\to3\to6$ the affine Laumon spaces $\mathcal L_{\mathbf d}$
+of framed parabolic sheaves supply all three series. At oval~1 each
+coefficient is an equivariant elliptic genus, the localized Euler
+characteristic of the elliptic class on $\mathcal L_{\mathbf d}$.
+Division by the bulk partition function and degree-zero normalization
+precede the stationary limit. Proposition~\ref{prop:dell-equal-shift-laumon}
+identifies the limit as a DELL eigenfunction for $t=Q=q_{\rm s}$ and
+generic framing in every rank. At $t=1$ only the empty fixed point contributes.
+At generic framing and coupling, Theorem~\ref{thm:dell-all-rank-laumon}
+proves that the normalized full-flag genus satisfies the KS pencil in
+every rank, as proposed in \cite[Conjecture~1.2]{KS}. In two particles
+the folded residues of the bulk elliptic $qq$-character give the
+position coefficients and determine the energy
+(Proposition~\ref{prop:dell-folded-wilson}). At $\omega=0$ each elliptic genus reduces
+to the equivariant Euler characteristic
+\[
+ \chi_T\!\left(\mathcal L_{\mathbf d},
+                  \Lambda_{-\mu} T^*\mathcal L_{\mathbf d}\right)
+\]
+with multiplicative mass $\mu$. Its degree series is Shiraishi's
+non-stationary Ruijsenaars function at oval~3. The identification of
+its normalized stationary limit with the generic eRS chamber eigenfunction,
+conjectured in \cite{QEllShiraishi}, is proved coefficientwise in all
+ranks in Theorem~\ref{thm:ers-laumon-all-ranks}. Passing from multiplicative weights
+to their additive cohomological limits replaces the Euler characteristic
+by the localized tangent Chern polynomial integral at oval~6.
+With Negu\c{t}'s prefactor the series solves the non-stationary
+Calogero-Moser equation \eqref{eq:quantum-ecm-laumon}
+\cite[Theorem~1.5]{QEllNegut}. This equation contains a derivative
+in the winding parameter $p$. A fixed-$p$ eigenfunction requires a
+further stationary specialization. Proposition~\ref{prop:laumon-genus-boundaries}
+computes the two boundary limits of the elliptic genus, and
+Section~\ref{sec:ers-laumon-K} discusses the stationary eRS problem.
+
+Choose a position polarization. In logarithmic coordinates $X_i=e^{u_i}$
+write $q_{\rm s}=e^\epsilon$ for the quantum shift and put
+\[
+ (T_i f)(X)=f(X_1,\ldots,q_{\rm s}X_i,\ldots,X_N),
+ \qquad T_iX_j=q_{\rm s}^{\delta_{ij}}X_jT_i.
+\]
+In an additive position coordinate the corresponding elementary
+translation is $u_i\mapsto u_i+\epsilon$. We reserve $t$ for a
+multiplicative interaction parameter. In the flag-variety conventions
+of \cite[\S3]{IntroReview} it is the cotangent torus weight or its
+inverse, according to the polarization. The parameter $q_{\rm s}$ is the
+weight of rotation of the source curve in the vertex function. The elliptic parameters $p$ and $\omega$ control periodicity in the
+positions and momenta, respectively. In Figure~\ref{amsframe:diamond}
+$w=\omega$ weights the momentum modes. Replacing the ordered shifts
+by their commuting symbols $p_a$ gives the classical current at the apex.
+On its $w=0$ boundary the momenta enter linearly in the first
+Hamiltonian. On its $p=0$ boundary each momentum shift is weighted by
+$w^{n(n-1)/2}$. In the two-particle sector of fixed total shift, the
+remaining relative theta sum has elliptic parameter $w^2$
+\cite[(3.14)--(3.18), version 3]{KS}. At the central oval $q$ acts
+on the spectral coordinate of the oper, while $q_{\rm s}$ shifts a
+particle position in the quantized system.
+
+For an operator in which the coefficients stand to the left of the shifts,
+the eigenvalue equation has the form
+\begin{equation}
+ \widehat H_r\Psi=E_r\Psi,\qquad
+ \widehat H_r=\sum_{\nu}A_{r,\nu}(X)T_1^{\nu_1}\cdots T_N^{\nu_N}.
+ \label{eq:quantum-coordinate-spectral}
+\end{equation}
+At the apex the current can instead give a generalized eigenvalue
+equation $\widehat{\mathcal O}_r\Psi=E_r\widehat{\mathcal O}_0\Psi$.
+Left inversion of $\widehat{\mathcal O}_0$ requires a space on which
+it is invertible. A useful first check works already in a semiclassical
+chart. With $\Psi(e^u)=e^{S(u)/\epsilon}(b(u)+O(\epsilon))$,
+$b(u)\ne0$, a fixed shift $\nu$ gives
+\[
+ \frac{T^\nu\Psi}{\Psi}
+ =\exp\!\left(\sum_i\nu_i\partial_{u_i}S\right)(1+O(\epsilon)).
+\]
+Thus, to leading order, the multiplicative momenta are
+$P_i=e^{\partial_{u_i}S}$. With regular coefficient limits the equation
+becomes $H_r(X,P)=E_r^{(0)}$. For an infinite current the same calculation
+applies coefficientwise when each coefficient has finite shift support.
+It recovers the characteristic level encoded by the top oper determinant
+when the particle and oper normalizations agree. The spectral problem
+also requires a choice of wavefunctions, for example symmetric
+polynomials, meromorphic functions with fixed Bloch multipliers, or
+formal series in an elliptic parameter. These choices determine which
+eigenvalues actually occur.
+
+The cotangent bundle $X_{\rm Fl}=T^*\mathrm{Fl}(\mathbb C^N)$
+illustrates how geometry supplies this choice. Localize in the torus
+weights $a_1,\ldots,a_N$ and choose a torus fixed flag $w\in S_N$.
+Quasimap localization gives a vertex series for each $w$ in a chamber of
+the K\"ahler variables. Including its degree-zero character gives a
+wavefunction $\Psi_w$. Let $X_i$ be homogeneous K\"ahler coordinates,
+so that their adjacent ratios, up to convention-dependent constants,
+are the K\"ahler parameters. In the centered normalization choose
+$t^{1/2}$ and set
+\begin{equation}
+ H_r^{\rm cen}=t^{-r(N-r)/2}
+ \sum_{|I|=r}\prod_{i\in I,\ j\notin I}
+ \frac{tX_i-X_j}{X_i-X_j}\prod_{i\in I} T_i,
+ \qquad H_r^{\rm cen}\Psi_w=e_r(a_1,\ldots,a_N)\Psi_w .
+ \label{eq:overview-flag-quantum}
+\end{equation}
+Here $e_r$ is the elementary symmetric polynomial. The convention in
+which the subset sum has prefactor $t^{r(r-1)/2}$ multiplies
+$H_r^{\rm cen}$ by $t^{r(N-1)/2}$ and rescales its eigenvalue by the
+same factor. The fixed flag labels a local solution, while the unordered
+$a_i$ determine its joint eigenvalues. One sees two consequences of
+quasimap geometry at this oval. Quantum multiplication yields relations
+among commuting elements of the quantum $K$-ring; the normalized
+vertices solve difference equations in the K\"ahler variables. Taking the
+semiclassical symbol of the latter recovers the same characteristic level
+\cite{IntroReview,IntroKPSZ,IntroQKZ,QOverviewGLSM,QOverviewCycles}.
+
+\paragraph{A two-particle check at a root of unity.}
+The scalar equations can also return to a classical fiber by a finite
+cycle of shifts. For $N=2$ and $q_{\rm s}=-1$ put
+\[
+ A_t(X,Y)=\frac{tX-Y}{t^{1/2}(X-Y)},\qquad B_t(X,Y)=A_t(Y,X).
+\]
+Then $H_1^{\rm cen}=A_tT_1+B_tT_2$ and $H_2^{\rm cen}=T_1T_2$.
+Away from $X^2=Y^2$, the coefficient of $T_1T_2$ in $(H_1^{\rm cen})^2$
+is $A_t(T_1B_t)+B_t(T_2A_t)=2$. Multiplying the coefficients of the
+two equal shifts therefore gives the identity
+\begin{equation}
+ (H_1^{\rm cen})^2-2H_2^{\rm cen}
+  =A_{t^2}(X^2,Y^2)T_1^2+B_{t^2}(X^2,Y^2)T_2^2 ,
+ \label{eq:overview-adams}
+\end{equation}
+where $(t^2)^{1/2}=t$. The eigenvalue is
+$(a_1+a_2)^2-2a_1a_2=a_1^2+a_2^2$. The full-cycle shifts are central
+in the specialized difference algebra. In a Bloch sector their
+multipliers furnish the momenta of the classical level at the squared
+parameters. This is the order-two case of the complete-flag
+Newton-Adams identities of \cite{QOverviewCycles}. At the level of the
+vector-valued quantum difference connection, the eigenvalues of
+full-cycle transport at a primitive root of order $\ell$ are given by
+quantum multiplication at the $\ell$th powers of the equivariant and
+K\"ahler parameters \cite{QOverviewRoots}. A generic vertex series may
+have poles at such a root. The operator identity makes sense directly
+after specializing its coefficients.
+
+\paragraph{Reading the quantum problems down the diamond.}
+At oval~1 (Section~\ref{sec:quantum-1}) both elliptic parameters enter a
+single current. Sending the position parameter to zero retains its series in
+momentum shifts (Section~\ref{sec:quantum-2}); sending the momentum parameter
+to zero retains the elliptic coefficients of a finite family of difference
+operators (Section~\ref{sec:quantum-3}). The two paths to oval~5 meet at
+the flag-variety equation \eqref{eq:overview-flag-quantum}
+(Section~\ref{sec:quantum-5}). The outer ovals on this row retain
+elliptic dependence in momentum or in position, respectively
+(Sections~\ref{sec:quantum-4} and~\ref{sec:quantum-6}).
+At ovals~7 and~8, rational shifts and trigonometric differential operators
+describe the two polarizations (Sections~\ref{sec:quantum-7}
+and~\ref{sec:quantum-8}). The final rational differential problem is
+treated in Section~\ref{sec:quantum-9}. At the elliptic ovals one must
+also specify whether the elliptic parameter is fixed in the spectral equation. A
+non-stationary equation differentiates or shifts a modulus as well as
+acting on particle positions. Passing to a stationary eigenfunction
+requires control of that additional operation and of the normalization
+in the limit.
+
+The two elliptic Ruijsenaars boundaries illustrate the distinction.
+At oval~2 the elliptic Pieri rule gives a joint polynomial eigenbasis
+indexed by all partitions of length at most $N$
+(Theorem~\ref{thm:dual-all-rank-pieri}). The normalized difference
+operators commute in every rank, and their additive-position limits
+commute at oval~4 (Corollary~\ref{cor:dual-cm-ordered}). Scaling all rows of
+the branching rule gives a joint wave for each strictly ordered real spectral
+label and, at fixed total translation, $N-1$ locally independent energies.
+The integral converges for $h>0$, $g/h>0$ and sufficiently small $|\omega|$
+(Theorem~\ref{thm:oval-four-joint-wave}). For generic complex coupling it
+also gives a formal germ in the spectral gaps and $\omega$
+(Corollary~\ref{cor:oval-four-formal-gaps}).
+At oval~3 the stationary
+deformations of the Macdonald eigenfunctions are already known
+\cite{QEllLNS}. Theorem~\ref{thm:ers-laumon-all-ranks} proves that
+the normalized affine Laumon series gives the joint eigenfunction
+coefficientwise in the specified chamber. Theorem~\ref{thm:ers-wilson-all-ranks} identifies its joint energies
+with the coefficients of the normalized full Wilson line in every rank.
+At the apex the left-normalized modes of the full double-elliptic
+current commute at generic coupling in every rank, coefficientwise
+in $\omega$ and with $p$ retained
+(Theorem~\ref{thm:dell-full-quantum}). Theorem~\ref{thm:dell-all-rank-laumon} identifies the stationary
+full-flag defect series as a formal joint eigenfunction at generic
+framing and coupling in every rank.
+
+\subsection{Structure of the paper}
+Sections~\ref{sec:oval1}--\ref{sec:oval9} are numbered by the ovals
+of the diamond. Each is written to be read on its own. We specify the
+spectral curve or surface, the transport and the two flags, and follow
+their Wronskians in two directions. The proper minors give the Bethe
+equations. On the ordinary elliptic spectral cover the top Wronskian
+gives the target position divisor and the spectral line gives the
+particle matrix. The polynomial pencils and the magnetic theta
+determinants encode their levels directly. Here $N$ is the oper rank and, on the particle charts, the number
+of particles. The opening of each oval states the results for arbitrary
+$N$ and identifies hypotheses specific to the construction.
+The spin representation and weight sector specify the Bethe root counts
+when a spin-chain realization is available.
+
+Section~\ref{sec:oval1} starts with a finite cyclic translation on an
+abelian surface and obtains the double-elliptic current. Its two
+degenerations lead to distinct constructions on an elliptic curve.
+Section~\ref{sec:oval2} treats the dual elliptic Ruijsenaars system,
+the zero-weight condition, and the dynamical parameter of the Felder-Varchenko transfer problem.
+Section~\ref{sec:oval3} treats ordinary elliptic Ruijsenaars by evaluating
+Baker-Akhiezer sections at marked points of its spectral cover. Across
+the middle row, Section~\ref{sec:oval4} studies elliptic differential
+opers with prescribed Floquet characters, Section~\ref{sec:oval5}
+the multiplicative difference opers for trigonometric Ruijsenaars, and
+Section~\ref{sec:oval6} the elliptic Calogero-Moser system.
+Sections~\ref{sec:oval7} and~\ref{sec:oval8} give the rational
+Ruijsenaars and trigonometric Calogero-Moser systems. Their two
+limits meet at the rational Calogero-Moser system in
+Section~\ref{sec:oval9}. Each elliptic section distinguishes its formal
+spectral results from the problem of imposing analytic boundary conditions.
+Section~\ref{sec:mirror-bispectral} follows the horizontal reflections,
+from the mirror symmetry of the flag variety to the comparison of
+elliptic particle levels and their quantum spectral problems.
+Table~\ref{tab:elliptic-mirror} summarizes the elliptic comparisons.
+
+In each section with a lower neighbor, the degeneration calculations
+precede the quantum many-body problem. Around a square one can then ask
+whether the two paths preserve the same flag as well as the same
+characteristic polynomial. Each oval closes with its quantum Hamiltonians
+and the eigenvalue problems known for them. Appendices~\ref{sec:amsreader-theta}
+and~\ref{app:apparency} collect the theta identities and the proof of
+apparency for the one-point Fourier oper. Appendix~\ref{app:dell-winding-checks}
+gives the fixed-point checks at individual windings of the two-particle DELL wave.
+
+\subsection{Acknowledgments}
+The author thanks Anton Zeitlin for their joint work on the Zoo of opers
+and on elliptic opers, and Shamil Shakirov for their joint work on the
+quantum double-elliptic system. These collaborations are the starting points
+for the flag constructions and the particle Hamiltonians studied here
+\cite{Zoo,KZell,KZrank,KS}.
+
+\subsection{AI statement}
+The author used OpenAI Codex to help draft and revise the exposition, develop and
+check calculations, compare formulas with the cited literature, and prepare
+the diagrams and \LaTeX{} source. The author takes responsibility for the
+mathematical claims and their attribution.

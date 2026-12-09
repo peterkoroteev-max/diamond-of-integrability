@@ -1,0 +1,1089 @@
+\section[Elliptic Ruijsenaars]{Baker-Akhiezer difference opers and elliptic Ruijsenaars}
+\label{sec:oval3}
+Fix generic target positions and a generic value of the classical
+integrals. The elliptic Ruijsenaars fiber then consists of $N!$ points. We identify
+their momenta with the joint spectrum of commuting transports on
+$\mathbb C[S_N]$ and construct the marked oper on the nonspecial
+Abel chart. For the quantized particles we determine both the formal
+joint eigenfunction and its energies. At generic shift, coupling, and
+ordered spectral weights, the normalized stationary affine Laumon
+series gives the wave in the homogeneous cyclic chamber, and the
+normalized stationary Wilson polynomial gives all its energies,
+coefficientwise in $p$ (Theorems~\ref{thm:ers-laumon-all-ranks}
+and~\ref{thm:ers-wilson-all-ranks}).
+
+\subsection{Relativistic particles and elliptic difference operators}
+In 1986 Ruijsenaars and Schneider introduced relativistic many-body
+systems to model soliton scattering \cite{HistRS}. Ruijsenaars then
+constructed commuting quantum difference operators with elliptic
+coefficients and recovered the classical integrals through their
+symbols \cite{QEllRuij}. The nonrelativistic limit relates these
+Hamiltonians to elliptic Calogero-Moser. A second route to the
+particle equations came from Krichever and Zabrodin. They identified
+elliptic pole dynamics of the nonabelian two-dimensional Toda chain
+with spin Ruijsenaars dynamics and integrated it by spectral curves
+and theta functions \cite{KricheverZabrodinRS}. The spinless system
+inherits the Baker-Akhiezer description used below.
+
+At $p=0$ the particle spectral problem reduces to the Macdonald problem. Langmann, Noumi and Shiraishi
+constructed convergent elliptic deformations of Macdonald eigenfunctions
+in appropriate parameter domains \cite{QEllLNS}. In joint work with Bullimore and Kim, the author proposed the surface-defect partition
+function as a wavefunction and tested its difference equations in
+ranks two and three \cite{QEllBKK}. On the lattice side, Nijhoff, Ragnisco
+and Kuznetsov related the inhomogeneous XYZ Bethe equations to a
+discrete-time elliptic Ruijsenaars correspondence \cite{NRK}.
+Krichever, Lipan, Wiegmann and Zabrodin obtained nested Bethe equations
+from the zeros of elliptic solutions of the Hirota equation \cite{KLWZ}.
+For Felder's elliptic quantum group, the algebraic Bethe ansatz gives
+eigenfunctions of dynamical transfer matrices in rank two and in higher
+rank \cite{FVB,HSY}. Zhang derived Baxter relations for
+$\mathfrak{sl}_N$ from asymptotic representations \cite{ZhangBaxter}.
+
+\par\smallskip\noindent\textbf{Summary of the results.}
+We call the finite spectral problem the \emph{Felder permutation model}.
+A basis vector assigns each color to one site. The site transports are
+inverse cyclic products of Felder's face matrices
+\eqref{eq:felder-permutation-observables}. Chalykh's elliptic Cherednik
+substitution gives the particle level equations
+\cite{HistFelder,Ch,ArchiveECM}. For generic source data and target
+positions the transports have $N!$ distinct joint eigenvalue tuples.
+The degree count in Section~\ref{sec:ers-spectral-coefficients} shows
+that these tuples exhaust the reduced classical fiber.
+
+All points of this fiber have the same characteristic cover. On the
+nonspecial Abel chart the spectral line of each point determines an
+unordered divisor of degree $N$ on that cover. Ordering its points
+gives a horizontal flag. Successive translates of the source
+Baker-Akhiezer section give the oper flag. The zeros of the cleared
+top Wronskian recover the target positions, and the proper minors give
+the $QQ$-system \eqref{eq:ers-ba-qq}. Theorem~\ref{thm:oval-three-sites}
+computes the graded site divisors where the cleared proper wedges
+are nowhere zero. Corollary~\ref{cor:oval-three-bethe} gives the Bethe
+equations at separated simple roots. Their twists depend on the
+marked divisor. The open problem is to construct Bethe vectors or
+Baxter operators on this same permutation space which recover these
+minors and account for the marking.
+
+For $N=2$ the fixed-position equations reduce to a quadratic in one
+momentum. Its two generic solutions give two spectral lines on the same
+genus-two cover. Section~\ref{sec:amsreader-picard} reconstructs the
+two-point Abel divisor for each line and compares its norm with the
+dynamical Picard parameter of oval~2.
+
+For the quantized particles, Theorem~\ref{thm:ers-laumon-all-ranks}
+proves the stationary affine Laumon eigenfunction equation in the
+homogeneous cyclic chamber at generic shift, coupling, and ordered
+spectral weights, as proposed in \cite[Conjecture~1.14]{QEllShiraishi}.
+Theorem~\ref{thm:ers-wilson-all-ranks} identifies the normalized
+stationary full Wilson polynomial at the same framing with the entire
+joint energy polynomial, coefficientwise in $p$, for every $N\ge2$.
+
+\subsection{Fixed sites and the spectral cover}
+\label{sec:diamond-ers}
+At oval 3 the ordinary elliptic RS variables are positions
+$z_i\in \mathcal{E}_\tau$ and multiplicative momenta $Y_i$. Fix the sites and
+a second, auxiliary particle configuration $(t_a,V_a)$ on the same
+elliptic curve. Write $\theta$ for the odd theta function and put
+\[
+ H_k(z,Y)=\sum_{|I|=k}\prod_{i\in I,\,j\notin I}
+ \frac{\theta(z_i-z_j+\eta)}{\theta(z_i-z_j)}
+ \prod_{i\in I}Y_i .
+\]
+The classical problem is $H_k(z,Y)=H_k(t,V)$ for every $1\le k\le N$.
+Assume nonzero momenta, nonvanishing theta ratios, simple spectrum
+and branch points on the generic normalized cover, and the nonspecial
+Abel chart. On this locus both a determinant of shifted sections and a
+finite spectral problem describe the same level.
+
+\subsection{The Baker-Akhiezer difference oper}
+\label{sec:ers-geometric-oper}
+There are two copies of the elliptic curve in this construction. The
+eigenvalue lies over the spectral parameter $u$ of the particle matrix.
+The oper lives on the curve of the Baker-Akhiezer argument $x$, on
+which transport uses the translation $T(x)=x-\eta$. To pass from one
+to the other we evaluate a family of sections at marked spectral points
+\cite{KricheverZabrodinRS,ArchiveECM}.
+
+Let $\pi:C\to\mathcal E_\tau$ be the smooth normalized characteristic
+cover of $(t,V)$, of genus $N$ on the locus under consideration, and
+let $\mathcal M_0$ be its degree-$(N-1)$ spectral line. Write
+$B_x=\mathcal O_{\mathcal E_\tau}([x]-[0])$ using the rigidified
+Poincar\'e family. The spectral eigenvalue $\lambda$ is a meromorphic section
+of $\pi^* B_\eta$, with a unique simple pole at the distinguished
+point $P_+$ over $u=0$. Off the divisor $D_t=\sum_j[t_j]$,
+the space of sections of $\mathcal M_0(P_+)\otimes\pi^* B_x$ is
+one-dimensional. Prescribe leading coefficient one at $P_+$ and
+denote the resulting section by $\psi_0(x,P)$.
+Choose $N$ distinct regular points $P_a$ away from the zeros and poles of
+$\lambda$, and write $u_a=\pi(P_a)$.
+
+\begin{definition}\label{def:oval-three-ba-oper}
+The marked Baker-Akhiezer Miura difference oper associated to these
+data is the following $\mathrm{GL}(N)$ difference oper on the $x$-curve.
+Its bundle $V_{\rm ev}=\bigoplus_{a=1}^N V^{(a)}$ has fibers
+\[
+ V^{(a)}_x=\left.\bigl(\mathcal M_0(P_+)\otimes\pi^*B_x\bigr)\right|_{P_a}.
+\]
+Each $V^{(a)}$ is flat in $x$. In its period frame the two multipliers
+are $1,e^{2\pi i u_a}$. The inverse transport
+$A_x:(V_{\rm ev})_{x-\eta}\to (V_{\rm ev})_x$ multiplies the
+$a$th component by $\lambda(P_a)$, using
+$B_{x-\eta}\otimes B_\eta\simeq B_x$. Hence its twist in the period
+frames is $\operatorname{diag}(\lambda_1,\ldots,\lambda_N)$, where
+$\lambda_a$ is the framed value of $\lambda(P_a)$. The ordering marks the
+horizontal flag $F_{N-i}=\bigoplus_{a>i}V^{(a)}$.
+
+Set $s(x)=(\psi_0(x,P_a))_{a=1}^N$ and $\mathcal Ds(x)=A_xs(x-\eta)$.
+Require generic independence of $s,\mathcal Ds,\ldots,\mathcal D^{N-1}s$.
+The oper flag $V_i$ is the saturation in $V_{\rm ev}$ of the
+span of $s,\mathcal Ds,\ldots,\mathcal D^{i-1}s$ over the meromorphic functions. In particular $V_1$
+extends the line of $s$ through its poles. The graded oper maps are
+$\beta_i:T^*(V_i/V_{i-1})\to V_{i+1}/V_i$, induced by $A$.
+\end{definition}
+
+The identity $B_{x-\eta}\otimes B_\eta\simeq B_x$ makes each summand
+map holomorphic and invertible on the $x$-curve. Its scalar depends on
+the chosen spectral point. Thus each fixed ordered divisor supplies a
+split twisted oper, and the twists vary as one varies the divisor on
+the fixed particle level. Transport increases the index of the cyclic
+span by one. Saturation extends the inclusion through the isolated
+degeneracies, so that each $\beta_i$ is holomorphic everywhere and
+invertible at a generic point.
+
+Put $W_i=s\wedge\mathcal Ds\wedge\cdots
+\wedge\mathcal D^{i-1}s$. This is a meromorphic section of
+$\det V_i$. Each Pl\"ucker coordinate is a Wronskian of the
+corresponding evaluations. For the top exterior power put
+$\mathcal M=\mathcal M_0(NP_+-\sum_aP_a)$. The determinant calculation
+in Lemma~\ref{lem:amsreader-ba} gives
+\[
+ W_N=\det_{0\le j<N,\,1\le a\le N}
+ [\lambda_a^j\psi_0(x-j\eta,P_a)]
+ \ \propto\ \frac{\tau_{\mathcal M}(x)}{\tau_0(x)},\qquad
+ \tau_0(x)=\prod_j\theta(x-t_j).
+\]
+The zeros $D_z=\sum_j[z_j]$ of $\tau_{\mathcal M}$ specify the
+target positions on the split chart. Pushing multiplication by $\lambda$
+forward along $\pi$ recovers the particle matrix on this spectral
+line. Its characteristic coefficients are
+$(-1)^k H_k(z,Y)\theta(u-k\eta)/\theta(u)$.
+
+\begin{theorem}\label{thm:oval-three-sites}
+For the marked oper of Definition~\ref{def:oval-three-ba-oper}, suppose
+each cleared proper wedge $\tau_0W_i$ is nowhere zero as a vector
+of minors. Let $D_z$ be the target divisor given by the top determinant.
+Then the divisor of the $i$th graded oper map is
+\[
+ \operatorname{div}(\beta_i)=\delta_{i,1}\,T^*D_t+
+                                    \delta_{i,N-1}\,D_z .
+\]
+In rank two the sole oper map has four zeros counted with multiplicity,
+and every generically nonzero projection of the cyclic line to a flat
+summand has two zeros counted with multiplicity.
+\end{theorem}
+\begin{proof}
+Lemma~\ref{lem:amsreader-ba} makes $\tau_0W_i$ holomorphic in all
+coordinates. The hypothesis allows individual projected minors to vanish.
+Write $E_i=\operatorname{div}(W_i)$
+in $\det V_i$, with $E_0=0$. Then
+\[
+ E_i=-D_t\ (0<i<N),\qquad E_N=D_z-D_t .
+\]
+Indeed, clearing the common pole divisor gives a local generator of
+each proper determinant line. The class of $\mathcal D^{i-1}s$ in
+$V_i/V_{i-1}$ has divisor $E_i-E_{i-1}$. Its pullback is sent by
+$\beta_i$ to the class of $\mathcal D^is$, hence
+\[
+ \operatorname{div}(\beta_i)
+     =E_{i+1}-E_i-T^*E_i+T^*E_{i-1}
+     =\delta_{i,1}\,T^*D_t+\delta_{i,N-1}\,D_z .
+\]
+At rank two, $E_1=-D_t$ gives the cyclic line degree $-2$. A nonzero
+projection to a flat summand is a section of a line bundle of degree two.
+\end{proof}
+The sites of the first color are $t_j+\eta$, and those of the last
+color are $z_j$. For two particles both sets occur in the same equation
+in Figure~\ref{amsframe:spin}.
+
+For $0<i<N$, let $Q_i^+$ be the Pl\"ucker coordinate of $\tau_0W_i$
+on the first $i$ summands and $Q_i^-$ the coordinate obtained by
+replacing $P_i$ by $P_{i+1}$. Thus $Q_i^+$ measures where the oper
+subbundle $V_i$ meets the horizontal $F_{N-i}$. Applying the adjacent-minor identity
+\eqref{amsframe:rawqq} to the evaluation matrix gives the difference
+$QQ$-system at oval~3,
+\begin{equation}
+ \label{eq:ers-ba-qq}
+ \lambda_{i+1}Q_i^+(x)Q_i^-(x-\eta)
+ -\lambda_iQ_i^+(x-\eta)Q_i^-(x)
+  =\Lambda_i(x)Q_{i+1}^+(x)Q_{i-1}^+(x-\eta).
+\end{equation}
+Here $Q_0^+=Q_N^+=1$. We fix the scalar of the top theta section by
+$\tau_{\mathcal M}(x)=\tau_0(x)\det[\lambda_a^j\psi_0(x-j\eta,P_a)]$,
+with rows $j=0,\ldots,N-1$ and columns in marked order. The boundary factors are $\tau_0(x-\eta)$ at
+$i=1$ and $\tau_{\mathcal M}(x)$ at $i=N-1$, multiplied when $N=2$.
+The interior factors are one. This identity also checks the regular
+flag condition from projected minors. If its right hand side is
+nonzero at a zero of $Q_i^+$, the other coordinate $Q_i^-$ is
+nonzero there. If this holds at every such zero, the full cleared
+Pl\"ucker vector is nowhere zero. A simple admissible zero and its
+$+\eta$ translate eliminate $Q_i^-$ and give the geometric root
+equations. The individual $\lambda_a$ and $P_a$ vary with the eigenline.
+\subsection{An evaluation lemma for the ordinary elliptic ovals}
+\label{sec:amsreader-evaluation}
+The following proof of the determinant identity applies to both difference and
+differential Wronskians. Let $\pi:C\to \mathcal{E}$ be the smooth
+normalized characteristic cover of genus $N$, let $P_+$ be the
+distinguished pole sheet over the origin, and fix the source spectral
+line $\mathcal M_0$ of degree $N-1$. Write
+\[
+ B_x=\mathcal O_{\mathcal{E}}([x]-[0]),\qquad
+ \mathcal L_x=\mathcal M_0\otimes\pi^*B_x .
+\]
+For a degree-$N-1$ line $\mathcal A$ on $C$, denote by
+$\tau_{\mathcal A}(x)$ its determinant theta section. Its vanishing
+means $H^0(C,\mathcal A\otimes\pi^*B_x)\ne0$. Concretely, one can
+allow sufficiently many poles at $P_+$ to kill $H^1$ and take the
+determinant of the map from global sections to their principal parts.
+The two vector spaces have the same dimension by Riemann-Roch.
+Adding another permitted pole adds one principal-part coordinate to
+both sides, giving the same determinant section under the natural
+identification. For the split source,
+$\tau_0=\tau_{\mathcal M_0}\propto\prod_j\vartheta(x-t_j)$.
+
+\begin{lemma}\label{lem:amsreader-ba}
+Take distinct $P_1,\ldots,P_k\ne P_+$ and set
+$\mathcal M_k=\mathcal M_0(kP_+-P_1-\cdots-P_k)$. Suppose that on a
+dense open subset of the complement of the source theta divisor the sections $b_j(x,P)$
+of $\mathcal L_x(kP_+)$, $0\le j<k$, have successive pole orders
+$j+1$ at $P_+$, with nonzero leading coefficients independent of $x$
+in a fixed pole frame. With compatible frames at the evaluation points,
+\[
+ \det[b_j(x,P_a)]_{0\le j<k,\,1\le a\le k}
+       \ \propto\ \frac{\tau_{\mathcal M_k}(x)}{\tau_0(x)} .
+\]
+The constant depends on the chosen frames and the ordered points.
+\end{lemma}
+\begin{proof}
+Off the source theta divisor one has $H^0(\mathcal L_x)=
+H^1(\mathcal L_x)=0$, since the Euler characteristic is zero.
+Thus the principal-part map from $H^0(\mathcal L_x(kP_+))$ to the
+space of the $k$ polar coefficients is an isomorphism. The indicated
+sections have a triangular matrix in these coordinates, with
+constant nonzero determinant. Compare the two exact sequences for
+the effective divisors $kP_+$ and $D=P_1+\cdots+P_k$ by writing
+\[
+ 0\longrightarrow \mathcal L_x(kP_+-A)
+ \longrightarrow\mathcal L_x(kP_+)
+ \longrightarrow\mathcal L_x(kP_+)|_A\longrightarrow0,
+ \qquad A\in\{kP_+,D\}.
+\]
+For $A=D$ the quotient map is evaluation at the $P_a$. Taking the
+determinant of cohomology of the two sequences cancels the common
+middle term. The quotient of the evaluation determinant by the
+principal-part determinant is therefore the stated theta ratio.
+The equality extends meromorphically in $x$, retaining the
+multiplicities of the theta divisors.
+\end{proof}
+
+For eRS let $a(P)$ be the spectral eigenvalue. It takes values in
+$\pi^*B_\eta$ and has a simple pole at $P_+$ with regular values at
+the other points over zero. Let $\chi(x,P)$ be the unique section
+of $\mathcal L_x(P_+)$ with leading pole coefficient one. On the
+dense open set where all the translates exist, choose
+\[
+ b_j(x,P)=a(P)^j\chi(x-j\eta,P).
+\]
+The identity $B_{x-j\eta}\otimes B_\eta^j\simeq B_x$ explains why
+all rows have values in the required common line. If the leading
+coefficient of $a$ at $P_+$ is $r$, the leading polar coefficients
+are $1,r,\ldots,r^{k-1}$. The lemma therefore gives the shifted
+Wronskian, including its extension through an apparent pole of
+an individual translated row~\cite{ArchiveECM}.
+
+For eCM use the holomorphic momentum convention with coupling $\nu$.
+Write $a(P)$ for the additive eigenvalue and put
+$\Gamma(P)=a(P)/\nu+\vartheta'(u)/\vartheta(u)$, $u=\pi(P)$.
+On the lifted curve $\Gamma$ has principal part $N/u$ at $P_+$
+and is regular on the other sheets over zero. The additive period
+of $\Gamma$ compensates the period of $\chi$ in the spectral variable,
+so $\psi(x,P)=e^{x\Gamma(P)}\chi(x,P)$ has values in the fixed line
+away from $P_+$. Then $b_j=e^{-x\Gamma(P)}\partial_x^j\psi$ is again
+a section with leading term $N^j/u^{j+1}$. Its evaluation determinant
+is the Wronskian multiplied by $\exp(-x\sum_a\Gamma(P_a))$.
+This proves both identities in a common pole normalization.
+
+Finally let $u_a=\pi(P_a)$. In the chosen period frames the evaluated
+columns, after exponential stripping in the differential case, have
+multipliers $1$ and $e^{2\pi i u_a}$ in $x$. Multiplying either
+determinant by a single factor $\tau_0$ therefore produces a
+holomorphic degree-$N$ section. In particular the determinant can have
+only a simple pole at a simple source site even if several individual
+rows have poles. If $s_{k,b}$ are its cleared zeros, comparison of its
+$\tau$-multiplier with that of the product of $N$ odd theta functions
+gives
+\[
+ \sum_{b=1}^N s_{k,b}
+    =\sum_{j=1}^N t_j+\sum_{a=1}^k u_a\quad\text{in }\mathcal{E} .
+\]
+For $k=N$, prescribing the target positions specifies the top divisor
+and its Abel constraint. Conversely, on the nonspecial chart,
+Riemann-Roch gives a single section up to scalar of
+$\mathcal M_0(NP_+)\otimes\mathcal M_N^{-1}$, whose degree is $N$.
+Its divisor recovers the unordered evaluation points. Ordering them
+then supplies the horizontal marking for the smaller minors.
+\subsection{The Bethe equations of the evaluated flag}
+\begin{corollary}\label{cor:oval-three-bethe}
+Put $Q_i=Q_i^+$ and $T(x)=x-\eta$. At a simple zero $s$ of $Q_i$
+where the denominator below is nonzero, the marked flag satisfies
+\[
+ \frac{\lambda_{i+1}}{\lambda_i}\frac{Q_i(s+\eta)}{Q_i(s-\eta)}
+ =-\frac{\Lambda_i(s+\eta)Q_{i+1}(s+\eta)Q_{i-1}(s)}
+          {\Lambda_i(s)Q_{i+1}(s)Q_{i-1}(s-\eta)} .
+\]
+\end{corollary}
+\begin{proof}
+At $x=s$ only the second term on the left of \eqref{eq:ers-ba-qq}
+survives. At $x=s+\eta$ only the first survives. Cross-multiplication
+eliminates $Q_i^-(s)$ and gives the displayed equation.
+\end{proof}
+For $N=2$ one has $Q_0=Q_2=1$ and
+$\Lambda_1(x)=\tau_0(x-\eta)\tau_{\mathcal M}(x)$. Thus both prescribed
+position divisors enter a single root equation. The ratio
+$\lambda_2/\lambda_1$ is the ratio of spectral values at the two
+marked evaluation points determined by Abel inversion on the
+nonspecial chart. In product theta frames this is the four-site
+equation of Felder and Varchenko \cite[Theorem~4]{FVB}. Our $\eta$
+is their full step. Take the four fundamental evaluation points
+$t_1,t_2,z_1-\eta,z_2-\eta$ and choose their Bloch exponent $c$
+so that $e^{2\eta c}=\lambda_1/\lambda_2$. The factor of $Q_1$
+associated with the root $s$ contributes
+$\theta(\eta)/\theta(-\eta)=-1$ in the corollary. Their Bethe vectors
+are functions of a Cartan variable with values in the six-dimensional
+zero-weight space of four fundamental spins. Here the two-site
+permutation space has dimension two, and the spectral line determines
+the multiplier after the evaluation points have been ordered.
+\subsection{The particle matrix and its spectral coefficients}
+\label{sec:ers-spectral-coefficients}
+Use the odd theta function with periods $1,\tau$ in its argument and set $\Phi(v,u)=\theta'(0)\theta(v+u)/(\theta(v)\theta(u))$. For positions $z_j$ put
+\[
+ A_j=\prod_{k\ne j}\frac{\theta(z_j-z_k+\eta)}{\theta(z_j-z_k)},\qquad
+ L^{R}_{ij}(u)=\frac{\theta(-\eta)}{\theta'(0)}
+              \Phi(z_i-z_j-\eta,u)A_jY_j .
+\]
+The diagonal entry is $\theta(u-\eta)A_iY_i/\theta(u)$. The Frobenius elliptic Cauchy determinant in a subset $I$ of size $k$ gives
+\[
+ \det L^{R}_{I,I}(u)=\frac{\theta(u-k\eta)}{\theta(u)}
+ \prod_{i\in I,j\notin I}\frac{\theta(z_i-z_j+\eta)}{\theta(z_i-z_j)}\prod_{i\in I}Y_i.
+\]
+Indeed taking $x_i=z_i$, $y_j=z_j+\eta$ in the Cauchy identity gives the center argument $u+\sum_{i\in I}(x_i-y_i)=u-k\eta$. The diagonal Cauchy denominators cancel the prefactor. Each internal pair contributes the inverse of its two factors in $A_iA_j$, so only the boundary of $I$ survives. Summation with signs $(-1)^ka^{N-k}$ yields the full polynomial in $a$. At rank two, with $x=z_1-z_2$, let $A=\theta(x+\eta)/\theta(x)$ and $B=\theta(x-\eta)/\theta(x)$. Fixing $H_1=S$, $H_2=P$ gives
+\[
+ A Y_1^2-SY_1+BP=0,\quad Y_2=P/Y_1,\qquad
+ \det(aI-L^R)=a^2-a S\frac{\theta(u-\eta)}{\theta(u)}
+                         +P\frac{\theta(u-2\eta)}{\theta(u)}.
+\]
+The first equation is the two-sheeted fixed-position fiber. Off $S^2=4ABP$ either solution specifies its own spectral line. At a regular point of their common spectral cover a right eigenline is spanned, where nonzero, by $(L^R_{12},a-L^R_{11})^{\mathsf T}$. A divisor of its normalized section, plus the chosen covering and period data, is the object used in Abel inversion.
+\par\smallskip\noindent\textbf{The Felder permutation model and the fixed-position spectrum.}
+Fix the same $z,t,V,\tau,\eta$ for the entire spectral problem. Work
+on the $N!$-dimensional sector of $(\mathbb C^N)^{\otimes N}$ in which
+each color occurs once. Put $K_{aa}=V_a^{-1}$ and let
+$R_{ij}=R_{ij}(z_i-z_j,\eta,-t)$ be Felder's unitary face matrix.
+The commuting observables in this normalization are the inverses
+of the cyclic site transports,
+\begin{equation}
+ \label{eq:felder-permutation-observables}
+ Y_i^{\rm op}=R_{i,i+1}^{-1}\cdots R_{i,N}^{-1}(K^{(i)})^{-1}
+                   R_{i,1}^{-1}\cdots R_{i,i-1}^{-1}.
+\end{equation}
+The shift produced by a third distinct color leaves the difference of
+the two interacting color coordinates fixed. Thus dynamical
+Yang-Baxter becomes the unshifted identity on this sector, and
+unitarity and the common twist give commutativity. With
+$u=t_a-t_b$, $v=z_i-z_j$ and
+$\phi(v,u)=\theta'(0)\theta(v+u)/(\theta(v)\theta(u))$,
+the diagonal and exchange entries in row $(a,b)$ of $R_{ij}^{-1}$ are
+$\phi(u,\eta)/\phi(v,\eta)$ and $-\phi(u,-v)/\phi(v,\eta)$.
+These are the unitary elliptic Cherednik factors on the permutation
+orbit. Chalykh's minuscule substitution identity
+(\emph{Quantum Lax pairs via Dunkl and Cherednik operators},
+Proposition~6.13) \cite{Ch} gives a scalar $H_k(z,Y^{\rm op})$ independent of
+the auxiliary substitution variable. Evaluating at $z=t$ separates
+the identity row with unit diagonal crossings and vanishing exchanges,
+fixing that scalar to $H_k(t,V)$.
+
+At $\eta=0$ the transports act diagonally by permuted tuples of the
+$V_a$. A generic linear combination separates these tuples, so that
+simplicity persists on a generic open set. The level polynomials have
+degrees $1,\ldots,N$. Their leading forms have no common projective
+zero: for a proposed support $I$, the leading form of degree $|I|$
+has precisely one nonzero monomial. B\'ezout therefore gives $N!$
+points counted with multiplicity. The $N!$ distinct joint eigenvalue
+tuples realize every point on the generic reduced fiber.
+
+For $N=3$ the transports act in dimension six. Their three commutators
+and the three characteristic coefficients can be evaluated directly on
+the six color permutations.
+
+\subsubsection{From marked Bethe roots to a Felder permutation eigenline}
+\label{sec:ers-marked-eigenlines}
+\begin{definition}
+For fixed representation, sites, twists and boundary conditions, let
+$\mathcal B\subset\operatorname{End}(\mathcal H)$ be the commutative
+algebra generated by the site transports. For a character
+$\chi:\mathcal B\to\mathbb C$, its joint eigenspace is
+\[
+ \mathcal H_\chi=\{v\in\mathcal H\mid Bv=\chi(B)v
+                  \text{ for every }B\in\mathcal B\}.
+\]
+On the simple spectrum this is a line. Write $e_\chi$ for the
+projection onto this line along the other joint eigenlines.
+\end{definition}
+
+Apply this definition to \eqref{eq:felder-permutation-observables}.
+On the nonspecial chart, the particle point of $\mathcal H_\chi$
+determines an unordered Abel divisor on the normalized spectral curve.
+Choose an ordering for each divisor and fix the local frames of the
+minors. If $Q_{i,\chi}(x)$ is the resulting proper Baker-Akhiezer
+Wronskian, one can form the diagonal operator
+\[
+                 \sum_\chi Q_{i,\chi}(x)e_\chi .
+\]
+This formula uses the solved spectral problem. Can a trace in an
+auxiliary representation construct the same functions from the fixed
+site data, with their period multipliers and their dependence on the
+ordering? A Bethe-vector construction would give a complementary answer
+by recovering the eigenline from admissible roots and identifying which
+markings give the same line.
+
+The four-site comparison following Corollary~\ref{cor:oval-three-bethe}
+provides a two-particle test. A reduction of the dynamical evaluation
+modules must recover both permutation eigenlines and their individual
+transport eigenvalues for the same input data. For general $N$, the
+source and target divisors in \eqref{eq:ers-ba-qq} occur at opposite
+ends of the Dynkin diagram, and there are $N$ roots of each simple
+color. These counts suggest testing $N$ vector and $N$ dual vector
+elliptic evaluation modules. The required comparison must intertwine
+the site operators and recover the marked Wronskians of all $N!$
+generic eigenlines. Its limit as the step tends to zero is constrained
+by the normalization in Section~\ref{sec:diamond-transport-limit}.
+\subsection{Two elliptic Picard problems in rank two}
+\label{sec:amsreader-picard}
+The same Kronecker function occurs in the dynamical transfer matrix and
+in the ordinary Ruijsenaars Lax matrix. The two uses of this kernel
+can be distinguished by identifying the curve on which the unknown
+line bundle lives. The distinction is visible in two particles, before
+any limiting procedure.
+
+First take the determinant-one difference oper of oval~2 on
+$\mathcal{E}=\mathbb C/(\mathbb Z+\tau\mathbb Z)$ with translation
+$t_\gamma(v)=v+\gamma$. A fixed invariant line $F$ and a cyclic
+line $L$ have intersection divisor $D_B$ and oper divisor $D_{\rm op}$.
+The maps defining these divisors give
+\[
+ \mathcal O(D_B)=L^{-1}\otimes F^{-1},\qquad
+ \mathcal O(D_{\rm op})=L^{-1}\otimes(t_\gamma^*L)^{-1}.
+\]
+Equality denotes isomorphism of line-bundle classes. For a lift
+preserving $F$ holomorphically and invertibly, a nontorsion translation
+forces $\deg F=0$. Indeed $[t_\gamma^*F\otimes F^{-1}]=-\deg(F)[\gamma]$
+in the Abel group of $\mathcal{E}$. Take two sites of weight one at $\xi_1,\xi_2$.
+The degree-two oper divisor gives $\deg L=-1$, and the first equality gives a single Bethe point
+$s$. Eliminating $L^{-1}$ between the two formulas yields
+\[
+ F^{-2}=\mathcal O(2D_B-D_{\rm op})\otimes L\otimes(t_\gamma^*L)^{-1}.
+\]
+In the convention $P_\lambda=\mathcal O_{\mathcal{E}}([-\lambda]-[0])$
+the point specifying this root line is therefore
+\[
+ \lambda_{\rm root}=\xi_1+\xi_2+\gamma-2s\qquad\text{in }\mathcal{E} .
+\]
+The term $\gamma$ in this expression comes from translation of a
+degree-minus-one line. In particular it persists even when both site
+weights are fundamental. A Cartan lift $F=P_a$ satisfies
+$-2a=\lambda_{\rm root}$, so up to four choices of $a$ determine the
+same root line~\cite{KZrank}.
+
+To obtain the dynamical coefficients, take the rigidified Poincar\'e
+line on $\mathcal{E}_v\times\widehat{\mathcal{E}}_\lambda$, where $\widehat{\mathcal{E}}=\operatorname{Pic}^0(\mathcal{E})$.
+Its restriction to each $\lambda$ has the meromorphic section
+\[
+ \Phi(v,\lambda)=\frac{\vartheta'(0)\vartheta(v+\lambda)}
+                       {\vartheta(v)\vartheta(\lambda)}
+ \, ,\qquad \operatorname*{res}_{v=0}\Phi(v,\lambda)=1,
+ \quad [\lambda]\ne0 .
+\]
+The residue fixes the section uniquely because a nontrivial flat line
+on $\mathcal{E}$ has no holomorphic sections. Translation $v\mapsto v+\tau$
+multiplies $\Phi$ by $e^{-2\pi i\lambda}$. Translation
+$\lambda\mapsto\lambda+\tau$ multiplies it by $e^{-2\pi iv}$.
+These two laws allow the Bethe point $s$ to remain fixed as $\lambda$
+varies through the base of the universal family.
+
+In this two-site problem the cancellation of the unwanted transfer
+term requires equality of meromorphic functions throughout the $\lambda$-curve,
+\begin{align*}
+ \frac{\vartheta(s-\xi_1-\gamma)\vartheta(s-\xi_2-\gamma)}
+      {\vartheta(s-\xi_1)\vartheta(s-\xi_2)}
+ \frac{\vartheta(\lambda+\gamma)}{\vartheta(\lambda-\gamma)}
+ \frac{g(\lambda)}{g(\lambda+2\gamma)}=1 .
+\end{align*}
+The two evaluations of $g$ are separated by the two weight steps of
+the diagonal transfer terms. For $g(\lambda)=e^{c\lambda}\vartheta(\lambda-\gamma)$
+the last two quotients multiply to $e^{-2\gamma c}$. The remaining
+equation sets the site quotient equal to $e^{2\gamma c}$. Thus $c$ fixes
+the Bloch framing, $s$ selects a Bethe solution, and $\lambda$ is
+still the argument of the meromorphic quantum state. The class
+$\lambda_{\rm root}$ specifies the pullback of this family to the
+chosen oper~\cite{FVB,KZrank}.
+
+Now fix the ordinary eRS positions $z_1,z_2$ and conserved values
+$H_1=S$, $H_2=P\ne0$. Denote the spectral variable on the base
+by $u$ and the fiber eigenvalue by $a$. Clearing the scalar theta
+denominator in the characteristic pencil gives
+\[
+ \vartheta(u)a^2-S\vartheta(u-\eta)a+P\vartheta(u-2\eta)=0 .
+\]
+Its discriminant in this frame is
+\[
+ \mathfrak d(u)=S^2\vartheta(u-\eta)^2
+      -4P\vartheta(u)\vartheta(u-2\eta).
+\]
+Both terms are sections of the same degree-two theta line. At a
+generic level their difference has two simple zeros away from $0$ and
+$2\eta$, where the leading and trailing coefficients vanish. Homogenizing
+the quadratic shows that the sheet with $a=\infty$ over $u=0$
+is regular when $S\vartheta(-\eta)\ne0$. It follows that the
+normalized double cover $\pi:C\to \mathcal{E}$ has two simple branch points.
+The Riemann-Hurwitz formula gives $2g(C)-2=2$, hence $g(C)=2$.
+Both momentum tuples on the generic fixed-position fiber thus give
+the same genus-two curve $C$.
+
+The line to reconstruct now belongs to $\operatorname{Pic}^{1}(C)$.
+On the regular split locus its direct image is the sum of the two
+flat position lines, and multiplication by $a$ on that direct image
+is the particle matrix. If $\mathcal M_0$ is the source line and
+$P_+$ the pole sheet over zero, the Abel inverse asks for
+\[
+ Q_1+Q_2\in C^{(2)},\qquad
+ \mathcal O_C(Q_1+Q_2)=
+       \mathcal M_0(2P_+)\otimes\mathcal M^{-1}.
+\]
+The right side has degree two. On a genus-two curve Riemann-Roch
+gives exactly one section up to scale whenever this line differs
+from $K_C$. Its zeros recover the unordered pair. Ordering them
+gives the two evaluations used in the flag~\cite{ArchiveECM}.
+On the other hand the fixed-position Hamiltonian equations
+amount, without choosing a sheet ordering, to the simple quadratic
+\[
+ A Y_1^2-SY_1+BP=0,\qquad Y_2=P/Y_1,\qquad
+ A=\frac{\vartheta(z_1-z_2+\eta)}{\vartheta(z_1-z_2)},\quad
+ B=\frac{\vartheta(z_1-z_2-\eta)}{\vartheta(z_1-z_2)} .
+\]
+Here $P$ fixes the determinant, and each momentum tuple gives its
+own spectral line and Abel divisor. Interchanging the two markings of
+one Abel divisor is a separate operation.
+
+The norm map gives a further intrinsic comparison. On the smooth
+double cover,
+\[
+ \det\pi_*\mathcal M=\operatorname{Nm}_{C/\mathcal{E}}(\mathcal M)
+                  \otimes\det\pi_*\mathcal O_C .
+\]
+Fixing the determinant of the direct image thus fixes the norm of
+$\mathcal M$. The connected kernel of the norm on
+$\operatorname{Pic}^0(C)$ has dimension $g(C)-g(\mathcal{E})=1$. It is the
+Prym variety of the cover. Prescribing the individual summands of
+the direct image imposes the additional fixed-position condition.
+If one tensors $\mathcal M$ by the pullback of the universal flat
+line $P_\lambda$, its norm changes by $P_\lambda^{\otimes2}$.
+Consequently such pullbacks preserve a chosen norm only at
+two-torsion points. This calculation separates the continuous
+dynamical parameter on $\widehat{\mathcal{E}}$ from the choice of a spectral
+line of given norm on $C$, even though both families have one
+complex dimension in this example.
+
+
+\subsection{The nodal and differential limits to ovals 5 and 6}
+\label{sec:limit-3-5}
+For $3\to5$ let $p=e^{2\pi i\tau}\to0$ with $X_i=e^{2\pi i z_i}$,
+$t=e^{2\pi i\eta}$ and $Y_i$ fixed. Each factor in $H_k$ becomes
+\[
+ \frac{\sin\pi(z_i-z_j+\eta)}{\sin\pi(z_i-z_j)}
+ =t^{-1/2}\frac{tX_i-X_j}{X_i-X_j}.
+\]
+The chosen lift of $\eta$ fixes the half-power. The normalized
+spectral factor $\theta(u-k\eta)/\theta(u)$ in a $k$th principal
+minor tends to $\sin\pi(u-k\eta)/\sin\pi u$. At the point
+$e^{2\pi iu}=0$ of the normalized nodal curve its value is $t^{k/2}$.
+The resulting characteristic coefficients are those of tRS in oval~5
+at $q=t^{-1}$, $\xi_i=X_i$, $p_i^{(5)}=t^{1-N/2}Y_i$.
+At the level of marked flags the nodal limit also retains the gluing
+of the spectral line above the node. Comparison of a proper
+Baker-Akhiezer minor with a polynomial minor uses this marking.
+
+On $3\to6$ keep the elliptic curve fixed, set $\eta=\nu\epsilon$ and
+write $\zeta_A(v)=\theta'(v)/\theta(v)$. Use superscripts $R,C$ for the
+eRS and eCM coordinates. For the marked comparison set
+$u_R=-u_C$, $x_R=-x_C$, $z_j^C=-z_j^R$ and $t_j^C=-t_j^R$,
+preserving the order of both site tuples. On the holomorphic chart take
+$Y_j=\exp\{\epsilon[p_j-\nu\sum_{k\ne j}\zeta_A(z_j^R-z_k^R)]\}$.
+Then $A_jY_j=1+\epsilon p_j+O(\epsilon^2)$ and
+\[
+ \frac{L^R(-u_C;z^R,Y)-I}{\epsilon}-\nu\zeta_A(u_C)I
+ \longrightarrow L^C(u_C;z^R,p)^{\mathsf T}
+                  =L^C(u_C;z^C,p).
+\]
+Here $L^C_{ii}=p_i$ and $L^C_{ij}=\nu\Phi(z_i-z_j,u_C)$ for $i\ne j$.
+The diagonal limit follows from the odd theta quotient, and the
+off-diagonal limit uses $-\Phi(v,-u)=\Phi(-v,u)$.
+The source matrix has the same limit with $(t^R,h)$ in place of
+$(z^R,p)$, choosing the source momenta by the same exponential formula.
+
+The normalized pencil in this display differs from the reflected
+eRS pencil by an affine change of its eigenvalue and a nonzero
+scalar. It therefore uses the same cokernel line for $\epsilon\ne0$.
+Work on a smooth spectral family with regular ordered evaluation
+points, a continuing distinguished pole sheet and compatible local
+pole frames. Spectral inversion $\iota:u_C\mapsto -u_C$ pulls back
+$B_{x_R}$ to $B_{-x_R}=B_{x_C}$ as rigidified lines. It pulls back the
+split source and target summands $B_{-t_j^R}$ and $B_{-z_j^R}$ to
+$B_{-t_j^C}$ and $B_{-z_j^C}$, respectively. Off the source divisor, the
+spaces of sections with the prescribed simple pole form a line in the
+family by cohomology and base change. Normalization by the pole
+coefficient then gives the stripped eCM sections at $\epsilon=0$.
+The $x$-multipliers $(1,e^{2\pi i u_a^R})$ of the stripped eRS
+column pull back to $(1,e^{-2\pi i u_a^R})=(1,e^{2\pi i u_a^C})$.
+
+At a regular limiting point $P_a$ over $u_a^C$, the reflected eRS
+eigenvalue in the compatible frame is
+\[
+ \lambda_{R,a}=1+\eta\gamma_a+O(\eta^2),\qquad
+ \gamma_a=\frac{\lambda_{C,a}}{\nu}+\zeta_A(u_a^C).
+\]
+The eRS inverse transport $x_R\mapsto x_R-\eta$ becomes
+$x_C\mapsto x_C+\eta$ with this same multiplier. For
+$\mathsf T_af(x_C)=\lambda_{R,a}f(x_C+\eta)$ the row operator
+$\eta^{-j}(\mathsf T_a-1)^j$ tends to $(\partial_{x_C}+\gamma_a)^j$.
+These row operations give the exponential-stripped Wronskians at
+oval~6. On the chart where the limiting proper rows have their
+prescribed ranks, they give the differential oper flag as well.
+Section~\ref{sec:diamond-transport-limit} treats the finite site
+transports in their own fixed site convention.
+
+\subsection{Quantizing the elliptic Ruijsenaars particles}
+\label{sec:quantum-3}
+Let the particle positions $X_i=e^{2\pi i z_i}$ vary and write $p=e^{2\pi i\tau}$.
+Quantization in these coordinates sends a momentum to a shift
+$(T_i f)(X)=f(X_1,\ldots,q_sX_i,\ldots,X_N)$.
+Thus $T_iX_j=q_s^{\delta_{ij}}X_jT_i$. The interaction $t=e^{2\pi i\eta}$
+and the shift $q_s$ are independent. A meromorphic wavefunction may be written
+in a local trivialization on the multiplicative cover, where the shifts also
+act on its Bloch prefactor. Put $\Theta_p(v)=(v;p)_\infty(p/v;p)_\infty$,
+where $(v;p)_\infty=\prod_{k\ge0}(1-p^kv)$. In the Macdonald normalization,
+with every shift ordered to the right, the commuting operators are
+\begin{equation}
+ \mathsf D_r(p)=t^{\binom r2}\!
+ \sum_{|I|=r}\!
+ \prod_{i\in I,\ j\notin I}
+ \frac{\Theta_p(tX_i/X_j)}{\Theta_p(X_i/X_j)}
+ \prod_{i\in I}T_i,\qquad 1\le r\le N .
+ \label{eq:quantum-ers-family}
+\end{equation}
+Ruijsenaars' elliptic identities give $[\mathsf D_r,\mathsf D_s]=0$
+\cite{QEllRuij}. The joint spectral problem is $\mathsf D_r\Psi=E_r\Psi$.
+Here $\mathsf D_N=t^{\binom N2}\prod_i T_i$ measures the center-of-mass
+character. Freezing the shifts to commuting multiplicative momenta recovers
+the subset symbols of the classical Hamiltonians, up to the scalar chosen
+for each $r$. The degeneration $p\to0$ sends each coefficient factor to
+$(1-tX_i/X_j)/(1-X_i/X_j)$ and gives the trigonometric Macdonald family.
+
+For a partition $\lambda$ of length at most $N$, let $P_\lambda$ be its
+monic Macdonald polynomial in $N$ variables. At $p=0$ the spectral tuple
+is $E_r(0)=e_r(t^{N-1}q_s^{\lambda_1},\ldots,q_s^{\lambda_N})$.
+For $0<|q_s|<1$ and $t^k\notin q_s^{\mathbb Z}$, $1\le k<N$,
+Langmann-Noumi-Shiraishi construct symmetric joint eigenfunctions
+$P_\lambda(X;p)=P_\lambda(X)+O(p)$ and eigenvalues holomorphic near $p=0$.
+The wavefunctions converge near the unit torus for sufficiently small $|p|$.
+They also construct an asymptotically free branch with generic multiplicative
+spectral parameters $s_i$, in the chamber where $|X_{i+1}/X_i|$ and
+$|pX_1/X_N|$ are sufficiently small and $s_j/s_i\notin q_s^{\mathbb Z}$
+for $i<j$ \cite[Thms.~2.3, 2.7]{QEllLNS}. The choice of chamber or symmetry
+condition is part of specifying a spectral problem. Section~\ref{sec:mirror-ers-schur}
+constructs a wave that also solves the pencil of oval~2 at $t=q_s$.
+At generic coupling, Section~\ref{sec:mirror-ers-label-transform}
+compares the polynomial bases in rank two.
+Corollary~\ref{cor:ers-ordinary-chamber-rank} gives the obstruction
+for a common wave with the usual chamber expansion in any rank.
+
+There is a short way to read the eigenvalue from the wavefunction in the
+convention of \eqref{eq:quantum-ers-family}. Put
+$x^0=(t^{N-1},t^{N-2},\ldots,1)$.
+Assume the eigenfunction is regular at all the shifted evaluation points
+and nonzero at $x^0$, and that the denominators are regular.
+If $i\in I$ with $i>1$ and $i-1\notin I$, the numerator for $(i,i-1)$
+is $\Theta_p(1)=0$. Only $I=\{1,\ldots,r\}$ survives. Its coefficient
+telescopes to give
+\begin{equation}
+ E_r=t^{\binom r2}
+ \prod_{i=1}^r\frac{\Theta_p(t^{N-i+1})}{\Theta_p(t^{r-i+1})}
+ \frac{\Psi(q_sx^0_1,\ldots,q_sx^0_r,x^0_{r+1},\ldots,x^0_N)}{\Psi(x^0)} .
+ \label{eq:quantum-ers-specialization}
+\end{equation}
+This proves the specialization formula for any joint eigenfunction satisfying
+these evaluation hypotheses. It is the wavefunction ratio in
+\cite[(1.9)]{QUpInoz} and \cite[Theorem~3.10]{IntroReview}, in the present scalar normalization and
+$\mathrm{GL}(N)$ coordinates. Removing the overall power of $\prod_i X_i$
+gives the corresponding central-character convention.
+
+For example, when $N=2$ a state $X_2^L f(v)$, $v=X_1/X_2$, has
+$E_2=tq_s^L$. Its first equation reads
+\[
+ \frac{\Theta_p(tv)}{\Theta_p(v)}f(q_sv)
+ +q_s^L\frac{\Theta_p(t/v)}{\Theta_p(1/v)}f(q_s^{-1}v)=E_1 f(v).
+\]
+Setting $v=t$ kills the second shift. For $L=0$, $p=0$ the constant
+solution gives $E_1=1+t$, in agreement with the empty partition.
+For $p\ne0$ the specialization determines the energy once the
+normalized function is known.
+
+\subsubsection{Stationary eigenfunctions and finite-dimensional specializations}
+Write $Q=q_s$, $\phi=(1,0,\ldots,0,-1)$ and let $\lambda$ be a
+dominant integral $\mathrm{GL}(N)$ weight. A determinant twist extends
+the polynomial normalization to symmetric Laurent polynomials. The
+stationary eigenpair has the expansions
+\[
+ \begin{aligned}
+ \Psi_\lambda(X;p)&=P_\lambda(X;Q,t)+\sum_{j\ge1}p^j F_{\lambda,j}(X),\\
+ E_{r,\lambda}(p)&=e_r(t^{N-1}Q^{\lambda_1},\ldots,Q^{\lambda_N})
+                       +\sum_{j\ge1}p^j\epsilon_{r,\lambda,j}.
+ \end{aligned}
+\]
+In the normalization of \cite[Prop.~2.1, Thms.~2.2--2.3]{QEllLNS}
+the coefficient of the monomial symmetric function $m_\lambda$ in each
+$F_{\lambda,j}$ vanishes. A monomial of dominant weight $\mu$ can occur
+only if $|\mu|=|\lambda|$ and $\mu\le\lambda+j\phi$ in dominance
+order. Thus each coefficient has finite Laurent support. For a
+partition $\lambda$, $(X_1\cdots X_N)^jF_{\lambda,j}$ is a
+polynomial. Homogeneity gives the exact central eigenvalue
+$E_{N,\lambda}=t^{\binom N2}Q^{|\lambda|}$.
+
+To compute the first correction, write
+$\mathsf D_r(p)=\sum_{j\ge0}p^j\mathsf D_{r,j}$. Let $L_\lambda$
+extract the coefficient of $P_\lambda$ in the Macdonald basis and
+rescale the wave by a scalar series so that $L_\lambda\Psi_\lambda=1$.
+With $F_{\lambda,1}$ now in this normalization, projection of the
+first-order equation gives
+\[
+ \epsilon_{r,\lambda,1}=L_\lambda(\mathsf D_{r,1}P_\lambda),\qquad
+ (\mathsf D_{r,0}-E_{r,\lambda}(0))F_{\lambda,1}
+       =(\epsilon_{r,\lambda,1}-\mathsf D_{r,1})P_\lambda .
+\]
+For $N=2$, $\lambda=0$, the product for $\Theta_p$ gives
+$\mathsf D_{1,1}1=C(v+1+v^{-1})$, where
+$C=-(t-1)^2(t+1)/t$ and $v=X_1/X_2$. Since
+$P_{(1,-1)}=v+v^{-1}+(1+Q)(1-t)/(1-Qt)$, we obtain
+\begin{equation}\label{eq:ers-empty-partition-energy}
+ E_{1,0}(p)=1+t-
+ p\,\frac{(t-1)^2(t+1)(t-Q)}{t(1-Qt)}+O(p^2),
+ \qquad E_{2,0}=t .
+\end{equation}
+The first correction is generically nonzero even with the spectral
+label held fixed.
+
+The asymptotically free solution has leading shift character
+$T_i\chi=t^{i-N}s_i\chi$ and $E_r=e_r(s_1,\ldots,s_N)+O(p)$
+\cite[Thm.~2.7]{QEllLNS}. To compare its $p=0$ expansion with
+oval~5, denote its coordinates by $Y_i$ and put
+$Y_i=X_{N+1-i}$, $s_i=b_{N+1-i}$. The small ratio
+$Y_{i+1}/Y_i$ becomes $X_{N-i}/X_{N+1-i}$ and the same character
+satisfies $T_{X_j}\chi=t^{1-j}b_j\chi$. This identifies both the
+order of expansion and its leading term. Formula
+\eqref{eq:quantum-ers-specialization} computes a scalar away from
+poles of the specialization and zeros of the denominator.
+
+There is a separate finite spectral problem on the trace-zero Cartan.
+In Hasegawa's normalization, level $c=\ell\in\mathbb Z_{>0}$ gives
+$t=Q^{-\ell/N}$ on chosen logarithmic lifts. The operators with
+shifts projected to this Cartan preserve symmetric theta sections of
+level $\ell$ \cite[\S6]{HasegawaRS}. The restricted matrices commute,
+and on their simple locus diagonalization gives joint eigenvalues in a
+finite space. For the elliptic quantum group realization on the
+zero-weight space of the symmetric power of degree $N\ell$, Billey's
+nested Bethe ansatz gives eigenvalues of the first Ruijsenaars operator
+\cite{BilleyRS}. Neither specialization asserts completeness for
+arbitrary Bloch data.
+
+\subsubsection{Affine Laumon spaces and the quantum affine action}
+\label{sec:ers-laumon-K}
+Let $\mathcal L_{\mathbf d}$ be the moduli space of rank-$N$ framed
+parabolic sheaves on $\mathbb P^1\times\mathbb P^1$ with a periodic
+full flag along one coordinate line and degrees $\mathbf d$.
+Write $T$ for the framing torus times the two surface rotations,
+and $R(T)$ for its representation ring. The geometric representation
+uses all degrees at once.
+
+\begin{definition}\label{def:ers-laumon-module}
+The localized affine Laumon module is
+\[
+ K_{\rm loc}=\bigoplus_{\mathbf d\ge0}
+ K_T(\mathcal L_{\mathbf d})\otimes_{R(T)}\operatorname{Frac}R(T).
+\]
+A simple Hecke correspondence relates two flags that agree away from
+one color, where the quotient is a length-one sheaf. Pullback,
+tensoring with powers of its tautological line, and pushforward
+along the second projection give operators between the degree summands.
+\end{definition}
+
+The following identification is due to Negu\c{t}
+\cite[Theorem~1.1]{LaumonVerma}.
+\begin{theorem}\label{thm:ers-laumon-verma}
+Under the geometric action of
+$U_q(\widehat{\mathfrak{gl}}_N)$, $K_{\rm loc}$ realizes the
+universal Verma module over the equivariant coefficient field.
+The degree-zero class is the extremal vector.
+\end{theorem}
+The proof constructs the root operators by correspondences, identifies
+them with shuffle-algebra operators, and identifies the module generated
+by the degree-zero class. In particular the degree and weight gradings
+agree. In ordinary equivariant cohomology Feigin, Finkelberg, Negu\c{t} and
+Rybnikov construct the affine Yangian action and compute its matrix
+coefficients in the fixed-point basis \cite{LaumonYangian}. In $K$-theory
+Tsymbaliuk constructs the quantum toroidal action and computes
+its matrix coefficients in the torus fixed-point basis in the cyclic
+type-$A$ presentation for $N>2$ \cite[\S4]{LaumonTsy}. This gives
+an affine Gelfand-Tsetlin description of the basis.
+Shen treats specialization of the equivariant parameters. Away from
+critical level the corresponding specialized $K$-group gives the
+contragredient dual Verma module, using a version of stable envelopes
+to control the lattice before specialization \cite[\S4]{LaumonShen}.
+
+\subsubsection{The affine Laumon wave and the Wilson-loop energies}
+\label{sec:ers-wilson-statements}
+There are two questions at finite rank. Does the affine Laumon series
+give the stationary eRS wave? Which equivariant insertion computes the
+eigenvalue of $\mathsf D_r(p)$? The first question concerns a surface
+defect with position variables $X_i$. The second concerns a line
+insertion in the bulk ADHM theory, with framing weights $a_i$.
+
+\paragraph{The surface defect.}
+For a multiplicative mass $\mu$, write
+$\Lambda_{-\mu}V=\sum_j(-\mu)^j\wedge^jV$. The equivariant Euler
+characteristic defined by localization is
+\begin{equation}
+ Z_K(\mathbf y;\mu)=\sum_{\mathbf d\ge0}\mathbf y^{\mathbf d}
+    \chi_T\!\left(\mathcal L_{\mathbf d},
+                 \Lambda_{-\mu}T^*\mathcal L_{\mathbf d}\right).
+ \label{eq:ers-laumon-character}
+\end{equation}
+Shiraishi identifies the fixed-point expansion with his non-stationary
+Ruijsenaars series
+\cite[Theorem~3.3 and Proposition~3.4]{QEllShiraishi}.
+Proposition~\ref{prop:laumon-genus-boundaries} realizes this character
+at $\omega=0$ in the two-parameter elliptic genus.
+
+\input{sections/wilson-shiraishi-conventions}
+
+Langmann, Noumi and Shiraishi construct the normalized stationary
+joint eigenfunction in the generic chamber and prove convergence
+under their parameter hypotheses \cite[Theorems~2.6--2.7]{QEllLNS}.
+Its identification with the normalized partition series is stated
+as a conjecture in \cite[\S7]{QEllLNS}. For the related little-string
+partition functions, Filoche, Hohenegger and Kimura compare the bulk
+and constant-term normalizations. Their recursion for cancellation of
+poles is checked in rank two for pairs of partitions of total size at
+most twelve \cite[(2.84)]{WilsonFHK}. This bound concerns the
+recursion for the normalization.
+
+\paragraph{Which insertion enters the energy?}
+Let $F$ be a bulk ADHM fixed point of instanton number $|F|$, with
+localization weight $w_F$ excluding $p^{|F|}$. Denote the framing
+character by $W=\sum_i a_i$ and the instanton character by $V_F$.
+The universal sheaf has character at the origin
+\[
+ \mathcal E_F=W-(1-e^{-\epsilon_1})(1-e^{-\epsilon_2})V_F .
+\]
+For a virtual character, set
+$\Lambda_z(\sum_\alpha n_\alpha e^\alpha)
+ =\prod_\alpha(1+ze^\alpha)^{n_\alpha}$. Define the bulk insertion by
+\[
+ \mathcal W_r(a;p)=\lim_{\epsilon_2\to0}
+ \frac{\sum_F p^{|F|}w_F\,[z^r]\Lambda_z(\mathcal E_F)}
+      {\sum_F p^{|F|}w_F}
+\]
+whenever the coefficientwise limit exists. Division precedes the
+limit because individual bulk weights have poles. At $p=0$ one has
+$\mathcal W_r(a;0)=e_r(a)$.
+
+In \cite[Conjecture~5.1]{QLowADHM} the proposed energy is described
+using $\wedge^r W$ for the \emph{constant} framing bundle. Taken
+literally, its normalized insertion is $e_r(a)$ at every $p$.
+This cannot give even the first energy at generic coupling, as
+\eqref{eq:ers-empty-partition-energy} shows. Replacing $W$ by
+$\mathcal E_F$ gives the fundamental insertion used in joint work with
+Bullimore and Kim \cite[(4.31)]{QEllBKK}. The
+fundamental $SU(N)$ loop in that paper divides the $U(N)$ insertion by the abelian
+factor \cite[(4.33)--(4.35)]{QEllBKK}
+\[
+ \mathcal A_1=
+ \frac{(p/t;p)_\infty(pt/Q;p)_\infty}
+      {(p;p)_\infty(p/Q;p)_\infty}.
+\]
+The second loop in rank three is obtained by charge conjugation
+\cite[(4.46)]{QEllBKK}. The summary in \cite[\S6.1.1]{QEllBKK}
+refers to (4.31) for the skew powers. The computation in \S4.4 of
+that paper specifies that higher insertions require a modification.
+
+For the full line we use the normalized $qq$-character of Hatsuda,
+Sciarappa and Zakany \cite[(B.25)--(B.30)]{WilsonHSZ}. Its contour
+includes an auxiliary partition as well as the $N$ bulk partitions.
+Divide by both partition functions in their (B.28), remove the common
+tree monomial, and put $z=-X^{-1}$, where $X$ here is their line
+variable. Write $\mathcal L_r(a;p)$ for the coefficient of $z^r$
+in its stationary limit. Then $\mathcal L_r(a;0)=e_r(a)$.
+The factor $(-1)^n$ in the first sum of their (B.30) reads
+$(-1)^\ell$ for the term indexed by $\ell$, as in the second sum.
+That equation proposes the exterior coefficients as the energies of
+their primed Hamiltonians. The calculation below compares them with
+\eqref{eq:quantum-ers-family} in the Macdonald normalization.
+
+\paragraph{A corrected finite-rank form of Conjecture~5.1 of \cite{QLowADHM}.}
+To specify the wave in terms of the affine Laumon spaces, use the series
+of \cite[Definition~1.2 and Proposition~3.4]{QEllShiraishi} with the
+interaction and framing fixed above. Write
+\[
+ f_\kappa(X;s,p)=
+ f^{\widehat{\mathfrak{gl}}_N}
+ (p^{\delta/N}X,p^{1/N}\mid s,\kappa\mid Q,Q/t).
+\]
+Here $\operatorname{CT}_X$ extracts the term independent of all
+relative positions at each degree in $p$. The geometric proposal in
+this normalization takes the following form.
+
+For generic ordered $s_i=t^{N-i}Q^{\lambda_i}$ the coefficientwise
+stationary limit exists by Theorem~\ref{thm:ers-laumon-stationary}.
+In the homogeneous chamber Theorem~\ref{thm:ers-laumon-all-ranks}
+identifies the joint eigenfunction
+\[
+ \Psi(X;s,p)=X^\lambda\lim_{\kappa\to1}
+       \frac{f_\kappa(X;s,p)}{\operatorname{CT}_X f_\kappa(X;s,p)},
+ \qquad
+ \mathsf D_j(p)\Psi=E_j(s;p)\Psi,\qquad 1\le j\le N .
+\]
+The comparison of the energies with insertions of the full Wilson
+line is a separate assertion.
+
+\begin{theorem}\label{thm:ers-wilson-all-ranks}
+Fix generic $Q,t$ and generic framing $a=s$ in the homogeneous
+chamber. For $N\ge2$ the normalized stationary full Wilson polynomial
+is the joint energy polynomial of elliptic Ruijsenaars,
+\[
+ \sum_{r=0}^N(-w)^r\mathcal L_r(s;p)
+    =\sum_{r=0}^N(-w)^r E_r(s;p).
+\]
+The identity holds coefficientwise in $p$. In particular for framings
+$s,s^\circ$ of equal determinant and invertible denominators,
+\[
+ \frac{E_r(s;p)}{E_r(s^\circ;p)}
+   =\frac{\mathcal L_r(s;p)}{\mathcal L_r(s^\circ;p)},\qquad 1\le r<N .
+\]
+For $r=1$ the right side also equals
+$\mathcal W_1(s;p)/\mathcal W_1(s^\circ;p)$.
+\end{theorem}
+
+Proposition~\ref{prop:wilson-stationary-moments} establishes the
+stationary limits of the insertions. Theorem~\ref{thm:wilson-folded-two}
+gives the direct two-particle proof. In rank three,
+\eqref{eq:wilson-three-energies} recovers both energies from two
+framing orbits. In arbitrary rank, restriction of the particle
+operators to a geometric progression gives
+\eqref{eq:wilson-particle-separated}, and interpolation on $N-1$
+orbits identifies all the coefficients.
+
+In the gauge-theory formulation one divides the full surface-defect
+partition function by the uninserted bulk partition function at
+finite second rotation, takes the stationary limit and restores the
+Coulomb character. For the affine Laumon numerator specified above,
+Theorem~\ref{thm:ers-laumon-stationary} shows that the two denominators
+have a regular, invertible ratio at every degree. Thus they give the
+same stationary eigenline in every rank.
+
+The determinant gives $E_N=\prod_i s_i$. On the generic chamber
+branch the normalized first eigenline is unique, and each commuting
+$\mathsf D_r$ preserves it. Thus the first equation suffices for the
+wave assertion once the stationary limit with the prescribed leading
+term has been established. It does not determine the higher Wilson
+coefficients. The comparison of energies can also be tested directly
+using the stationary particle eigenvalues of \cite{QEllLNS}, without
+any assumption on the surface-defect series.
+
+\paragraph{Evidence and scope.}
+At one instanton the residue calculation in Section~\ref{sec:ers-wilson-comparison} gives
+$\mathcal L_r=E_r+O(p^2)$ for every $r$ and $N$ in the normalization
+above. For $2\le r<N$ the difference from $\mathcal W_r$ depends on
+the framing even after division by the tree character. In degree one,
+\eqref{eq:wilson-fundamental-exact-factor} proves
+$\mathcal L_1=\mathcal W_1/\mathcal A_1$ to all orders.
+For $N=2$ the proof of the energy identity uses the polynomiality of
+the full five-dimensional line \cite[\S5]{WilsonKim} and a
+multiplicative application of the partition involution of Grekov and
+Nekrasov \cite[Appendix~A]{GN}. The same orbit equations determine the joint energies for $N\ge3$
+by Lemma~\ref{lem:wilson-orbit-uniqueness} and the particle
+specialization in \eqref{eq:wilson-fused-tail}.
+Equation~\eqref{eq:wilson-all-rank-curvature} proves the fundamental
+comparison to second order in $\log(t/Q)$ at every instanton degree. The ancillary files give the framings and degrees for independent
+higher-order comparisons.
+
+In joint work with Bullimore and Kim, the author tested the surface-defect equations in
+ranks two and three through total degree five in the respective
+fractional-instanton variables \cite[\S4.5]{QEllBKK}. A term $p^j$
+has balanced degree $(j,\ldots,j)$ and total degree $Nj$ in that
+grading. For the particle energies, \cite[(3.62), (4.49), Tables~7,
+8 and~12]{WilsonHSZ} give one-instanton fundamental formulas and
+numerical comparisons at selected quantized states. The successive
+truncations there are labeled up to $O(Q_{\rm 5d}^4)$. The large-rank comparison with quantum
+multiplication on ADHM spaces in \cite[Conjecture~5.4]{QLowADHM}
+is a separate question.
+
+The geometric correspondences give other spectral equations.
+Negu\c{t}'s Ext construction gives commutation relations in
+$K$-theory and a differential Calogero-Moser eigenfunction theorem
+in cohomology \cite[Theorem~1.5 and Propositions~2.55, 2.58, 2.61]{QEllNegut}.
+As explained in the introduction of that work, obtaining a difference
+equation from the trace requires identifying the $K$-theoretic Ext
+operator with a quantum affine intertwiner. The cohomological theorem
+does not supply the positive-mode identity below. For difference Toda equations and
+wall crossing on chainsaw varieties see \cite{LaumonBF,LaumonWall}.
+For the non-stationary series there are intertwiner and convergence
+results at specific parameters \cite{LaumonDIM,LaumonNS} and a
+level-two elliptic DAHA conjecture \cite[Conjecture~51]{LaumonAS}.
+The affine Laumon difference equation with four fundamental flavors
+in rank two \cite{QEllAH2}, its proposed higher-rank extension
+\cite{QEllAH3}, and the affine relativistic Toda theorem
+\cite{LaumonToda} concern different specializations.
+
+\subsubsection{The eigenfunction equation for the affine Laumon series}
+\label{sec:ers-laumon-wave-proof}
+We first take the stationary limit directly in the fixed-point formula.
+There are two useful expansions. Expanding in $p$ at fixed interaction
+keeps every relative position degree. Expanding in $t-1$ at fixed
+spectral weights keeps every elliptic degree. At $t=1$ the wave reduces
+to its leading character. At $t=Q$ the product in
+\eqref{eq:dell-equal-shift-laumon-product}, with the chamber order
+reversed here, gives the free-shift eigenfunction after conjugation.
+These specializations hold at generic framing before imposing a
+partition weight. We now allow the coupling to vary.
+
+\input{sections/laumon-cyclic-degrees}
+\input{sections/laumon-one-turn-poles}
+\input{sections/laumon-linearized-wave}
+\input{sections/laumon-rank-two-first-winding}
+
+\subsubsection{From three particles to arbitrary rank}
+\label{sec:ers-higher-rank-framings}
+\input{sections/laumon-rank-three-checks}
+\input{sections/laumon-higher-rank-framings}
+\input{sections/laumon-higher-rank-theta}
+\input{sections/laumon-higher-rank-induction}
+
+\input{sections/wilson-bulk-insertion}
+\input{sections/wilson-first-energy}
+\input{sections/wilson-first-comparison}

@@ -1,0 +1,112 @@
+\paragraph{The first framing-dependent correction in arbitrary rank.}
+There is an independent comparison for the fundamental line in every
+rank, at all instanton degrees. Keep the $s_i$ fixed and write
+$\delta=\log(t/Q)$. Then $E_1$ and $\mathcal L_1$ both have expansion
+\begin{equation}\label{eq:wilson-all-rank-curvature}
+ e_1(s)+\delta^2\sum_{d\ge1}\frac{p^d}{(1-p^d)^2}
+ \sum_{i<j}
+ \frac{s_i s_j(s_i+s_j)(1-Q^{-d})^2}
+ {(s_i-Q^{-d}s_j)(Q^{-d}s_i-s_j)}+O(\delta^3).
+\end{equation}
+In particular, the fundamental energy ratios agree modulo $\delta^3$
+for any two regular framings with nonzero tree denominators.
+We record the argument since it shows directly how the same pair of
+colors enters the two calculations.
+
+On the particle side the family of first energies is invariant under
+$t\mapsto Q/t$ at fixed $s$. For each pair $i<j$, put $y=X_j/X_i$.
+After stripping the leading character, the coefficients for shifting
+$i$ and $j$ contain $\Theta_p(y/t)/\Theta_p(y)$ and
+$\Theta_p(ty)/\Theta_p(y)$, respectively. Multiplication by a chamber
+unit $G(y)$ conjugates these factors to those at $Q/t$ if
+\[
+ \frac{G(y/Q)}{G(y)}=\frac{\Theta_p(ty/Q)}{\Theta_p(y/t)} .
+\]
+The logarithm on the right has zero position-constant term by the
+theta product. Divide its coefficient of $y^m$, $m\ne0$, by
+$Q^{-m}-1$ to obtain $\log G$. The equation for the other shift
+follows by replacing $y$ by $Qy$ and inverting. Taking the product
+over all pairs gives the asserted conjugation. It therefore
+suffices to compute the quadratic coefficient at $t=1$.
+
+Write $a=s_i$, $b=s_j$, $v=Q^{-d}$. By
+Proposition~\ref{prop:ers-laumon-linearized} the first variations of
+the normalized wave in the modes $y^d$ and $(p/y)^d$ are
+$A_+/(1-p^d)$ and $A_-/(1-p^d)$, where
+\[
+ A_+=\frac{(b-a)v}{(1-v)(b-va)},\qquad
+ A_-=\frac{(a-b)v}{(1-v)(a-vb)} .
+\]
+The first variation of the two corresponding operator factors has
+opposite signs and Fourier series
+$\sum_{d\ge1}(y^d-(p/y)^d)/(1-p^d)$ for the shift of $i$.
+At quadratic order only opposite root modes can give a constant.
+For each pair and width $d$, the second-order term of the operator
+on $1$ thus contributes $-(a+b)p^d/(1-p^d)^2$.
+Indeed the second logarithmic derivative has zero constant term
+and the remaining term is half the square of the first derivative.
+The two shifts on the first wave correction add
+$((a/v-bv)A_--(av-b/v)A_+)p^d/(1-p^d)^2$. Adding the two
+expressions gives the summand in \eqref{eq:wilson-all-rank-curvature}.
+
+For the bulk calculation put $q_1=Q^{-1}$, $q_2=e^\epsilon$, and
+$u=e^\delta$. At $u=1$ all partition weights are one. Under bulk
+division the multiplicities $n_{i,d}$ are independent with weights
+$(1-p^d)p^{dn}$ for $n\ge0$. In the insertion one has
+\[
+ E_F=e_1(s)+\epsilon\sum_{i,d}s_i(1-q_1^d)n_{i,d}
+       +O(\epsilon^2).
+\]
+Write $A$ and $B'$ for the first logarithmic derivatives in $\delta$
+of the same-color and mixed-color weights at $\delta=0$. Then
+\[
+ \begin{aligned}
+ A&=-\epsilon^{-1}\sum_{i,d}H_{n_{i,d}}+O(1),
+       &&H_n=\sum_{h=1}^n h^{-1},\\
+ B'&=\sum_{i,d}n_{i,d}\sum_{j\ne i}
+ \left(\frac1{1-s_j/s_i}-\frac1{1-q_1^{-d}s_j/s_i}\right)
+   +O(\epsilon).
+ \end{aligned}
+\]
+For the first equality the singular factors are the arm-zero weights
+$q_2^h$, $1\le h\le n_{i,d}$. For the second, mixed weights can
+be specialized at $q_2=1$ at generic framing. The box-box part
+of the mixed tangent character contains $1-q_2$ and disappears
+there. The remaining weights pair as $y,q_1/y$, whose logarithmic
+derivative is $(1-y)^{-1}-(1-y/q_1)^{-1}$. With
+$y=q_1^{-c}s_j/s_i$, summing from column $c=0$ to $d-1$ telescopes.
+
+If we retain only the same-color weights, the bulk expectation of
+$E_F$ is $e_1(s)\mathcal W_1^{(1)}(1;p)$ by independence and
+homogeneity. In rank one the normalized full-line polynomial is
+$1-w$ at framing~$1$. Indeed it has degree one by
+\cite[\S5]{WilsonKim}, constant term one, and leading term $-w$
+since each box ratio has leading coefficient one at infinity.
+Thus $\mathcal W_1^{(1)}(1;p)=\mathcal A_1$ by
+\eqref{eq:wilson-fundamental-exact-factor}.
+
+In the difference between the full bulk expectation and its same-color
+part there is no linear term after the stationary limit. At quadratic
+order the only survivor is the joint cumulant of $E_F,A,B'$.
+This follows by differentiating the normalized expectation twice.
+The terms containing two mixed first derivatives or one second
+mixed derivative have a factor $O(\epsilon)$ from the nonconstant
+part of $E_F$, and all their mixed weights are regular. The two
+orderings of $A,B'$ cancel the Taylor factorial. Independence leaves
+only a single multiplicity in each surviving cumulant. For a geometric
+multiplicity with parameter $z=p^d$ we have
+\[
+ \operatorname{Cum}(n,n,H_n)
+  =(z\partial_z)^2\bigl(-\log(1-z)\bigr)=\frac{z}{(1-z)^2}.
+\]
+Consequently each ordered pair contributes this last factor times
+$-s_i(1-v)((1-s_j/s_i)^{-1}-(1-s_j/(v s_i))^{-1})$ with
+$v=q_1^d$. Summing the two orientations gives the rational function
+in \eqref{eq:wilson-all-rank-curvature}. Dividing by $\mathcal A_1$,
+whose value at $\delta=0$ is one, gives the asserted full-line
+coefficient. All differentiations commute with the stationary limit
+here. At fixed degree the finite-rotation bulk coefficients and their
+quotients by the vacuum series are Laurent polynomials in $u$, with
+denominators independent of $u$. Stationary regularity at generic
+$u$ therefore removes their negative powers of $\epsilon$
+identically in $u$.

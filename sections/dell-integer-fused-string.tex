@@ -1,0 +1,93 @@
+\paragraph{Complementary subsets at arbitrary integer coupling.}
+Write $T=\Theta_\omega$ and put
+\[
+ H(z)=Q^{-(r+1)/2}\frac{T(Q^{r+1}z)}{T(z)},\qquad
+ v(z)=\frac{H(z)}{H(z/Q)},\qquad
+ u(z;\alpha,b)=\frac{H(z/(Q^r\alpha))}{H(z/(Q^r b))}.
+\]
+In particular $v(z)=v(Q^{-r}/z)$. For a list $O$ of independent
+characters take
+\[
+ W=(\alpha,Q\alpha,\ldots,Q^{r-1}\alpha,O),\qquad
+ W'=(b,Qb,\ldots,Q^{r-1}b,O),\qquad n=r+|O|.
+\]
+Define
+\[
+ A_j(W;\alpha,b)=
+ \sum_{\substack{I\subset W\\|I|=j}}
+       \prod_{z\in I}u(z;\alpha,b)
+       \prod_{z\in I,\,w\notin I}v(z/w),\qquad
+ U(W;\alpha,b)=\prod_{z\in W}u(z;\alpha,b).
+\]
+\begin{lemma}\label{lem:dell-integer-complement}
+For \(W,W'\) as above,
+\begin{equation}\label{eq:dell-fused-complement}
+ A_j(W;\alpha,b)=U(W;\alpha,b) A_{n-j}(W';b,\alpha)
+                      \qquad(0\le j\le n).
+\end{equation}
+In particular the common slots in $O$ may themselves form strings
+of length at most $r$ with generic origins. Since $v(Q)=0$, a
+nonzero summand selects an initial segment in each string. No two
+distinct slots of one such string have ratio $Q^{-r}$.
+\end{lemma}
+
+\begin{proof}
+First replace $Q^{r+1}$ by a generic coupling $t$ and put
+$H_t(z)=t^{-1/2}T(tz)/T(z)$, $v_t(z)=H_t(z)/H_t(z/Q)$.
+For an arbitrary list of $N$ slots the sums over $j$-element subsets
+with weights
+\[
+ \prod_{z\in I,w\notin I}v_t(z/w)\qquad\text{and}\qquad
+ \prod_{z\in I,w\notin I}v_t(w/z)
+\]
+are equal. Indeed these sums are the coefficients of the simultaneous
+shift of every slot once in the two products of ordinary elliptic
+Ruijsenaars operators of orders $j,N-j$, with shift $t/Q$ and
+coupling $t$. Only complementary shift sets contribute. Their cross
+factor is $H_t(z)H_t(Q/(tz))=v_t(z)$. This uses the usual
+commutativity of the ordinary elliptic Ruijsenaars operators \cite{QEllRuij}.
+
+Take a positive integer $h>r+j$ and use the list consisting of $O$
+together with $L=r+h$ slots
+$\alpha,Q\alpha,\ldots,Q^{L-1}\alpha$. At generic $t$ this is
+a regular specialization. In the first sum the selected string
+slots must be a prefix, since otherwise one factor is $v_t(Q)=0$.
+In the reversed sum they must be a suffix. The factors internal
+to the string for a prefix of length $s$ telescope to
+\[
+ \prod_{i=0}^{s-1}\prod_{l=s}^{L-1}v_t(Q^{i-l})
+ =\prod_{i=0}^{s-1}\frac{H_t(Q^{i-s})}{H_t(Q^{i-L})}.
+\]
+Reversing the order of the string gives exactly the same expression
+for a suffix of length $s$ in the reversed sum. Now specialize
+$t=Q^{r+1}$. The denominators in the telescoped expression are
+regular and nonzero since $s\le j<h=L-r$. If $s>r$ the numerator
+contains $H(Q^{-r-1})=0$. This order of specialization avoids
+indeterminate individual factors at distance $r$ in the long
+string. The factors involving $O$ are regular for generic $O$.
+
+Thus only the first $r$ string slots can be selected on the left
+and only the last $r$ on the right. Put $b=Q^h\alpha$. For every
+selected slot $z$ the $h$ extra unselected slots contribute
+\[
+ \prod_{i=r}^{r+h-1}v\bigl(z/(\alpha Q^i)\bigr)
+       =u(z;\alpha,b)\quad\text{on the left},\qquad
+ \prod_{i=0}^{h-1}v(\alpha Q^i/z)
+       =u(z;\alpha,b)\quad\text{on the right}.
+\]
+These identities also hold when $z$ belongs to the short string,
+by telescoping before specialization. We have obtained the equality
+between $A_j(W;\alpha,b)$ and the reversed sum on $j$ slots of $W'$
+with the same mass $u$. Both sides have multiplier $Q^{-(r+1)j}$
+under $b\mapsto\omega b$. Indeed each selected factor $u$ acquires
+$Q^{-(r+1)}$, including a slot $z=bQ^i$ on the right, and every
+factor $v$ is elliptic. Thus their difference is a meromorphic
+section on the momentum elliptic curve. It vanishes at the infinitely
+many distinct points $b=Q^h\alpha$ for generic $Q$, and hence
+vanishes identically.
+
+Finally $\prod_{z\in W'}u(z;\alpha,b)=U(W;\alpha,b)$. This holds
+on the common slots and on the two short strings in reverse order
+by $H(v)H(Q^{-r-1}/v)=1$. Taking complements of the $j$ selected
+slots of $W'$ gives \eqref{eq:dell-fused-complement}.
+\end{proof}

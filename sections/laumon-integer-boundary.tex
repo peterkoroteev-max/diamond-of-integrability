@@ -1,0 +1,248 @@
+\paragraph{Continuation to the boundary of the two-particle chamber.}
+\begin{proposition}\label{prop:ers-laumon-integer-strip}
+Assume that the two-particle Laumon wave agrees with the particle
+wave through $p^{k-1}$ at generic coupling. To prove agreement at
+$p^k$ it suffices to prove it at $1\le m\le k-1$ at generic coupling.
+The same conclusion follows if these coefficients agree at infinitely
+many $t=Q^{r+1}$ with $r\ge k$ and $Q,a$ generic.
+\end{proposition}
+To prove the proposition we continue the long-row formula at integer
+coupling. At winding $k$ the stable
+Laurent polynomial gives the actual Laumon coefficient for
+$m\ge k-r$, including negative $m$ when $r>k$. A coefficient
+with negative first cyclic degree is understood to vanish. This holds
+before the stationary limit. At the next exponent $m=k-r-1$ there is exactly
+one correction. It agrees with the correction on the particle side
+at every such $k$.
+
+To see this, keep the two partitions except for the length $L=m+j$
+of the first row and sum over the stable list of tails, $0\le j\le k$.
+Write $b$ for the length of the row below it, so $b\le k$. For a
+signed length use
+\[
+ H_A(d,n)=\prod_{i=d}^{d+n-1}h(AQ^i),\qquad
+ H_A(d,-n)=1/H_A(d-n,n)\quad(n>0),
+ \qquad h(v)=\frac{1-Q^{-r}v}{1-v}.
+\]
+At a removable common zero all binomials are canceled first.
+For a varying interval of nonnegative length $n$, telescoping leaves
+just $r$ factors at each end. This continues each stable term
+rationally in $Q^m$. At generic $a,\kappa$ the only factor for which
+an inadmissible first row can produce a singular unshifted self weight
+is the first self product with both indices in the top row. All other
+varying factors have a nontrivial framing or rotation character.
+The top self product has the polynomial continuation
+\[
+ \prod_{j'=1}^{L-b}h(Q^{-j'})
+   =\prod_{i=1}^r\frac{1-Q^{-(L-b)-i}}{1-Q^{-i}} .
+\]
+Thus an inadmissible tail with $1\le b-L\le r$ contributes zero.
+If $m\ge k-r$, these exhaust the inadmissible tails, including a
+negative first row. A zero first row is admissible only for an empty
+first partition. The raw sum
+therefore agrees with its stable expression throughout the stated
+range. The same argument applies at all lower windings in the
+constant-term division. The Laurent polynomiality and coefficientwise
+regularity proved above let us then specialize $\kappa=1$.
+
+At $m=k-r-1$ the only additional tail has $L=m$, $b=k$.
+All second-color boxes are in that row and the other $k$ first-color
+boxes must lie in the row below it. Thus the continued shape is
+$((m,k,k),\varnothing)$, with its formal first row retained even when
+$m\le0$. Its contribution must be subtracted. No lower winding
+requires such a subtraction at this $m$. At $\kappa=1$ the amount is
+\begin{equation}\label{eq:ers-integer-first-boundary}
+ \frac{Q^{-r(r+1)} c_k(a)}{H_1(0,r+1)H_a(0,r+1)} .
+\end{equation}
+For example $H_1(0,r+1)=\prod_{i=1}^r(1-Q^{-i})/(1-Q^i)$
+after cancellation. To verify the formula, the continued shape has
+box scalar $\beta^{-m-2k}$ and the following factors at finite
+rotation:
+\begin{align*}
+ &\frac{H_1(-k,k)}{H_1(0,r+1)}\,
+ H_{\kappa^2}(-m,k) H_{\kappa^{-2}}(0,k)\\
+ &\hspace{9mm}{}\times H_{\kappa/a}(0,k)
+ H_{a/\kappa^3}(-k,k) H_{a/\kappa}(-m,m).
+\end{align*}
+They follow by inserting the three rows in the two Nekrasov products.
+The middle self pair multiplies to $\beta^k$ since
+$h(v)h(Q^r/v)=\beta$. In the limit the same pairing gives
+$H_{1/a}(0,k)H_a(-m,m)H_a(0,r+1)=\beta^k$.
+Using $c_k(a)=\beta^{-k}H_1(-k,k)H_a(-k,k)$ proves
+\eqref{eq:ers-integer-first-boundary}.
+
+One can check this correction on the particle side without evaluating
+any instanton sum. Extend $c_n(A)$ as the Laurent polynomial in $Q^n$
+given by the one-row formula at $\kappa=1$. This continuation vanishes
+at $n=-1,\ldots,-r$, whereas a negative subscript in an actual
+Macdonald wave always gives zero. At $m=k-r-1$ the only discrepant
+term in the undivided coefficient of
+\eqref{eq:ers-laumon-pieri-target} is therefore
+$v_{k,-k}(a)c_{-r-1}(aQ^{-2k})$, with the latter factor continued.
+
+For completeness the extreme Macdonald coefficient is
+\[
+ v_{k,-k}(a)=c_k(a)\prod_{j=0}^{2k-1}B(aQ^{-j}),
+ \qquad B(z)=\frac{(tz-Q)(z-t)}{t(z-Q)(z-1)} .
+\]
+Here $B(z)=1+c_1(z)-c_1(Qz)$ is the coefficient of the lower
+Pieri step and $B(z)=B(Q/z)$. In the Macdonald basis one can exchange
+$a$ with $a^{-1}$ and the index $j$ of $\phi_{u+j}$ with $-j$.
+The change of basis sends the vector of index $j$ in the second
+framing to $b_j$ times the vector of index $-j$ in the first, where
+$b_0=1$ and $b_{j+1}=b_j B(aQ^{-j})$. The identity for $B$ makes
+multiplication by $z+z^{-1}$ commute with this change. The diagonal
+trigonometric energies, in units of $s_2$, change by the common factor
+$a$, so the same holds for every $L_n$ by the two recursions above.
+The resulting elliptic eigenvectors can differ by a scalar series
+with constant one. Lower winding has no component at displacement
+$2k$, so the extreme coefficient is unaffected. Finally
+$v_{k,k}(a^{-1})=c_k(a)$ by the negative boundary $m=-k$ and color
+exchange on the particle branch. This proves the formula.
+
+Using $t=Q^{r+1}$ in $B$ gives
+\[
+ \prod_{j=0}^{2k-1}B(aQ^{-j})
+ =\frac{H_a(-2k,2k)}{H_a(1-2k+r,2k)},\qquad
+ c_{-r-1}(aQ^{-2k})=
+ \frac{Q^{-r(r+1)}}{H_1(0,r+1)H_a(-2k,r+1)}.
+\]
+The remaining intervals cancel to give
+\eqref{eq:ers-integer-first-boundary}. For negative $m$ the same computation uses signed intervals for the
+mixed top-row factor. The two self intervals with opposite rotation
+powers must be paired before taking the limit. Deeper boundary
+coefficients can have several inadmissible tails.
+
+This reduces the generic induction to a finite set of positive modes
+which does not grow with the integer coupling. Suppose the wave is
+known through $p^{k-1}$, and take any $r\ge k$. The two stable
+polynomials are invariant under $x\mapsto a/(tx)$.
+For the particle polynomial this follows term by term from the
+one-row formula with $x$ replaced by $Q^l x$ and $a$ by $Q^{2l}a$.
+Thus each is a polynomial of degree at most $r$ in
+$x+a/(tx)$. Their values already agree at
+\[
+             m=k-r-1,\ k-r,\ldots,-1,0 .
+\]
+For $m<0$ use color exchange and lower winding, with zero outside
+the chamber. At the leftmost exponent use also
+\eqref{eq:ers-integer-first-boundary}. At $m=0$ use the identical
+constant-term normalization. This gives $r-k+2$ distinct interpolation
+values at generic framing. It suffices to compare
+\begin{equation}\label{eq:ers-laumon-interior-strip}
+              f_{k,m}\quad\text{for}\quad 1\le m\le k-1
+\end{equation}
+with their particle coefficients. Once these agree, the $r+1$ values
+determine the stable polynomial. All positive modes are then covered
+by the continuation above. If \eqref{eq:ers-laumon-interior-strip}
+holds generically at a given $k$, the argument applies to every
+$r\ge k$, an infinite set of couplings. Interpolation of each
+unscaled cyclic coefficient gives the wave identity at generic $t$,
+hence at every regular integer coupling, including $r<k$.
+At $k=1$ the list is empty. The framing exchange below gives a
+uniform proof for the whole list.
+
+The number of remaining conditions can also be seen by counting
+polynomials. Write $z=x+a/(tx)$ in this paragraph. At fixed $r\ge k$
+the difference of the two stable polynomials must be divisible by
+\[
+ \prod_{m=k-r-1}^{0}
+     \left(z-Q^m-\frac{a}{tQ^m}\right).
+\]
+The quotient has degree at most $k-2$. When $k\ge2$ this leaves
+$k-1$ scalar coefficients at this stage of the argument. Thus the
+proved boundary values and the involution alone do not force the
+positive-mode identity. For instance the finite list has five
+coefficients at $k=6$. The additional relation that fixes this
+quotient in every winding is the framing exchange.
+
+\paragraph{Induction by exchange of the two framings.}
+We now prove the wave identity without computing the individual
+exponents in \eqref{eq:ers-laumon-interior-strip}.
+\begin{proposition}\label{prop:ers-laumon-framing-induction}
+The termwise exchange of framings \eqref{eq:ers-laumon-pure-framing}
+implies the stationary wave equation at every winding for two
+particles, including all boundary modes.
+\end{proposition}
+\begin{proof}
+Fix a winding $k$. For every $0\le h\le k$, combining
+\eqref{eq:ers-laumon-pure-framing} with the involution of the Ext
+trace in the second framing gives the stable reflection with
+argument $\beta/(Qx)$ at $\beta=Q^{-r}$.
+Fix $r\ge2k$ for the rest of the integer-coupling argument and let
+$P_{h,a}(x)$ be the raw stable coefficient before one-row division.
+The continuation proved above applies throughout $m\ge-h$, and
+$P_{h,a}(Q^m)=0$ also for $h-r\le m<-h$. Thus expanding the
+rational coefficient at the other end of the cylinder gives
+\[
+ [p^h]F_a(1/y,p;\kappa)
+   =-\sum_{n\ge h+1}P_{h,a}(Q^{-n})y^n .
+\]
+The terms with $h+1\le n\le r-h$ vanish. At $n\ge r+1-h$ the
+stable reflection, with the one-row factor restored, gives
+$c_{-r-1}(\kappa)P_{h,\kappa^2/a}(Q^{n-r-1})$ in place of
+$P_{h,a}(Q^{-n})$. The series on the right now starts precisely
+at the first actual mode of the other framing. This proves the
+full raw reflection \eqref{eq:ers-laumon-integer-horizontal}
+through $p^k$. Divide in each original chamber by its own
+position-constant term. The quotient of these two scalar series,
+including the one-row factor, is regular at $\kappa=1$ after
+truncation. Indeed, evaluate the two normalized rational functions
+at a single generic $y$ where their initial terms are nonzero. Their
+coefficients are regular by stable Laurent interpolation, including
+along $a'=\kappa^2/a$, and their quotient recovers the scalar up to
+an invertible monomial in $y$. Its constant coefficient is nonzero.
+Thus the stationary reflection holds through the same winding, up
+to an invertible scalar series. Since $B_r(1/y)=-y^{-(2r+1)}B_r(y)$,
+this reflection sends $g_a(y)$ to $y^r g_a(1/y)$ in the other
+framing.
+
+We finish by induction on the winding, starting with the one-row
+trigonometric solution. Both normalized waves obey
+$f_a(p/y,p)=f_{1/a}(y,p)$. On the geometric side this exchanges the
+partition colors. On the particle side $\Theta_p(p/z)=\Theta_p(z)$
+exchanges the shift terms, and the normalized cyclic solution is
+unique. Indeed for a nonconstant relative mode $m$ the diagonal
+coefficient in increasing total cyclic degree is
+$aQ^{-m}+Q^m-a-1$. On the diagonal $m=0$ the energy is determined
+instead. Under cyclic exchange a coefficient at $(k,m)$ with $m<0$
+comes from winding $k+m<k$. Write $G_a(y)$ for the
+coefficient of $p^k$ in the geometric $g$ minus the particle $g$,
+assuming equality in the lower degrees. It is a Laurent polynomial
+by pole cancellation. Its negative powers vanish by cyclic exchange
+and lower-degree agreement of the two waves. Its constant term is
+zero as well. By the common normalization the difference of the two
+stripped waves has zero position-constant term. At the first discrepancy only
+$B_r(y)|_{p=0}$ multiplies the difference, and this is a polynomial
+with constant term one. These arguments apply also to $G_{1/a}$.
+The particle has its own reflection, since $y^r g_a(1/y)$ has the
+evaluation relations in the other framing and is a degree-$r$ theta
+section there. Its constant coefficient at $p=0$ is nonzero, so
+uniqueness in \eqref{eq:ers-integer-resonance} identifies that
+branch. On subtracting the normalized reflections, their scalar
+factors agree in lower degrees. Hence $y^r G_a(1/y)$ is a linear
+combination of $G_{1/a}(y)$ and the initial particle polynomial
+$[p^0]g_{1/a}(y)$. Both are polynomials. It follows that $G_a$ has
+degree at most $r$. The $r$ evaluation relations for $G_a$, together
+with $G_a(0)=0$, now give exactly the invertible Vandermonde system
+on the coefficients of $y,\ldots,y^r$ used in
+\eqref{eq:ers-integer-resonance}. Thus $G_a=0$.
+
+This holds at every $r\ge2k$. Each unscaled chamber coefficient is
+Laurent polynomial in $\beta$ on the geometric side and rational in
+$\beta$ on the particle side. Equality at these infinitely many
+couplings proves equality at generic coupling and at every regular
+integer specialization. Indeed the nonconstant cyclic coefficient at
+relative position $m\ne0$ is determined on the particle side by
+division by $aQ^{-m}+Q^m-a-1$. This is nonzero at generic $Q,a$
+and independent of $t$. At relative position zero the normalization
+fixes the wave coefficient and the equation determines the energy.
+\end{proof}
+This proves the wave assertion of Theorem~\ref{thm:ers-laumon-rank-two}.
+It also identifies the integer-coupling multiplier of the normalized
+Laumon section with the one determined in \eqref{eq:ers-integer-resonance}.
+Related wall-crossing formulas for the affine Laumon space compare
+stability conditions \cite[Section~4]{LaumonWall}. The exchange used
+here follows directly from the relative tangent character of each
+pair of partition tails. The proof does not identify the individual
+Wilson-loop insertions.

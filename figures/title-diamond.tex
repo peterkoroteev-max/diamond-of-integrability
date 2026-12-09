@@ -1,0 +1,35 @@
+% Title-page guide. Colors follow the position coordinate, as does each
+% downward-right chain of nodes. The two factors indicate variable types.
+\begingroup
+\definecolor{titleInk}{HTML}{263443}
+\definecolor{titleEdge}{HTML}{74808B}
+\definecolor{titleElliptic}{HTML}{50497E}
+\definecolor{titleEllipticWash}{HTML}{F0EDF8}
+\definecolor{titleMult}{HTML}{176566}
+\definecolor{titleMultWash}{HTML}{E6F4F0}
+\definecolor{titleAdd}{HTML}{8A5423}
+\definecolor{titleAddWash}{HTML}{FAF0DF}
+\def\titleOval#1#2#3#4#5#6{%
+  \node[model,draw=#4,fill=#4Wash] (v#1) at (#2,#3)
+    {\hyperref[sec:oval#1]{\shortstack[c]{%
+        {\color{#4}\sffamily\small #1\kern.5em\bfseries #5}\\[1.5pt]
+        {\color{titleInk}\small $#6$}}}};}
+\noindent\makebox[\linewidth][c]{%
+\begin{tikzpicture}[x=77pt,y=44.5pt,
+    model/.style={ellipse,minimum width=124pt,minimum height=40pt,
+      inner xsep=0pt,inner ysep=0pt,outer sep=.5pt,line width=.8pt},
+    limit/.style={->,>=stealth,draw=titleEdge,line width=.65pt,
+      shorten <=1.2pt,shorten >=1.2pt}]
+  \titleOval{1}{0}{4}{titleElliptic}{DELL}{\mathcal E_p\times\mathcal E_x}
+  \titleOval{2}{-1}{3}{titleMult}{dual eRS}{\mathcal E_p\times\mathbb C^\times_x}
+  \titleOval{3}{1}{3}{titleElliptic}{eRS}{\mathbb C^\times_p\times\mathcal E_x}
+  \titleOval{4}{-2}{2}{titleAdd}{dual eCM}{\mathcal E_p\times\mathbb C_x}
+  \titleOval{5}{0}{2}{titleMult}{tRS}{\mathbb C^\times_p\times\mathbb C^\times_x}
+  \titleOval{6}{2}{2}{titleElliptic}{eCM}{\mathbb C_p\times\mathcal E_x}
+  \titleOval{7}{-1}{1}{titleAdd}{rRS}{\mathbb C^\times_p\times\mathbb C_x}
+  \titleOval{8}{1}{1}{titleMult}{tCM}{\mathbb C_p\times\mathbb C^\times_x}
+  \titleOval{9}{0}{0}{titleAdd}{rCM}{\mathbb C_p\times\mathbb C_x}
+  \foreach \i/\j in {1/2,1/3,2/4,2/5,3/5,3/6,4/7,5/7,5/8,6/8,7/9,8/9}
+    \draw[limit] (v\i) -- (v\j);
+\end{tikzpicture}}\par
+\endgroup

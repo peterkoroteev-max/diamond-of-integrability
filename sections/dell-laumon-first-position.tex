@@ -1,0 +1,85 @@
+\begin{proposition}\label{prop:dell-laumon-first-position}
+For two particles with generic framing and generic $Q,t$, the
+bulk-normalized stationary affine Laumon wave of
+Conjecture~\ref{conj:apex-laumon-state} exists modulo $p^2$ and
+satisfies the full spectral pencil modulo $p^2$. This holds to every
+order in the momentum elliptic parameter $\omega$ and in every
+relative position mode.
+\end{proposition}
+
+\begin{proof}
+Use \(a,\beta,u,T,F_Z\) and the recurrence
+\eqref{eq:dell-rank-two-root-recurrence} of
+Section~\ref{sec:dell-rank-two-spectral-pencil}. Put
+\(F=F_1\) and \(G(x)=\left.Z\partial_ZF_Z(x)\right|_{Z=1}\).
+Write the relative wave as
+\[
+ f(y,p)=\sum_{m\ge0}c_m y^m+p\sum_{m\ge-1} b_m y^m+O(p^2),
+ \qquad c_0=1,\quad b_0=0.
+\]
+Set $h(v)=T(\beta v)/T(v)$, $d(v)=v h'(v)/h(v)$ and
+$C=T(\beta)/T'(1)$. The single-row fixed point at $p=0$ gives
+\[
+ R(x)=\frac{F(xu)}{F(x)}=\frac{h(1/x)h(a/x)}{\beta},\qquad
+ \frac{c_m}{c_{m-1}}=R(Q^m),
+ \qquad b_{-1}=\frac{h(1/Q)h(1/(aQ))}{\beta}.
+\]
+These one-row ratios also follow from \cite[(4.17), version 3]{KS}.
+For the coefficient of $p$, apply the elliptic Euler class
+$\beta^{-1}h(v_1)h(v_2)$ per box to the four fixed-point contributions
+listed in the proof of Theorem~\ref{thm:ers-laumon-rank-two}.
+Subtracting the zero mode removes the stationary pole. The two
+one-box bulk residues have the same sum as the singular part of the
+defect zero mode, so bulk division gives the same normalized line.
+With
+\[
+ A=\frac{h(1/Q)}{\beta^2},\quad
+ B_1=h(a)h(1/(aQ)),\quad B_2=h(a/Q)h(1/a),
+\]
+the remaining regular terms and the derivative of the pole terms give
+$b_m=c_m g(Q^m)$ for $m\ge1$, where
+\begin{align*}
+ g(x)/A
+ &=h(a)h(1/(Qx))h(x/a)+h(a/(Qx))h(x)h(1/a)
+      -h(1/Q)h(1/a)h(a)\\
+ &\quad-C B_1\big[d(a/x)-d(a)\big]
+       -C B_2\big[d(1/x)-d(a/Q)\big].
+\end{align*}
+
+Write $Z_*=1+\sigma p+O(p^2)$. At $p y^{-1}$ the required identity
+is $F(1/Q)b_{-1}=F(\beta/Q)$, which follows by odd inversion.
+At $p y^0$ equation~\eqref{eq:dell-rank-two-root-recurrence} gives
+\[
+ \sigma=\frac{F(u)b_{-1}+F(\beta)R(Q)}{G(1)}
+        = AC(B_2-B_1).
+\]
+For the positive modes put
+\[
+ H(x)=G(x)/F(x),\qquad
+ J(x)=\frac{F(\beta x) F(Q x/\beta)}{F(x)F(Qx)}.
+\]
+Using $F(a/x)=F(x)$ and $c_m/c_{m-1}=R(Q^m)$, the coefficient
+of $p y^m$ for $m\ge2$ gives the identity at $x=Q^m$
+\begin{equation}\label{eq:dell-rank-two-first-position-elliptic}
+ g(x)-g(x/Q)= J(x)-J(a\beta/x)
+       -\sigma\big[H(x)-H(a\beta/x)\big].
+\end{equation}
+Both sides are elliptic and odd under $x\mapsto a\beta/x$.
+For the left side this follows from $g(a\beta/(Qx))=g(x)$, obtained
+by comparing the residues in its displayed formula. The logarithmic
+residues at representatives of the possible poles are
+\[
+\begin{array}{c|rrrr}
+ x & 1/Q & a/Q &1&a \\ \hline
+ \operatorname{res}\big(g(x)-g(x/Q)\big)&-ACB_1&-ACB_2&ACB_1&ACB_2\\
+ \operatorname{res}J&-ACB_1&-ACB_2&ACB_2&ACB_1\\
+ \operatorname{res}H&0&0&1&-1 .
+\end{array}
+\]
+The reflected terms are regular at the displayed points. Since
+$\sigma=AC(B_2-B_1)$, the two sides have equal principal parts,
+and their difference is an odd constant, hence zero. The removable
+value $g(1)=0$ and the zero $J(a\beta/Q)=0$ give the boundary equation
+at $m=1$. This verifies every mode with the momentum elliptic
+parameter unrestricted.
+\end{proof}

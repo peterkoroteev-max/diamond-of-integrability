@@ -1,0 +1,104 @@
+\paragraph{The shifts at a first possible obstruction.}
+Let $1\leq r,s<N$. Define
+\[
+ R_{rs}=D_rD_0^{-1}D_s-D_sD_0^{-1}D_r=D_0[H_r,H_s].
+\]
+Translating a subset of the momentum indices allows the mode numbers
+to change. Keeping the central powers of $\omega$ produced by that
+translation gives a bound independent of the first unresolved order.
+
+Fix $J\subseteq\{1,\ldots,N\}$, put $v=|J|$, and write
+$e_J=\sum_{i\in J}e_i$. Let $\mathcal A$ be the algebra of finite
+sums of shifts with meromorphic coefficients on the position cover
+at generic $Q,t,p$. Its multiplication is determined by
+$T^l f(x)=f(Q^l x)T^l$. For two central formal variables $a,b$ put
+\[
+ P_j^\pm(a,b;x)=\sum_{|n|=j}a^{d(n)}b^{d(n\mp e_J)}F(n;x)T^n
+       \quad\text{in }\mathcal A[[a,b]] .
+\]
+
+\begin{lemma}[Subset shifts and the inverse mode]\label{lem:dell-first-hypersimplex}
+After reindexing by $e_J$, the mode to be inverted is $P_v^+(b,a;x)$.
+It is a unit in the iterated series ring
+\[
+             \bigl(\mathcal A((a))\bigr)[[b]] .
+\]
+Thus each coefficient in $b$ is a Laurent series in $a$ bounded below,
+and the inverse has no negative powers of $b$.
+Suppose all pairs of reduced normalized modes commute modulo $\omega^k$
+for some $k\geq1$. For any $T^m$ with nonzero coefficient in
+$[\omega^k][H_r,H_s]$ one has $\sum_i m_i=r+s$ and, for every
+$J\subseteq\{1,\ldots,N\}$,
+\begin{equation}\label{eq:dell-first-subset-bound}
+ \sum_{i\in J}m_i\ \geq\ (r+|J|-N)_+ +(s+|J|-N)_+,\qquad
+ y_+=\max(0,y).
+\end{equation}
+Equivalently, $m$ is the sum of the indicator vectors of an $r$-subset
+and an $s$-subset. For $r=1$ the only possible sorted shifts are
+$(1^{s+1},0^{N-s-1})$ and $(2,1^{s-1},0^{N-s})$.
+\end{lemma}
+
+\begin{proof}
+The constant term of $P_0^-$ in $a$ is $1$. Since
+$d(n+e_J)=d(n)+\sum_{i\in J}n_i$, the first product
+$P_r^-(P_0^-)^{-1}P_s^-$ and its reverse have the same extra
+$b$-weight on every word of net shift $m$. Thus, if
+$c_{h,m}$ is the coefficient of $\omega^h T^m$ in $R_{rs}$,
+\[
+ P_r^-(P_0^-)^{-1}P_s^- -P_s^-(P_0^-)^{-1}P_r^-
+ =\sum_{h,m}a^h b^{h+\sum_{i\in J}m_i}\,c_{h,m}T^m .
+\]
+
+Reindexing the sum by $n+e_J$ gives
+\[
+ P_j^-(a,b;x)=F(-e_J;x)T^{-e_J}
+          P_{j+v}^+\bigl(b,a;(t/Q)^{-e_J}x\bigr).
+\]
+Indeed $T^{-e_J}$ shifts the numerator and denominator in its right
+factor by $Q^{-e_J}$, so that the position fractions telescope.
+The same left factor pulls out of the difference of the two products.
+To compare $b$ orders, first substitute $\omega=ab$, then replace
+$T_i$ by $a^{-1}T_i$ for $i\in J$ at each fixed $b$ degree.
+Every coefficient at this stage is a finite sum of shifts, so this
+substitution takes the original $\omega$ series into
+$\mathcal A((a))[[b]]$ and respects multiplication.
+Multiplying the twisted $D_j(ab)$ by $a^v$ gives $P_j^+(b,a)$,
+since $d(n-e_J)=d(n)-\sum_{i\in J}n_i+v$.
+At $b=0$ the pivot $P_v^+(b,a)$ has the explicit leading coefficient
+\[
+ \sum_{|I|=v} a^{v-|I\cap J|} F(e_I)T^{e_I}.
+\]
+At $a=0$ only $I=J$ survives. The resulting monomial
+$F(e_J;x)T^{e_J}$ has the two-sided inverse
+$T^{-e_J}F(e_J;x)^{-1}$. This first inverts the displayed
+coefficient in $\mathcal A[[a]]$. Inverting the full mode recursively
+in $b$ proves the asserted unit property. The twisted zero mode
+itself has constant coefficient $1$ in $b$ before multiplication by
+$a^v$.
+
+For $0\leq j<2N$ the central recurrence
+$D_{N+i}=\omega^i t^{\binom N2}T_{\rm tot}D_i$ reduces $D_j$ to a
+fundamental mode. The extracted $b$ power at $\omega=ab$ is
+$(j-N)_+$. In particular the denominator at $j=v$ costs no
+$b$ powers, including $v=N$. Reducing $j=r+v,s+v$ extracts
+$b^{(r+v-N)_++(s+v-N)_+}$ from both products.
+All remaining central factors agree in the two orders. To see
+the additional $b^k$, write the three reduced raw modes as their
+common twisted zero mode times their left-normalized modes.
+The common zero mode factors out of the triple product. By hypothesis
+all these normalized modes commute modulo $b^k$ after the twist,
+and the normalized pivot is invertible in this quotient as checked
+above. Its inverse therefore commutes there as well. The entire
+difference is divisible by $b^{k+(r+v-N)_++(s+v-N)_+}$.
+Comparing the $a^kT^m$ coefficient proves the bound for $R_{rs}$.
+Its order-$k$ coefficient equals that of $[H_r,H_s]$ because all
+lower orders vanish and $D_0=1+O(\omega)$.
+
+All words have total shift $r+s$. Applying the subset bound to
+singletons and their complements gives $0\le m_i\le 2$. By taking
+the complement of the indices where $m_i=2$, their number is at
+most $\min(r,s)$, since the sum on any $h$ indices is at most
+$\min(r,h)+\min(s,h)$. Assign all the twos to both subsets and
+split the ones to complete their sizes. Conversely any such sum
+satisfies \eqref{eq:dell-first-subset-bound}.
+\end{proof}

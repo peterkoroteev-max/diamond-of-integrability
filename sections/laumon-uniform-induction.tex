@@ -1,0 +1,164 @@
+\paragraph{The zero and negative modes in the induction.}
+At every positive instanton degree the constant mode of the equation
+determines the energy using only the wave at strictly smaller instanton
+degrees. This uses a symmetry of the Laumon sum itself. Rotating the
+two colors in \cite[Definition~1.2]{QEllShiraishi} exchanges the
+sector variables $y,p/y$ and sends $a=s_1/s_2$ to $a^{-1}$.
+The position-constant term has the same symmetry at finite $\kappa$.
+Consequently
+\[
+ f_{k,-n}(a)= f_{k-n,n}(a^{-1}),\qquad n>0,
+\]
+by Theorem~\ref{thm:ers-laumon-stationary}, with a coefficient of
+negative instanton degree understood to vanish. The normalized
+particle eigenfunction has the same symmetry. Indeed the change
+$y\mapsto p/y$ exchanges the two shifts, and after exchanging the
+framings the normalized branch is unique. Thus its negative modes
+also require no new wave coefficient at degree $k$. Put $T_n=n(n+1)/2$ and $\beta=Q/t$. Pairing $j=n$
+with $j=-n$ in the constant mode of the theta-cleared equation gives,
+for $k\ge1$,
+\begin{align*}
+ \epsilon_k(a)={}&
+ \sum_{\substack{n\ge1\\T_n\le k}}(-1)^n
+ \Big\{(a\beta^{-n}+\beta^n) f_{k-T_n,n}(a)
+       +(a\beta^n+\beta^{-n}) f_{k-T_n,n}(a^{-1})\\
+ &\hspace{16mm}-
+ \sum_{\ell=0}^{k-T_n}\epsilon_\ell(a)
+   \big(f_{k-T_n-\ell,n}(a)+f_{k-T_n-\ell,n}(a^{-1})\big)\Big\}.
+\end{align*}
+Indeed $f_{k,0}=0$ for $k>0$, so $j=0$ contributes exactly
+$-\epsilon_k$. For $j>0$ the reflection adds $j$ to $h_j$, giving
+$h_j+j=T_j$. Starting with $\epsilon_0(a)=a+1$, the formula implies
+$\epsilon_k(a)=a\epsilon_k(a^{-1})$ by induction. In particular
+$\epsilon_k$ only involves wave coefficients of lower winding. The
+ancillary calculations work this out at $k=3,4$, including the
+exceptional row lengths.
+
+Moreover, substituting $y\mapsto p/y$ in the theta-cleared residual
+exchanges its two shift terms. In our convention
+$\Theta_p(z)=(z;p)_\infty(p/z;p)_\infty$, so
+$\Theta_p(p/z)=\Theta_p(z)$ exactly. The factor $(p;p)_\infty$
+in the triple product is independent of $z$.
+With the energy just found, the resulting residual equals $a$ times
+the residual at $a^{-1}$. Hence every negative-mode equation in the
+degree-$k$ step follows from a strictly lower degree. The independent
+equations at that step have $m>0$.
+
+\paragraph{A pole criterion for the positive modes.}
+Suppose the geometric wave has been identified through degree $k-1$.
+At sufficiently large $m$, divide the coefficient of $p^k y^m$ by
+$c_m$. Write $x=Q^m$ and $g_k(x)=f_{k,m}/c_m$ for the candidate
+rational function produced by the stationary partition sum. The
+terms at the current degree give
+$A_0(x)(g_k(x)-g_k(x/Q))$. This follows from the two terms
+$j=0,1$ and $A_0(x)R(x)=A_{-1}(x/Q)$. Every remaining term is
+known from smaller degrees and the preceding formula for
+$\epsilon_k$. On dividing by $A_0(x)$ the required difference
+therefore has a prescribed rational value $H(x)$.
+
+This condition can be tested on poles. Over an algebraic closure of
+$\mathbb Q(a,Q,t)$, expand a rational function as a Laurent polynomial
+and principal parts in $(1-x/c)^{-j}$ with $c\ne0$. Write
+$b_{c,j}$ for the coefficient of $(1-x/c)^{-j}$ in $H$.
+For $H$ to be of the form $g(x)-g(x/Q)$, its Laurent polynomial
+must have zero constant term and for each multiplicative orbit
+$Q^{\mathbb Z}c$ and $j\ge1$ one must have
+\[
+ \sum_{d\in Q^{\mathbb Z}c} b_{d,j}=0.
+\]
+These conditions are sufficient. Multiplication of a pole by $Q$
+moves its normalized principal part to the next point on its orbit.
+The coefficients of a rational primitive are therefore the successive
+partial sums of the $b_{d,j}$ along the orbit, which have finite
+support precisely under the displayed condition. Each Laurent
+monomial $x^d$ with $d\ne0$ is integrated by dividing by
+$1-Q^{-d}$. For generic $Q$ the only rational function invariant
+under $x\mapsto x/Q$ is constant. Matching that constant at an
+ordinary boundary coefficient fixes the solution.
+
+Thus a uniform proof by residues would have to show that the
+normalized Laumon sum gives these prescribed principal parts and
+Laurent polynomial in every degree, as well as the finite boundary
+coefficients where the tail formula cannot be specialized. The
+spectral recurrence constructs the required primitive independently
+of this geometric identification.
+
+\paragraph{Finite interpolation in the coupling.}
+There is a uniform degree bound for a second way to certify the
+positive-mode identity. Fix $k\ge1$ and put $L=k+1$. For $m$ in the
+stable range, divide the degree-$k$ residual at $y^m$ by $c_{m-L}$.
+The result is a Laurent polynomial in $\beta=Q/t$ with exponents in
+$[-(3k+1),3k+1]$ and coefficients rational in $a,Q,x=Q^m$. Thus
+$6k+3$ distinct nonzero values of $\beta$ suffice if the identity at
+each value is proved with $a,Q,x$ indeterminate. At degree three
+the bound is $21$. For individual boundary modes the unscaled
+degree-$k$ residual at $m\ge0$ has exponents in $[-(m+2k),m+2k]$.
+
+Here is the divisibility underlying the stable bound. At finite
+$\kappa$, consider charge $(n+d,d)$ with $n\ge d$. Write
+$\lambda,\mu$ for its two partitions. The first row has
+$\lambda_1\ge n$, and $\lambda_2,\mu_1\le d$ since their boxes
+belong to the second color. The first product in
+\cite[Definition~1.1]{QEllShiraishi} for the first self-pair
+contains $h(Q^{-i})$ for $1\le i\le n-d$. For the ordered pair
+with framing ratio $a$, the equal row indices in the second product
+have rotation $\kappa^{-1}$. In row $r$ their $Q$-exponents form
+the integer interval
+\[
+ [\mu_r-\lambda_r,\ \mu_r-\lambda_{r+1}).
+\]
+The first interval starts at or below $-(n-d)$ and the next starts
+at or below the preceding right endpoint. The right endpoint
+reaches zero or a positive integer by the last row of $\lambda$.
+Taken together the intervals cover every exponent from $-(n-d)$ to
+$-1$. This supplies all $h(a Q^{-i}/\kappa)$ in the one-row
+coefficient $c_{n-d}(\kappa)$. For a tuple with $S$ boxes there are
+$2S$ Euler factors. Indeed, for a drop in row $r$ of either partition
+the sum over partner colors counts $r$ allowed partners in each of
+the two products. Summing the drops with multiplicity $2r$ gives
+$2S$. Each factor has numerator linear in $\beta$ and denominator
+independent of $\beta$, and the scalar per box is $\beta^{-1}$.
+Removing a common one-row coefficient of length $u\le n-d$ therefore
+leaves exponents in $[-(n+2d-u),n+2d-u]$. The same bound holds
+after constant-term division. Each term in the division combines a
+coefficient of charge $(n+d',d')$ with balanced coefficients of
+total instanton degree $d-d'$. The reciprocal of the balanced
+series has constant term one and is expanded by geometric series
+in $p$ here. Its degree-$(d-d')$ terms are products of raw balanced
+weights and add at most $2(d-d')$ to either exponent bound.
+This entire division is performed with $c_u(\kappa)$ removed at
+finite rotation. The remaining Euler denominators are independent
+of $\beta$, so taking a Laurent coefficient in $\log\kappa$
+preserves the bound. At generic parameters $c_u(1)\ne0$, and
+regularity of the constant-term-normalized wave identifies the
+finite part with $f_{d,n}/c_u(1)$.
+
+For a theta index $j$ put $n=m-j$ and $d=k-h_j$. Since
+$j-h_j\le1$, we have $m-L\le n-d$ for every contributing $j$.
+The two shift factors add at most $|j|$ to the upper absolute
+exponent, giving at most $L-j+2(k-h_j)+|j|\le L+2k$.
+The constant-mode recurrence gives exponents in $[-2\ell,2\ell]$
+for $\epsilon_\ell$ by induction. Indeed, its $n$th pair has a
+shift contribution of absolute exponent at most
+$2(\ell-T_n)+2n\le2\ell$. A product involving a previous
+$\epsilon_i$ has bound $2i+2(\ell-T_n-i)+n\le2\ell$.
+The energy terms in the residual thus have bound $L+2k$, since
+$-j-2h_j=-j^2$. The argument without a common
+one-row factor gives the boundary bound using the total number of
+boxes, which is $m-j+2d$ whenever the coefficient is supported.
+Finally multiply the rational stable residual by $\beta^{3k+1}$
+and interpolate in $\beta$ from $6k+3$ generic distinct values over
+$\mathbb Q(a,Q,x)$. The polynomial obtained agrees with the
+multiplied residual at every sufficiently large $x=Q^m$, by the
+bound just proved. Since these are infinitely many distinct points,
+the equality holds in the rational function field. This gives the
+claimed interpolation count.
+
+For the all-orders argument we take $t=Q^{r+1}$, $r=1,2,\ldots$.
+The resulting $\beta=Q^{-r}$ are distinct in $\mathbb Q(Q)$, and
+the one-row divisor above is nonzero at generic framing. At each
+winding $k$ it suffices to establish the full position-dependent
+identity at all $r\ge 2k$. Proposition~\ref{prop:ers-laumon-integer-strip}
+reduces the comparison to $k-1$ positive exponents.
+Proposition~\ref{prop:ers-laumon-framing-induction} proves it
+uniformly by exchanging the framings.

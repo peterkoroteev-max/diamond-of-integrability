@@ -1,0 +1,16 @@
+{
+  "arithmetic": "exact rational",
+  "ranks": [
+    2,
+    3,
+    4
+  ],
+  "total": 128,
+  "comparisons": {
+    "characteristic polynomial via all coefficients": 12,
+    "mixed difference and differential Wronskian minor polynomials": 100,
+    "adjacent normalized identities": 12,
+    "two-particle Bethe conditions": 4
+  },
+  "maximum_error": 0
+}

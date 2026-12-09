@@ -1,0 +1,166 @@
+\paragraph{Translating the coupling by a momentum period.}
+We now fix $0<|\omega|<1$. The following symmetry leaves the
+framing ratio $a=s_1/s_2$ and $Q$ fixed. It involves negative
+powers of $\omega$, so the specialization is made separately in
+each cyclic degree. Write $f_{\beta,m}(p)=[y^m]f$ for the
+position-constant-normalized stationary genus at $\beta=Q/t$.
+
+\begin{proposition}\label{prop:dell-coupling-period}
+For every integer $r$, put $C=Q^r\beta^{-2r}\omega^{-r^2}$.
+In rank two the geometric coefficients obey
+\[
+ f_{\omega^r\beta,m}(p)
+   =C^m a^{-rm}Q^{rm^2} f_{\beta,m}(C^2p).
+\]
+The two-particle spectral pencil obeys the same change of coupling
+and position parameter. In particular at $Q/t=\omega^r$ its
+bulk-normalized affine Laumon wave solves the pencil to all orders
+in $p$ at generic framing. The spectral parameter in the following
+formula is $Z=zQ^{\ell_1}$. At this coupling the scalar current is
+\[
+ \mathcal E_a(z)=
+ \frac{\Theta_\omega(Z)\Theta_\omega(a Z)}
+      {[z^0]\,\Theta_\omega(Z)\Theta_\omega(a Z)}.
+\]
+\end{proposition}
+
+\begin{proof}
+Let $(d_1,d_2)$ be the cyclic bidegree of a fixed point and set
+$S=d_1+d_2$, $m=d_1-d_2$. At finite rotation $\kappa$ the product
+of all denominator monomials in the elliptic genus is
+\begin{equation}\label{eq:dell-period-tangent-det}
+ \prod M=\kappa^{-S} a^m Q^{-S-m^2}.
+\end{equation}
+Indeed the character of these monomials in the diagonal Ext
+calculation of Theorem~\ref{thm:ers-laumon-stationary} has quadratic
+part $(1-Q^{-1})\sum_i V_i(V_{i-1}^*-V_i^*)$, with
+$\dim V_i=d_i$. Its determinant is
+$Q^{\sum_i d_i(d_{i-1}-d_i)}=Q^{-m^2}$.
+For the framing terms $V_i/u_i^2+u_{i+1}^2 V_i^*/Q$ the factors
+$\det V_i$ cancel. The remaining determinant is the product of
+$(u_{i+1}^2/(Q u_i^2))^{d_i}$.
+Here $u_i^2=\kappa^{-i}/s_i$, with periodic $s_i$. This gives
+the other three powers in \eqref{eq:dell-period-tangent-det}.
+Under $\beta\mapsto\omega^r\beta$ each theta numerator is
+multiplied by $(-\beta M)^{-r}\omega^{-r(r-1)/2}$.
+There are $2S$ numerators and the scalar per box changes by
+$\omega^{-r}$. The whole weight is therefore multiplied by
+\[
+   (\kappa^r C)^S a^{-rm} Q^{rm^2}.
+\]
+This factor is common to every diagram of the bidegree. In division
+by the position-constant series its balanced terms, with
+$d_1=d_2=j$, rescale $p^j$ by $(\kappa^r C)^{2j}$. The claimed
+identity follows upon taking the stationary limit. At each bidegree
+the stationary coefficients are meromorphic in $\omega$ on the
+punctured disk for generic parameters by taking the finite parts
+of a finite sum of meromorphic fixed-point weights. Thus one can also apply this argument to the special
+couplings away from other poles.
+
+For the particle calculation recall $u=1/\beta$ and
+$F_Z(x)=\Theta_\omega(Zx)\Theta_\omega(Za/x)$ from
+\eqref{eq:dell-rank-two-root-recurrence}. Under the change of
+coupling, with $x=Q^m$, theta quasi-periodicity gives
+\[
+ F_Z(x u^j\omega^{-rj})
+ =\omega^{-r^2j^2}(x^2u^{2j}/a)^{rj}F_Z(xu^j).
+\]
+Insert the transformed $f_{\omega^r\beta,m-j}$ into
+\eqref{eq:dell-rank-two-root-recurrence}. The factor independent of
+$j$ is $C^m a^{-rm}Q^{rm^2}$. The remaining factor is
+$C^{j^2-j}$, which replaces $p$ by $C^2p$. This holds for every
+spectral parameter and identifies the two pencils, including their
+spectral zeros, after this substitution.
+
+For the explicit family take $\beta=1$ before the translation.
+In this case every fixed-point weight is regular at $\kappa=1$.
+With $C=Q^r\omega^{-r^2}$, the bulk-normalized relative wave at
+$Q/t=\omega^r$ has coefficients
+\[
+ C^m a^{-rm}Q^{rm^2}
+ [v^m]\prod_{h\ge0}
+ \frac{1}{(1-(C^2p)^h v)(1-(C^2p)^{h+1}/v)}.
+\]
+To verify the bulk factor, a bulk diagram of charge $j$ has $4j$
+denominator monomials. By the ADHM tangent character their product
+at $\kappa=1$ is $Q^{-2j}$. Its weight at $Q/t=\omega^r$ is
+therefore $C^{2j}$. Division by the uninserted bulk sum removes
+the balanced row factors as in
+Proposition~\ref{prop:dell-equal-shift-laumon}, with $p$ replaced
+by $C^2p$. The root $Z=1$ of the equal-coupling pencil persists by
+the preceding calculation, giving the stated spectral current.
+\end{proof}
+
+All the couplings $\beta=\omega^r$ represent the same point of
+$\mathbb C^\times/\omega^{\mathbb Z}$. The proposition consequently
+supplies a family of exact specializations, but these translates
+alone give no interpolation in the elliptic coupling.
+
+\paragraph{Finite theta interpolation at integer coupling.}
+There is a different reduction at $\beta=Q^{-r}$, $r\ge1$.
+It applies to the continued position \emph{mode} $x=Q^m$.
+For $d\ge1$ let the two spaces of holomorphic theta sections
+in the following calculation be specified by
+\[
+ P(\omega x)=\omega^{-d}c^d x^{-2d}P(x),
+ \qquad P(c/x)=\pm P(x).
+\]
+Denote them here by $V_d^\pm(c)$. Their dimensions are $d+1$ and
+$d-1$, respectively. Indeed, divide $P$ by the $d$th power of
+$\Theta_\omega(x/\sqrt c)\Theta_\omega(\sqrt c/x)$. The result is
+an even or odd elliptic function with a single possible pole, of
+order at most $2d$, at the origin after translating by $\sqrt c$.
+Even functions are spanned by the powers of $\wp$ through degree
+$d$, and odd functions by $\wp'\wp^j$ with $3+2j\le2d$.
+
+\begin{proposition}\label{prop:dell-integer-mode-section}
+For fixed spectral parameter $Z$ and generic $Q$ the operator
+\[
+ P(x)\longmapsto
+ \sum_{j\in\mathbb Z}(-1)^j p^{j(j-1)/2}
+        F_Z(xQ^{rj})P(xQ^{-j})
+\]
+maps $V_r^+(aQ^{-r-1})[[p]]$ onto
+$V_{r+1}^-(aQ^{-r})[[p]]$. Its kernel is a free line over
+the formal power series in $p$. A generator specializes at $p=0$ to
+\[
+ P_0(x)=\prod_{l=1}^r F_Z(xQ^l).
+\]
+\end{proposition}
+\begin{proof}
+Write $c=aQ^{-r-1}$ and $c'=Qc$. Since
+$F_Z(\omega x)=a\omega^{-1}x^{-2}F_Z(x)$, the order-$2$ multiplier
+of the first factor cancels the $j$-dependent part of the multiplier
+of the second factor. Their product has multiplier
+$\omega^{-r-1}(c')^{r+1}x^{-2r-2}$.
+Under $x\mapsto c'/x$, the identity $F_Z(a/x)=F_Z(x)$ and the
+symmetry of $P$ exchange indices $j$ and $1-j$. They carry the
+same power of $p$ and opposite signs. This proves the image assertion
+at the level of the two spaces. For the displayed generator the
+product multiplier is
+$a^r\omega^{-r}Q^{-r(r+1)}x^{-2r}=\omega^{-r}c^r x^{-2r}$.
+Under $x\mapsto c/x$ the factors pair by $l\mapsto r+1-l$.
+Its quotient by $P_0(x/Q)$ is $F_Z(xQ^r)/F_Z(x)$, which is the
+kernel equation at $p=0$. For any other solution the quotient by
+$P_0$ is a meromorphic elliptic function invariant under
+$x\mapsto x/Q$. Since $Q$ is nontorsion it is constant. Hence the
+map at $p=0$ from a space of dimension $r+1$ to one of dimension
+$r$ is onto. A nonzero maximal minor stays invertible in formal
+power series, proving both claims about the full map.
+\end{proof}
+
+At $Z=1$ the initial single-row coefficient is
+$c_m=P_0(Q^m)/P_0(1)$. At positive winding the proposition supplies
+the line solving the continued equation in the mode variable, for
+\emph{each} $Z$. Theorem~\ref{thm:dell-rank-two-laumon} obtains the stationary
+wave by interpolation from $t=Q^{-r}$. A direct finite-dimensional
+construction at the opposite integer specialization considered here
+would additionally have to show that the stable elliptic fixed-point sum at each
+winding is a holomorphic section of the indicated degree and parity,
+identify it with the kernel section at the root $Z_*(p)$ selected
+by the constant mode, and match the finitely many modes where the
+long row is shorter than its proposed tail. In the ordinary Euler
+characteristic the Ext trace gives the corresponding Laurent
+polynomial bound (Theorem~\ref{thm:ers-laumon-rank-two}). An
+elliptic genus with a tangent theta factor at every weight requires
+a separate argument for this bound and for its boundary values.

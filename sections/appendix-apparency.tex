@@ -1,0 +1,32 @@
+\section{Apparency of the one-point Fourier oper}
+\label{app:apparency}
+At positive integer coupling, the puncture of the one-point Fourier oper in
+Section~\ref{sec:oval6} is apparent for every centered monic spectral
+polynomial. Following \cite{StandaloneECM}, we deform a rational basis
+of solutions and show that the obstruction to a logarithmic solution
+vanishes identically in the polynomial coefficients. Fix the elliptic modulus. For a centered monic polynomial $Y$ of degree $N$ let
+\[
+ D_{Y,m}=\theta^{-1}\sum_{j=0}^N\frac{(-m)^j}{j!}\theta^{(j)}Y^{(j)}(\partial).
+\]
+Passing from multiplicative Fourier theta to odd theta is accompanied by the corresponding exponential change of frame and recentering of $Y$. We call the puncture apparent when the local solutions of the normalized equation have trivial monodromy and admit meromorphic representatives there. Integral indicial roots alone allow logarithms. The calculation below addresses their possible coefficients.
+
+\begin{proposition}
+For $m\in\mathbb Z_{>0}$ the normalized equation has an apparent puncture at zero for every centered monic $Y$. Its vanishing orders in the gauge of $D_{Y,m}$ are $0,1,\ldots,N-2,Nm+N-1$.
+\end{proposition}
+\begin{proof}
+First consider the rational limit, in which the theta function is replaced by $x$. Take distinct $\gamma_i$ with sum zero and $Y(w)=\prod_i(w-\gamma_i)$. Independent solutions of $[Y(\partial_x)-(m/x)Y'(\partial_x)]f=0$ are
+\[
+ f_i(x)=C_i\operatorname*{Res}_{w=\gamma_i}
+          \frac{e^{wx}}{Y(w)^{m+1}}\,dw
+       =e^{\gamma_i x}s_i(x),
+\]
+where $C_i$ makes $s_i$ monic of degree $m$. Indeed, applying $xY(\partial)-mY'(\partial)$ gives the residue of the derivative in $w$ of $e^{wx}/Y(w)^m$, which is zero. The exponential factors give independence. Abel's identity and the leading coefficient of the determinant give $\operatorname{Wr}(f_i)=\Delta(\gamma)x^{Nm}$ in the usual increasing jet order. The coefficient of $x^{Nm-1}$ in the Wronskian of any such monic tuple is minus the total sum of its polynomial roots times $\Delta(\gamma)$. The extra contribution from the differentiated monomials is a common translation derivative of the Vandermonde and hence vanishes.
+
+Restrict to tuples with this total root sum zero. Requiring the Wronskian coefficients at powers $0,\ldots,Nm-2$ to vanish is a system of $Nm-1$ equations in $Nm-1$ coefficients. To check the Jacobian, work to first order at the displayed residue solution, with the $\gamma_i$ fixed. A variation in its kernel fixes the Wronskian and hence the subprincipal coefficient of the monic annihilator. The local holomorphic solution space has $N-1$ independent jets through order $N-2$: the distinct vanishing orders of a basis must run through the $N$ indicial roots, since all these solutions are holomorphic. These jets remain independent to first order. Solving their equations for the remaining coefficients shows that the only possible finite pole of each coefficient of the annihilator is simple, at zero. At infinity the constant polynomial in $\partial$ is $Y(\partial)$. The coefficient of $1/x$ is a polynomial $U(\partial)$ of degree at most $N-1$. Substitution of $e^{\gamma_i x}s_i(x)$ at its first subleading power gives $U(\gamma_i)=-mY'(\gamma_i)$, whence $U=-mY'$. This fixes the whole operator to first order. A nonzero variation of $s_i$ of degree $d<m$ would then give a solution of this same operator with leading uncancelled coefficient proportional to $(d-m)Y'(\gamma_i)$. It follows that all variations vanish. This proves invertibility.
+
+Now set $z=tx$ and replace each factor $x-r$ in $s_i$ by $\sigma(t(x-r))/t$. The product is holomorphic in $t$ and the symmetric polynomial coefficients, also at a repeated root. Divide each resulting wave $e^{\gamma_i x}\prod_r\sigma(t(x-r))/t^m$ by $(\sigma(tx)/t)^m$. For fixed $t\ne0$ the Wronskian of the resulting waves is elliptic in $z$ because the lifted total root sum and the sum of the exponents are zero. Its only possible pole lies at zero. Multiplication by $(\sigma(tx)/t)^{Nm}$ clears the common denominator. Vanishing of the coefficients of the cleared Wronskian through $x^{Nm-2}$ gives holomorphic equations with the invertible rational Jacobian above. The implicit function theorem deforms the tuple; the coefficient that would give a simple pole then vanishes by the residue theorem. Thus the meromorphic Wronskian is a nonzero constant, and the first $N-1$ cleared jets remain independent.
+
+For completeness, the Fourier covariance identifies the resulting annihilator. In the multiplicative theta frame multiply the monic equation of the cleared waves by $\theta$ on the left. Its coefficients are entire: the known subprincipal coefficient accounts for the Wronskian zero, and the $N-1$ independent jets give at most simple poles in the other coefficients before multiplication by $\theta$. Under $z\mapsto z+\tau$ the numerator operator acquires the theta multiplier and its differential symbol translates by $2\pi i m$. Thus, on expanding in the modes $(-1)^l\mathfrak q^{l(l-1)/2} e^{2\pi ilz}$, the $l$th polynomial is the zeroth one evaluated at $\partial-2\pi iml$. Its Taylor expansion recovers $D_{Y,m}$. The leading and subprincipal terms give the monic and centered normalizations in this frame. In the scaled variable the map from the $\gamma_i$ to the coefficients of the resulting polynomial approaches that for $\prod_i(w-\gamma_i)$, whose centered Jacobian is a Vandermonde. For every sufficiently small nonzero $t$ this provides an open set of centered polynomial coefficients at the original fixed modulus.
+
+Finally, in the theta gauge the first $N-1$ Taylor coefficients of a local solution can be assigned freely until the resonant compatibility at order $Nm+N-1$. The intervening recursion divides only by nonzero indicial values depending on $N,m$. The obstruction at the last index is therefore polynomial in the coefficients of $Y$ and linear in the prescribed jets. All these polynomials vanish on the open set just constructed, hence vanish identically. The last, larger-exponent solution follows from the ordinary Frobenius recursion. Dividing the resulting holomorphic basis by $\theta^m$ gives the meromorphic basis and shifts each exponent by $-m$, as asserted in Section~\ref{sec:oval6}.
+\end{proof}

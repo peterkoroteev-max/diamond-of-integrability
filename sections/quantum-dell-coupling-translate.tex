@@ -1,0 +1,104 @@
+\subsubsection{Translation of the coupling by the momentum period}
+In the full current a change $t\mapsto\omega^m t$ also changes the
+position elliptic parameter. This gives two families of solvable
+couplings in every rank. We fix $0<|\omega|<1$ and expand in $p$
+on homogeneous symmetric Laurent polynomials. Each coefficient in $p$
+has finite Laurent support. As before $Q=q_{\rm s}$, $M=\binom N2$,
+and the unnormalized alternant is
+$A_{p,\omega}(z;t)=\Delta_p\mathcal D_{p,\omega}(z;t)$.
+Write $R_r$ for the coefficient of $(-z)^r$ in the free current
+$R(z)=\prod_i\Theta_\omega(zT_i)$.
+
+\begin{proposition}\label{prop:dell-full-coupling-translate}
+For every integer $m$, set
+\[
+ p'=p\bigl(\omega^{-m^2}Q^m t^{-2m}\bigr)^N,\qquad
+ \Gamma_m x^\beta=Q^{-m\sum_i\binom{\beta_i}{2}}x^\beta .
+\]
+There is a scalar unit $C$ in the formal $p$ expansion, independent
+of $z$ and of the input, such that
+\begin{equation}\label{eq:dell-full-coupling-translate}
+ A_{p,\omega}(z;\omega^m t)
+   = C(-z)^{-mM}\Gamma_m A_{p',\omega}(z;t)\Gamma_m^{-1}.
+\end{equation}
+At $t=\omega^m$ the normalized modes of the full current are
+$R_{mM}^{-1}R_{r+mM}$. At $t=Q\omega^m$ they are simultaneously
+conjugate to these same operators. In particular the normalized
+modes commute to every order in $p$ at both families of couplings
+for generic $Q,\omega$.
+\end{proposition}
+
+\begin{proof}
+The change in $p$ comes from the Fourier expansion
+$\Delta_p(x)=\sum_\alpha c_\alpha(p)x^\alpha$ on $|p|<1$. All
+its exponents have total degree $M$. Put $Y=\prod_i x_i$ and let
+$\mathbf{u}=(1,\ldots,1)$. In the variable $x_i$, theta
+quasiperiodicity multiplies $\Delta_p$ by $(-1)^{N-1}Y/x_i^N$
+under $x_i\mapsto px_i$. Comparing coefficients gives
+\[
+ c_{\alpha+Ne_i-\mathbf{u}}(p)=(-1)^{N-1}p^{\alpha_i}c_\alpha(p).
+\]
+For $\delta=(N-1,\ldots,0)$ write
+$w(\alpha)=(\sum_i\alpha_i^2-\sum_i\delta_i^2)/(2N)$.
+Under this same translation $w$ increases by $\alpha_i$.
+The quotient $p^{-w(\alpha)}c_\alpha(p)$ is therefore invariant
+under $\alpha\mapsto\alpha+N(e_i-e_j)$. If two residues
+$\alpha_i,\alpha_j$ agree modulo $N$, exchanging the two exponents
+is such a translation by an integer multiple. Alternation then forces
+$c_\alpha=0$. Otherwise $\alpha=\sigma\delta+Nk$ for a permutation
+$\sigma$ and $\sum_i k_i=0$. We obtain
+\[
+ c_\alpha(p)=\operatorname{sgn}(\sigma)c_\delta(p)p^{w(\alpha)} .
+\]
+Here $c_\delta(0)=1$ and $w(\alpha)$ is a nonnegative integer on this
+support. Integrality follows by expanding the square and using
+$\sum k_i=0$. For nonnegativity, sort the distinct exponents and
+subtract $\delta$. The resulting weakly decreasing tuple has sum
+zero and nonnegative inner product with $\delta$.
+
+On $x^\beta$, the term of the alternant with exponent $\alpha$ gives
+$c_\alpha(p)x^{\alpha+\beta}\prod_i\Theta_\omega(zt^{\alpha_i}Q^{\beta_i})$.
+Translating $t$ by $\omega^m$ contributes
+\[
+ (-z)^{-mM}
+ \prod_i \omega^{-\binom{m\alpha_i}{2}}
+         t^{-m\alpha_i^2}Q^{-m\alpha_i\beta_i}.
+\]
+Conjugation by $\Gamma_m$ supplies the factor
+$\prod_i Q^{-m\binom{\alpha_i}{2}-m\alpha_i\beta_i}$.
+After this is removed, the dependence on $\alpha$ relative to
+$\delta$ is exactly $(\omega^{-m^2}Q^m t^{-2m})^{Nw(\alpha)}$.
+The Fourier formula for $c_\alpha$ absorbs it by $p\mapsto p'$,
+leaving common scalar
+\[
+ C=\frac{c_\delta(p)}{c_\delta(p')}
+      \prod_{j=0}^{N-1}\omega^{-\binom{mj}{2}}
+              t^{-mj^2}Q^{m\binom j2}.
+\]
+This proves \eqref{eq:dell-full-coupling-translate} coefficientwise
+in $p$ for arbitrary integer $m$.
+
+At coupling $1$ the alternant is multiplication by $\Delta_{p'}$
+followed on its right by $R(z)$. At coupling $Q$ the order of these
+two factors is reversed, by \eqref{eq:dell-equal-shift-conjugation}.
+The operator $\Gamma_m$ commutes with the free modes. Thus if
+$S=\Gamma_m\Delta_{p'}\Gamma_m^{-1}$, the coefficient of $(-z)^r$
+on the left of \eqref{eq:dell-full-coupling-translate} is respectively
+$CS R_{r+mM}$ and $CR_{r+mM}S$. In the second formula $p'$ is evaluated
+at $t=Q$, and in the first at $t=1$.
+Multiplication by $\Delta$ identifies symmetric Laurent polynomials
+with alternating Laurent polynomials of the correspondingly shifted
+degree. Since $\Delta_{p'}/\Delta$ is a symmetric scalar series
+with constant term one, $S$ is an isomorphism of these two
+$p$-completed spaces. The free mode $R_{mM}$ acts diagonally and its
+eigenvalues are nonzero for generic parameters. Indeed they are sums
+of positive terms at $0<Q,\omega<1$ in the signed mode convention.
+The zero mode of the alternant is thus invertible between these
+spaces, and the left ratios have the asserted forms. In the second
+case the conjugation on the source is explicitly
+$S^{-1}R_{mM}^{-1}R_{r+mM}S$.
+\end{proof}
+At $m=0$ these are the original free and equal-shift cases. The
+translated couplings require the summed momentum current. They
+do not give separate zeros of a coefficient at prescribed order
+in $\omega$ with $t$ kept independent.

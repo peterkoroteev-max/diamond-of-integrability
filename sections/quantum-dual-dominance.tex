@@ -1,0 +1,104 @@
+\subsubsection{Quantum commutativity on covers in dominance order}
+\label{sec:dual-ers-dominance}
+The alternant gives an exact constraint on every possible matrix
+element of a commutator nearest the diagonal. Here $Q=q_{\rm s}$,
+$D(z)=\mathcal D_{0,\omega}(z)$ and $H_r=D_0^{-1}D_r$ in the
+signed Laurent expansion of \eqref{eq:qup-alternant}. Write
+$\mu\leq\lambda$ in dominance order if the partitions have equal
+size and every initial sum of the parts of $\mu$ is at most the
+corresponding sum for $\lambda$. A cover $\lambda\gtrdot\mu$ means
+that no partition lies strictly between them.
+
+\begin{proposition}\label{prop:dual-ers-dominance-covers}
+For all particle numbers and generic $Q,t,\omega$, the normalized
+modes commute on the two-dimensional subquotient attached to each
+dominance cover $\lambda\gtrdot\mu$. In particular, the coefficient
+of $m_\mu$ in $[H_r,H_s]m_\lambda$ vanishes identically for every
+pair of modes. This holds to all orders in $\omega$.
+\end{proposition}
+\begin{proof}
+Start with the span of $m_\nu$ for $\nu\leq\lambda$. Quotient by
+the span of those $m_\nu$ with $\mu\nleq\nu$. Both spaces are
+invariant by triangularity. Exactly $m_\lambda,m_\mu$ survive.
+On this quotient write
+\[
+ D(z)m_\lambda=d_\lambda(z)m_\lambda+b(z)m_\mu,\qquad
+ D(z)m_\mu=d_\mu(z)m_\mu.
+\]
+We show that $b$ is a constant linear combination of the two
+diagonal sections.
+
+Put $\delta_a=N-a$, $\beta=\delta+\mu$ and $\Theta=\Theta_\omega$.
+In the coefficient of $x^\beta$ in $\Delta D(z)m_\lambda$ a term
+comes from a permutation $\alpha$ of the parts of $\lambda$ and a
+permutation $l$ of $\delta$ with $\alpha+l=\beta$. Its theta
+product is $\prod_a\Theta(zQ^{\alpha_a}t^{l_a})$, with the sign
+of the permutation of $\delta$. This coefficient equals $b(z)$
+plus a constant multiple of $d_\lambda(z)$. Indeed
+$[x^\beta]\Delta m_\nu$ vanishes unless $\mu\leq\nu$, by taking
+initial sums, and is one at $\nu=\mu$.
+
+By the cover criterion \cite[Prop.~2.3]{BrylawskiDominance}, there
+are positions $i<j$ with $\lambda=\mu+e_i-e_j$. Either $j=i+1$
+or $\mu_i=\cdots=\mu_j$. This criterion also applies for at most
+$N$ parts, since every partition above $\mu$ has at most as many
+nonzero parts as $\mu$. Whenever an initial sum of $\mu$ equals
+that of $\lambda$, the corresponding initial sums of $\alpha$
+and $l$ must attain their separate maxima. Thus all rows outside
+$[i,j]$ give the same theta factors as in both diagonals.
+If $j=i+1$, there are already $N-2$ such common factors.
+
+In the remaining case put $k=j-i+1$, $a=\mu_i$ and
+$w=zQ^{a-1}t^{N-j}$. On this interval $\alpha$ has one entry
+$a+1$, one entry $a-1$ and all others equal to $a$. The identity
+$\alpha+l=\beta$ forces $a+1$ to occur immediately above $a-1$,
+because the two changed staircase powers must be exchanged. All
+such transpositions have the same sign. After removing the factors
+outside the interval, the off-diagonal alternant coefficient is
+therefore, up to that sign,
+\[
+ \sum_{h=0}^{k-2}
+   \Theta(wQ^2t^h)\Theta(wt^{h+1})
+   \prod_{\substack{0\leq l<k\\ l\ne h,h+1}}\Theta(wQt^l).
+\]
+For $1\leq m\leq k-2$ set $w=(Qt^m)^{-1}$. Only the terms
+$h=m-1$ and $h=m$ can survive. Their remaining unequal factors are
+\[
+ \Theta(Q/t)\Theta(1/Q)\Theta(t),\qquad
+ \Theta(Q)\Theta(t/Q)\Theta(1/t).
+\]
+They have opposite values by theta inversion. The intermediate
+factors $\Theta(wQt^m)$ consequently divide the sum at generic
+parameters, when their zeros are distinct modulo $\omega^{\mathbb Z}$.
+Both diagonals contain these same factors. Together with the
+outside rows this gives $N-2$ common factors for
+$b,d_\lambda,d_\mu$ in both cases.
+
+All three undivided sections have multiplier
+$(-1)^Nz^{-N}Q^{-|\lambda|}t^{-\binom N2}$ under
+$z\mapsto\omega z$. After division their quotients belong to the
+same degree-two line bundle on the elliptic curve. Its space of
+sections has dimension two, and the two diagonal quotients are
+independent for generic parameters because their zero divisors differ.
+Hence $b=u d_\lambda+v d_\mu$ with $u,v$ independent of $z$.
+In particular
+\[
+ D(z)(m_\lambda-v m_\mu)=d_\lambda(z)(m_\lambda+u m_\mu).
+\]
+Taking the zero mode on both sides and applying $D_0^{-1}$ proves
+that $m_\lambda-v m_\mu$ is a common eigenvector of the normalized
+pencil. The other common eigenvector is $m_\mu$. The identity holds
+for generic $0<|\omega|<1$ on this finite-dimensional quotient and
+also in the expansion at $\omega=0$, where $D_0$ is the identity.
+\end{proof}
+
+For $2\leq k\leq N$ the only partition strictly below the hook
+$\lambda=(2,1^{k-2})$ is $\mu=(1^k)$. The proof therefore gives an
+actual joint eigenpolynomial $m_{(2,1^{k-2})}-v e_k$ alongside the
+elementary symmetric function $e_k=m_{(1^k)}$. In degree three this
+gives the two lower states $(2,1)$ and $(1,1,1)$ for $N\geq3$.
+Together with Proposition~\ref{prop:dual-rs-one-row} it gives a
+joint eigenbasis in every degree at most three in every rank. In
+higher degrees Proposition~\ref{prop:dual-ers-dominance-covers}
+leaves open matrix elements between partitions separated by two or
+more covers.

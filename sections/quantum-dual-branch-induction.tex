@@ -1,0 +1,154 @@
+\paragraph{What the Frobenius identity proves in general rank.}
+Write $s=t/Q$ and $\Theta=\Theta_\omega$. For a tail of $n$ particles
+let $A_n^{\widehat j}(z)$ be the alternant with columns of powers
+$n,n-1,\ldots,0$ and power $j$ omitted. Thus $A_n^{\widehat n}(z)$
+is the ordinary $n$-particle alternant. Suppose that $P_\mu$ is a
+monic triangular symmetric wave in $n$ particles, and write
+\[
+ A_n^{\widehat n}(z)P_\mu
+ =\prod_{i=1}^n\Theta(zu_i)\,G_\mu,\qquad
+ u_i=t^{n-i}Q^{\mu_i}.
+\]
+Here $G_\mu$ is its fixed alternating output. The precise additional
+identity needed for the induction, with $e_I=\sum_{i\in I}e_i$, is
+\begin{align}
+ A_n^{\widehat j}(z)P_\mu
+ &=\sum_{\substack{|I|=n-j\\\mu+e_I\text{ a partition}}}
+    \left(\prod_{i<l,\ i\notin I,\ l\in I}\psi(u_i/u_l)\right)
+    \prod_{i\in I}\Theta(ztu_i)\prod_{i\notin I}\Theta(zu_i)
+       \,G_{\mu+e_I},\notag\\
+ \psi(v)&=\frac{\Theta(sv)\Theta(v/t)}{\Theta(v)\Theta(v/Q)} .
+ \label{eq:dual-ers-omitted-pieri}
+\end{align}
+For $n=2$ this is Lemma~\ref{lem:dual-rs-missing-column} after dividing
+$F_m$ by its leading coefficient $b_m$ and applying central shifts.
+In higher rank the ordinary commuting pencil determines the case $j=n$.
+It does not directly give \eqref{eq:dual-ers-omitted-pieri} for the
+interior column powers.
+
+\begin{proposition}\label{prop:dual-ers-conditional-branch}
+If a monic triangular basis in $n$ particles satisfies
+\eqref{eq:dual-ers-omitted-pieri}, then the normalized quantum
+Hamiltonians in $n+1$ particles commute at generic coupling to every
+order in $\omega$.
+\end{proposition}
+\begin{proof}
+Given a partition $\lambda$ of length at most $n+1$, set
+$V_i=t^{n+1-i}Q^{\lambda_i}$. For each interlacing partition $\nu$,
+$\lambda_i\ge\nu_i\ge\lambda_{i+1}$, put $U_i=t^{n-i}Q^{\nu_i}$ and
+\[
+ C(\lambda,\nu)=
+ \prod_{1\le i\le j\le n}
+ \frac{f(U_i/U_j) f(V_i/(tV_{j+1}))}
+      {f(V_i/(tU_j)) f(U_i/V_{j+1})},\qquad
+ \frac{f(Qv)}{f(v)}=\frac{\Theta(Qv)}{\Theta(tv)} .
+\]
+Each four-factor ratio is evaluated on the single orbit
+$t^{j-i}Q^{\mathbb Z}$, so the arbitrary initial values of $f$ cancel.
+Set $C$ to zero outside interlacing. Branch by the polynomial
+$\sum_\nu C(\lambda,\nu)x_1^{|\lambda|-|\nu|}P_\nu(x_2,\ldots,x_{n+1})$.
+
+Label an output by $\nu$, using the alternating vector $G_\nu$ in
+the last $n$ variables. In the first-row expansion its predecessors are
+$\nu-e_I$. Deleting column $n-|I|$ has sign $(-1)^{|I|}$.
+Its power of $x_1$, including the wave, is
+$|\lambda|-|\nu|+n$ independently of $I$.
+The theta section contributed by this term is
+\[
+ \Theta(zU_0s^{-|I|})\prod_{i\in I}\Theta(zsU_i)\prod_{i\notin I}\Theta(zU_i),
+ \qquad U_0=\frac{\prod_{r=1}^{n+1} V_r}{\prod_{i=1}^n U_i}.
+\]
+We check its coefficient. At an interior output divide by the
+unshifted coefficient $C(\lambda,\nu)$. In
+$C(\lambda,\nu-e_I)/C(\lambda,\nu)$ the denominator
+factors belonging to a shifted index $j$ give
+\[
+ s^j\prod_{r=1}^{n+1}\frac{\Theta(U_j/V_r)}{\Theta(sU_j/V_r)} .
+\]
+Indeed the $j$ factors with $r\le j$ initially have inverted
+arguments, each giving $s$ by theta inversion. Now consider a pair
+$i<j$, $v=U_i/U_j$, in the numerator factors $f(U_i/U_j)$.
+Shifting only $i$ gives $\Theta(sv)/\Theta(v)$.
+Shifting only $j$ gives $\Theta(Qv)/\Theta(tv)$, and the multiplier
+in \eqref{eq:dual-ers-omitted-pieri}, evaluated at the predecessor,
+is $\psi(Qv)$. Their product is
+$s^{-1}\Theta(s/v)/\Theta(1/v)$. If both or neither index is shifted
+the factor is one. Thus the full scalar is precisely $W_I$ of
+Lemma~\ref{lem:dual-rs-subset-interpolation}, including its power
+of $s$, since
+\[
+ \sum_{j\in I}j-\#\{(i,j):i<j,\ i\notin I,\ j\in I\}
+   =|I|(|I|+1)/2.
+\]
+In particular this verifies the weights for simultaneous shifts of
+any size, including their mutual pair contributions.
+
+Only outputs with $\lambda_{i+1}\le\nu_i\le\lambda_i+1$ can occur.
+At an upper wall $\nu_i=\lambda_i+1$ membership of $i$ in $I$
+is mandatory. Divide the subset identity by $W_J$ for the set $J$
+of mandatory indices before taking $sU_i=V_i$ for $i\in J$.
+Relative to this valid base predecessor the surviving ratios are the
+same cancellations along the remaining coordinates. Lower walls
+$U_i=V_{i+1}$ forbid decreasing $i$. A conflicting lower and upper
+condition on the same $V_{i+1}$ would violate the ordering
+$\nu_i\ge\nu_{i+1}$. The wall rules also guarantee that the retained
+predecessors are partitions. Indeed a tied pair
+$\nu_i=\nu_{i+1}$ can only lie at $\lambda_{i+1}$ or
+$\lambda_{i+1}+1$. In the first case decreasing just $i$ violates a
+lower wall and in the second it violates an upper wall. Thus no
+forbidden predecessor enters the interpolation formula.
+
+Lemma~\ref{lem:dual-rs-subset-interpolation} now supplies
+$\prod_r\Theta(zV_r)$ for every output. Averaging over variables gives
+a symmetric polynomial with the same pencil identity. Every monomial
+of the branch is dominated by $\lambda$ since the sum of any $k$ tail
+exponents is at most $\sum_{i\le k}\nu_i\le\sum_{i\le k}\lambda_i$.
+If the first coordinate is included, the complementary $n+1-k$ tail
+exponents sum to at least the sum of the last $n+1-k$ parts of
+$\nu$, hence at least the corresponding sum for $\lambda$.
+For the coefficient of the top partition, a term can occur only
+when removing the first coordinate of a permutation of $\lambda$
+leaves precisely the tail partition $\nu$. To see this,
+if the removed part is $\lambda_j$, interlacing bounds
+$\nu_i\le\lambda_i$ for $i<j$ and $\nu_i\ge\lambda_{i+1}$ for
+$i\ge j$. The largest $j-1$ remaining exponents attain their upper
+bound, so the first $j-1$ entries of $\nu$ are $\lambda_i$.
+The remaining sum then forces equality in all the lower bounds.
+The relevant coefficients of the monic tail waves are therefore one.
+At $\omega=0$, $0<Q,t<1$, the interlacing coefficients are positive
+by the finite products defining them. Thus the averaged leading
+coefficient is generically nonzero. The lexicographic argument of
+Theorem~\ref{thm:dual-ers-rank-three-branch} applies with the
+$(n+1)$-particle staircase and proves that the branched input itself
+is symmetric. It is monic since the smallest possible interlacing
+tail is $(\lambda_2,\ldots,\lambda_{n+1})$, with $U_i=V_{i+1}$
+and $C=1$. These waves form a basis in each degree. The zero-mode and interpolation argument of
+Theorem~\ref{thm:dual-ers-rank-three-branch} gives the full difference
+operator identity.
+\end{proof}
+
+Theorem~\ref{thm:dual-all-rank-pieri} supplies the omitted-column
+identities required by Proposition~\ref{prop:dual-ers-conditional-branch}
+in every rank. At $n=3$ the ordinary determinant and its common shift give the
+two outside columns. Omitting column $1$ or $2$ gives the two interior identities proved
+in Theorem~\ref{thm:dual-gl3-interior-minors}. The ancillary files include an independent verification on and off the
+partition walls.
+
+There is a direct reason why a second expansion along one particle
+requires another identity. It introduces $A_{30}$ from the two-variable
+columns with powers three and zero. Even at $\omega=0$, the coefficient
+of $YG_1$ in $A_{30}(z)F_1$ need not vanish at $z=t^{-1}$.
+In fact the coefficients of $x^4$ and $x^3y$ give this coefficient as
+\[
+ (1-zt^3)(1-zQ)
+ -\left(\frac{b_1 b_2}{b_3}-1\right)(1-zt^3Q)(1-z).
+\]
+Here $G_3=(x-y)F_3$ and $G_1=(x-y)F_1$ at $\omega=0$.
+At $z=t^{-1}$ this coefficient simplifies to
+\[
+ \frac{(t-Q)^2(1-t)(1+Qt)}{t(1-Q^2t)} ,
+\]
+which is generically nonzero. Thus assigning a separate factor $\Theta(zt)$ to this middle
+contribution already fails on the trigonometric boundary. The direct proof of Theorem~\ref{thm:dual-gl3-interior-minors}
+combines this middle contribution with the other terms before
+evaluating the three-particle minor.

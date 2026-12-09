@@ -1,0 +1,142 @@
+\subsection{The trigonometric Ruijsenaars self-duality}
+\label{sec:mirror-trigonometric-self}
+The self-duality at oval~5 can already be read from the two unordered
+spectra of a single point of the multiplicative Calogero-Moser space.
+In the rank-one presentation $XL-qLX=uv^{\mathsf T}$, exchanging the
+two matrices inverts $q$. On the chart of simple spectra, diagonalize
+$X$ and order its eigenvalues. The top Wronskian then prescribes
+$\det(zI-L)$, while its nested minors determine the Bethe roots of the
+XXZ oper. Diagonalizing $L$ instead makes its former eigenvalues the
+twists of a second oper, whose top Wronskian has the former twists
+as its zeros \cite[\S4]{Zoo}. Thus the unordered data exchanged by the
+reflection are the sites and the twist eigenvalues. A marking of the
+second flag is needed to read off its individual roots. In a related
+construction Mironov, Morozov, Runov, Zenkevich and Zotov proposed a
+Fourier transform of the XXZ spectral parameter and established its
+XXX/Gaudin limit \cite{MirrorMMRZZxxz}. Their separate comparison of a
+Heisenberg chain with a reduced Gaudin model identifies the classical
+spectral curves and their quantizations \cite{MirrorMMRZZxxx}. These
+constructions concern the quantum spectral curve of the chain. The
+particle eigenfunction at this oval solves the Macdonald equations.
+
+Hamiltonian reduction gives a geometric origin for the two choices
+of diagonalization \cite{MirrorFGNR,IntroOblomkov}. The corresponding
+three-dimensional statement concerns the full-flag quiver. Its flavor
+masses and Fayet-Iliopoulos parameters exchange roles under mirror
+symmetry \cite{IntroGK}. The presentation by quantum tautological
+classes identifies its localized quantum $K$-ring with functions on
+the tRS level with those prescribed spectral coefficients
+\cite{IntroKPSZ,IntroKZMirror}. In the oriented torus description
+\eqref{eq:punctured-torus-S}, the inverse on the second holonomy
+remembers the orientation of the cycle. The unordered site and twist
+spectra in the quiver convention are related by the exchange described
+in Section~\ref{amsframe:lower-mirror}.
+
+There is a polynomial test of particle bispectrality at this oval.
+For partitions $\lambda,\mu$ of length at most $N$, write
+$P_\lambda(\,\cdot\,;q_{\rm s},t)$ for the monic Macdonald polynomial of
+Section~\ref{sec:quantum-5}. At generic parameters its evaluations satisfy
+\begin{equation}
+ \frac{P_\lambda\bigl((q_{\rm s}^{\mu_i}t^{N-i})_{i=1}^N\bigr)}
+      {P_\lambda\bigl((t^{N-i})_{i=1}^N\bigr)}
+ =
+ \frac{P_\mu\bigl((q_{\rm s}^{\lambda_i}t^{N-i})_{i=1}^N\bigr)}
+      {P_\mu\bigl((t^{N-i})_{i=1}^N\bigr)} .
+ \label{eq:mirror-macdonald-evaluation}
+\end{equation}
+The same point $(q_{\rm s}^{\lambda_i}t^{N-i})_i$ that specifies
+the joint eigenvalues in \eqref{eq:qlow-macdonald} serves as the
+evaluation point on the right. This is Macdonald's evaluation symmetry,
+proved by Cherednik \cite{MirrorCherednik,MacdonaldBook}. Noumi and
+Shiraishi construct the corresponding bispectral equations for a
+formal series at generic spectral parameters \cite{NoumiShiraishi}.
+The polynomial normalization in \eqref{eq:mirror-macdonald-evaluation}
+keeps $q_{\rm s},t$ fixed. The reflected mass parameter in the wall
+wavefunction is instead specified by the normalization in
+\cite[\S3.4]{QEllBKK}.
+
+\subsection{The rational Ruijsenaars and trigonometric Calogero-Moser pair}
+\label{sec:mirror-mixed-lower}
+Ruijsenaars identified the classical action-angle duality between the
+Sutherland system and its rational relativistic partner
+\cite{HistRuijIII}. Feh\'er and Ayadi subsequently realized the
+different global forms of this duality by symplectic reduction of
+cotangent bundles of the unitary group and its covers \cite{HistFA}.
+Our complex oper chart keeps track of which variable becomes additive.
+On the rRS side the positions are the eigenvalues of $G$ and the
+multiplicative conserved data are the eigenvalues of $M$. On the tCM
+side $M$ gives the multiplicative positions and $-G$ the additive
+conserved data. The sign in $(G,M)\mapsto(M,-G)$ keeps the step $h$
+fixed in the two rank-one relations of
+Section~\ref{amsframe:lower-mirror}.
+
+There are two distinct quantum statements here. For the particles,
+the same normalized type-$A$ Heckman-Opdam function $\Phi(x,y)$ of
+Section~\ref{sec:quantum-7} is an eigenfunction of commuting differences
+in $x$ and commuting differential operators in $y$. The differential
+system originates in the work of Heckman and Opdam \cite{MirrorHO}.
+With $d\ne0$,
+$u=x/d$, $k=c/d$ regular, and $\rho_i=k(N+1-2i)/2$, two of the
+eigenvalue equations are
+\[
+ R_1^{(x)}\Phi=\Bigl(\sum_i e^{y_i}\Bigr)\Phi,\qquad
+ \left[\sum_i\partial_{y_i}^2+
+    k\sum_{i<j}\coth\!\left(\frac{y_i-y_j}{2}\right)
+             (\partial_{y_i}-\partial_{y_j})\right]\Phi
+     =\bigl(\langle u,u\rangle-\langle\rho,\rho\rangle\bigr)\Phi .
+\]
+The full difference family is the minuscule specialization of the
+spectral equations of van Diejen and Emsiz \cite{QLowDE}. On
+$u=\lambda+\rho$ the kernel is the normalized Jack polynomial in
+$e^{y_1},\ldots,e^{y_N}$. The differences in $u$ then express its Pieri
+relations. This explains why the same polynomial entry appears at both
+ovals, with its arguments and spectral label on opposite sides.
+
+For the spins, Mukhin, Tarasov and Varchenko construct a different
+transform \cite{MirrorMTV}. It takes spaces spanned by
+$x^{\lambda_i}p_{ij}(x)$ to spaces spanned by $z_a^u q_{ab}(u)$.
+A regularized differential operator in $x\partial_x$ annihilating the
+first space becomes a regularized difference operator for $u\mapsto u+1$
+annihilating the second. Their transform matches the admissible Bethe
+data for the corresponding dual trigonometric Gaudin and XXX problems.
+The degrees, exponents and multiplicities prescribe the representations
+and weight spaces in this statement. In the canonical oper sectors
+of Sections~\ref{sec:oval7} and~\ref{sec:oval8} the top Wronskians
+of these two kinds give respectively the rRS and tCM characteristic
+levels \cite{Zoo}. The scalar function $\Phi$ has the particle
+variables as arguments. The Gaudin/XXX transform acts on the spaces
+encoding the spin spectral data.
+
+\subsection{Rational self-duality}
+\label{sec:mirror-rational-self}
+At oval~9 both spectra are additive. In the Hamiltonian reduction
+description of rational Calogero-Moser \cite{MirrorKKS,HistMoser},
+the map $(G,L)\mapsto(L,-G)$ preserves $I-[G,L]$ and the symplectic
+form $\operatorname{tr}(dL\wedge dG)$. Thus diagonalizing $L$ gives a
+new particle configuration, with additive spectral parameters equal
+to the negatives of the old positions. Applying the transformation
+twice gives simultaneous negation. Wilson's adelic Grassmannian gives
+another precise exchange \cite{HistWilson}. The two arguments of its
+Baker-Akhiezer function are interchanged, and the associated matrix
+operation in Wilson's conventions exchanges and transposes the two
+matrices. That operation squares to the identity. Keeping track of the
+transpose distinguishes Wilson's bispectral involution from the oriented
+symplectic transformation used for our particle coordinates.
+
+For the quantum particles on the line, the symmetric Dunkl kernel
+$J_k(x,\xi)$ has $J_k(x,\xi)=J_k(\xi,x)$ at regular multiplicity
+\cite{QLowDunkl,RoslerSurvey}. Thus every symmetric polynomial $p$
+gives the pair of equations
+\[
+ p(\mathcal D^{(x)})J_k=p(\xi)J_k,\qquad
+ p(\mathcal D^{(\xi)})J_k=p(x)J_k .
+\]
+Section~\ref{sec:quantum-9} gives the normalization at the origin and
+the confluence from the kernel at ovals~7 and~8. On the rational Gaudin
+side, the differential bispectral transform of Mukhin, Tarasov and
+Varchenko exchanges the marked singularities and the exponential
+parameters of spaces of quasi-polynomials. It relates critical points
+and Bethe vectors of the corresponding $(\mathfrak{gl}_N,\mathfrak{gl}_M)$
+dual Gaudin models \cite{MirrorMTVRational}. The particle kernel
+and this Gaudin correspondence exhibit two meanings of the same
+reflection at the rational end of the diamond.

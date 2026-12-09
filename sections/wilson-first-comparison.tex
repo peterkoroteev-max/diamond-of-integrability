@@ -1,0 +1,98 @@
+\subsubsection{The full Wilson line and the particle energies}
+\label{sec:ers-wilson-comparison}
+Put $e(z)=\prod_{i=1}^N(1+zs_i)$, $E_0=\mathcal W_0=\mathcal L_0=1$.
+The full line is normalized as in
+Section~\ref{sec:ers-wilson-statements}. The bulk exterior series is
+expanded at $z=0$ and may have terms of degree greater than $N$.
+
+\paragraph{Comparison at one instanton.}
+In the homogeneous chamber with $a=s$, at generic parameters in every
+rank,
+\[
+ \mathcal L_r(s;p)=E_r(s;p)+O(p^2),\qquad 1\le r\le N.
+\]
+The contribution required in addition to the ordinary bulk residues
+at one instanton is
+\begin{equation}\label{eq:wilson-first-difference}
+ [p]\left(\sum_{r=0}^N z^r E_r(s;p)
+        -\sum_{r\ge0}z^r\mathcal W_r(s;p)\right)
+       =\frac{e(z/t)e(zt/Q)}{e(z/Q)}-e(z).
+\end{equation}
+Consequently $E_1=\mathcal W_1/\mathcal A_1+O(p^2)$.
+For every $2\le r<N$ a framing-independent scalar cannot in
+general turn the bulk insertion $\mathcal W_r$ into the energy,
+even at this order and at fixed determinant.
+
+
+\begin{proof}
+Write $c=(1-t)(1-Q/t)/(1-Q)$ and use $R_i^\pm$ from
+\eqref{eq:wilson-first-pieri}. The bulk product in
+\eqref{eq:wilson-first-bulk} is $U_i=(Q/t)^{N-1}R_i^-$.
+Dividing the two generating series of first coefficients by $e(z)$
+and subtracting therefore gives
+\[
+ c\sum_i\left(\frac{zs_iR_i^+}{1+zs_i}
+       -\frac{zs_iR_i^-}{Q(1+zs_i/Q)}\right).
+\]
+To evaluate the sum, consider
+\[
+ \prod_{j=1}^N\frac{(tv-s_j)(Qv/t-s_j)}{(v-s_j)(Qv-s_j)} .
+\]
+It tends to one at infinity. Its residues at $s_i$ and $s_i/Q$ are
+$-c s_i R_i^+$ and $c s_i R_i^-/Q$. Evaluating its partial fraction
+expansion at $v=-1/z$ gives \eqref{eq:wilson-first-difference}.
+The coefficient of $z$ on the right is
+$-(1-t)(1-Q/t)e_1(s)/Q$. Expanding $\mathcal A_1$ proves the
+fundamental comparison.
+
+For the higher powers, take $s_1=A$ and fix the other characters.
+For $r\ge2$ the coefficient of $A^r$ in the $z^r$ term on the right
+of \eqref{eq:wilson-first-difference} equals
+\[
+ (-1/Q)^{r-2}(1/t-1/Q)(t/Q-1/Q).
+\]
+It comes from expanding $(1+zA/t)(1+ztA/Q)/(1+zA/Q)$.
+This coefficient is nonzero at generic coupling, while $e_r(s)$
+is linear in $A$. Thus $[p](E_r-\mathcal W_r)/e_r(s)$ varies with
+the framing. It is homogeneous of degree zero, so the variation
+persists on fixing $\prod_i s_i$. Equality of the two reference
+ratios through order $p$ would require this expression to be constant.
+It remains to compare with the full line. In the residue calculation
+below, the extra line pole gives the first term on the right of
+\eqref{eq:wilson-first-difference}, and division by the auxiliary
+abelian partition function supplies the second. The empty diagrams
+give $e(z)$ on both sides. This proves the first assertion.
+\end{proof}
+
+\paragraph{A discrepancy on a single determinant fiber.}
+Take $Q=1/2$, $t=1/3$ and rank three. The following weights
+$s_i=t^{3-i}Q^{\lambda_i}$ have determinant $1/108$.
+The entries in the last two columns are $[p](E_r-\mathcal W_r)/e_r(s)$.
+\[
+\begin{array}{c|c|cc}
+ \lambda & s & r=1 & r=2 \\ \hline
+ (2,0,0)&(1/36,1/3,1)&2/3&-89/40\\
+ (1,1,0)&(1/18,1/6,1)&2/3&-104/25
+\end{array}
+\]
+For the fundamental insertion the same abelian factor works at both
+points. For $r=2$ the difference between the last two entries is
+$387/200$. The supplementary
+calculations compare the full line with the absolute particle energies
+through higher powers of $p$, including the middle exterior degree
+in rank four. They also compare the normalized affine Laumon and
+particle waves directly in cyclic degrees.
+
+\input{sections/wilson-line-residue}
+
+\input{sections/wilson-fundamental-normalization}
+
+\input{sections/wilson-stationary-insertions}
+
+\input{sections/wilson-folded-proof}
+
+\input{sections/wilson-framing-boundary}
+
+\input{sections/wilson-coupling-expansion}
+
+\input{sections/wilson-rank-two-checks}

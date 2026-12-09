@@ -1,0 +1,139 @@
+% Supplement to the rank-three commutator calculation.
+% This file records both coefficient tables in the notation of Section 1.
+\subsubsection{The rank-three commutator through order \texorpdfstring{$\omega^2$}{omega squared}}
+\label{sec:dell-rank-three-elliptic}
+\begin{proposition}\label{prop:dell-rank-three-elliptic}
+For three particles and independent $Q=q_{\rm s}$ and $t$, the
+normalized KS Hamiltonians satisfy
+\[
+ [H_1,H_2]=O(\omega^3).
+\]
+Each of its first two corrections vanishes identically as a meromorphic
+function of the positions, $Q,t$, and the position elliptic parameter
+$p$ for $0<|p|<1$. The identity also holds at $p=0$.
+\end{proposition}
+
+\begin{proof}
+Multiply the commutator on the left by $D_0$. Its constant term
+vanishes by the ordinary eRS commutation theorem. Write $A=D_1^{(0)}$,
+$B=D_2^{(0)}$, $A'=D_1^{(1)}$, $B'=D_2^{(1)}$, and $C=D_0^{(1)}$.
+The coefficient at first order is
+\begin{equation}\label{eq:dell-rank-three-six}
+ AB'-B'A+A'B-BA'-ACB+BCA .
+\end{equation}
+Write $X=(x_1/x_2,x_2/x_3,Q,t)$ and $p=e^{2\pi i\tau}$.
+A term in a product in \eqref{eq:dell-rank-three-six} specifies
+successive shifts $n$, with total $m$. Just before applying the factor
+indexed by $n$, denote the sum of the preceding shifts by $l$.
+For each pair $i<j$ with $n_i\ne n_j$, put
+\[
+ v=(\delta_{i,1},\delta_{j,3},l_i-l_j,0).
+\]
+Here $\delta_{i,j}$ is the Kronecker delta. The pair contributes $\Theta_p(X^{v+(n_i-n_j)e_4})/\Theta_p(X^v)$,
+where $X^v=\prod_i X_i^{v_i}$. All monomial factors of $t$ in the
+product together give $t^{\sum_{i<j}m_j}$, common to this net shift.
+Take the maximum multiplicity of every denominator factor over its
+terms to obtain a common denominator. Clearing it gives a signed sum
+of products $\prod_{v\in V}\Theta_p(X^v)$ with multiplicities in $V$.
+
+For a fixed $m$, the lists $V$ have common length $M$, sum of vectors,
+and Gram matrix $G=\sum_{v\in V}vv^{\mathsf T}$. These assertions can
+be checked during enumeration. To see why the quadratic index agrees,
+start each list at the common denominator and replace each used
+denominator vector by its numerator vector. The sums linear in
+$n_i-n_j$ are fixed by $m$. The new squared fourth components sum to
+\[
+ \sum_{n}\sum_{i<j}(n_i-n_j)^2
+ =3\sum_n\|n\|^2-\sum_n |n|^2,\qquad
+ \sum_n\|n\|^2=2+|m|,\quad \sum_n |n|^2=1^2+2^2 .
+\]
+The sums here are over the successive shifts of the term, with
+$|n|=\sum_i n_i$. The mixed entry in the third and fourth components
+is the sum of the products $(l_i-l_j)(n_i-n_j)$. Twice this sum is
+$\sum_{i<j}(m_i-m_j)^2$ minus the preceding squared sum.
+These identities apply at any fixed order $\omega^k$ and between any
+two modes $r,s$, with $N$ in place of $3$, $2k+|m|$ in place of
+$2+|m|$, and $r^2+s^2$ in place of $1^2+2^2$.
+
+Here is a finite bound on the required expansion in $p$. Take
+$X_i=e^{2\pi iz_i}$ and replace each factor by the odd Jacobi theta
+function $\vartheta(v\cdot z\mid\tau)$. The replacement multiplies
+every summand by the same factor, a constant times
+$p^{M/8}\exp(-\pi i\sum_{v\in V}v\cdot z)$ in the Fourier convention
+of \eqref{eq:qup-dell-current}. Let $F$ be the resulting sum.
+Each term has the same elliptic and modular transformation laws.
+Its degree in $z_i$ with the other variables fixed is $G_{ii}$.
+If $F$ is nonzero, differentiate first in $z_1$ until the restriction
+at $z_1=0$ is nonzero as a function of the remaining variables and
+$\tau$. At most $G_{11}$ derivatives are needed, by the zero count on
+the elliptic curve. Proceed through the variables in order. At each
+restriction, derivatives falling on an automorphy factor multiply
+earlier vanishing derivatives. Thus the restricted function retains
+the theta transformation law in its remaining variables, and the
+final nonzero derivative at $z=0$ is a holomorphic modular form of
+weight $M/2+\sum_i k_i$, with $k_i\le G_{ii}$, up to the finite
+multiplier of the odd theta function. Its twenty-fourth power has
+trivial multiplier on $\mathrm{SL}_2(\mathbb Z)$. The valence formula
+bounds the order of this derivative at the cusp by
+$(M/2+\operatorname{tr}G)/12$. Consequently it suffices to verify
+that the cleared multiplicative theta identity has zero coefficients
+from $p^0$ through
+\[
+ p^{\left\lfloor(\operatorname{tr}G-M)/12\right\rfloor}.
+\]
+
+The following table gives the finite calculation at first order. Permutation symmetry
+allows one representative per orbit of net shifts. The last column
+lists the greatest power of $p$ required.
+\[
+\begin{array}{c|r|r|c|c}
+m&\text{terms}&M&\operatorname{diag}G&\text{order}\\ \hline
+(1,1,1)&12&9&(6,6,6,10)&1\\
+(2,1,0)&14&14&(9,9,23,10)&3\\
+(2,2,-1)&6&9&(6,6,12,10)&2\\
+(3,0,0)&6&9&(6,6,12,10)&2\\
+(3,1,-1)&2&7&\multicolumn{2}{c}{\text{identical products of opposite sign}}
+\end{array}
+\]
+For reproducibility, begin each product with $a_{0,0}=1$ and all other
+$a_{j,b}=0$. For each vector $v$ in its list replace the array by
+\[
+ a'_{j,b}=\sum_{n(n-1)/2\le j}(-1)^n
+                  a_{j-n(n-1)/2,b-nv},
+ \qquad b\in\mathbb Z^4 .
+\]
+Adding the arrays with the signs of \eqref{eq:dell-rank-three-six}
+gives zero in every entry through the indicated order.
+The ancillary files include the exact integer calculation.
+For example, the $p^3$ coefficient for $(2,1,0)$ has $36{,}094$
+distinct Laurent monomials before the final sum across products.
+
+At order $\omega^2$ expand the middle inverse in
+$D_1D_0^{-1}D_2-D_2D_0^{-1}D_1$ by the formal geometric series.
+A term with $h$ interior factors has sign $(-1)^h$, in addition to
+the sign of the ordering of the two end factors. Distribute total
+order two among the factors, assigning positive order to each
+interior factor. This accounts also for products of two first-order
+terms. Collect identical terms and divide out theta factors common
+to all numerators before computing the Gram matrix. The same
+bound gives the following calculation. The second column counts
+the original terms before collection.
+\[
+\begin{array}{c|r|r|c|c}
+m &\text{terms}& M&\operatorname{diag}G&\text{order}\\ \hline
+(1,1,1)   &90&30&(20,20,90,16)&9\\
+(2,1,0)   &58&21&(14,14,54,16)&6\\
+(2,2,-1)  &36&22&(15,14,74,16)&8\\
+(3,0,0)   &36&22&(14,15,74,16)&8\\
+(3,1,-1)  &32&20&(13,13,72,16)&7\\
+(3,2,-2)  & 8&13&(9,9,50,15)&5\\
+(4,0,-1)  & 8&13&(9,9,50,15)&5\\
+(4,1,-2)  & 2&\multicolumn{3}{c}{\text{identical products of opposite sign}}
+\end{array}
+\]
+The same integer recurrence gives zero on all eight orbits.
+The ancillary files include the shift enumeration, the checks of the Gram
+matrices and coefficient bounds, and the exact arithmetic in the Laurent
+polynomial ring truncated in $p$. The valence bound now proves both identities
+at every $p$ in the stated domain.
+\end{proof}

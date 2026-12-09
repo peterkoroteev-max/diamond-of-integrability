@@ -1,0 +1,55 @@
+{
+  "N=2,d=1": {
+    "difference_mixed_minors": 4.2494875535189883e-16,
+    "differential_mixed_minors": 4.672289610108366e-16
+  },
+  "N=3,d=1": {
+    "difference_mixed_minors": 1.2336097136954747e-15,
+    "differential_mixed_minors": 4.672289610108366e-16
+  },
+  "N=3,d=2": {
+    "difference_mixed_minors": 6.630570375223845e-15,
+    "differential_mixed_minors": 2.3993436016334235e-15
+  },
+  "N=4,d=1": {
+    "difference_mixed_minors": 2.6663138328114784e-15,
+    "differential_mixed_minors": 1.7922105559313764e-15
+  },
+  "N=4,d=2": {
+    "difference_mixed_minors": 2.230774242507114e-13,
+    "differential_mixed_minors": 5.798079647971324e-14
+  },
+  "face N=2": {
+    "differential_current_at_nonzero_nome": 2.1644062306541372e-16,
+    "symmetric_small_step_error": 1.8226003779720513e-09,
+    "common_nodal_matrix": 8.76059306723201e-17,
+    "simultaneous_near_corner_error": 2.5878203142824503e-09
+  },
+  "electric N=2": {
+    "residue_rank_one_ratio": 6.459029663244019e-17,
+    "electric_kernel_ratio_error": 6.245004513516506e-17,
+    "electric_determinant_error": 5.561946577567963e-17
+  },
+  "face N=3": {
+    "differential_current_at_nonzero_nome": 2.7697959763057806e-16,
+    "symmetric_small_step_error": 1.377085471585645e-08,
+    "common_nodal_matrix": 1.4072423308831442e-16,
+    "simultaneous_near_corner_error": 9.413709893729802e-09
+  },
+  "electric N=3": {
+    "residue_rank_one_ratio": 6.927362092548814e-16,
+    "electric_kernel_ratio_error": 1.1762602059271538e-15,
+    "electric_determinant_error": 1.3642693045429034e-16
+  },
+  "face N=4": {
+    "differential_current_at_nonzero_nome": 9.33084717315068e-16,
+    "symmetric_small_step_error": 8.190624875086553e-08,
+    "common_nodal_matrix": 1.8335564577303745e-16,
+    "simultaneous_near_corner_error": 2.1126959173655146e-08
+  },
+  "electric N=4": {
+    "residue_rank_one_ratio": 6.737135837891018e-14,
+    "electric_kernel_ratio_error": 6.774528965202392e-13,
+    "electric_determinant_error": 4.05782360151007e-14
+  }
+}

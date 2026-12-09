@@ -1,0 +1,127 @@
+\subsubsection{Cancellation for arbitrarily long two-column intervals}
+\label{sec:dual-two-columns}
+There is a family of connected intervals for which all the pole
+cancellations follow from a single recursion. Fix the polynomial degree
+$d$. The partitions with at most two columns and at most $N$ rows are
+\[
+ \lambda_k=(2^k,1^{d-2k},0^{N-d+k}),\qquad
+ \max(0,d-N)\le k\le\lfloor d/2\rfloor .
+\]
+They form a lower ideal in dominance order, and that ideal is a chain.
+
+\begin{theorem}\label{thm:dual-two-columns}
+For every $N$ and generic $Q,t,\omega$, the normalized particle
+Hamiltonians at oval~2 have a joint triangular eigenbasis on the
+span of the $m_{\lambda_k}$ in each degree. The eigenvalue of the
+normalized current on the vector with leading term $m_{\lambda_m}$
+is $d_{\lambda_m}(z)/[z^0]d_{\lambda_m}(z)$. The statement holds
+to all orders in $\omega$.
+\end{theorem}
+\begin{proof}
+Use $\Theta=\Theta_\omega$, and put
+\[
+ A(v)=\frac{\Theta(v)}{\Theta(Qv)},\qquad
+ B(v)=\frac{\Theta(Q^2v)}{\Theta(Qv)},\qquad f(v)=B(v)A(tv).
+\]
+Seek the column with entries $c_l$ for $l\le m$ and $c_m=1$.
+In alternant output row $\lambda_k$ put
+$L=d-2k$, $s=m-k$, and $v=zt^{N-d+k}$. The rows carrying the
+prefix of $k$ twos and the suffix of $N-d+k$ zeros have forced
+staircase assignments. Indeed the initial sums there attain their
+maxima in both permutations. In the interior the output has $L$ ones.
+The permuted staircase differs from the ordered staircase by at most
+one in each position, since the input exponents are $0,1,2$.
+Thus its permutation consists of disjoint adjacent transpositions.
+Each transposition inserts a two and a zero, changes sign, and
+multiplies the diagonal theta product by $f(vt^i)$ on the edge
+$i$ joining consecutive staircase powers $i,i+1$, numbered locally
+from $0$.
+
+Let $M_L(v,U)$ be the sum over matchings of the path with $L$ vertices
+of the products of its edge weights $-U f(vt^i)$. An empty path or
+one vertex gives $1$. Dividing output row $k$ by its diagonal
+$d_{\lambda_k}(z)$ gives
+\[
+ G_k(v)=\sum_{l=k}^m c_l[U^{l-k}]M_L(v,U).
+\]
+To obtain a pencil eigenvector we need constants $K_k$ such that
+\[
+ G_k(v)=K_k R_s^L(v),\qquad
+ R_s^L(v)=\prod_{i=0}^{s-1}A(vt^i)
+          \prod_{i=L-s}^{L-1}B(vt^i)
+          =\frac{d_{\lambda_m}(z)}{d_{\lambda_k}(z)} .
+\]
+Both sides are elliptic functions in $v$. Both are invariant under
+$v\mapsto (Q^2t^{L-1}v)^{-1}$ by theta inversion, which reverses the
+path. Their possible poles are simple and lie at $v_j=t^{-j}/Q$,
+$0\le j<L$, modulo periods. In the matching sum the two edges incident
+to a vertex cannot both occur. It suffices to compare residues for
+$j<(L-1)/2$. The possible middle simple pole has zero residue by
+invariance under the involution.
+
+We compute residues of a function with respect to $dv/v$. Set
+$r=\operatorname{res}_{v=1/Q}f(v)\,dv/v$. At $v_j$ the right and
+left incident edges have residues $-Ur$ and $Ur$, respectively.
+After omitting these edges the finite weights on the two sides agree
+in reverse order, since $f(t^i/Q)=f(t^{-1-i}/Q)$ whenever both sides
+are finite. The matching recurrence yields
+\[
+ \operatorname{res}_{v=v_j} M_L(v,U)\,dv/v
+ =-r U^{j+1}\prod_{i=1}^j f(t^i/Q)\,
+              M_{L-2j-2}(t^{j+2}/Q,U).
+\]
+For detail let $P_n^{(a)}$ be the matching polynomial on $n$ vertices
+with successive edge weights $-U f(t^{a}/Q),-U f(t^{a+1}/Q),\ldots$.
+Use $P_{-1}^{(a)}=0$ and $P_0^{(a)}=P_1^{(a)}=1$. Put $b=L-j-1$.
+After division by $-Ur$ the two contributions give
+\[
+ P_j^{(1)}P_{b-1}^{(2)}-P_{j-1}^{(2)}P_b^{(1)} .
+\]
+Expanding each first edge by
+$P_n^{(a)}=P_{n-1}^{(a+1)}-U f(t^a/Q)P_{n-2}^{(a+2)}$
+reduces this difference to the same expression with
+$(j,b,a)\mapsto(j-1,b-1,a+1)$, multiplied by $U f(t^a/Q)$.
+At $j=0$ only the right incident edge remains. This proves the
+residue formula, including the boundary of the path.
+
+Proceed downwards from $c_m=K_m=1$. Write $A_i=A(t^i/Q)$,
+$B_i=B(t^i/Q)$ for $i\ne0$. Choose
+\[
+ \frac{K_k}{K_{k+1}}=Q\frac{A_s}{B_{L-s}},\qquad k<m.
+\]
+The pole at $v_j$ disappears automatically for $j\ge s$ in the
+first half of the path, since $G_k$ uses only powers up to $U^s$.
+For $0\le j<s$ the residue formula and the previously obtained
+row $k+j+1$ give the required ratio
+\[
+ \frac{-r\prod_{i=1}^j f(t^i/Q)\,
+ R_{s-j-1}^{L-2j-2}(t^{j+2}/Q)}
+ {\operatorname{res}_{v=v_j}R_s^L(v)\,dv/v}
+ =Q^{j+1}\frac{\prod_{i=s-j}^{s}A_i}
+                 {\prod_{i=L-s-j}^{L-s}B_i}
+ =\frac{K_k}{K_{k+j+1}}.
+\]
+For the first equality use $B_i=QA_{-i}$,
+$f(t^i/Q)=B_iA_{i+1}$, and
+$r=-QA_1\operatorname{res}_{v=1/Q}A(v)\,dv/v$.
+For the second apply the displayed recursion $j+1$ times, decreasing
+$L$ by two and $s$ by one at each step. All principal parts of
+$G_k-K_kR_s^L$ now vanish. Its constant value is canceled by a unique
+choice of $c_k$, which enters with coefficient one. This completes
+the recursion.
+
+Every output row of the alternant applied to the constructed column
+is a constant times $d_{\lambda_m}(z)$. Changing back to monomial
+output uses a constant invertible matrix. Taking the zero mode thus
+proves the normalized pencil identity. These columns have unit
+triangular leading coefficients. The proof applies for $0<|\omega|<1$
+at generic parameters, and gives the corresponding formal identity
+at $\omega=0$ where the reference zero mode is the identity.
+\end{proof}
+
+For $d=N=2m$ the interval from $(1^{2m})$ to $(2^m,0^m)$ has
+$m$ covers. Each proper initial sum is strictly larger at its upper
+endpoint. Thus its length and number of participating rows grow
+without a tensor product splitting. The argument uses the width-two
+bound precisely when identifying the staircase permutations with
+matchings.

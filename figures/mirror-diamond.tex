@@ -1,0 +1,69 @@
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[x=1pt,y=1pt,
+  oval/.style={draw=black!80,rounded corners=11pt,line width=.55pt,
+    minimum width=138pt,minimum height=44pt,inner xsep=3pt,inner ysep=3pt,
+    align=center,font=\small},
+  limit/.style={->,>=stealth,draw=black!28,line width=.55pt,
+    shorten <=1pt,shorten >=1pt},
+  mirror/.style={draw=blue!57!black,line width=.85pt,>=stealth},
+  elliptic/.style={mirror,dashed},
+  apex/.style={mirror,densely dotted}]
+  \node[oval] (m1) at (0,268) {\hyperref[sec:oval1]{1.}\enspace DELL\\
+    {\footnotesize exchange of the elliptic moduli$^*$}};
+  \node[oval] (m2) at (-103,201) {\hyperref[sec:oval2]{2.}\enspace dual eRS\\
+    {\footnotesize divisor coordinates $(t_a,x_a)$}};
+  \node[oval] (m3) at ( 103,201) {\hyperref[sec:oval3]{3.}\enspace eRS\\
+    {\footnotesize site coordinates $(z_i,Y_i)$}};
+  \node[oval] (m4) at (-159,134) {\hyperref[sec:oval4]{4.}\enspace dual eCM\\
+    {\footnotesize theta jets, cycle characters}};
+  \node[oval] (m5) at (   0,134) {\hyperref[sec:oval5]{5.}\enspace tRS / XXZ\\
+    {\footnotesize $(X,L,q)\mapsto(L,X,q^{-1})$}};
+  \node[oval] (m6) at ( 159,134) {\hyperref[sec:oval6]{6.}\enspace eCM\\
+    {\footnotesize spectral curve, action periods}};
+  \node[oval] (m7) at (-103,67) {\hyperref[sec:oval7]{7.}\enspace rRS / trig.\ Gaudin\\
+    {\footnotesize differences in $x$}};
+  \node[oval] (m8) at ( 103,67) {\hyperref[sec:oval8]{8.}\enspace tCM / XXX\\
+    {\footnotesize derivatives in $y$}};
+  \node[oval] (m9) at (0,0) {\hyperref[sec:oval9]{9.}\enspace rCM / rational Gaudin\\
+    {\footnotesize $(G,L)\mapsto(L,-G)$}};
+
+  \foreach \i/\j in {1/2,1/3,2/4,2/5,3/5,3/6,4/7,5/7,5/8,6/8,7/9,8/9}
+    \draw[limit] (m\i) -- (m\j);
+  \draw[elliptic,<->] (m2.east) -- node[midway,above=1pt,
+    font=\footnotesize,text=blue!57!black]{site kernels} (m3.west);
+  \draw[elliptic,<->] (m4.east) .. controls +(+44pt,-48pt)
+    and +(-44pt,-48pt) .. (m6.west);
+  \draw[mirror,<->] (m7.east) -- node[midway,below=1pt,
+    font=\footnotesize,text=blue!57!black]{bispectral} (m8.west);
+  \draw[mirror,->] ([xshift=-10pt]m5.north) .. controls +(-19pt,+22pt)
+    and +(+19pt,+22pt) .. ([xshift=10pt]m5.north);
+  \foreach \vertex/\stroke in {m1/apex,m9/mirror}{
+    \draw[\stroke,->] (\vertex.9) .. controls +(+35pt,+16pt)
+      and +(+35pt,-16pt) .. (\vertex.-9);}
+\end{tikzpicture}
+\caption{Mirror symmetry and bispectrality, following
+\cite[Figs.~12--13]{IntroGK} and \cite[Fig.~5]{QEllBKK}.
+Light gray arrows show the degenerations. Blue arrows mark dualities
+within each row. Section~\ref{sec:mirror-bispectral} discusses these
+reflections on particle levels, on eigenfunctions and on spin spectra.
+At~5 the punctured-torus $S$ transformation sends
+$(M,T)$ to $(T,M^{-1})$ in oriented holonomies
+\eqref{eq:punctured-torus-S}. In the quiver mirror frame the wall
+exchanges XXZ sites and twists and the position and Lax spectra of tRS.
+At $7\leftrightarrow8$ the same Heckman-Opdam function
+solves the equations in $x$ and $y$. At~9 the matrix exchange preserves
+the rational Calogero-Moser rank-one condition
+(Section~\ref{amsframe:lower-mirror}). The elliptic RS site-kernel map
+satisfies $\sum_a dt_a\wedge d\log x_a=\sum_i dz_i\wedge d\log Y_i$
+on the chart of Section~\ref{sec:dual2-exact-symplectic}.
+The dashed CM arrow compares a connection with fixed monodromy
+to a spectral curve with fixed action periods. Identifying those
+two prescriptions for a Hamiltonian level remains open
+(Sections~\ref{sec:oval4} and~\ref{sec:oval6}).
+$^*$The dotted loop exchanges the two elliptic moduli in the
+classical two-body DELL family \cite{DualCMBMMM,QUpMM}. For $N>2$ a periodic brane web suggests
+a spin-DELL dual \cite[\S3]{QUpInoz}. Section~\ref{sec:mirror-apex}
+compares this proposal with the KS Hamiltonians.}
+\label{fig:mirror-diamond}
+\end{figure}

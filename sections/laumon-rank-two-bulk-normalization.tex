@@ -1,0 +1,63 @@
+\paragraph{Bulk normalization through two instantons in rank two.}
+The preceding eigenfunction comparison also applies if the same
+affine Laumon numerator is divided by the uninserted ADHM partition
+function before the stationary limit. To see this, denote the
+position-constant term at finite $\kappa$ by
+$1+pA_1+p^2A_2+O(p^3)$ and the bulk partition function by
+$1+pB_1+p^2B_2+O(p^3)$. Use the reciprocal bulk rotations
+$q_1=Q^{-1}$, $q_2=\kappa^{-2}$, the mass $u=t/Q$, and the
+framing $(\kappa s_1,s_2)$ of Shiraishi's Theorem~3.3.
+At generic $Q,t,s$ both
+\[
+ A_1-B_1,\qquad A_2-B_2-B_1(A_1-B_1)
+\]
+are regular at $\kappa=1$. Thus the change of normalization has a
+regular limit with constant coefficient one, modulo $p^3$. It is
+independent of the particle positions and preserves the eigenvalue
+equations to this order.
+
+Here are details of the finite rational identity certifying regularity.
+For $A_d$ use the partitions of cyclic degrees $(d,d)$ in
+\cite[Definitions~1.1--1.2]{QEllShiraishi}. The counts for $d=1,2$
+are three and ten. For $B_d$ use ordinary pairs of partitions of
+total size $d$. The corresponding counts are two and five.
+A box in column $c$, row $j$ of color $i$, with zero-based indices,
+has weight $a_iq_1^c q_2^j$. Write $V$ for the sum of box weights
+and $W=a_1+a_2$. The bulk tangent character used in the calculation is
+\[
+ W V^*+q_1q_2 W^* V-(1-q_1)(1-q_2)VV^*.
+\]
+A tangent weight $y$ contributes $(y-u)/(\sqrt u(y-1))$.
+These conventions fix both the degree parameter and the finite
+rotation at which the divisions are performed.
+
+For reproducibility, set $x=s_2/s_1$ and $\epsilon=\kappa-1$.
+After removing the common monomial $u^{2d}$, each summand in a degree
+$d$ comparison is a product
+$\prod(1-C\kappa^h)^n$, where $C=Q^it^jx^k$.
+For $C\ne1$ its individual factor has leading term $(1-C)^n$
+and relative linear coefficient $-nhC/(1-C)$. For $C=1$ and
+$h\ne0$ the leading term is $(-h\epsilon)^n$ and the relative
+linear coefficient is $n(h-1)/2$. After identical factors have been
+canceled at finite $\kappa$, each product has pole order at most
+$d$. These rules suffice to extract all negative powers at $d\le2$.
+To compare like terms use $1-C^{-1}=-C^{-1}(1-C)$, choosing the
+lexicographically positive exponent triple for each binomial.
+The ancillary calculation gives the following counts. A group
+consists of terms with the same Laurent monomial and powers of all
+the same binomials.
+\[
+\begin{array}{c|r|r}
+ \text{coefficient in the quotient}&\text{terms}&\text{groups}\\ \hline
+ {[p\epsilon^{-1}]}   &4&2\\
+ {[p^2\epsilon^{-2}]} &14&3\\
+ {[p^2\epsilon^{-1}]} &148&30
+\end{array}
+\]
+Within each group the sum of the rational numerical multipliers is
+zero. This computation takes place in $\mathbb Q(Q,t,x)$.
+For comparison, keeping the bulk framing $(s_1,s_2)$ fixed before
+the limit gives the same vanishing. In that convention the last row
+has $124$ terms in $30$ groups. The individual finite parts can
+depend on the choice of lift of the framing. No equality of the two
+normalizing factors is used.

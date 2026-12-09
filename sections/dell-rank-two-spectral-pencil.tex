@@ -1,0 +1,67 @@
+\subsubsection{The two-particle spectral pencil and its Wilson observable}
+\label{sec:dell-rank-two-spectral-pencil}
+For two particles the spectral parameter lies on an elliptic curve, and
+each relative position mode of the cleared current is a section of the
+same degree-two line bundle. This gives two descriptions of the eigenvalue
+condition, by a common zero and by a determinant. The integer-coupling
+argument in Section~\ref{sec:dell-integer-wave-proof} uses both.
+
+Remove the leading character \(x^\ell\), put \(y=x_1/x_2\), and denote
+the normalized relative wave by \(f\), with \(\operatorname{CT}_y f=1\).
+The cyclic variables are \(y,p/y\). In the notation of the pencil set
+\[
+ a=a_1/a_2=tQ^{\ell_2-\ell_1},\quad
+ \beta=Q/t,\quad u=1/\beta,\quad Z=zQ^{\ell_1},\quad
+ T=\Theta_\omega,\qquad F_Z(x)=T(Zx)T(Za/x).
+\]
+\begin{lemma}\label{lem:dell-two-particle-spectral-line}
+The coefficient of \(y^m\) in the current cleared by \(\Theta_p(y)\)
+and stripped of \(x^\ell\) is
+\begin{equation}\label{eq:dell-rank-two-root-recurrence}
+ J_m(Z)=\sum_{j\in\mathbb Z}(-1)^j p^{j(j-1)/2}
+                   F_Z(Q^m u^j)[y^{m-j}]f .
+\end{equation}
+If these coefficients have a common zero \(Z_*=1+O(p)\), the
+spectral section is proportional to \(T(Z/Z_*)T(aZZ_*)\).
+Dividing by its constant spectral mode gives the scalar in
+\eqref{eq:qup-dell-pencil}.
+\end{lemma}
+\begin{proof}
+The \(j\)th term of the position theta function contributes
+\(t^{j(n_1-n_2)}\), and shifting \(y^{m-j}\) contributes
+\(Q^{(m-j)(n_1-n_2)}\). The two independent momentum sums in
+\eqref{eq:qup-dell-current} give \(F_Z\).
+Each \(J_m\) has multiplier \(1/(aZ^2)\) under \(Z\mapsto\omega Z\).
+By Riemann-Roch its vanishing at one point cuts out a line in the
+two-dimensional space of sections. Evaluation remains of rank one
+at the formal lift \(Z_*\) since it has rank one at \(p=0\).
+The vacuum section \(J_0(Z)|_{p=0}=F_Z(1)\) has a simple zero at
+\(Z=1\) for generic framing, and its constant spectral mode is a
+unit at \(\omega=0\).
+\end{proof}
+
+\begin{lemma}\label{lem:dell-two-particle-determinant}
+Write \(d_j=j(j-1)/2,\ f_m=[y^m]f\), and set
+\(\Delta(X,Y)=Y\,T(X/Y)T(a/(XY))\). The current takes values on a
+single spectral line through winding \(K\) if and only if, for every
+\(m\) and \(0\le k\le K\),
+\begin{equation}\label{eq:dell-winding-determinant}
+ [p^k]\sum_{j,l\in\mathbb Z}(-1)^{j+l}p^{d_j+d_l}
+       \Delta(Q^m\beta^{-j},\beta^{-l})f_{m-j}f_{-l}=0 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Evaluate \(J_m,J_0\) at two generic spectral parameters \(Z,Z'\).
+As a function of \(X\), the determinant of the columns
+\((F_Z(X),F_{Z'}(X))\) and \((F_Z(Y),F_{Z'}(Y))\) vanishes
+at \(Y,a/Y\) and has the multiplier of \(F_1(X)\).
+Its ratio to \(\Delta(X,Y)\) is therefore independent of \(X\).
+Both expressions are antisymmetric, so the ratio is independent of
+\(Y\) as well. Substitution of \eqref{eq:dell-rank-two-root-recurrence}
+gives \eqref{eq:dell-winding-determinant}.
+The two evaluations identify the space of sections with a
+two-dimensional vector space at generic parameters. One evaluation
+of \(J_0\) has nonzero vacuum value and remains a unit modulo
+\(p^{K+1}\). Thus vanishing of all the displayed determinants is
+equivalent to proportionality to \(J_0\) in this quotient.
+\end{proof}

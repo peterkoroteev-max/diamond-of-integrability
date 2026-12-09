@@ -1,0 +1,84 @@
+\paragraph{Stationary insertions and the roots of the bulk character.}
+The stationary limits of the full-line coefficients in
+Theorem~\ref{thm:ers-wilson-all-ranks} exist in every rank. We give the
+more precise factorization that we will need in rank two.
+Keep the reciprocal bulk rotations $q_1=Q^{-1}$ and
+$q_2=\kappa^{-N}$, put $w=-z$, and write $T_{a,d}$ for the
+series indexed by color $a$ and row width $d$ in the proof of
+Theorem~\ref{thm:ers-laumon-stationary}. In particular
+$T_{a,d}=O(p^d)$. Define
+\begin{equation}\label{eq:wilson-stationary-columns}
+ B(w)=\prod_{a=1}^N\prod_{c\ge0}
+   \left(1-ws_aq_1^c\exp\!\left(-N\sum_{d>c}T_{a,d}\right)\right),
+ \qquad B_0(w)=\prod_{a=1}^N(ws_a;q_1)_\infty .
+\end{equation}
+For the infinite product one may first take $|q_1|<1$.
+At every fixed instanton degree the correction $B/B_0$ has rational
+coefficients in $w$ and the parameters. Thus the expressions with the
+vacuum factor removed also have a formal interpretation.
+
+\begin{proposition}\label{prop:wilson-stationary-moments}
+At generic parameters, the bulk-normalized stationary value of
+$Y_F(-w)=\Lambda_{-w}(\mathcal E_F)$ is $B(w)/B(q_1w)$.
+The stationary value of any finite product of shifted copies of
+$Y_F(-w)$ and their inverses is the product of their stationary
+values. The same rule holds for the determinants $B_F$ defined below.
+At order $p^k$, the possible poles of $B/B_0$ occur only at
+$w=(s_aq_1^c)^{-1}$ with $0\le c<k$.
+\end{proposition}
+
+\begin{proof}
+Let $n_{a,d}$ be the multiplicity of ordinary rows of width $d$.
+The height of column $c$, counted from zero, is
+$h_{a,c}=\sum_{d>c}n_{a,d}$. At finite second rotation, sum the
+character of the boxes in each column. This gives
+\[
+ B_F(w)=\prod_{a,c\ge0}(1-ws_aq_1^c q_2^{h_{a,c}}),
+ \qquad Y_F(-w)=\frac{B_F(w)}{B_F(q_1w)} .
+\]
+Indeed, $(1-q_2)$ times the box sum in column $c$ is
+$s_aq_1^c(1-q_2^{h_{a,c}})$. Subtracting the sum of these
+contributions from $\sum_{a,c}s_aq_1^c$ gives the character whose
+exterior determinant is $B_F$.
+
+Write $\epsilon=\log\kappa$. For a finite collection of scalars
+$b_{a,d}$, inserting $\exp(\epsilon\sum b_{a,d}n_{a,d})$ into
+the normalized bulk measure gives stationary value
+$\exp(\sum b_{a,d}T_{a,d})$. To see this, in the labeled-component
+argument of Theorem~\ref{thm:ers-laumon-stationary} add a distinguished
+vertex. It has only edges to a single object of type $(a,d)$,
+with leading weight $\epsilon b_{a,d}$. Components disjoint from the
+vertex give the bulk denominator. A connected component incident to
+the vertex contributes in degree zero in $\epsilon$ only when its
+incidence graph is a tree. The branches at the vertex have generating
+series $T_{a,d}$ and form an unordered set. This gives the stated
+exponential, including the empty component. The bulk and the
+empty-remainder weights have the same highest homogeneous interactions,
+as proved in the bulk comparison following that theorem, so they have
+the same $T_{a,d}$.
+
+Consequently expectation followed by the stationary limit acts on
+Laurent monomials in the column variables $q_2^{h_{a,c}}$ by the
+substitution
+\[
+ q_2^{h_{a,c}}\longmapsto\exp\!\left(-N\sum_{d>c}T_{a,d}\right).
+\]
+It is multiplicative on this algebra. At order at most $p^k$ all
+columns $c\ge k$ can be replaced by their vacuum factors before
+taking expectations. For the remaining finitely many factors expand
+also at $w=0$. Each Taylor coefficient of a product of determinants
+or their inverses is a polynomial in the column variables. This proves
+the factorization there and hence as a meromorphic identity in $w$
+after restoring the explicit vacuum factors. In the quotient $B/B_0$
+a nonconstant correction from column $c$ starts at $p^{c+1}$
+and has denominator $1-ws_aq_1^c$, proving the last assertion.
+
+In the full line, the auxiliary partition of size $m$ already carries
+$p^m$. Each term is a finite product of shifted $Y_F$'s and their
+inverses as above. The auxiliary weights are regular at $q_2=1$ and
+become one there. Their shifts may depend on $q_2$ regularly, without
+changing the substitution, by the same Taylor argument. The two
+vacuum partition functions divide out the unmarked bulk and the
+auxiliary partition sum. This proves stationary existence for every
+full-line coefficient.
+\end{proof}

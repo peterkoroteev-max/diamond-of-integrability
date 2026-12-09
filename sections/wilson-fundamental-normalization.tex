@@ -1,0 +1,122 @@
+\paragraph{The fundamental Wilson line to all instanton orders.}
+The extra line residues have a particularly simple effect on the
+fundamental character. Let $\mathcal W_1(a;p)$ be the stationary
+bulk-normalized universal-sheaf insertion, and let
+$\mathcal L_1(a;p)$ be the coefficient of $z$, with $z=-X^{-1}$, in the full
+stationary line of \cite[(B.24)--(B.30)]{WilsonHSZ}, with the tree
+monomial removed as above. For generic parameters, coefficientwise in
+$p$, whenever either stationary limit exists, so does the other, and
+\begin{equation}\label{eq:wilson-fundamental-exact-factor}
+ \mathcal L_1(a;p)=
+ \frac{(p;p)_\infty(p/Q;p)_\infty}
+      {(pt/Q;p)_\infty(p/t;p)_\infty}\,\mathcal W_1(a;p).
+\end{equation}
+Here $(y;p)_\infty=\prod_{j\ge0}(1-yp^j)$. In particular the
+change of prescription is independent of the framing weights and of
+the rank. We prove this directly at finite second rotation before
+specializing to the stationary limit.
+
+Use the multiplicative conventions of the preceding residue calculation,
+and put $k=q_1q_2$, $u=\mu$, $v=k/\mu$. A residue in
+\cite[(B.27)]{WilsonHSZ} consists of an ordinary $N$-tuple $F$ and
+an auxiliary partition $\lambda$. The ordinary poles have the form
+$\phi_b=\sqrt{k}\,b$, where the box of color $l$ in position $(i,j)$
+has $b=a_lq_1^{i-1}q_2^{j-1}$. The auxiliary poles are
+\[
+ \phi_{ij}=\frac{X}{\sqrt{k}\,c_{ij}},\qquad
+ c_{ij}=u^{i-1}v^{j-1},\qquad (i,j)\in\lambda .
+\]
+This choice fixes the inversion of the spectral variable, including
+the signs of all shifts. The ordinary line insertion has constant
+term one and linear coefficient
+\[
+ E_F=\sum_l a_l-(1-q_1)(1-q_2)\sum_{b\in F}b .
+\]
+Indeed its factor from each ordinary box is
+$(1+zq_1 b)(1+zq_2 b)/((1+z b)(1+zk b))$ after extracting
+$\prod_l(1+za_l)$. We now compute the dependence on one auxiliary
+box $c=c_{ij}$. Its framing factor is
+\[
+ \prod_l\frac{(1+zuc a_l)(1+zvc a_l)}
+                 {(1+zc a_l)(1+zkc a_l)} .
+\]
+Its constant term is one, and its linear coefficient is
+$-c(1-u)(1-v)\sum_l a_l$. There is also a pair factor between the
+auxiliary box and each ordinary box $b$. From (B.20) it is
+$G(h)G(1/h)$ with $h=\phi_b/\phi_{ij}=-kbc z$ and
+\[
+ G(h)=\frac{(1-h)(1-kh)(1-uh/q_1)(1-uh/q_2)}
+            {(1-q_1h)(1-q_2h)(1-uh)(1-uh/k)}.
+\]
+Both $G(0)$ and $G(\infty)$ equal one. Expansion at $h=0$ gives
+\[
+ G(h)G(1/h)
+ =1-\frac{(1-q_1)(1-q_2)(1-u)(1-v)}{k}\,h+O(h^2).
+\]
+In fact, if $R(y)=(1-q_1 y)(1-q_2 y)/((1-y)(1-ky))$, direct
+multiplication gives the rational identity
+\[
+ G(ky)G(1/(ky))=\frac{R(uy)R(vy)}{R(y)R(ky)}.
+\]
+Taken at $y=-bcz$, it gives the full mixed factor. Writing
+$Y_F(z)=\Lambda_z(\mathcal E_F)$, the insertion at $(F,\lambda)$
+after removing the tree monomial is therefore
+\[
+ Y_F(z)\prod_{(i,j)\in\lambda}
+ \frac{Y_F(uc_{ij}z)Y_F(vc_{ij}z)}
+      {Y_F(c_{ij}z)Y_F(kc_{ij}z)} .
+\]
+This determines all exterior degrees before taking a stationary
+limit. In particular the linear coefficient is
+\[
+ E_F\left(1-(1-u)(1-v)\sum_{(i,j)\in\lambda}c_{ij}\right).
+\]
+The same separation can be read from the auxiliary-partition
+expansion of the line in \cite[(5.3)]{WilsonKim} and
+\cite[(2.18), (2.20)--(2.22)]{WilsonAKKS}. Products of the shifted
+insertions in that expansion are evaluated at the same ordinary
+fixed point.
+
+At $z=0$ the remaining factors separate into the ordinary bulk
+weight of $F$ and an auxiliary weight of $\lambda$. Indeed the
+mixed factors have value one there, and after setting the ordinary
+framing and $F$ empty the auxiliary factors are exactly those of
+the single auxiliary brane. Its partition sum is the $U(1)$ factor
+in \cite[(B.28)]{WilsonHSZ}, with rotations $u/k,1/u$ and mass
+$1/q_2$. Thus at finite $q_2$ the normalized linear coefficient
+is the product of the bulk-normalized expectation of $E_F$ and
+the normalized auxiliary expectation of the displayed parentheses,
+with instanton weight $p^{|\lambda|}$. This separation takes place
+before summing over $F$, so poles in individual bulk residues do
+not obstruct the argument.
+
+As $q_2\to1$ the auxiliary mass tends to one. Each auxiliary
+fixed-point weight tends to one, since the adjoint and tangent
+factors then cancel box by box and the two auxiliary rotations
+remain generic. Each coefficient of $p$ involves finitely many
+auxiliary partitions. It remains to average over ordinary
+partitions of weight $p^{|\lambda|}$, divided by their partition
+sum. With $\lambda_i$ the length of row $i$,
+\[
+ 1-(1-u)(1-v)\sum_{(i,j)\in\lambda}u^{i-1}v^{j-1}
+   =(1-u)\sum_{i\ge1}u^{i-1}v^{\lambda_i}.
+\]
+The multiplicities of columns of each height $h$ are independent
+with generating series $(1-p^h)^{-1}$. Hence the normalized
+expectation of $v^{\lambda_i}$ is
+$(p^i;p)_\infty/(vp^i;p)_\infty$. The $p$-binomial theorem gives
+\[
+ (1-u)\sum_{i\ge1}u^{i-1}
+       \frac{(p^i;p)_\infty}{(vp^i;p)_\infty}
+   =\frac{(p;p)_\infty(uvp;p)_\infty}
+          {(up;p)_\infty(vp;p)_\infty}.
+\]
+One may first sum with $|p|,|u|<1$ and then continue each coefficient
+rationally. Substituting $u=t/Q$, $v=1/t$ proves
+\eqref{eq:wilson-fundamental-exact-factor}. The auxiliary factor and
+its inverse are regular at $q_2=1$ and have constant term one, proving
+the assertion on existence of the limits. Theorem~\ref{thm:wilson-folded-two} identifies this coefficient with
+the first eRS energy in rank two at generic coupling. The all-rank identification follows from
+Theorem~\ref{thm:ers-wilson-all-ranks}. Higher coefficients
+in $z$ contain products of bulk characters, so this linear argument
+does not extend by exterior powers.

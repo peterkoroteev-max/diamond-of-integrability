@@ -1,0 +1,161 @@
+\paragraph{A simple-root calculation in higher rank.}
+Use the cyclic coordinates $y_i$ of Section~\ref{sec:oval3}, with
+$p=\prod_jy_j$. Fix $i$ and all $d_j$ for $j\ne i$. Write
+\[
+ n=d_i,\qquad Y=y_i,\qquad x=Q^n,\qquad
+ D=d_{i-1}+d_{i+1},\qquad a_i=s_i/s_{i+1}.
+\]
+Indices are cyclic. For $N=2$ the neighbor is counted twice. For
+$N=3$, for example, in the $y_1$ direction $D=d_2+d_3$.
+Let $F_{s,\widehat d}(Y;\kappa)$ be the coefficient of
+$\prod_{j\ne i}y_j^{d_j}$ in the raw Laumon series with argument
+$\beta=Q/t$. The ordering can be rotated so that $i<N$.
+The two equivariant framings\phantomsection\label{page:laumon-adjacent-color-characters} in this calculation are $U=u_i^2$
+and $V=u_{i+1}^2$, with $u_j^2=C\kappa^{-j}/s_j$,
+$h^2=Q$, $\bar h^2=\kappa^N$, and $V/U=a_i/\kappa$.
+
+Remove the top row of the partition of framing $i$. All $i$-colored
+boxes outside this row can be paired injectively with boxes immediately
+above them, of color $i-1$. If there are $e$ such boxes, the top row
+has length $L=n-e$, where $e\le d_{i-1}$. The length $b$ of the row
+immediately below it is at most $d_{i+1}$. The choices of the remaining
+rows are finite and independent of $n$ as soon as $n\ge D$, since
+$L\ge b$ in this range. This includes arbitrary fixed degrees in the
+other $N-3$ directions.
+
+Divide each stable fixed-point contribution by the one-row weight and denote the
+sum of these quotients by $H_{i,\widehat d}(x;s,\kappa,\beta)$. To exchange $U,V$,
+exchange the tail below the removed row with the entire partition
+of framing $i+1$. Their initial colors agree. In
+\cite[(3.52)--(3.53)]{LaumonVerma} the corresponding boxes have
+the same second rotation power, since the change of framing index
+compensates the change of row index. Thus the bounded parts of
+\emph{all} tautological characters are unchanged. Replace
+$x$ by $Ux/V$. The unbounded row has $UQ^L=VQ^{L'}$, and only
+$V_i$ changes, by $(V-U)/(1-Q)$. Write this difference as $\Delta_i$.
+In the diagonal Ext character \cite[(4.20)]{QEllNegut}, only the
+terms involving $V_i,V_{i-1},V_{i+1}$ and their duals need checking.
+The coefficient of $V_i$ in the difference is
+$-(1-Q^{-1})\Delta_i^*+V^{-1}-U^{-1}$, and the coefficient
+of $V_{i+1}$ is its negative.
+The coefficients of $V_i^*$ and $V_{i-1}^*$ are
+$-(1-Q^{-1})\Delta_i+(U-V)/Q$ and its negative.
+All four vanish. The same computation at the cyclic cut uses the
+periodic extension $V_{j+N}=\kappa^{-N}V_j$ and
+$u_{j+N}^2=\kappa^{-N}u_j^2$, or equivalently a rotation.
+Subtracting the reference one-row character cancels the remaining
+constant, exactly as in \eqref{eq:ers-laumon-pure-framing}.
+The relative character is a finite Laurent polynomial in $x$,
+since $S_{n-e}-S_n$ is a finite signed interval. Consequently the
+exchange preserves each relative Euler product for generic $\beta$,
+and
+\begin{equation}\label{eq:ers-higher-stable-exchange}
+ H_{i,\widehat d}(x;s,\kappa,\beta)
+    =H_{i,\widehat d}\bigl(\kappa x/a_i;s',\kappa,\beta\bigr),
+ \qquad (s'_i,s'_{i+1})=(\kappa s_{i+1},s_i/\kappa).
+\end{equation}
+All other framings and the transverse degrees stay fixed.
+
+At $t=Q^{r+1}$ denote the full stable coefficient, with its one-row
+factor restored, by $P_{i,\widehat d,s}(x)$. It is a Laurent
+polynomial of degrees $-r,\ldots,r$ satisfying
+\begin{equation}\label{eq:ers-higher-trace-involution}
+ P_{i,\widehat d,s}(x)
+   =P_{i,\widehat d,s}\bigl((V/U)Q^{D-r-1}/x\bigr).
+\end{equation}
+Indeed the $e_i$-strings of the Ext trace can be taken at precisely
+the fixed transverse degrees, since $e_i$ adds an $i$-colored box.
+Their number is finite and all have started by $n=D$. Injectivity
+at generic framing follows from the horizontal
+$U_h(\mathfrak{sl}_2)$ as before. The Ext matrix entry still
+vanishes when a target row exceeds the source row in that framing
+by more than $r$, by the same zero second-rotation interval in
+(4.20). Thus every initial column has finite support in $n$.
+On a string starting at $n=n_0$, the rank-two Gaussian formula
+following (2.57) applies verbatim, since only $e_i$ and the two
+neighboring Cartan weights occur. With $h^2=Q$, their dependence
+in (2.47) is $h^{d_i-d_{i-1}-i}$ and
+$h^{d_{i+1}-d_i-i-1}$. The paired brackets are polynomials in
+\[
+ z+z^{-1},\qquad z=h^{r+1-D}(u_i/u_{i+1})Q^n,
+\]
+independently of $n_0$. This proves the involution. The rank-two
+growth bound still applies. Namely, after removing the one-row
+factor the relative product consists of finitely many integer
+powers of $(1-\beta w)/(1-w)$, with each $w$ a monomial in $x$
+and the parameters. These have finite nonzero limits at $x=0$
+and $x=\infty$ whenever $w$ depends on $x$. The one-row factor
+has growth at most $r$ at either end.
+
+Write $c(x;V/U)$ for that one-row factor. The product displayed
+above gives
+\[
+ c((V/U)x;V/U)=c(V/U;V/U)\,c(x;U/V),\qquad
+ c(V/U;V/U)=c(Q^{-r-1};V/U).
+\]
+Applying \eqref{eq:ers-higher-trace-involution} followed by
+\eqref{eq:ers-higher-stable-exchange} now gives
+\[
+ P_{i,\widehat d,s}(Q^{D-r-1}/x)
+    =c(V/U;V/U)\,P_{i,\widehat d,s'}(x).
+\]
+The prefactor is independent of every transverse degree.
+
+The stable polynomial agrees with the actual raw coefficient
+already for $n\ge D-r$, including the convention that coefficients
+at $n<0$ vanish. For an inadmissible top row one has
+$1\le b-L\le D-n\le r$. Its continued top self product is
+$\prod_{j=1}^r(1-Q^{b-L-j})/(1-Q^{-j})$, which vanishes.
+All the other varying row intervals have nontrivial rotation or
+framing character and are regular at generic finite $\kappa$.
+This also treats $L<0$. In particular, if $r\ge D$ one can sum
+the actual rational slice starting at $n=0$. Expanding it at the other
+end gives $-\sum_{l\ge1}P_{i,\widehat d,s}(Q^{-l})Y^l$.
+Its first $r-D$ coefficients vanish by the preceding interval.
+Restoring the one-row factor in the reflected terms proves
+\begin{equation}\label{eq:ers-higher-raw-slice}
+ F_{s,\widehat d}(1/Y;\kappa)
+ =-c(V/U;V/U)\,Y^{r+1-D}F_{s',\widehat d}(Y;\kappa),
+ \qquad r\ge D .
+\end{equation}
+For each fixed slice this is an identity of rational functions and
+includes every actual mode. In rank three the transposition
+$(1,2)$ changes the cyclic variables by
+\[
+ (y_1,y_2,y_3)\longmapsto (1/y_1,y_1y_2,y_1y_3).
+\]
+In general $y_{i-1},y_{i+1}$ each acquire one factor of $Y$,
+and other spectator coordinates stay fixed. Thus $Y^D$ is exactly
+their contribution. The coordinate change preserves $p$.
+
+There is also an evaluation identity with no restriction on $D$.
+Writing $B^0_r(Y)=\prod_{j=-r}^{r}(1-Q^jY)$, one has
+\begin{equation}\label{eq:ers-higher-raw-nodes}
+ (B^0_rF_{s,\widehat d})(Q^j)
+ =\big((V/U)Q^{r+D}\big)^j
+       (B^0_rF_{s,\widehat d})(Q^{-j}),\qquad 1\le j\le r.
+\end{equation}
+Indeed the residues at these paired points come entirely from the
+stable polynomial, since modifying finitely many modes adds a
+polynomial in $Y$. Its paired Laurent coefficients are related by
+\eqref{eq:ers-higher-trace-involution}. The uncanceled factors of
+$B_r^0$ contribute $Q^{(2r+1)j}$ as in rank two. The factor
+$Q^{Dj}$ is precisely the change of the spectator monomial on
+exchanging the two coordinates at $Y=Q^j$.
+
+Both conclusions pass to the stationary position-constant
+normalization. For the evaluation one compares the two sides with
+the indicated spectator shifts, which leave $p$ unchanged.
+For reflection work in a finite transverse box where $D\le r$.
+Multiplication by a scalar in $p$ uses only smaller transverse
+degrees. The ratio of the two normalizing scalars has a regular
+stationary limit through the required order. To see this, at the
+transverse degree $d_j=b$ for every $j\ne i$ the new scalar
+coefficient at $p^b$ is multiplied by the nonzero rational function
+$Y^b F_{s',0}(Y;\kappa)$. The two normalized rational slices have
+regular limits by coefficientwise stationary regularity and
+interpolation of their stable polynomials. Induction on $b$
+gives regularity of the scalar, also when the second framing is
+specialized along $s'=s'(\kappa)$. Only $2b\le r$ is needed at
+these diagonal degrees. At $\kappa=1$ the resulting framing
+exchange is the transposition of $s_i,s_{i+1}$.

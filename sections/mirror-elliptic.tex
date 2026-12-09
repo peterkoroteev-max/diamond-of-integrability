@@ -1,0 +1,332 @@
+\subsection{Elliptic Ruijsenaars and its dual}
+\label{sec:mirror-elliptic-rs}
+At ovals~2 and~3 reflection exchanges an elliptic momentum with an
+elliptic position. The classical question is which functions of the
+dual coordinates give the spectral invariants of the original particles.
+Fock, Gorsky, Nekrasov and Rubtsov formulated this question in terms of
+Hamiltonian and Poisson reduction \cite{MirrorFGNR}. For two particles
+Braden, Marshakov, Mironov and Morozov wrote the classical dual
+explicitly. Its Hamiltonian is elliptic in momentum and trigonometric
+in position \cite[\S4]{DualCMBMMM}. There is also a quantum calculation
+with surface defects. Bullimore, Kim and the author coupled a
+three-dimensional defect to a five-dimensional bulk. For two particles
+their $S$ transformation takes the wave of the free-hypermultiplet
+defect, which solves the dual equation, to the monodromy-defect wave
+of ordinary eRS \cite[\S\S4.5--4.7]{QEllBKK}. This calculation fixes
+the observables and boundary prescription in the gauge-theory comparison.
+Mironov, Morozov and Zenkevich
+related the XYZ and Ruijsenaars spectral curves by changing the
+description of a compactified brane web \cite{IntroMMZSpectral}. A
+comparison of periodic quantum chains also requires a map of their
+representations and boundary conditions.
+
+Mironov, Morozov
+and Zenkevich distinguish the elliptic symmetric functions on which
+the eRS operator acts in the spectral variable from the Schur-dual
+family proposed for the KS reduction \cite{QUpMMZ,QUpMM}.
+Theorem~\ref{thm:dual-all-rank-pieri} constructs a joint polynomial
+eigenbasis of the KS reduction in every rank. A common wave for
+this pencil and ordinary eRS would also have to satisfy the electric
+equation in the spectral variables. On the ordinary eRS side van Diejen
+and G\"orbe obtained a different finite problem by truncating the
+argument lattice to bounded partitions. Their joint eigenfunctions are
+polynomials in the joint spectral values \cite{MirrorBoundedRS}. This
+lattice truncation gives no termination criterion for a generic
+elliptic chamber wave. There are also elliptic kernels intertwining
+Ruijsenaars difference operators in two sets of variables
+\cite{MirrorKNS}. Such an identity compares the actions of two operators
+on a kernel. To obtain a bispectral eigenfunction one must in addition
+diagonalize one action and determine the operators on its spectral labels.
+
+There is a bispectral theorem for quantum affine traces that makes this
+distinction precise. For fixed tensor factors, a normalized trace of
+intertwiners satisfies the Macdonald-Ruijsenaars and dual
+Macdonald-Ruijsenaars equations, as well as the quantum KZB equations
+and their duals \cite{MirrorESVTrace,MirrorSunTrace}. The trace symmetry
+exchanges the two pairs of weight and level parameters and reverses and
+dualizes the tensor factors \cite[Theorem~7.1]{MirrorESVTrace}.
+To apply this theorem to ovals~2 and~3 one must specify the modules
+and a scalar component, and identify the two resulting operators
+with the ordinary eRS Hamiltonians and the KS pencil
+\eqref{eq:dual-ers-partition-pencil} in the same normalization.
+
+On the spin side, the dynamical transfer matrices
+of Felder and Varchenko and the transfer-matrix realization of eRS
+due to Hasegawa supply two related constructions
+\cite{FVB,HasegawaRS}. Our fixed-position problem at~3 has $N!$ generic
+joint eigenlines on the permutation representation. Identifying these
+lines with eigenlines of an ordinary vertex XYZ chain requires a choice
+of representation and compatible Bloch multipliers around both periods.
+The rank-two marked-oper comparison in
+Section~\ref{sec:diamond-signed-bloch} realizes specific signed and
+periodic sectors and exhibits the obstruction at generic site data.
+
+The following comparison separates two questions about the quantum
+particles. On the two-particle partition lattice we construct the
+change of basis explicitly and compute what it does to the KS
+current. Off the lattice, a zero of that current determines the
+normalized KS chamber wave. Testing the first electric equation on
+its first three coefficients gives an obstruction that also applies
+to a pair of adjacent particles in higher rank.
+
+\input{sections/mirror-ers-electric-levels}
+
+There is a consequence for quantization of this particular classical
+map. For a scalar kernel with a regular semiclassical phase on its
+graph, the principal symbol of an electric difference operator must
+equal its leading eigenvalue pointwise on the graph. If that eigenvalue
+depends only on the dual positions $x$, the pulled-back Hamiltonian
+must therefore be constant when $x$ is fixed. For $N=2$, fix
+$x_1=e^k$, $x_2=e^{-k}$ and vary $t_1=-t_2=T$. On the branch of
+Proposition~\ref{prop:rank-two-mirror-trace} the first electric level is
+\[
+ 2\cosh k-\frac{h^3}{4\sinh k}
+             \left(\frac{\vartheta''}{\vartheta}\right)'(2T)+O(h^4).
+\]
+Its cubic coefficient varies with $T$. Hence for generic small nonzero
+$h$ a kernel quantizing this graph cannot have scalar electric energy
+depending on $x$ alone. Here $h$ is the classical coupling step, held
+fixed when taking the principal symbol in the quantum shift $q_{\rm s}$.
+This test concerns the chosen graph. A bispectral transform with a
+different classical relation would have to be tested on its own graph.
+
+\input{sections/mirror-ers-common-wave}
+\input{sections/mirror-ers-polynomial-test}
+\input{sections/mirror-ers-wall-test}
+\input{sections/mirror-ers-lattice-observables}
+\input{sections/mirror-ers-label-transform}
+\input{sections/mirror-ers-chamber-test}
+\input{sections/mirror-ers-chamber-rank}
+\input{sections/mirror-ers-shifted-transform}
+
+\subsection{Elliptic Calogero-Moser and its dual}
+\label{sec:mirror-elliptic-cm}
+Braden, Marshakov, Mironov and Morozov constructed the two-body dual
+by taking one coordinate of the new canonical pair to be a function
+of the old energy. Its conjugate enters the dual Hamiltonian through
+an elliptic function whose modulus varies with that coordinate
+\cite{DualCMBMMM}. Marshakov expressed dual Hamiltonians in terms of
+theta coefficients on the original spectral Jacobian \cite{Mar}.
+For the explicit elliptic-momentum KS reduction, Zotov proves
+involution for any particle number \cite{ZotovKS2026}. In
+Proposition~\ref{prop:oval4-wronskian-integrability} the same commuting
+data are recovered from the zeros of a differential Wronskian.
+
+A historical precedent for comparing monodromy data in two presentations
+is Harnad's construction of dual isomonodromic deformations by moment
+maps to loop algebras \cite{MirrorHarnad}. Here the comparison must also
+identify a level of the particle Hamiltonians. At~4 the
+Floquet oper gives two period characters for each horizontal line.
+At~6 the Lax matrix gives a spectral cover, its eigenline, and the
+action periods $\oint\lambda\,du$ in a choice of cycles. In rank two,
+write $k=hc$ in the preceding trace and fix the lifted exponent $c$.
+On the regular branch of Section~\ref{sec:rank-two-mirror-trace-differential}
+its coefficient of $h^2$ is $P^2+\rho'(2s_0)$, with
+$\rho=\vartheta'/\vartheta$. Up to an additive constant this is the eCM
+energy $P^2-\wp(2s_0)$. Varying $T$ at fixed $c$ changes this energy.
+Thus prescribing a single Floquet exponent cannot prescribe the
+electric energy. A correspondence of levels must specify how the
+remaining period data determine the coefficients of the spectral curve.
+
+At the level of spin operators the small-step limit of the Felder
+transports does give the Kronecker permutation Hamiltonians on the
+same color space (Section~\ref{sec:diamond-transport-limit}).
+A horizontal arrow between~4 and~6 would further relate this
+representation to a specified elliptic Gaudin problem. For two
+particles the permutation space has dimension two, while the
+auxiliary zero-weight space of four fundamental
+$\mathfrak{sl}_2$ sites has dimension six. The local Bethe equations
+alone do not select a reduction. Such a reduction would have to
+reproduce both eigenlines and their site eigenvalues at fixed input
+data, including the prescribed constant-term to residue ratios
+of the waves at~6
+\cite{FVKZBCurve,HistFS,TV}.
+
+A related elliptic duality is proved for connections on a specified
+representation. Regard polynomials on $k\times n$ matrices first by
+columns and then by rows. On the corresponding zero-weight module
+with Cartan coefficients, the $\mathfrak{gl}_k$ KZB connection on
+$n$ points and the $\mathfrak{sl}_n$ elliptic Casimir connection
+at the parameters of \cite[Theorem~6.9]{MirrorTLY} differ by an explicit
+closed abelian one-form. This identifies the two connections for arbitrary
+$k$ and $n$. A particle interpretation at ovals~4 and~6 would have to
+recover the marked eCM levels described above. Its quantum form would
+also have to produce a scalar wave satisfying both particle equations.
+Theorem~\ref{thm:oval-four-joint-wave} supplies the dual particle wave
+with all $N-1$ relative spectral parameters free near a strictly
+ordered real label, for $h>0$, $g/h>0$ and small $|\omega|$.
+We now test this particular wave against the quadratic eCM operator in
+its spectral labels. We allow a scalar multiplier in the labels and
+an arbitrary energy depending on the dual particle coordinates.
+
+\input{sections/mirror-ecm-stationarity}
+\input{sections/mirror-ecm-heat}
+\input{sections/mirror-ecm-rank-descent}
+
+The wave of Theorem~\ref{thm:oval-four-joint-wave} thus solves the
+stationary oval~4 pencil in $c$ and a nonstationary quadratic oval~6
+equation in $A$. The latter retains a derivative in the elliptic
+parameter. A transform mixing spectral labels or a different wave
+could still provide a stationary mirror kernel. The argument concerns
+the quadratic energy and does not construct nonstationary analogues of
+the higher integrals in \eqref{eq:quantum-ecm-family}.
+
+\subsection{What is exchanged at the double-elliptic apex?}
+\label{sec:mirror-apex}
+
+\subsubsection{The two-body self-duality and the KS Hamiltonian}
+Mironov and Morozov ask for a family of Hamiltonians which is elliptic
+in both sets of variables and is taken to itself by Ruijsenaars duality
+when the two elliptic moduli are exchanged \cite{QUpMM}. There is an
+explicit classical answer for two particles after removing the center
+of mass. In the notation of Braden, Marshakov, Mironov and Morozov, their
+two relative coordinate-momentum pairs obey
+\[
+ H(p,q\mid\widetilde k,k)=\operatorname{cn}(Q\mid\widetilde k),
+ \qquad
+ H(P,Q\mid k,\widetilde k)=\operatorname{cn}(q\mid k).
+\]
+Here $p$ is the relative momentum in their notation. The same function
+$H$ occurs twice, and each energy determines the other position locally.
+The modulus of the Jacobi function of momentum in $H$ depends on the
+position and the coupling \cite[\S5, (68)--(70)]{DualCMBMMM}.
+In our surface oper the single relative Hamiltonian is $O_1/O_0$.
+Identifying these descriptions would require a change of canonical
+variables and a normalization of the energy, even in rank two. The
+classical formula above gives no stationary bispectral kernel for the
+quantum KS pencil. Theorem~\ref{thm:dell-full-quantum} gives commuting
+left-normalized quantum KS modes in every rank at generic coupling,
+as a formal identity in $\omega$ with $p$ fixed. Quantum bispectrality
+would also require a common wave and the operators acting on its
+spectral parameters.
+
+Zotov makes this distinction explicit in his introduction
+\cite[\S1]{ZotovKS2026}. He proves Poisson commutativity in every rank
+for the KS systems with elliptic momenta and trigonometric or rational
+positions. He leaves open the relation of the full KS Hamiltonians to
+the proposed self-dual system. There is also positive evidence in
+higher rank on the Seiberg-Witten side. The theta Hamiltonians on the
+spectral Jacobian have a period matrix that varies with the integrals.
+For three particles the theta identities implying their commutativity
+were proved in \cite[\S4]{DELLSWTheta}. This gives a family of commuting
+Hamiltonians to compare with the KS levels. Self-duality would further
+identify the position observables in each description with the commuting
+Hamiltonians in the other.
+
+\subsubsection{A comparison on the Ruijsenaars boundary}
+At $\omega=0$ the KS pencil becomes the ordinary eRS pencil. At $p=0$
+we can compare its polynomial eigenfunctions directly with the family
+obtained by letting ordinary eRS act in the spectral variable.
+Mironov, Morozov and Zenkevich relate the two families by Schur
+duality in the algebra of symmetric functions, before specializing
+the power sums to $N$ variables. Their prescription includes
+transposing the partition and exchanging the coupling and the shift
+\cite{QUpMMZ,QUpMM}.
+One can see the effect in a single coefficient for every $N\ge2$.
+
+Take the partition $(2)$, write $Q=q_{\rm s}$ as in
+Section~\ref{sec:quantum-2}, and use the monic normalization for both
+polynomials. Each has coefficient one on $\sum_i x_i^2$.
+Proposition~\ref{prop:dual-rs-one-row} gives the coefficient of
+$\sum_{i<j}x_ix_j$ in the KS wave $P_{(2)}$ as
+\[
+ \frac{b_1^2}{b_2}
+ =\frac{\Theta_\omega(t)\Theta_\omega(Q^2)}
+        {\Theta_\omega(Q)\Theta_\omega(Qt)} .
+\]
+In the dual eRS polynomial
+$E_{(2)}$ this coefficient is two minus the same quotient with $Q$ and
+$t$ exchanged \cite[\S6.2]{QUpMM}. At $\omega=0$ both coefficients
+equal $(1+Q)(1-t)/(1-Qt)$. Expanding
+$\Theta_\omega(v)=1-v+\omega(v^2-v^{-1})+O(\omega^2)$ gives
+\begin{equation}\label{eq:mirror-dell-degree-two}
+ [\omega]\bigl(P_{(2)}-E_{(2)}\bigr)
+ =-\frac{(Q-t)^2(Q-1)(t-1)(Qt+1)}{Q^2t^2}
+   \sum_{i<j}x_ix_j .
+\end{equation}
+Thus the same trigonometric polynomial has two different elliptic
+continuations in this normalization at generic parameters. A scalar
+rescaling cannot account for the difference, since both leading
+coefficients are one. The Schur transformation provides a boundary
+condition on a putative bispectral transform with both elliptic
+parameters present.
+
+The full quantum KS currents also admit an exchange on the
+specialization $t=q_{\rm s}$. In \eqref{eq:dell-full-schur-kernel} the
+two elliptic Vandermondes use $p$ and $\omega$ on opposite sides.
+This supplies a local scalar kernel in every rank at that coupling.
+Its construction uses the equal-shift conjugation, with no assertion
+of a classical exchange of the marked flags.
+
+There is an elementary exchange in every rank when the interaction
+is turned off. At $t=1$ the current \eqref{eq:qup-dell-current}
+factors over the particles. On logarithmic covers take
+$\Psi(x,a)=\exp\bigl(\sum_i\log x_i\log a_i/\log q_{\rm s}\bigr)$
+with $\log q_{\rm s}\ne0$. A shift of $x_i$ then multiplies $\Psi$ by
+$a_i$, and a shift of $a_i$ multiplies it by $x_i$. Hence
+\[
+ \mathcal D^{(x)}_{p,\omega}(z)\Psi
+   =\prod_i\Theta_\omega(za_i)\Psi,\qquad
+ \mathcal D^{(a)}_{\omega,p}(z)\Psi
+   =\prod_i\Theta_p(zx_i)\Psi .
+\]
+Taking ratios of modes gives both free particle pencils wherever
+their constant modes are invertible. The interacting case requires
+an exchange that survives at generic $t$.
+
+\subsubsection{The spin-DELL proposal and the marked flag}
+Gorsky, Koroteeva, Shakirov and the author proposed a different
+interpretation of the dual frame using a periodic brane web
+\cite[\S3, Figs.~3--4]{QUpInoz}. A quarter-turn exchanges the two
+directions of the web, hence the electric and magnetic parameters.
+In that paper the coupling is inverted as well. This exchange
+is distinct from a Fourier transform within either frame. Already
+for $U(2)$ the rotated web is a two-node abelian quiver with a
+decoupled diagonal $U(1)$ \cite[\S1.1.1]{KS}.
+A rectangular web can exchange particle number with spin multiplicity.
+Their example exchanges four particles of spin $\tfrac12$ with two
+particles of spin $\tfrac32$. Their candidate invariant web is square and
+carries $N$ particles of spin $(N-1)/2$. This is a prediction for the
+family with spin. It leaves open which coupled spin system and which
+reduction, if any, realize the bispectral dual of our spinless KS pencil
+at fixed particle number.
+
+There is a concrete issue already at the level of the proposed operator.
+For $L$ quiver nodes the current written in \cite[(3.1)]{QUpInoz} in
+the square case and in \cite[version~3, \S3.5, (3.22)]{KS} for general
+$L$ has independent summation variables at each node. Its summand is a
+product of node factors, so the current factorizes as
+\[
+ \widehat{\mathcal O}^{S}(z)
+    =\prod_{a=1}^{L}\widehat{\mathcal O}^{(a)}(z).
+\]
+This gives a product of spinless currents. Interactions between
+neighboring nodes would have to enter through the bifundamental matter.
+The web predicts a duality of such coupled systems. A proof for the
+particle operators would have to exhibit the couplings and a common
+eigenfunction on specified representations.
+
+The oper gives a geometric test for either proposal. In the
+compactified gauge theory the spectral curve lies on a polarized
+abelian surface whose two periods can mix \cite{IntroBGOR,HistBH}.
+For the KS current \cite{KS,GZ} a centered configuration $Z\subset S$
+determines the support curve on the dual abelian surface
+\[
+ \bigl\{\alpha\in\widehat S\mid
+       H^0(S,I_Z\otimes M\otimes\mathcal P_\alpha)\ne0\bigr\}.
+\]
+Its coordinates are $[O_0:\cdots:O_{N-1}]$. For $N>2$ these give a
+Lagrangian fibration under the smooth-member hypothesis of
+Corollary~\ref{cor:dell-centered-integrability} \cite{GulbrandsenKummer}.
+Theorem~\ref{thm:dell-retained-darboux} also gives separated coordinates
+from $N-1$ retained columns. In rank three a proposed duality can
+therefore be tested on both $O_1/O_0$ and $O_2/O_0$ and on the
+length-two scheme cut out by the retained columns. To transport the
+oper it must also recover the ordered flag with its marked starting row.
+For a spin target this comparison requires a specified symplectic leaf
+and any reduction used to match the particle dimensions. On the quantum
+side a proposed kernel must specialize to both Ruijsenaars problems.
+A stationary specialization of the proposed elliptic affine Laumon
+function \cite{LaumonELS} must in particular satisfy the mixed
+$p\omega$ test following Proposition~\ref{prop:outlook-first-order},
+including the contribution from the denominator of the KS Hamiltonian.

@@ -1,0 +1,134 @@
+\subsubsection{The KS wave at a generic spectral character}
+\label{sec:ers-generic-character-test}
+One can solve the rank-two KS equation without imposing any partition
+boundary, and then test the electric equation on the resulting wave.
+The chamber expansion is the two-variable elliptic Noumi-Shiraishi
+series discussed in \cite{QUpMMZ,EllipticTriad}. We derive its
+coefficients directly from the zero of the specified KS current.
+Write $y=x_2/x_1$, $u=s_1/(t s_2)$, $Q=q_{\rm s}$, and
+$\Theta=\Theta_\omega$. Choose logarithms with
+$Q^{\alpha_1}=s_1/t$ and $Q^{\alpha_2}=s_2$, so that shifting $s_i$
+by $Q$ adds one to $\alpha_i$. Work in the chamber $y=0$ with generic
+spectral characters and parameters. In particular, all the theta
+denominators below are nonzero. The prescribed spectral current is
+$d_s(v)=\Theta(vs_1)\Theta(vs_2)$.
+
+In this chamber the KS pencil has the unique solution with the
+given exponents and leading coefficient one,
+\begin{equation}\label{eq:ers-generic-character-wave}
+ \Psi_s(x)=x_1^{\alpha_1}x_2^{\alpha_2}\sum_{k\ge0} C_k(u)y^k,
+ \qquad
+ C_k(u)=b_k\prod_{j=0}^{k-1}
+       \frac{\Theta(uQ^{-j})}{\Theta(tuQ^{-j-1})}.
+\end{equation}
+Here $b_k$ is the product in Proposition~\ref{prop:dual-rs-one-row}.
+The series is formal in $y$. To derive it, set $v=1/s_2$ in the
+pencil, multiply the alternant \eqref{eq:qup-alternant} by $1-y$,
+and equate coefficients after removing $x_1^{\alpha_1}x_2^{\alpha_2}$.
+The zero $d_s(1/s_2)=0$ gives, for $k\ge1$,
+\[
+ C_k(u)\Theta(tuQ^{-k})\Theta(Q^k)
+ =C_{k-1}(u)\Theta(uQ^{1-k})\Theta(tQ^{k-1}).
+\]
+Conversely, each coefficient of the alternating numerator, before
+setting $v=1/s_2$, is a degree-two theta section in $v$ with the same
+multiplier as $d_s(v)$. Vanishing at $1/s_2$ leaves a one-dimensional
+space spanned by $d_s(v)$. Thus every coefficient is proportional to
+$d_s(v)$. Taking the constant Fourier mode in $v$ gives the full pencil.
+At $u=Q^d$, $d\ge0$, the numerator truncates the series after $y^d$
+and $C_k(Q^d)=b_k b_{d-k}/b_d$ for $0\le k\le d$.
+
+\begin{proposition}\label{prop:ers-generic-character-test}
+For generic $Q,t$ and formal nonzero $\omega$, no nonzero scalar
+normalization depending meromorphically on $s$ turns
+\eqref{eq:ers-generic-character-wave} into an eigenfunction of the
+first ordinary eRS operator in $s$ with eigenvalue depending only on $x$.
+This holds in particular at $p=\omega$.
+\end{proposition}
+\begin{proof}
+Absorb the ratios of the proposed scalar normalization into the
+two shift coefficients of the ordinary eRS operator. Call the
+coefficients $a(s),b(s)$. A shift of $s_1$ gives a factor $x_1$ and
+replaces $u$ by $Qu$. A shift of $s_2$ gives $x_2$ and replaces $u$
+by $u/Q$. After division by $x_1$, the proposed eigenvalue must have
+a power series $g_0+g_1y+g_2y^2+\cdots$ independent of $s$.
+Comparison through first order gives
+\[
+ a(s)=g_0\ne0,\qquad
+ b(s)=g_1+g_0\big(C_1(u)-C_1(Qu)\big).
+\]
+At second order one obtains
+\begin{align}
+ g_2&=g_0 A(u)+g_1 B(u),\label{eq:ers-character-minor}\\
+ A(u)&=C_2(Qu)-C_2(u)
+       +\big(C_1(u)-C_1(Qu)\big)C_1(u/Q),\qquad
+ B(u)=C_1(u/Q)-C_1(u).\notag
+\end{align}
+If this identity held on an open set of characters, the determinant
+with rows $(1,A(u),B(u))$ would vanish for every three regular values
+of $u$. For $u=2,3,4$ in this order, at $Q=2/3$ and $t=3/5$,
+substitution from \eqref{eq:ers-generic-character-wave} gives
+\[
+ [\omega]\det\!\begin{bmatrix}
+  1&A(2)&B(2)\\1&A(3)&B(3)\\1&A(4)&B(4)
+ \end{bmatrix}=-\frac{27295}{90754092}.
+\]
+This uses $\Theta(z)=1-z+\omega(z^2-z^{-1})+O(\omega^2)$.
+The coefficient is rational in $Q,t$ at fixed $u$, so the exhibited
+value proves generic nonvanishing. The test allowed arbitrary shift
+coefficients $a(s),b(s)$ with $a(s)\ne0$. In particular it applies to
+the coefficients of ordinary eRS for any regular electric elliptic
+parameter.
+\end{proof}
+
+No values of the wave on a partition wall enter this calculation.
+For fixed generic $0<|\omega|<1$ one can also determine the other
+possible leading characters. If $x_1^{\beta_1}x_2^{\beta_2}$ is a
+leading monomial, the constant term in $y$ of the pencil requires
+$\Theta(vtQ^{\beta_1})\Theta(vQ^{\beta_2})$ to be proportional to
+$d_s(v)$. Equality of the zero divisors on the elliptic curve, followed
+by equality of the multipliers under $v\mapsto\omega v$, gives
+\[
+ (tQ^{\beta_1},Q^{\beta_2})
+   =(\omega^n s_{\pi(1)},\omega^{-n}s_{\pi(2)}),
+ \qquad n\in\mathbb Z,\quad\pi\in S_2 .
+\]
+On any fixed branch of the logarithms the preceding recurrence now
+applies with these translated, permuted characters. Their ratio
+still varies on an open set, so \eqref{eq:ers-character-minor}
+excludes every such branch for generic parameters. Here the
+nonzero first elliptic coefficient proves that the exact meromorphic
+determinant is nonzero generically. The result extends to a finite
+sum of branches with scalar coefficients in $s$ if their exponents
+of $y$ are distinct modulo integers and the electric eigenvalue
+divided by $x_1$ has a Laurent expansion in integral powers of $y$
+with finite principal part. Each shift preserves the corresponding
+exponent modulo integers, so the electric equation holds separately
+in every nonzero component. The proof does not address a kernel
+with different asymptotic behavior or a transform acting on the
+spectral current as well.
+
+There is a spectral difference operator on continuous characters for
+which \eqref{eq:ers-generic-character-wave} does have electric
+eigenvalue $x_1+x_2$. Its shifts extend those of
+\eqref{eq:mirror-ers-lattice-observable}. Put $C_{-1}=0$ and define
+\begin{align}
+ A_j(u)&=C_j(u)+C_{j-1}(u)
+       -\sum_{i=0}^{j-1} A_i(u)C_{j-i}(Q^{1-2i}u),
+ \qquad j\ge0,\notag\\
+ (x_1+x_2)\Psi_s(x)&=
+ \sum_{j\ge0} A_j(u)\Psi_{(Q^{1-j}s_1,Q^j s_2)}(x).
+ \label{eq:ers-character-shifts}
+\end{align}
+Indeed the shifted leading character acquires $x_1y^j$, so comparison
+at order $y^j$ gives precisely the recursion. Each coefficient of the
+wave receives only finitely many terms. The simultaneous shift of
+both $s_i$ has eigenvalue $x_1x_2$ and commutes with these shifts
+because it preserves $u$. On $u=Q^d$ the finite polynomial identity
+\eqref{eq:mirror-ers-lattice-observable} and triangularity imply
+$A_j(Q^d)=0$ for $j>\lfloor(d+1)/2\rfloor$. For generic $u$ the shift
+$j=2$ is already necessary, as is seen by specialization to $u=Q^3$
+in \eqref{eq:ers-mirror-forbidden-wave}. Equation
+\eqref{eq:ers-character-shifts} gives a formal spectral action on the
+wave. Convergence as an operator on a space of meromorphic functions
+of $s$ is an additional analytic question.

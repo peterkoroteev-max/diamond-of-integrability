@@ -1,0 +1,18 @@
+{
+  "description": "Off-shell ordered KS action versus Fourier-mode recurrence",
+  "count": 10,
+  "tolerance": 5e-13,
+  "max_scaled_residual": 2.7755575615628914e-16,
+  "scaled_errors": {
+    "case_1_mode_-3": 7.951290666520503e-17,
+    "case_1_mode_-1": 2.220446049250313e-16,
+    "case_1_mode_0": 2.220446049250313e-16,
+    "case_1_mode_2": 5.551115123125783e-17,
+    "case_1_mode_4": 8.865777791897565e-17,
+    "case_2_mode_-3": 2.370498400128086e-16,
+    "case_2_mode_-1": 2.1763920057336486e-16,
+    "case_2_mode_0": 2.5623845815115304e-16,
+    "case_2_mode_2": 1.428456097820964e-16,
+    "case_2_mode_4": 2.7755575615628914e-16
+  }
+}

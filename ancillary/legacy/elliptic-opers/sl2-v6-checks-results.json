@@ -1,0 +1,297 @@
+{
+  "description": "Numerical transcription checks for elliptic-opers-sl2-v6.tex",
+  "tolerance": 1e-10,
+  "error_metric": "maximum entrywise error divided by max(1, maximum entry size of either side)",
+  "theta_terms": 20,
+  "parameters": {
+    "tau": "(0.19+0.87j)",
+    "gamma": "(0.173+0.037j)",
+    "spectral": "(0.233+0.091j)",
+    "lambda": "(0.29+0.11j)",
+    "conversion_second_point": "(-0.183+0.057j)",
+    "multiplicative_theta_argument": "(0.71+0.13j)",
+    "finite_part_step": 0.0003,
+    "dressing_bloch_exponent": "(0.21-0.16j)",
+    "dressing_degrees": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "incidence_z_w_x": [
+      "(0.37+0.09j)",
+      "(-0.16+0.04j)",
+      "(0.13+0.07j)"
+    ],
+    "DYBE_set_1": [
+      "(0.251+0.031j)",
+      "(-0.183+0.073j)",
+      "(0.29+0.11j)",
+      "(0.173+0.037j)"
+    ],
+    "DYBE_set_2": [
+      "(-0.141+0.052j)",
+      "(0.326+0.021j)",
+      "(0.371-0.043j)",
+      "(0.127+0.029j)"
+    ],
+    "transport_a_delta_epsilon": [
+      "(0.21+0.08j)",
+      "(0.13-0.02j)",
+      "(-0.07+0.05j)"
+    ],
+    "two_site_sites": [
+      "(-0.13+0.02j)",
+      "(0.29-0.08j)"
+    ],
+    "two_site_spectral_points": [
+      "(0.41+0.12j)",
+      "(-0.28+0.21j)"
+    ]
+  },
+  "count": 48,
+  "all_pass": true,
+  "maximum_error": 1.499512349422631e-13,
+  "checks": [
+    {
+      "name": "theta: oddness",
+      "error": 0.0,
+      "pass": true
+    },
+    {
+      "name": "theta: first period",
+      "error": 5.551115123125783e-17,
+      "pass": true
+    },
+    {
+      "name": "theta: second period",
+      "error": 1.0332212290877633e-15,
+      "pass": true
+    },
+    {
+      "name": "theta: additive/multiplicative normalization",
+      "error": 5.668785592220233e-16,
+      "pass": true
+    },
+    {
+      "name": "theta: multiplicative automorphy",
+      "error": 1.861085185435054e-16,
+      "pass": true
+    },
+    {
+      "name": "Poincare: alpha kernel",
+      "error": 1.2044867270466625e-16,
+      "pass": true
+    },
+    {
+      "name": "Poincare: beta kernel",
+      "error": 2.1281406359654716e-16,
+      "pass": true
+    },
+    {
+      "name": "Poincare: finite part at trivial line",
+      "error": 1.499512349422631e-13,
+      "pass": true
+    },
+    {
+      "name": "determinant d=1: translation quotient",
+      "error": 5.2556106464305746e-17,
+      "pass": true
+    },
+    {
+      "name": "determinant d=1: first Bloch factor",
+      "error": 4.577566798522237e-16,
+      "pass": true
+    },
+    {
+      "name": "determinant d=1: second Bloch factor",
+      "error": 9.579859134695431e-16,
+      "pass": true
+    },
+    {
+      "name": "scalar d=1: uncancelled factor",
+      "error": 4.518280359883027e-16,
+      "pass": true
+    },
+    {
+      "name": "determinant d=2: translation quotient",
+      "error": 2.0569291608689193e-16,
+      "pass": true
+    },
+    {
+      "name": "determinant d=2: first Bloch factor",
+      "error": 1.2874406620843793e-16,
+      "pass": true
+    },
+    {
+      "name": "determinant d=2: second Bloch factor",
+      "error": 1.4848854979658176e-15,
+      "pass": true
+    },
+    {
+      "name": "scalar d=2: uncancelled factor",
+      "error": 2.7755575615628914e-17,
+      "pass": true
+    },
+    {
+      "name": "determinant d=3: translation quotient",
+      "error": 1.1072539567331145e-15,
+      "pass": true
+    },
+    {
+      "name": "determinant d=3: first Bloch factor",
+      "error": 7.473417450352271e-17,
+      "pass": true
+    },
+    {
+      "name": "determinant d=3: second Bloch factor",
+      "error": 8.454798952316616e-16,
+      "pass": true
+    },
+    {
+      "name": "scalar d=3: uncancelled factor",
+      "error": 8.121767085755589e-16,
+      "pass": true
+    },
+    {
+      "name": "determinant d=4: translation quotient",
+      "error": 6.473657049138938e-16,
+      "pass": true
+    },
+    {
+      "name": "determinant d=4: first Bloch factor",
+      "error": 8.092071311423672e-17,
+      "pass": true
+    },
+    {
+      "name": "determinant d=4: second Bloch factor",
+      "error": 2.540897455563701e-15,
+      "pass": true
+    },
+    {
+      "name": "scalar d=4: uncancelled factor",
+      "error": 1.5265566588595902e-16,
+      "pass": true
+    },
+    {
+      "name": "incidence: two-point interpolation",
+      "error": 2.4552312978479334e-16,
+      "pass": true
+    },
+    {
+      "name": "exchange: mixed determinant",
+      "error": 4.449557262054371e-16,
+      "pass": true
+    },
+    {
+      "name": "exchange: inversion",
+      "error": 4.577566798522237e-16,
+      "pass": true
+    },
+    {
+      "name": "coefficient line: alpha lambda-period",
+      "error": 7.770180539823727e-16,
+      "pass": true
+    },
+    {
+      "name": "coefficient line: beta lambda-period",
+      "error": 9.38315186931295e-16,
+      "pass": true
+    },
+    {
+      "name": "coefficient line: alpha spectral-period",
+      "error": 1.0468409694133418e-15,
+      "pass": true
+    },
+    {
+      "name": "coefficient line: beta spectral-period",
+      "error": 1.3520528224481113e-15,
+      "pass": true
+    },
+    {
+      "name": "coefficient line: mixed-block Poincare descent",
+      "error": 6.922969850214075e-16,
+      "pass": true
+    },
+    {
+      "name": "exchange: full 8x8 DYBE set 1",
+      "error": 4.967034471453296e-16,
+      "pass": true
+    },
+    {
+      "name": "exchange: full 8x8 DYBE set 2",
+      "error": 3.420719083782434e-16,
+      "pass": true
+    },
+    {
+      "name": "transport: normalized Poincare composition",
+      "error": 2.237726045655905e-16,
+      "pass": true
+    },
+    {
+      "name": "transport: origin normalization",
+      "error": 0.0,
+      "pass": true
+    },
+    {
+      "name": "two-site (0,0): scalar Bethe equation",
+      "error": 5.551115123125783e-17,
+      "pass": true
+    },
+    {
+      "name": "two-site (0,0): direct auxiliary-trace eigenline at point 1",
+      "error": 4.988767018210435e-16,
+      "pass": true
+    },
+    {
+      "name": "two-site (0,0): direct auxiliary-trace eigenline at point 2",
+      "error": 1.8111540429948354e-16,
+      "pass": true
+    },
+    {
+      "name": "two-site (1,0): scalar Bethe equation",
+      "error": 2.306595211858756e-16,
+      "pass": true
+    },
+    {
+      "name": "two-site (1,0): direct auxiliary-trace eigenline at point 1",
+      "error": 8.566930235988123e-16,
+      "pass": true
+    },
+    {
+      "name": "two-site (1,0): direct auxiliary-trace eigenline at point 2",
+      "error": 1.4647243843945886e-16,
+      "pass": true
+    },
+    {
+      "name": "two-site (0,1): scalar Bethe equation",
+      "error": 5.117875266520903e-16,
+      "pass": true
+    },
+    {
+      "name": "two-site (0,1): direct auxiliary-trace eigenline at point 1",
+      "error": 8.768525116516967e-16,
+      "pass": true
+    },
+    {
+      "name": "two-site (0,1): direct auxiliary-trace eigenline at point 2",
+      "error": 1.2555216701993087e-16,
+      "pass": true
+    },
+    {
+      "name": "two-site (1,1): scalar Bethe equation",
+      "error": 1.5700924586837752e-16,
+      "pass": true
+    },
+    {
+      "name": "two-site (1,1): direct auxiliary-trace eigenline at point 1",
+      "error": 6.633657298245889e-16,
+      "pass": true
+    },
+    {
+      "name": "two-site (1,1): direct auxiliary-trace eigenline at point 2",
+      "error": 7.194702620326233e-16,
+      "pass": true
+    }
+  ]
+}

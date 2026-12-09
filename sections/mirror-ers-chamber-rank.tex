@@ -1,0 +1,42 @@
+\begin{corollary}\label{cor:ers-ordinary-chamber-rank}
+Let $N\ge2$, let $s_i=t^{N-i}Q^{\alpha_i}$ be generic, and prescribe
+the KS spectral current $\prod_i\Theta_\omega(vs_i)$. Suppose a wave
+has leading character $x^\alpha=\prod_i x_i^{\alpha_i}$ times a
+nonzero scalar depending on $s$, and after division by that leading
+term is a formal power series with constant term one in
+$y_j=x_{j+1}/x_j$, $1\le j<N$. At generic $Q,t$ and formal nonzero
+$\omega$ such a wave cannot satisfy both the KS pencil and the first
+ordinary eRS equation with an eigenvalue depending only on $x$.
+\end{corollary}
+\begin{proof}
+Keep $y_1$ and set $y_2=\cdots=y_{N-1}=0$ in the power series.
+All the $Q$-shifts preserve this specialization. In a term of the KS
+current indexed by $(n_1,\ldots,n_N)$, a pair $i<j$ contributes
+\[
+ \frac{t^{n_i}-t^{n_j}x_j/x_i}{1-x_j/x_i}.
+\]
+Except for $(i,j)=(1,2)$, this restricts to $t^{n_i}$. Summing over
+the last $N-2$ shifts therefore contributes
+$\prod_{i=3}^N\Theta_\omega(vs_i)$. What remains, after the character
+has been removed, is the rank-two current at $t^{N-2}v$ for the
+characters $Q^{\alpha_1},Q^{\alpha_2}$. To cancel the common factor,
+write the pencil as the assertion that the current applied to the wave,
+divided by its scalar spectral current, is independent of $v$.
+The restricted series must then be the unique rank-two series
+\eqref{eq:ers-generic-character-wave}, with
+$u=Q^{\alpha_1-\alpha_2}=s_1/(ts_2)$.
+
+In the electric equation, a shift of $s_i$ adds one to $\alpha_i$.
+After removing $x^\alpha x_1$, each shifted term carries
+$x_i/x_1=y_1\cdots y_{i-1}$, interpreted as one for $i=1$. Only
+the first two terms survive the specialization. The eigenvalue divided
+by $x_1$ has a power series there because the normalized unshifted
+series has constant term one. Thus its first three coefficients must
+satisfy \eqref{eq:ers-character-minor} as $s_1$ varies, with the
+other characters fixed. Proposition~\ref{prop:ers-generic-character-test}
+rules this out even with arbitrary scalar coefficients for the two
+surviving shifts.
+\end{proof}
+The reduction uses only one adjacent pair of particles. In particular,
+it requires neither a construction of the higher-rank chamber wave
+nor the all-partition polynomial assertion for the KS pencil.

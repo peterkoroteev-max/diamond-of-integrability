@@ -1,0 +1,19 @@
+{
+  "rank": 3,
+  "tolerance": 1e-10,
+  "scaled_residuals": {
+    "adjacent minor j=1": 5.639899442628106e-16,
+    "adjacent minor j=2": 1.803085172491257e-15,
+    "coefficient recurrence n=-2": 7.867341028013691e-16,
+    "coefficient recurrence n=-1": 1.0747637433499494e-16,
+    "coefficient recurrence n=0": 6.832961755063956e-16,
+    "coefficient recurrence n=1": 6.620782013087094e-16,
+    "coefficient recurrence n=2": 3.287849582107453e-16,
+    "theta determinant versus Fourier sum 0": 2.6999106849188205e-14,
+    "top characteristic 0": 1.1403392532947017e-15,
+    "theta determinant versus Fourier sum 1": 2.5239034901282797e-14,
+    "top characteristic 1": 7.118103413116582e-15
+  },
+  "max_scaled_residual": 2.6999106849188205e-14,
+  "count": 11
+}

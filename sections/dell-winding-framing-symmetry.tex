@@ -1,0 +1,99 @@
+\paragraph{Symmetries of the stable determinant.}
+For generic $Q,a,\beta$, let $H(x;a,\kappa)$ be the raw stable series
+divided by its one-row weight, and $B_0(a,\kappa)$ the raw series of
+mode zero. The exchange of the two short partitions in the relative
+tangent character \eqref{eq:ers-laumon-pure-framing} gives
+\begin{equation}\label{eq:dell-winding-raw-framing}
+ H(x;a,\kappa)=H(\kappa x/a;\kappa^2/a,\kappa).
+\end{equation}
+Writing $g$ for the stationary limit of $H/B_0$, we obtain
+\begin{equation}\label{eq:dell-winding-stationary-framing}
+ g(x;a)=b(a,p)g(x/a;a^{-1}),\qquad
+ b(a,p)=\lim_{\kappa\to1}\frac{B_0(\kappa^2/a,\kappa)}{B_0(a,\kappa)} .
+\end{equation}
+The quotient is regular because it is the ratio of the two regular
+normalized stable waves, both units. The consecutive one-row ratios
+are invariant under this exchange. Theta inversion multiplies both
+the determinant kernel and $F(x)$ by the same scalar, so the determinant
+\eqref{eq:dell-winding-determinant} divided by $c_mF(x)$ satisfies
+\begin{equation}\label{eq:dell-winding-residual-framing}
+ \mathcal R(x;a,p)=b(a,p)\mathcal R(x/a;a^{-1},p).
+\end{equation}
+
+Equivalently, evaluate the current at the formal zero $Z_*$ of $J_0$
+near $1$. Evaluation there and taking the determinant with $J_0$ have
+the same kernel and differ by a position-independent unit. Put
+$d_j=j(j-1)/2$. The evaluated expression is
+\begin{equation}\label{eq:dell-winding-evaluated-stable}
+ L[g](x)=\sum_{j\in\mathbb Z}(-1)^jp^{d_j}
+ \frac{F_{Z_*}(x\beta^{-j})}{F(x)}
+ \frac{c_{m-j}}{c_m}\,g(x/Q^j;a),\qquad x=Q^m .
+\end{equation}
+Write $\iota x=a\beta/x$ and $\sigma x=a\beta/(Qx)$. Using the
+consecutive one-row ratios and replacing $j$ by $1-j$ gives
+\begin{equation}\label{eq:dell-winding-current-reflection}
+ L[g](\iota x)=-L[g\circ\sigma](x),\qquad
+ L\big|_{p=0}[h](x)=h(x)-h(x/Q).
+\end{equation}
+If lower windings vanish, put $r_k=[p^k]L[g]$ and
+$h_k=[p^k](g-g\circ\sigma)$. Then
+\begin{equation}\label{eq:dell-winding-orbit-difference}
+ r_k(x)+r_k(\iota x)=h_k(x)-h_k(x/Q).
+\end{equation}
+Indeed the same identity at each lower winding gives successively
+$h_d(x)=h_d(x/Q)$ for $d<k$. Translation by $Q$ has infinite order,
+so each such elliptic function is constant, and antisymmetry makes it
+zero. If $r_k$ has no poles, it too is constant. The difference on the
+right can then have no poles. A nonempty finite set of poles of $h_k$
+on a $Q$-orbit would give poles at both ends of the difference.
+Hence $h_k$ is constant and $r_k=0$.
+
+\paragraph{The fourth winding at generic coupling.}
+For two particles the stationary Laumon wave and the residue wave
+satisfy
+\begin{equation}\label{eq:dell-fourth-winding-agreement}
+ f_{\rm Laumon}(y,p)=f_{\rm residue}(y,p)\pmod {p^5},
+ \qquad \operatorname{CT}_y f_{\rm Laumon}
+       =\operatorname{CT}_y f_{\rm residue}=1 .
+\end{equation}
+The identity holds in every position mode, to all orders in $\omega$,
+at generic framing and coupling.
+
+The independent check starts from the lower windings of
+Proposition~\ref{prop:dell-winding-two-residues}. At $k=4$ the exchange
+\eqref{eq:dell-winding-residual-framing} pairs the possible principal
+parts in $x$ with those for the exchanged framing. Clearing the
+principal parts over the generic Weierstrass cubic leaves possible
+poles only at $\beta,a\beta$. The left side of
+\eqref{eq:dell-winding-orbit-difference} can now have poles only at
+$\beta,a\beta,a,1$, on four distinct $Q$-orbits. A single pole on
+any of these orbits is impossible by the endpoint argument above.
+The reflected term is regular at $\beta,a\beta$, so $r_4$ is regular
+there as well and hence vanishes. For $m=1,\ldots,4$ the ancillary
+calculation compares the short rows directly with the Laurent constant
+of the stable determinant at $x=Q^m$. Color exchange supplies the
+negative modes. This proves \eqref{eq:dell-fourth-winding-agreement}
+independently of the all-orders argument.
+
+\paragraph{The spectral coefficient one winding further.}
+For either position-constant-normalized wave, pairing $j=n$ with
+$j=-n$ in the zero mode of \eqref{eq:dell-rank-two-root-recurrence}
+gives the exact section
+\begin{equation}\label{eq:dell-winding-paired-zero}
+ J_0(Z;a)=F_Z(1)+\sum_{n\ge1}(-1)^n p^{n(n+1)/2}
+  \bigl(F_Z(\beta^n)f_n(a)+F_Z(\beta^{-n})f_n(a^{-1})\bigr).
+\end{equation}
+Here $f_n(a)=[y^n]f(y,p;a)$. For the Laumon wave the exchange
+$f_{-n}(a)=p^n f_n(a^{-1})$ rotates the two colors. For the
+particle wave the same substitution $y\mapsto p/y$ exchanges the two
+framings in the cleared current with $Z\mapsto aZ$. It preserves
+the chamber and the normalization, so uniqueness in
+Proposition~\ref{prop:dell-unique-chamber} gives the exchange.
+Thus $[p^k]J_0$ for $k\ge1$ uses the waves in both frames only
+through $p^{k-1}$. By \eqref{eq:dell-fourth-winding-agreement}
+the two zero-mode sections agree modulo $p^6$, identically in
+$\omega$. Their quotients by their own constant spectral coefficients
+agree to the same order since $[z^0]F_Z(1)$ is a unit at
+$\omega=0$. This identifies the scalar candidate extracted from the
+Laumon series through the fifth winding. Theorem~\ref{thm:dell-rank-two-laumon} identifies the full waves in
+every mode and winding by a separate argument.

@@ -1,0 +1,406 @@
+\section[Rational Ruijsenaars]{Trigonometric differential opers and rational Ruijsenaars}
+\label{sec:oval7}
+\subsection{Rational Ruijsenaars and action-angle duality}
+In 1995 Ruijsenaars constructed action-angle maps exhibiting a duality
+between the trigonometric Sutherland system and a rational
+relativistic system \cite{HistRuijIII}. The actions of one give the
+particle positions of the other. Feh\'er and Ayadi later obtained the
+dual descriptions from two realizations of the same symplectic
+reduction of a cotangent bundle \cite{HistFA}. This accounts for the
+pairing of ovals~7 and~8 even though one Hamiltonian is rational in the
+positions and the other is trigonometric.
+
+There is a quantum counterpart on functions of the spectral
+parameter. The Heckman-Opdam hypergeometric function satisfies
+commuting differential equations in its argument. Van Diejen and
+Emsiz derived its difference equation in the spectral variable
+\cite{QLowDE}. In type $A$ the coefficients of the latter operator
+are the rational Ruijsenaars weights. On the spin side, the
+trigonometric Gaudin equations are related to XXX Bethe equations by
+the discrete-differential bispectral construction of Mukhin, Tarasov
+and Varchenko \cite{MirrorMTV}. The Zoo recovers the rational
+particle characteristic polynomial from a logarithmic oper on
+$\mathbb C^\times$ \cite{Zoo}. Its exponent at the origin keeps the
+Gaudin twist in this description.
+
+\par\smallskip\noindent\textbf{Summary of the results.}
+The logarithmic oper of \cite{Zoo} gives the trigonometric Gaudin Bethe
+equations and the rational Ruijsenaars level in every rank. The residue
+at the origin fixes the Gaudin twist. At separated simple roots and
+nonintegral exponent difference the root equations uniquely recover
+the adjacent polynomial minor (Proposition~\ref{prop:rrs-mixed-inverse}). The top Wronskian interpolates
+a unit shift of the additive twist coordinates, with the roots of the
+affine cyclic components as multiplicative momenta
+(Proposition~\ref{prop:rrs-unit-shift}). In this normalization the
+particle matrix degenerates entry by entry to the rational
+Calogero-Moser matrix (Section~\ref{sec:limit-7-9}). On the quantum
+particle side, at regular multiplicity the normalized Heckman-Opdam
+function with its center-of-mass character solves the joint
+$\mathrm{GL}(N)$ difference equations in the spectral variables
+(Proposition~\ref{prop:rrs-hypergeometric-kernel}, following \cite{QLowDE}).
+
+\subsection{A regular singularity at the origin}
+\label{sec:lower-seven}
+Write $U=\mathbb P^1\setminus\{0,\infty\}$ and $D=z\partial_z$.
+The differential $dz/z$ trivializes the log canonical line
+$\Omega^1_{\mathbb P^1}(0+\infty)$. It is this trivialization that
+makes the exponents into additive particle coordinates.
+
+\begin{definition}
+A logarithmic oper on $U$ with finite sites consists of a rank-$N$
+bundle $E$, a connection $\nabla$ regular on $U$, and a complete
+flag $0=L_0\subset L_1\subset\cdots\subset L_N=E$ of subbundles.
+We require $\nabla_D L_i\subset L_{i+1}$ for $i<N$. The induced maps
+$\beta_i:L_i/L_{i-1}\longrightarrow L_{i+1}/L_i$ must be generically
+invertible. At a finite site $a$ of color $i$ we prescribe
+$\operatorname{ord}_a\beta_i$ as its multiplicity in the site
+polynomial $\Lambda_i$. The extension to $0$ and $\infty$ carries
+the prescribed logarithmic connection.
+A Miura oper includes a second, horizontal, complete flag.
+A $G$-twist, $G=\operatorname{diag}(g_1,\ldots,g_N)$, specifies
+the meromorphic gauge class of $d+G\,dz/z$. In the split Miura frame we
+order its horizontal coordinate lines. Isomorphisms preserve the
+connection, flags and prescribed local data.
+\end{definition}
+
+The split extension has residues $G$ at zero and $-G$ at infinity.
+On a log branch its horizontal sections are $z^{-g_a}e_a$ and their
+characters are distinct if $g_a-g_b\notin\mathbb Z$ for $a\ne b$.
+Write $s=(s_1,\ldots,s_N)^{\mathsf t}$ for a local generator of
+$L_1$. Iterating $\nabla_D$ gives the columns
+$((D+g_a)^j s_a)_a$. Where they are independent, the first $i$ jets
+span $L_i$. Saturation extends the span across its rank drops.
+For $F_0=F_1=1$, the common site factors of the $i$-minors in
+an adapted polynomial frame are
+\[
+ F_i=\prod_{j<i}\Lambda_j^{i-j},\qquad
+ F_{i-1}F_{i+1}/F_i^2=\Lambda_i .
+\]
+Indeed the successive graded coefficients of the jets are
+$1,\beta_1,\beta_1\beta_2,\ldots$. Taking their exterior product gives
+the displayed multiplicities. The finite sites thus record
+ramification of the cyclic flag at points where the connection itself
+is regular.
+
+For color $i$ take the jets of orders $0,\ldots,i-1$,
+using the rows $I=\{1,\ldots,i\}$ or $\{1,\ldots,i-1,i+1\}$.
+Divide each determinant by the Vandermonde
+$\Delta_I(g)=\prod_{a<b,\ a,b\in I}(g_b-g_a)$. After
+removing $F_i$, denote the two minors by $Q_i,U_i$. Take
+$Q_0=1$ and absorb the prescribed top minor into $F_N$ so that
+$Q_N=1$. We work on the nonresonant polynomial chart.
+
+\begin{proposition}
+For each $1\le i<N$ the normalized minors satisfy
+\begin{equation}
+ Q_i DU_i-U_i DQ_i+\delta_iQ_i U_i
+ =\delta_i\Lambda_i Q_{i-1}Q_{i+1},\qquad \delta_i=g_{i+1}-g_i.
+ \label{eq:lower-diffQQ}
+\end{equation}
+\end{proposition}
+\begin{proof}
+On a log branch $(D+g_a)^js_a=z^{-g_a}D^j(z^{g_a}s_a)$.
+The derivative of a determinant of consecutive derivative
+columns only has a contribution from its final column. Applying the
+two-by-two minor identity to that extended jet matrix and restoring
+the exponential row factors yields the extra $\delta_i Q_i U_i$.
+The ratio of the four constant Vandermondes supplies the right
+prefactor, and cancellation of the common site factors introduces $\Lambda_i$.
+\end{proof}
+
+Multiplying $U_i$ by a scalar gives the convention with unit
+right-hand coefficient if preferred.
+
+\begin{proposition}\label{prop:rrs-mixed-inverse}
+Suppose $Q_i$ has simple zeros in $U$, disjoint from the sites and
+the neighboring zeros, and $\delta_i\notin\mathbb Z$. For fixed
+$Q_{i-1},Q_i,Q_{i+1}$ and $\Lambda_i$ there is a polynomial
+$U_i$ solving \eqref{eq:lower-diffQQ} if and only if each root
+$u=u_{ib}$ of $Q_i$ satisfies
+\begin{equation}
+ \frac{\delta_i-1}{u}
+ +\sum_c\frac1{u-a_{ic}}
+ -\sum_{(j,d)\ne(i,b)}\frac{C_{ij}}{u-u_{jd}}=0 .
+ \label{eq:lower-trigroot}
+\end{equation}
+Here $Q_j$ and $\Lambda_i$ have roots $u_{jd}$ and $a_{ic}$
+respectively, the latter counted with multiplicity, and $C$ is
+the Cartan matrix of type $A_{N-1}$. The adjacent polynomial is unique.
+\end{proposition}
+\begin{proof}
+Write $R=U_i/Q_i$ and $S=\Lambda_iQ_{i-1}Q_{i+1}$.
+In a log branch the Wronskian equation is
+\[
+ d(z^{\delta_i}R)=\delta_i z^{\delta_i-1}S\,dz/Q_i^2.
+\]
+At $u$ the residue vanishes precisely when
+$(\delta_i-1)/u+S'(u)/S(u)-Q_i''(u)/Q_i'(u)=0$.
+The logarithmic derivatives give \eqref{eq:lower-trigroot}.
+Conversely, choose the simple-pole part of $R$ at each $u$ to
+match the double-pole term of $(D+\delta_i)R=\delta_i S/Q_i^2$.
+The residue equation then matches the simple-pole term as well.
+Subtract these principal parts. The remaining right side is a polynomial,
+and $D+\delta_i$ has eigenvalue $k+\delta_i$ on $z^k$, $k\ge0$.
+Inverting these scalars determines the polynomial part of $R$.
+Then $Q_i R$ is polynomial. Nonresonance excludes a nonzero rational
+homogeneous solution.
+\end{proof}
+The shift by $-1$ in \eqref{eq:lower-trigroot} comes from $dz/z$.
+Equations (3.36)--(3.40) of \cite{Zoo} use a related normalization:
+in the convention with Gaudin twist $\bar g_{i+1}-\bar g_i$ put
+$\bar g_i=g_i-(i-1)$. The rank-two calculation below detects this
+shift directly.
+
+\subsection{The unit shift of the twist in the rational RS matrix}
+\label{sec:rrs-particle-matrix}
+Put $P=\operatorname{diag}(p_i)$ and $V(g)_{aj}=g_a^j$,
+$0\le j<N$. Write $\ell_j^g$ for the cardinal polynomial of degree
+less than $N$ with $\ell_j^g(g_i)=\delta_{ij}$. On the canonical
+chart fix monic components $s_a=z-p_a$ with $p_a\in\mathbb C^\times$.
+The ordered monic normalization removes their individual rescalings.
+
+\begin{proposition}\label{prop:rrs-unit-shift}
+For pairwise distinct $g_a$, the full polynomial Wronskian divided
+by $\det V(g+1)$ equals $\det(zI-L_7)$, where
+\[
+ M(z)=z V(g+1)-P V(g),\quad
+ L_7=P V(g)V(g+1)^{-1},\qquad (L_7)_{ij}=p_i\ell_j^g(g_i-1).
+\]
+In particular a prescribed monic top polynomial $\Lambda$ imposes
+exactly the rational Ruijsenaars characteristic level in this chart.
+\end{proposition}
+\begin{proof}
+Each entry of the jet matrix is
+$(D+g_a)^j(z-p_a)=(g_a+1)^jz-g_a^jp_a$. Multiplication on the right by
+$V(g+1)^{-1}$ gives $zI-L_7$. Translating all interpolation nodes by
+one preserves the Vandermonde determinant. Evaluation of the cardinal
+polynomial for the nodes $g+1$ at $g_i$ gives the entry formula.
+\end{proof}
+The $g_i$ are additive particle positions and the $p_i$ are
+multiplicative momenta. Scaling $D$ by a constant $h$ replaces the shift $1$ by $h$.
+The regularity and reconstruction statement is
+\cite[Theorems 3.22--3.24]{Zoo} with the root convention above.
+Conversely a tuple $(g,p)$ on the level gives the cyclic line
+generated by $(z-p_a)_a$ and its jet flag wherever the prescribed ranks
+hold. The principal minors recover the momenta recursively: once
+$p_1,\ldots,p_{i-1}$ are known, the coefficient of $z^{i-1}$ in
+the $i$th unnormalized principal minor depends linearly on $p_i$
+with coefficient $-\Delta(g_1+1,\ldots,g_{i-1}+1,g_i)$.
+This coefficient is nonzero on the nonresonant chart.
+Formula~\eqref{eq:lower-principal-H} now uses $x_i=g_i$, $y_i=g_i-1$,
+so the Vandermonde ratio is one. Its change under translations drops
+out even when the shift is an arbitrary $h$. In that convention the
+rank-one relation is $([X,L_7]-hL_7)_{ij}=p_i B_x(x_i-h)/B_x'(x_j)$.
+
+\par\smallskip\noindent\textbf{Two particles.}
+With $\delta=g_2-g_1$, evaluating the two Lagrange polynomials at
+$g_i-h_7$ gives
+\[
+ L_7=\begin{pmatrix}
+ (1+h_7/\delta)p_1 & -(h_7/\delta)p_1\\
+ (h_7/\delta)p_2 & (1-h_7/\delta)p_2
+ \end{pmatrix}.
+\]
+Its two diagonal weights tend to one at $h_7=0$, and its determinant
+is $p_1p_2$ for every $h_7$. At the unit step used for the root
+equation, the monic characteristic polynomial is
+\[
+ \Lambda(z)=(z-p_1)(z-p_2)+z(p_2-p_1)/\delta .
+\]
+At $u=p_1$ it gives
+$\Lambda'(u)/\Lambda(u)=(1-\delta)/u$ on the regular locus. Thus the
+root equation is exactly \eqref{eq:lower-trigroot}. The classical
+Hamiltonians are $\operatorname{tr}L_7=p_1+p_2-(p_2-p_1)/\delta$
+and $\det L_7=p_1p_2$. The same source roots appear as their fixed
+elementary symmetric values.
+
+
+\subsection{The rational differential limit to oval 9}
+\label{sec:limit-7-9}
+Set $z=1+au$, $p_i=1+aB_i$ and $h_7=ah$, keeping the distinct
+positions $g_i$, the additive momenta $B_i$ and $h$ fixed. The
+generator $g_i+h_7 z\partial_z$ becomes
+$g_i+h(1+au)\partial_u$. Acting on the rescaled component
+$(z-p_i)/a=u-B_i$ gives the rational jets of oval~9 as $a\to0$.
+For the particle matrix write $\ell_j^g(v)=
+\prod_{k\ne j}(v-g_k)/(g_j-g_k)$. Since $(L_7)_{ij}
+=(1+aB_i)\ell_j^g(g_i-ah)$, Taylor expansion gives
+\[
+ \lim_{a\to0}\frac{(L_7-I)_{ij}}{a}
+       =B_i\delta_{ij}-h(\ell_j^g)'(g_i).
+\]
+This is the rCM matrix in the interpolation frame. Setting the spectral
+variable to $1+au$ and dividing the determinant by $a^N$ therefore
+retains the entire rational characteristic polynomial.
+
+\subsection{Quantum rational Ruijsenaars and the dual hypergeometric equation}
+\label{sec:quantum-7}
+The particles of oval~7 move on a line and their momenta act by finite
+translations. This is the limit of \eqref{eq:qlow-macdonald} in the
+position direction. Put $X_i=e^{b x_i}$, $q_{\rm s}=e^{b d}$ and
+$t=e^{b c}$, with $d\ne0$. As $b\to0$ the action of $T_i$ on $x_i$
+is exactly $x_i\mapsto x_i+d$, while
+$(tX_i-X_j)/(X_i-X_j)\to(x_i-x_j+c)/(x_i-x_j)$.
+The resulting commuting Hamiltonians have a common eigenfunction
+$F$ satisfying
+\begin{equation}
+ (R_r F)(x)=\sum_{|I|=r}\prod_{i\in I,\,j\notin I}
+ \frac{x_i-x_j+c}{x_i-x_j}\,
+ F\!\left(x+d\sum_{i\in I}e_i\right)
+ =e_r(e^{y_1},\ldots,e^{y_N})F(x).
+ \label{eq:qlow-rrs}
+\end{equation}
+Here $e_i$ in the shifted argument denotes a coordinate vector and
+$y_j$ are logarithms of the spectral parameters. Commutativity also
+follows coefficientwise by taking the limit off the collision
+hyperplanes and their relevant translates in the Macdonald
+commutators. At symbol level one replaces each translation by $p_i$.
+The position shift in the interpolation matrix of this section is $-h$,
+so its coupling in \eqref{eq:qlow-rrs} is $c=-h$.
+
+Put $u=x/d$, $k=c/d$, $\bar u=N^{-1}\sum_i u_i$ and
+$u_i^0=u_i-\bar u$. Use the same superscript for $y$.
+We use the normalized type-$A_{N-1}$ Heckman-Opdam function, initially
+at real $k\ge0$, and its meromorphic continuation in $k$. In this
+subsection regularity of $k$ means that this normalized kernel is
+holomorphic in $k$ as a normalized analytic germ at $y=0$.
+The chamber resonance conditions on $u$ are stated in
+Section~\ref{sec:quantum-8}.
+
+\begin{proposition}\label{prop:rrs-hypergeometric-kernel}
+Let $d\ne0$ and $c=kd$ with $k$ regular. Write $F_{u^0}^{(k)}(y^0)$
+for the Weyl-invariant hypergeometric function on the trace-zero
+space, normalized by $F_{u^0}^{(k)}(0)=1$. Then
+\[
+ \Phi(x,y)=e^{\bar u\sum_i y_i} F_{u^0}^{(k)}(y^0)
+\]
+is a normalized joint $\mathrm{GL}(N)$ solution of \eqref{eq:qlow-rrs}
+where the displayed coefficients are defined.
+\end{proposition}
+\begin{proof}
+The fundamental weights of $A_{N-1}$ are minuscule. For weight $r$ the
+orbit consists of the vectors $\sum_{i\in I}e_i-(r/N)\sum_{i=1}^N e_i$,
+$|I|=r$. The spectral difference formula of van Diejen and Emsiz
+assigns to this translation the product of
+$1+k/(u_i-u_j)$ over the crossing pairs. Reinserting the scalar character
+therefore gives \eqref{eq:qlow-rrs}, including the full translation
+at $r=N$ \cite[Theorem~1 and \S4.2]{QLowDE}. The meromorphic identity
+extends from $k\ge0$ to regular complex $k$.
+\end{proof}
+The normalization singles out the Weyl-invariant analytic germ in the
+joint \emph{differential} problem in $y$ at the origin. In the difference
+problem alone any function of $x$ that is $d$-periodic in each coordinate
+can multiply a solution without changing its eigenvalues. The shared
+kernel realizes the reflection $7\leftrightarrow8$.
+
+\subsubsection{The joint character and its partition specializations}
+Write $\mathcal F_k(u,y)=\Phi(du,y)$ and $Y_i=e^{y_i}$. The joint
+difference character has generating polynomial
+\[
+ \sum_{r=0}^N(-v)^r R_r\Phi(x,y)=\prod_{i=1}^N(1-vY_i)\Phi(x,y),
+ \qquad R_0=1 .
+\]
+In $y$ the same function has Harish-Chandra character $p\mapsto p(u)$
+for symmetric polynomials $p$. Fix the chamber
+$\operatorname{Re}y_1>\cdots>\operatorname{Re}y_N$ on the logarithmic
+cover. Let $Q_+$ be the monoid generated by $e_i-e_{i+1}$ and put
+$\rho_i=k(N+1-2i)/2$. For nonresonant $u$ the local branches are
+\[
+ e^{\langle wu-\rho,y\rangle}
+ \sum_{\gamma\in Q_+}A_\gamma(wu,k)e^{-\langle\gamma,y\rangle},
+ \qquad w\in S_N,\qquad A_0=1 .
+\]
+Their Weyl-invariant combination extends to the normalized germ above.
+Section~\ref{sec:quantum-8} gives the coefficient recursion.
+
+At $u=\rho+\lambda$, with $\lambda$ a partition of length at most $N$,
+the regular specialization is
+\[
+ \mathcal F_k(\rho+\lambda,y)=
+ \frac{P_\lambda^{(1/k)}(Y_1,\ldots,Y_N)}{P_\lambda^{(1/k)}(1^N)} .
+\]
+This is the Jack specialization \cite[Ch.~VI, \S10]{MacdonaldBook}.
+The ratio is taken where defined or by a regular limit. Adding a
+common integer to the parts multiplies the wave by the corresponding power
+of $\prod_iY_i$, which also covers dominant integral signatures.
+For $\lambda=(1,0,\ldots,0)$ the ratio is $\sum_iY_i/N$.
+On this spectral lattice \eqref{eq:qlow-rrs} is the minuscule Pieri
+relation. It shifts $u$ among neighboring weights while the polynomial
+has variables $Y_i$.
+
+There is a simple degree restriction in the particle coordinates $x$.
+Under $x\mapsto Lx$ for generic fixed $x$ and $L\to\infty$, each
+coefficient of $R_r$ tends to one and every translate of a polynomial
+has the same highest homogeneous part. Comparing leading terms forces
+the eigenvalue of $R_r$ on any nonzero polynomial joint eigenstate to
+be $\binom Nr$. Multiplication by $e^{a\sum_i x_i}$ multiplies this
+character by $e^{adr}$. At special integral couplings there are also
+bispectral Baker-Akhiezer waves with a prescribed exponential and a
+finite algebraic factor \cite{ChalykhBispectral}.
+
+For two particles let $s=(x_1+x_2)/2$, $v=x_1-x_2$ and
+$\Phi=e^{s(y_1+y_2)/d} f(v)$. The center equation is then automatic,
+while the first Hamiltonian reads
+\[
+ (1+c/v)f(v+d)+(1-c/v)f(v-d)
+   =2\cosh\big((y_1-y_2)/2\big)f(v).
+\]
+The apparent pole at $v=0$ cancels on even analytic solutions. For
+$c=0$ the hypergeometric kernel gives the symmetric free wave
+$\cosh(v(y_1-y_2)/(2d))$. The same difference equation also admits
+solutions with other analytic or asymptotic conditions.
+
+\subsubsection{The dual affine Yangian and its finite-rank quotient}
+\label{sec:oval7-yangian}
+The label \emph{dual} $\DiamondYangian$ at oval~7 records which
+variables play the role of positions in the spectral problem.
+The Heckman-Opdam function above satisfies differential
+equations in $y$ at oval~8 and rational difference equations in $x$
+at oval~7. There is an algebraic construction of the latter operators
+for every particle number $N$.
+
+For the unframed Jordan quiver with gauge group $\mathrm{GL}(N)$, let
+$\mathcal A_N$ be the quantized Coulomb branch and let
+$H_N^{\mathrm{gr}}$ be the graded (trigonometric) Cherednik algebra.
+Write $e=|S_N|^{-1}\sum_{w\in S_N}w$ for the symmetrizer. Kodera and
+Nakajima identify $\mathcal A_N$ with $eH_N^{\mathrm{gr}}e$ and
+construct the surjection
+\begin{equation}
+ \left.\DiamondYangian\right|_{\omega=N}
+   \overset{\rho_N}{\twoheadrightarrow}\mathcal A_N
+   \simeq eH_N^{\mathrm{gr}}e .
+ \label{eq:rrs-yangian-quotient}
+\end{equation}
+Their central convention is $h_0=0$ and $h_1=\omega$,
+where $\omega$ specializes to the particle number
+\cite[Theorem~1.1 and Proposition~6.12]{Oval7KN}.
+Their rational difference realization makes the connection to the
+particle Hamiltonians explicit. In their notation take $w_i=x_i$,
+$\hbar=d$ and $t_{\mathrm{KN}}=\epsilon=-c$, and put
+$(T_i^\pm F)(x)=F(x\pm d\,e_i)$. The lowest positive and negative
+Yangian generators act by
+\[
+\begin{aligned}
+ \rho_N(e_0)&=\sum_i\prod_{j\ne i}
+    \frac{x_i-x_j+c}{x_i-x_j}\,T_i^+=R_1,\\
+ \rho_N(f_0)&=\sum_i\prod_{j\ne i}
+    \frac{x_i-x_j-c}{x_i-x_j}\,T_i^- .
+\end{aligned}
+\]
+More generally their operators $E_r[1]$ are exactly the $R_r$ in
+\eqref{eq:qlow-rrs}, with the same coefficient for every subset of
+size $r$ \cite[(1.4)]{Oval7KN}. In particular $E_N[1]$ translates all
+particles and has eigenvalue $\exp(\sum_j y_j)$.
+
+The large-rank entry comes from the stable spherical degenerate DAHA
+of Schiffmann and Vasserot and its central extension $\mathbf{SH}^{\mathbf c}$
+\cite{Oval7SV}. Arbesfeld and Schiffmann give a presentation by generators
+and relations \cite{Oval7AS}. Tsymbaliuk gives the current presentation
+of the affine Yangian and its relation to the quantum toroidal algebra
+\cite{AtlasTsy}. Formula~\eqref{eq:rrs-yangian-quotient} realizes the
+rank-$N$ specialization on the rational-difference side of the diamond.
+The two realizations of $H_N^{\mathrm{gr}}$ in \cite[\S4]{Oval7KN}
+explain the reflection at finite rank. One acts by trigonometric Dunkl
+operators and the other by rational difference and reflection operators.
+On symmetric functions these give the two sides of the
+Heckman-Opdam eigenvalue problem above.

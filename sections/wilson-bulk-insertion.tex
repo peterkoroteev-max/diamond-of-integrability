@@ -1,0 +1,125 @@
+\subsubsection{Exterior powers of the universal sheaf and the Wilson spectrum}
+\label{sec:ers-wilson-bulk-insertion}
+We test the insertion $[z^r]\Lambda_z(\mathcal E_F)$ directly. Use
+$Q=e^{\epsilon_1}$, $q_2=e^{\epsilon_2}$ and the adjoint mass $Q_m=Q/t$.
+Use $a_i$ for the weights in $W$ and take $s_i=a_i$ in the
+energy comparison. An overall common factor in $s_i$ cancels from the
+energy ratios at a fixed central character. All statements below are
+coefficientwise in $p$, with generic equivariant parameters.
+
+\paragraph{The one-box fixed points.}
+For a box of framing color $i$, put
+\[
+ U_i=\prod_{j\ne i}
+   \frac{(a_i-Q_m a_j)(Q a_j-Q_m a_i)}
+        {(a_i-a_j)(Q a_j-a_i)} .
+\]
+The first instanton coefficient of the bulk-normalized virtual exterior
+powers in the stationary limit is
+\begin{equation}\label{eq:wilson-first-bulk}
+ [p]\sum_{r\ge0}z^r\mathcal W_r(a;p)=
+ -\frac{(1-Q_m)(Q-Q_m)}{Q Q_m^N}
+ \sum_{i=1}^N U_i\,
+       \frac{z a_i\prod_{j\ne i}(1+z a_j)}{1+z a_i/Q}.
+\end{equation}
+\begin{proof}
+At this fixed point $V_F=a_i$. The tangent weights from
+\cite[(4.9)--(4.12)]{QEllBKK} are $Q,q_2$ together with
+$a_i/a_j$ and $Qq_2a_j/a_i$ for $j\ne i$.
+The tangent character satisfies $T_F=Qq_2T_F^*$.
+Thus its virtual character with the adjoint is $T_F-Q_mT_F^*$.
+With the hyperbolic-sine Euler factors of \cite[(4.14)]{QEllBKK},
+a tangent weight $y$ contributes $(Q_m-y)/(\sqrt{Q_m}(y-1))$.
+The dimension $2N$ is even, so
+\[
+ \lim_{q_2\to1}(q_2-1)w_F
+   =\frac{(1-Q_m)(Q-Q_m)}{Q_m^N(Q-1)}U_i .
+\]
+At the same point the ratio of the universal-sheaf insertion to its
+empty-diagram value is
+\[
+ \frac{\Lambda_z(\mathcal E_F)}{\Lambda_z(W)}
+   =\frac{(1+za_i/Q)(1+za_i/q_2)}
+          {(1+za_i)(1+za_i/(Qq_2))}.
+\]
+Bulk division subtracts the empty-diagram insertion at order $p$.
+Subtract one from the last quotient, divide by $q_2-1$, and set $q_2=1$.
+The result is $-(1-Q^{-1})za_i/((1+za_i)(1+za_i/Q))$.
+Multiplication by the tangent residue and $\Lambda_z(W)$ proves
+\eqref{eq:wilson-first-bulk}. In particular for $N=3,r=1$ it gives
+\cite[(4.37)]{QEllBKK} with $q=Q$, $\eta^2=t$ and their instanton
+parameter equal to $p$. This checks the weight normalization without
+rescaling the degree.
+\end{proof}
+
+\paragraph{Comparison with the published one-instanton formula.}
+In degree one \eqref{eq:wilson-first-bulk} reads
+\[
+ [p]\mathcal W_1(a;p)=
+ -\frac{(Q-t)(1-t)}{Q t^N}
+ \sum_{i=1}^N a_i\prod_{j\ne i}
+ \frac{(a_i-t a_j)(t a_i-Q a_j)}
+      {(a_i-a_j)(a_i-Q a_j)} .
+\]
+This is the $U(N)$ formula obtained in joint work with Sciarappa
+\cite[(2.27)]{WilsonKSc}. Equations (2.26) and (2.28) of that paper give the
+$SU(N)$ normalization $\mathcal W_1/\mathcal A_1$.
+In the variables $q=Q$, $t=\hbar^{-1}$ used to transcribe this
+coefficient in \cite[(5.7), arXiv v3]{QLowADHM}, the corrected
+formula for the \emph{particle energy} is
+\begin{equation}\label{eq:ers-corrected-fundamental-energy}
+\begin{aligned}
+ E_1(a;p)={}&e_1(a)-p\,(1-\hbar)(1-\hbar^{-1}/q)\,e_1(a)\\
+ &-p\,\frac{(1-\hbar^{-1})(q-\hbar^{-1})\hbar^N}{q}
+       \sum_i a_i\prod_{j\ne i}
+       \frac{(a_i-\hbar^{-1}a_j)(\hbar^{-1}a_i-q a_j)}
+            {(a_i-a_j)(a_i-q a_j)}+O(p^2).
+\end{aligned}
+\end{equation}
+Indeed $[p]\mathcal A_1=(1-\hbar)(1-\hbar^{-1}/q)$, and
+$E_1=\mathcal W_1/\mathcal A_1+O(p^2)$ follows from the particle
+calculation in \eqref{eq:wilson-first-pieri}. Thus the first
+correction on the first line is absent for the raw $U(N)$ insertion.
+The two corrected factors in the second line are
+$1-\hbar^{-1}$ and $\hbar^{-1}a_i-q a_j$. The latter depends on
+the relative framing weights.
+
+\paragraph{Two special couplings and charge conjugation.}
+There are two exact cases for the bulk insertion. At $t=Q$ one has $Q_m=1$, and every bulk
+fixed-point weight is one before the stationary limit. At each fixed
+instanton degree the sum is finite, and $\mathcal E_F$ specializes to
+$W$ at $q_2=1$. The bulk-normalized insertion therefore gives
+$\mathcal W_r(a;p)=e_r(a)$ as a formal series in $p$, with all positive-degree coefficients zero. At $t=1$ the translation of the first
+ADHM matrix gives a tangent weight $Q$ at every nonempty diagram.
+Its numerator vanishes at $Q_m=Q$ before taking the limit, so again
+$\mathcal W_r(a;p)=e_r(a)$. In the character convention $s=a$ these
+are exactly the eRS energies. Conjugation by $\Delta_p$ at $t=Q$
+gives free shifts, and at $t=1$ the shifts are free already. Hence the ratios of the bulk insertions give the energy ratios at
+both couplings for every $1\le r<N$. This argument specializes the
+ordinary ADHM sum only.
+
+Charge conjugation gives a candidate for the conjugate fundamental loop.
+Let $J$ act on positions by inversion followed by reversal of their
+order. This operation preserves the chamber in the consecutive
+position ratios. From \eqref{eq:quantum-ers-family} one reads off
+\[
+ \mathsf D_{N-r}(p)
+   =t^{\binom{N-r}{2}-\binom r2}\Bigl(\prod_i T_i\Bigr)J\mathsf D_r(p)J ,
+ \qquad 1\le r<N .
+\]
+If $s_i=t^{N-i}u_i$ are the spectral characters, where $u_i$ is the
+shift character of the leading monomial, $J$ sends $s_i$ to
+$t^{N-1}/s_{N+1-i}$. The total shift acts by
+$t^{-\binom N2}\prod_i s_i$. Scaling all spectral characters by the
+same number scales $E_r$ by its $r$th power, by conjugation with a
+central monomial. On the normalized nonresonant chamber branch the
+result is
+\begin{equation}\label{eq:ers-wilson-conjugate-energy}
+ E_{r}(s;p)=\Bigl(\prod_i s_i\Bigr)
+               E_{N-r}(s_N^{-1},\ldots,s_1^{-1};p).
+\end{equation}
+
+Equation~\eqref{eq:ers-wilson-conjugate-energy} prescribes the
+conjugate fundamental observable $(\prod_i a_i)\mathcal W_1(a^{-1};p)$
+by the fundamental Wilson identity of Theorem~\ref{thm:ers-wilson-all-ranks}. This prescription is used
+at $N=3$ in \cite[(4.46)]{QEllBKK}. Formula~\eqref{eq:wilson-first-bulk} exhibits the denominator that the pointwise exterior power introduces even at a single box.

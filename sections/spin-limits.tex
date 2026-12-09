@@ -1,0 +1,215 @@
+\subsection{The parameters on the two-site Bethe diamond}
+\label{sec:spin-edge-parameters}
+A root in Figure~\ref{amsframe:spin} belongs to a particular minor.
+At ovals 2, 4, 5, 7, 8 and 9 the first minor has degree one. At 3
+and 6 clearing the poles of a Baker-Akhiezer wave gives a minor of
+degree two. We follow simple roots in the indicated open charts,
+with all denominators nonzero and compatible lifts of the periods.
+The following calculations explain which quantities can actually be
+continued across an arrow.
+
+\paragraph{The two boundaries of the surface.}
+Write $\chi_i=e^{2\pi i q_i}$ for the column characters at 1,
+$t=e^{2\pi i\eta}$ and $r=P_2^{-1}$. On the smooth surface the first
+minor $Q=s_2$ vanishes along a divisor. The retained column vanishes
+when $Q(u)=Q(\sigma u)=0$. In rank two its zero scheme on
+$A/\langle\sigma\rangle$ is the single marked orbit represented by
+$(z_*,\lambda_*)=(2q_2+\eta,r)$ on the regular chart of
+Section~\ref{sec:night-boundary}.
+On $1\to2$, take $p\to0$ at fixed $w,t$. With $v=\lambda$, the
+retained first-row entry tends to $S_2(v)=\theta_w(P_2v)$.
+For $S_1(v)=\theta_w(P_1v)$, the limiting wedge in the translated chart is
+\[
+ W_2(v)=\chi_2 S_1(v)S_2(tv)-\chi_1 S_1(tv)S_2(v).
+\]
+At $r=P_2^{-1}$ one has $S_2(r)=0$. Evaluating the wedge at
+$r$ and $r/t$, then using $\theta_w(t)=-t\theta_w(t^{-1})$, gives
+$W_2(r)/W_2(r/t)=t\chi_2/\chi_1$
+by \eqref{eq:night-root-limit}. To read the XYZ root, use the inverse
+coordinate $x=v^{-1}$. The zero $v=r$ gives $x=P_2$, so the additive
+root is
+\[
+  s=\left[\frac{\log P_2}{2\pi i}\right]=[-y_*]\in\mathcal E_{\tau_\omega},
+  \qquad e^{2\pi i y_*}=\lambda_* .
+\]
+In the two limiting rows the arguments $v,tv$ become $x,t^{-1}x$.
+At the root their additive lifts are $s,s+\gamma$, with $\gamma=-\eta$.
+The order-two translation $\sigma$ on $A$ determines this step through
+the ratio of the two row arguments. The point $\gamma$ on the limiting
+elliptic curve can have infinite order. The two
+wedge coefficients fix the boundary multiplier. Indeed put
+$B(X)=\prod_{j=1}^2\theta_w(X/A_j)$, where the $A_j$ are the inverse
+zeros of $W_2$. Choose their lifts so that $A_1A_2=tP_1P_2$,
+as required by $W_2(wv)=(tP_1P_2v^2)^{-1}W_2(v)$.
+In this product frame
+$W_2(1/X)\propto X^{-2}B(X)$. At $X=P_2$ the incidence ratio gives
+$q^{-2}B(X)/B(X/q)=q^{-1}\chi_2/\chi_1$, where $q=t^{-1}=e^{2\pi i\gamma}$.
+Converting both site factors to odd theta multiplies
+$B(X/q)/B(X)$ by $q$. Order the twists $\xi_1,\xi_2$ starting
+with the retained second surface column. The XYZ equation then has boundary multiplier
+\[
+ \frac{\xi_2}{\xi_1}=\frac{\chi_1}{\chi_2}=e^{2\pi i(q_1-q_2)}=\zeta^2
+\]
+in the determinant-one Bloch framing of \eqref{eq:diamond-ranktwo-ell}
+\cite{FVB,KZrank}. It is constant over the dynamical Picard
+coordinate $\lambda$.
+
+On $1\to3$ hold $p,t$ fixed and send $w\to0$. Only the indices
+$n=0,1$ survive in each theta column. The determinant gives the eRS
+spectral curve, with $v$ the reciprocal eigenvalue. On the regular
+marked chart the cokernel line $\mathcal M$ and the specified source
+line $\mathcal M_0$ determine the two evaluation points by
+$\mathcal O(P_1^{\rm BA}+P_2^{\rm BA})
+=\mathcal M_0(2P_+)\otimes\mathcal M^{-1}$. Their spectral values
+are the $\lambda_i$ of oval~3. The zeros of the cleared first wave
+are computed after this Abel inversion
+(Section~\ref{sec:night-boundary}).
+
+\paragraph{From XYZ to the two Gaudin equations.}
+For $2\to4$ take $\gamma\to0$ at fixed elliptic modulus and
+limiting site centers. The site product tends to one at a regular finite root.
+Choose the twists so that $\log(\xi_2/\xi_1)=2\gamma c+O(\gamma^2)$
+on the branch where the logarithm tends to zero. The figure takes $\xi_2/\xi_1=e^{2\gamma c}$.
+Dividing the logarithm by $\gamma$ gives
+$-\sum_j\zeta_A(s-a_j)=2c$. Thus the exponent called $c_{\rm G}$
+in Section~\ref{sec:oval4} is $-c$.
+For $2\to5$ hold $\gamma$ and $\xi_2/\xi_1$ fixed and send $w\to0$. Put
+$S=e^{2\pi i s}$, $A_j=e^{2\pi i a_j}$, $q=e^{2\pi i\gamma}$.
+The common theta normalization cancels, and each site quotient becomes
+\[
+ \frac{\sin\pi(s-a_j-\gamma)}{\sin\pi(s-a_j)}
+ =q^{-1/2}\frac{S-qA_j}{S-A_j}.
+\]
+The product over two sites gives
+$\prod_j(1-S/A_j)/(1-S/(qA_j))=q\,\xi_1/\xi_2$.
+Thus the ordered polynomial twist at~5 is the reciprocal of the XYZ boundary multiplier.
+This inversion also reconciles the two diagrams at their common
+trigonometric oval. In the surface notation $P_1,P_2$ of
+Section~\ref{sec:night-boundary}, the monic polynomial of the
+two inverse sites at $w=0$ is
+\[
+ A(Z)=Z^2-\frac{(\xi_1-t\xi_2)P_1+(t\xi_1-\xi_2)P_2}{\xi_1-\xi_2}\,Z+tP_1P_2 .
+\]
+Its coefficients follow by expanding the wedge with $S_i(v)=1-P_iv$.
+In the surface ordering the particle current has $X=\xi_2/\xi_1$ and
+$(y_1,y_2)=(P_1,tP_2)$ in this spectral normalization. Interchanging
+the labels sends $(X,P_1,P_2)$ to $(X^{-1},P_2,P_1)$ and preserves
+both coefficients. The retained second surface column now comes first,
+giving the root $P_2$ and particle position ratio $\xi_1/\xi_2$ in the polynomial chart.
+
+On $4\to7$, $w\to0$ gives
+$\zeta_A(s-a_j)\to\pi i(2S/(S-A_j)-1)$.
+Substitution in $\sum_j\zeta_A=-2c$ gives
+\[
+   \frac{\delta_7-1}{S}+\sum_{j=1}^2\frac1{S-A_j}=0,
+   \qquad \delta_7=\frac{c}{\pi i}.
+\]
+Equivalently $\delta_7=-\lim_{q\to1}\log(\xi_1/\xi_2)/\log q$, on the
+branches where both logarithms tend to zero. For example, along $2\to4$ in the
+particle diagram, $X=\xi_2/\xi_1=1+bd+O(b^2)$ in the surface ordering and
+$q=t^{-1}=1-bg$. Hence $\delta_7=-d/g$ in this ordering.
+Interchanging the two characters sends $c_2-c_1$ to its negative when
+comparing with the lower square. The unit shift in the numerator comes from the
+two constant terms in the cotangents.
+
+\paragraph{The two-root Baker-Akhiezer chart.}
+For $3\to6$ use the smooth marked chart and the reflected spectral,
+evaluation and site coordinates of Section~\ref{sec:limit-3-5}. In
+particular $Q_C(v)=Q_R(-v)$ and the roots and both ordered site tuples
+change sign. Choose compatible lifts of the roots with
+$s_1+s_2=t_1+t_2+u_1$ in $\mathbb C$. This Abel relation is preserved by
+the simultaneous reflection. The theta product in the figure has the
+same multipliers and divisor as the cleared first minor, so their
+quotient is constant. Use this normalization in both frames.
+
+Write $s_b,t_j,z_j$ for the reflected coordinates. At a simple zero
+$s_b$ the reflected ratio is
+\[
+ \frac{Q_C(s_b-\eta)}{Q_C(s_b+\eta)}
+ =-\left[1-\eta\frac{Q_C''(s_b)}{Q_C'(s_b)}+O(\eta^2)\right].
+\]
+The site product is now
+$\prod_j \vartheta(s_b-t_j)\vartheta(s_b-\eta-z_j)/
+[\vartheta(s_b+\eta-t_j)\vartheta(s_b-z_j)]$.
+Its logarithmic increment is
+$-\eta\sum_j[\zeta_A(s_b-t_j)+\zeta_A(s_b-z_j)]$.
+In the same frame $\log\lambda_i=\eta\gamma_i+O(\eta^2)$, where
+$\gamma_i=\lambda_{C,i}/\nu+\zeta_A(u_i^C)$ and the plate writes the
+holomorphic coupling as $\nu_{\rm BA}$. Comparing first-order terms
+gives
+\[
+ \sum_j[\zeta_A(s_b-t_j)+\zeta_A(s_b-z_j)]
+ =2\zeta_A(s_b-s_{3-b})+\gamma_1-\gamma_2,
+\]
+using $Q_C''(s_b)/Q_C'(s_b)=2\zeta_A(s_b-s_{3-b})$.
+
+On $3\to5$ and $6\to8$ the raw nodal limit $p\to0$ replaces
+$\vartheta$ by $\sin\pi x$ in ratios and $\zeta_A$ by $\pi\cot\pi x$.
+It keeps both root factors whenever the zeros remain away from the
+node. To read off the single root in the lower oval, take the
+fixed-position eigenline to the canonical polynomial chart.
+The twists in this chart are $\xi_i=X_i=e^{2\pi i z_i}$. The endpoint matrix
+identities in Section~\ref{sec:oval6} give the following exact
+prescription. At 5 take $q=t^{-1}$ and the two sites to be the roots
+of $\det(vI-L^R_0|_{U=0})$. The root of the first affine oper component
+is $s=Y_1$ for $N=2$. At 8 put $d=2\pi i\nu$, let
+$C_{ii}=p_i$, $C_{ij}=dX_j/(X_i-X_j)$ for $i\ne j$, and take the
+sites to be the roots of $\det(vI-C)$. The shift and first root are
+\[
+      \epsilon=d,\qquad s=p_1+d\frac{X_1}{X_1-X_2}.
+\]
+In each case the two-by-two characteristic identity implies the
+one-root Bethe equation by evaluation at the root and its backward
+translate, as in Sections~\ref{sec:oval5} and~\ref{sec:oval8}.
+These arrows determine a new root coordinate on the level. Identifying
+the partial Baker-Akhiezer minors with fixed-boundary Baxter operators
+across the change of polarization is a further problem. At the top
+square, matching the two marked flags likewise requires the eigenline
+gluing and the change of polarization described in
+Section~\ref{sec:oval1}.
+
+There is a sign check on the ordinary elliptic square. In the nodal
+eRS pencil set $\eta=\nu\ell$ and
+$Y_i=\exp\{\ell[p_i-\nu\pi\cot\pi(z_i-z_j)]\}$ for $j\ne i$.
+With additive spectral coordinate $(v-1)/\ell-d/2$, the $q=t^{-1}$
+shift gives step $-d$. The diagonal of the nodal matrix before
+subtracting $d/2$ is $1+\ell(p_i+d/2)+O(\ell^2)$, and the product
+of its off-diagonal entries divided by $\ell^2$ tends to
+$C_{12}C_{21}$. Write $A_p(v)=\det(vI-C(p))$ for the resulting centered polynomial
+and $s_-=p_1-d\,\xi_1/(\xi_1-\xi_2)$ for the root obtained from $Y_1$. On this
+route $\log q/\ell=-d$. The one-root equation is
+$\xi_2 A_p(s_-)=\xi_1 A_p(s_-+d)$. On the fixed-base branch through~6
+the momenta are $-p_i$. Since $A_{-p}(v)=A_p(-v)$ in rank two,
+the sites, the root and the step all change sign, giving
+\[
+  s_+^{\rm direct}=-p_1+d\,\frac{\xi_1}{\xi_1-\xi_2}=-s_- ,
+  \qquad \xi_2 A_{-p}(s_+^{\rm direct})=\xi_1 A_{-p}(s_+^{\rm direct}-d).
+\]
+Thus the two paths agree in the reflected additive spectral coordinate.
+One can also compare equations at fixed $p$ and fixed sites. In that
+comparison $s_+=s_-+2d\,\xi_1/(\xi_1-\xi_2)$ takes
+$\xi_2 A_p(s_-)=\xi_1 A_p(s_-+d)$ to $\xi_2 A_p(s_+)=\xi_1 A_p(s_+-d)$,
+by expansion of the monic quadratic. Both formulas assume $\xi_1\ne\xi_2$.
+
+\paragraph{The four arrows of the polynomial square.}
+Use the two parameters of Section~\ref{sec:lower-square-new}.
+At 5 write the multiplicative root and sites as $1+a u$ and
+$1+a v_j$, put $\xi_i=1+b c_i$, $q=1+abh$, and fix $h\ne0$.
+The XXZ equation becomes the exact identity
+\[
+ \prod_{j=1}^2\frac{u-v_j}{u-v_j-bh(1+a v_j)}
+      =\frac{1+bc_1}{(1+bc_2)(1+abh)} .
+\]
+On $5\to8$, setting $a=0$ gives the XXX shift $\epsilon=bh$ and
+retains the twist $\xi_1/\xi_2=(1+bc_1)/(1+bc_2)$. On $5\to7$, divide the
+logarithm by $b$ at $b=0$. With $\Delta=c_2-c_1$ the result is
+\[
+ (1+a u)\sum_{j=1}^2\frac1{u-v_j}-a+\frac{\Delta}{h}=0 .
+\]
+In the multiplicative variable $S=1+a u$ this is the equation at
+7 with $\delta_7=\Delta/(a h)$. On $7\to9$, letting $a\to0$
+in the same display gives $\sum_j(u-v_j)^{-1}+\Delta/h=0$.
+On $8\to9$, the first logarithmic derivative in $b$ of the XXX
+equation gives the same result, since
+$\log(\xi_1/\xi_2)=-b\Delta+O(b^2)$. Hence both paths give the same additive
+sites, the same root coordinate and $\delta_9=\Delta/h$.

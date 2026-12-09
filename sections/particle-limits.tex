@@ -1,0 +1,378 @@
+\subsection{The twelve limits of the two-body Hamiltonian}
+\label{sec:two-body-edge-limits}
+Write $H_j$ for the Hamiltonian denoted by $H$ in oval~$j$ of
+Figure~\ref{amsframe:diamond}. The relative position has three
+descriptions along $6\to8\to9$. On the elliptic curve it is
+$x=u_1-u_2$ on an additive lift. On the cylinder it is the ratio
+$s=\xi_1/\xi_2=e^{2\pi i x}$, with $\xi_i=e^{2\pi i u_i}$.
+In the additive chart $\xi_i=1+bc_i$ this ratio is
+$s=1-b\Delta+O(b^2)$, where $\Delta=c_2-c_1$. This sign fixes the
+ordering of the two rRS weights at~7.
+
+In the current formulas write $y_i=p_i$ for the two ordered
+momenta, to distinguish them from the elliptic parameter $p$. In the lower ovals
+$P_i$ is a multiplicative momentum, $B_i$ its first additive
+coefficient, and $v_i$ the shifted momentum in the quadratic energy.
+In this subsection and Figure~\ref{amsframe:diamond} we abbreviate
+$p_{\rm fig}=e^{\pi i\tau}$ to $p$. With the notation of
+\cite[(3.2)--(3.3), (3.10)--(3.11), v3]{KS} and of
+Section~\ref{sec:quantum-1}, the parameter dictionary is
+\[
+ p_{\rm KS}=p_{\rm fig}^{\,2}=e^{2\pi i\tau},\qquad
+ w_{\rm KS}=w=\omega,\qquad t_{\rm KS}=t=e^{2\pi i\eta}.
+\]
+In particular $p_{\rm fig}^{\,k(k-1)}=p_{\rm KS}^{\,k(k-1)/2}$.
+The momentum weight of a single shift of degree $n$ is
+$w^{n(n-1)/2}$. Grouping the shifts at fixed total degree gives the
+relative theta series $T_\beta$ at oval~2, with weight
+$w^{l^2-\beta^2}$. Thus in the genus-two period matrix of KS
+(3.11) the momentum period $\tau_2$ satisfies
+$e^{2\pi i\tau_2}=w^2$, while the current and its elliptic genus use $w$
+\cite[\S4.1, v3]{KS}.
+
+Use the signed modes $O(z)=\sum_r(-z)^rO_r$ in the figure.
+Their classical ratio is $O_1/O_0$ and their quantum ordering is
+$\widehat O_0^{-1}\widehat O_1$.
+All ratios below are on the chart where their
+denominators are nonzero. At fixed power of $w$ the mode sums are
+finite, so the specializations also hold coefficientwise in $w$.
+
+To identify the two theta functions at the apex, set $X=x_1/x_2$,
+$R=y_1/y_2$ and retain the center. In the multiplicative convention
+$\theta(Y\mid p)=\sum_{k\in\mathbb Z}(-Y)^k p^{k(k-1)}$ the signed
+modes of the current are
+\[
+ O_r=\sum_{m+n=r} w^{[m(m-1)+n(n-1)]/2}
+           \theta(t^{m-n}X\mid p)y_1^my_2^n .
+\]
+To compare signs and momenta, let $\pi_i$ be the classical symbols of the
+KS shifts and choose $t^{1/2}=e^{\pi i\eta}$. Set
+$y_1=t^{-1/2}\pi_1$ and $y_2=t^{1/2}\pi_2$. The odd prefactor in the KS
+theta satisfies
+\[
+ (t^{m-n}X)^{-1/2}\pi_1^m\pi_2^n=X^{-1/2}y_1^my_2^n.
+\]
+Consequently the classical KS coefficient of $z^r$ is
+$(-1)^rX^{-1/2}O_r$. The common $X^{-1/2}$ cancels in the quotient.
+For the same shift symbols, \eqref{eq:qup-dell-gauge} gives the
+monic first Hamiltonian $t^{1/2}O_1/O_0$ in rank two.
+
+In squared multiplicative arguments $U,V$ the normalized theta of
+\cite[(3.10), v3]{KS}, expressed in $p=p_{\rm fig}$, is
+\begin{equation}\label{eq:plate-ks-theta}
+ \vartheta_{\alpha,\beta}(U,V\mid p,t,w)
+ =\sum_{\substack{k\in\mathbb Z+\alpha\\ l\in\mathbb Z+\beta}}
+ p^{k^2-\alpha^2}w^{l^2-\beta^2}t^{2kl}(-U)^k V^l .
+\end{equation}
+Choose compatible logarithms. In the $r$th mode put $n=r-m$,
+$l=m-r/2$, and write $k=j-1/2$ in the theta sum with index $j$.
+For $r=0,1$ this gives
+$O_r=(-X)^{1/2}(y_1y_2)^{r/2}
+\vartheta_{1/2,r/2}(X,tR\mid p,t,w)$.
+The common half-power cancels in $O_1/O_0$.
+The plate uses the relative coordinates $U=x_2/x_1$, $V=y_2/y_1$.
+In these coordinates define the translated genus-two theta by
+\begin{equation}\label{eq:plate-reciprocal-theta}
+ \Theta^{(2)}_{\alpha,\beta}(U,V\mid p,t,w)
+       =\vartheta_{\alpha,\beta}(U,V/t\mid p,t,w).
+\end{equation}
+Indeed, reversing $(k,l)$ to $(-k,-l)$ in both series takes
+$(X,tR)$ to $(U,V/t)$ on reciprocal logarithmic lifts.
+The choice of lift of $-U$ contributes the same scalar to both
+characteristics, since their first index is $1/2$. Thus the quotient
+in the figure is $H_1=(O_1/O_0)/C$, where
+$C=\exp[(\log y_1+\log y_2)/2]$. The quotients at~1, 2 and~4 depend
+only on relative momenta and agree with the full Hamiltonians on $C=1$.
+To restore the center, multiply both momenta of the relative pair by
+$C$. Every mode of index $r$ picks up $C^r$. In particular the
+displayed relative Hamiltonian times $C$ is the Hamiltonian used on
+the unreduced boundaries $1\to3$, $2\to5$ and $4\to7$.
+The change $(m,n)\mapsto(m+1,n+1)$ gives
+$O_{r+2}=w^r y_1y_2 O_r$. Thus the quadratic coefficient of the
+normalized current is $D=O_2/O_0=y_1y_2$. Fixing this center leaves
+one relative Hamiltonian $H=O_1/O_0$. In the $z^r$ convention of
+\cite[(3.7), (3.12)]{KS} its sign is reversed.
+On the unreduced space we can also take the quadratic combination
+\[
+ J_2=\tfrac12 H^2-D
+ =y_1y_2\left\{\frac12
+   \left[\frac{\vartheta_{1/2,1/2}(X,tR\mid p,t,w)}
+               {\vartheta_{1/2,0}(X,tR\mid p,t,w)}\right]^2-1\right\}.
+\]
+Here quadratic means degree two under simultaneous multiplication of
+$y_1,y_2$ by a scalar. At $w=0$, if $\lambda_1,\lambda_2$
+are the two spectral roots, $J_2=(\lambda_1^2+\lambda_2^2)/2$.
+The elliptic current at finite $w$ has higher modes related by the
+same recurrence. The prescription $J_2=H^2/2-D$ uses only its first
+two normalized coefficients. Along $1\to3\to6$ the expansion below
+has $H=2+a\Pi+a^2U+O(a^3)$, $D=e^{a\Pi}$, where $\Pi=v_1+v_2$,
+$U=H_6-\nu^2c_\tau$ and
+$c_\tau=\vartheta_1'''(0)/(3\vartheta_1'(0))$. It follows that
+\[
+ J_2=1+a\Pi+2a^2U+O(a^3),\qquad
+ H_6=\lim_{a\to0}\frac{J_2-1-a\Pi}{2a^2}+\nu^2c_\tau .
+\]
+
+\paragraph{The two elliptic boundaries and their common trigonometric limit.}
+For $1\to2$ set $p=0$ with $w,t,X,y_i$ fixed. Since
+$\theta(v\mid0)=1-v$, the coefficient of $(-z)^{m+n}$ splits into
+the difference of two products. With
+$\theta_w(v)=\sum_{k\in\mathbb Z}(-v)^kw^{k(k-1)/2}$ we obtain
+\[
+ O(z)=\theta_w(zy_1)\theta_w(zy_2)
+       -X\theta_w(zty_1)\theta_w(zy_2/t).
+\]
+Equivalently, the modes $r=0,1$ are
+\[
+ O_0=\sum_m w^{m^2}R^m(1-Xt^{2m}),\qquad
+ O_1=y_2\sum_m w^{m(m-1)}R^m(1-Xt^{2m-1}).
+\]
+It is convenient to display the common momentum and the relative
+momentum separately. Define
+\[
+  T_\beta(R)=\sum_{\ell\in\mathbb Z+\beta}
+                 w^{\ell^2-\beta^2}R^\ell ,
+  \qquad \beta=0,\tfrac12 .
+\]
+With $\sqrt{y_1y_2}\,R^{1/2}=y_1$ and $(t^2R)^\ell=t^{2\ell}R^\ell$,
+the two modes give the dual eRS Hamiltonian
+\[
+ H=\sqrt{y_1y_2}\,
+ \frac{T_{1/2}(R)-X T_{1/2}(t^2R)}
+      {T_0(R)-X T_0(t^2R)} .
+\]
+In particular, both particle momenta enter the half-integral series.
+Since $T_\beta(V)=T_\beta(V^{-1})$ on reciprocal lifts, the same
+quotient in the coordinates of oval~2 is
+\[
+ H_2=\frac{\tfrac{x_2}{x_1}T_{1/2}(\tfrac{y_2}{y_1})
+                    -T_{1/2}(\tfrac{y_2}{t^2y_1})}
+           {\tfrac{x_2}{x_1}T_0(\tfrac{y_2}{y_1})
+                    -T_0(\tfrac{y_2}{t^2y_1})}=\frac{H}{C}.
+\]
+It also follows directly from \eqref{eq:plate-reciprocal-theta} at
+$p=0$, where the two surviving $k$ indices are $\pm1/2$.
+For $1\to3$ set $w=0$ at fixed $p,t,X,y_i$. Only $m,n\in\{0,1\}$
+remain and $O(z)/O_0=1-zH_3+z^2y_1y_2$. Put $X=e^{2\pi i x}$,
+$t=e^{2\pi i\eta}$ and $p=e^{\pi i\tau}$. Write $\theta_1(z)$ for
+the odd Jacobi theta $\vartheta_1(z\mid\tau)$. The Fourier series gives
+$\theta(e^{2\pi iz}\mid p)=-i p^{-1/4}e^{\pi iz}\theta_1(z)$.
+Thus, after restoring the common momentum,
+\begin{equation}\label{eq:plate-ers-odd}
+ \begin{aligned}
+ H_3&=\frac{\theta(tX\mid p)}{\theta(X\mid p)}\,y_1
+           +\frac{\theta(X/t\mid p)}{\theta(X\mid p)}\,y_2\\
+    &=e^{\pi i\eta}\frac{\theta_1(x+\eta)}{\theta_1(x)}\,y_1
+           +e^{-\pi i\eta}\frac{\theta_1(x-\eta)}{\theta_1(x)}\,y_2 .
+ \end{aligned}
+\end{equation}
+The two exponential factors in oval~3 keep track of the original
+ordering of the momenta.
+
+The two incoming arrows at~5 now give the same coefficients term by
+term. On $2\to5$, $T_0(V)\to1$ and $T_{1/2}(V)\to V^{1/2}+V^{-1/2}$.
+Multiply $H_2$ by $C$ and use $CV^{-1/2}=y_1$, $CV^{1/2}=y_2$.
+On $3\to5$, $\theta_1(x\pm\eta)/\theta_1(x)$ tends to
+$\sin\pi(x\pm\eta)/\sin\pi x$. Multiplication by $e^{\pm\pi i\eta}$
+gives $(1-Xt^{\pm1})/(1-X)$. Whether $p$ or $w$ tends to zero first,
+\[
+ H_5=\frac{(1-tX)y_1+(1-X/t)y_2}{1-X}
+     =\frac{s/q-1}{s-1}\,P_1+\frac{s-1/q}{s-1}\,P_2 ,
+\]
+where $s=X$, $q=t^{-1}$ and $(P_1,P_2)=(y_1,y_2/t)$. The second
+coefficient of the pencil is $D_5=y_1y_2=q^{-1}P_1P_2$.
+
+\paragraph{The additive position limit with elliptic momentum.}
+On $2\to4$ take $X=(1+bc_1)/(1+bc_2)$, $t=(1-bg)^{-1}$ and $b\to0$, fixing
+$d=c_1-c_2\ne0$, $g,w,y_i$. Divide all modes by $1-X$.
+The coefficient of $w^{[m(m-1)+n(n-1)]/2}y_1^m y_2^n$ tends to
+\[
+ \frac{1-Xt^{m-n}}{1-X}
+   \longrightarrow 1+\frac{g(m-n)}{d}.
+\]
+Put $D_R=R\,\partial_R$. Since $m-n=2\ell$, the limiting
+symbol of \eqref{eq:qup-dualcm} is
+\[
+  \frac{C_1}{C_0}=
+     \sqrt{y_1y_2}\,
+     \frac{(d+2gD_R)T_{1/2}(R)}{(d+2gD_R)T_0(R)} .
+\]
+In reciprocal coordinates $U=1-bd+O(b^2)$ and
+$V/t^2=V(1-2bg)+O(b^2)$. Hence
+\[
+ U T_\beta(V)-T_\beta(V/t^2)
+     =b\,(c_2-c_1+2gV\partial_V)T_\beta(V)+O(b^2).
+\]
+Cancelling $b$ between the two characteristics gives the quotient at~4,
+\[
+ H_4=\frac{\mathcal D T_{1/2}(V)}{\mathcal D T_0(V)},\qquad
+ \mathcal D=\Delta+2gV\partial_V,\quad V=y_2/y_1,\quad\Delta=c_2-c_1.
+\]
+In arbitrary rank the same cancellation takes place between determinants.
+Divided differences of the translated theta rows converge to the
+differential rows, and their common determinant factor cancels in the ratio
+\cite[(6.30)--(6.31)]{ZotovKS2026}. Section~\ref{sec:dual2-to-oval4-limits}
+gives this limit with the coupling retained.
+
+For $4\to7$ set $g=-h_7$, $P_i=y_i$ and let $w\to0$. The denominator
+tends to $\Delta$ and the numerator to
+$(\Delta+g)V^{1/2}+(\Delta-g)V^{-1/2}$. Restoring $C$ gives
+\begin{equation}\label{eq:plate-rrs-energy}
+ H_7=\left(1+\frac{h_7}{\Delta}\right)P_1+
+     \left(1-\frac{h_7}{\Delta}\right)P_2 .
+\end{equation}
+In the current normalization the limiting modes are
+$C_0=1$, $C_1=H_7$, $C_2=P_1P_2$.
+
+\paragraph{The additive momentum limit at fixed elliptic position.}
+On $3\to6$ write $x=u_1-u_2$, $X=e^{2\pi i x}$,
+$p=e^{\pi i\tau}$ and $t=e^{2\pi i\eta}=(1+a\epsilon)^{-1}$.
+Put $\kappa=\lim_{a\to0}\eta/a=i\nu$, so $\epsilon=-2\pi i\kappa$.
+Let $v_i$ be conjugate to $u_i$, and write
+$\ell_\tau(x)=\vartheta_1'(x\mid\tau)/\vartheta_1(x\mid\tau)$
+in the period-$1,\tau$ convention. Set
+\[
+ y_1=e^{a v_1-\eta(\ell_\tau(x)+\pi i)},\qquad
+ y_2=e^{a v_2+\eta(\ell_\tau(x)+\pi i)},\qquad \Pi=v_1+v_2.
+\]
+The logarithmic momenta acquire opposite shifts depending on $x$,
+and $y_1y_2=e^{a\Pi}$. In \eqref{eq:plate-ers-odd} the shifts
+$\mp\pi i\eta$ in $\log y_i$ cancel the printed phases. The two contributions to $H_3$
+are $e^{a v_i\mp\eta\ell_\tau}\vartheta_1(x\pm\eta)/\vartheta_1(x)$,
+with the upper sign for $i=1$. Hence
+\[
+ H_3=2+a\Pi+a^2\left[\tfrac12(v_1^2+v_2^2)+
+       \kappa^2\ell_\tau'(x)\right]+O(a^3).
+\]
+With $c_\tau=\vartheta_1'''(0)/(3\vartheta_1'(0))$,
+$\ell_\tau'=-\wp+c_\tau$. We obtain the full two-particle Hamiltonian
+\[
+ H_6=\lim_{a\to0}\frac{H_3-2-a\Pi}{a^2}+\nu^2c_\tau
+      =\frac{v_1^2}{2}+\frac{v_2^2}{2}+\nu^2\wp(x\mid\tau),
+ \qquad x=u_1-u_2 .
+\]
+Indeed $v_1du_1+v_2du_2=\Pi\,d((u_1+u_2)/2)+P\,dx$ for
+$P=(v_1-v_2)/2$. The kinetic energy is $\Pi^2/4+P^2$, giving the
+relative Hamiltonian on $\Pi=0$.
+
+For $6\to8$ keep $x,v_1,v_2,\nu$ fixed and let $p\to0$.
+Since $\ell_0(x)=\pi\cot\pi x$ and $c_0=-\pi^2/3$, the potential
+tends to $\nu^2(\pi^2\csc^2\pi x-\pi^2/3)$. Set
+$s=\xi_1/\xi_2=e^{2\pi i x}$ and $\epsilon=-2\pi i\kappa=2\pi\nu$.
+The sine identity $\csc^2\pi x=-4s/(s-1)^2$ gives
+\begin{equation}\label{eq:plate-nodal-energy}
+ H_8=\frac{v_1^2}{2}+\frac{v_2^2}{2}-\epsilon^2\frac{s}{(s-1)^2}
+     =\lim_{p\to0}H_6+\pi^2\nu^2/3 .
+\end{equation}
+To obtain the same kinetic energy from the oper, expand
+$P_i=1+aB_i+O(a^2)$ on the $p=0$ edge. Thus $B_i$ is the first
+coefficient of a multiplicative oper momentum. With
+$\ell_0=\pi i(s+1)/(s-1)$, the two momenta
+$(P_1,P_2)=(y_1,y_2/t)$ above give
+\begin{equation}\label{eq:plate-tcm-momenta}
+ v_1=B_1-\epsilon\,\frac{s}{s-1},\qquad
+ v_2=B_2+\epsilon\,\frac{1}{s-1}.
+\end{equation}
+These are precisely the diagonal entries of the Zoo tCM matrix
+\cite[(2.35)]{Zoo}. Its two off-diagonal entries have product
+$-\epsilon^2s/(s-1)^2$. Thus its second power sum divided by two
+is $H_8$. The elementary symmetric coefficient is
+\[
+ \det L_8=B_1B_2+\epsilon\frac{B_1-sB_2}{s-1}
+          =\tfrac12\Pi^2-H_8,\qquad \Pi=v_1+v_2 .
+\]
+For comparison, let $K_3(\lambda)=\lambda^2-H_3\lambda+y_1y_2$.
+Its limit at $\lambda=1+au$ is
+\[
+ \lim_{a\to0}a^{-2}K_3(1+au)=u^2-\Pi u+\tfrac12\Pi^2-H_6+\nu^2 c_\tau .
+\]
+Thus both routes from~3 to~8 give the same monic polynomial,
+including its scalar term and its dependence on the center momentum.
+In the holomorphic Baker-Akhiezer convention of
+Section~\ref{sec:diamond-transport-limit} the coupling is
+$\nu_{\rm BA}=-\kappa$ and the small parameter is
+$\eta/\nu_{\rm BA}=-a+O(a^2)$. Its nodal step
+$2\pi i\nu_{\rm BA}=-2\pi i\kappa=\epsilon$ includes the reflection
+of the spectral coordinate.
+
+\paragraph{Both paths through the lower square.}
+Let $K_j(\lambda)=\det(\lambda I-L_j)$. At~5 one has
+$K_5=\lambda^2-H_5\lambda+q^{-1}P_1P_2$.
+For $5\to7$ set $s=(1+bc_1)/(1+bc_2)$, $q=1+bh_7$ and take
+$b\to0$ at fixed $P_i,c_i,h_7$. The two coefficients of $P_i$
+tend respectively to $(c_1-c_2-h_7)/(c_1-c_2)$ and
+$(c_2-c_1-h_7)/(c_2-c_1)$. To check their ordering directly,
+the last product formula of \cite[(3.46)]{Zoo} reads
+$(L_7)_{ij}=P_i\ell_j(c_i-h_7)$, where $\ell_j(c_k)=\delta_{jk}$
+are the linear interpolation polynomials. It gives
+\begin{equation}\label{eq:plate-rrs-matrix}
+ L_7=
+ \begin{pmatrix}
+   P_1(1+h_7/\Delta)&-P_1h_7/\Delta\\
+   P_2h_7/\Delta&P_2(1-h_7/\Delta)
+ \end{pmatrix},\qquad \Delta=c_2-c_1 .
+\end{equation}
+Its diagonal entries also follow from the momenta of
+\cite[(4.16)--(4.17)]{Zoo}. The opposite signs of their shifts
+are fixed by the ordered differences $c_i-c_j$. Their sum gives
+the rational RS Hamiltonian \eqref{eq:plate-rrs-energy}. The determinant
+is $P_1P_2$, just as on $4\to7$.
+For $5\to8$ keep $s$ fixed and set $q=1+a\epsilon$,
+$P_i=1+aB_i$, $\lambda=1+au$. Direct expansion gives
+\[
+ \lim_{a\to0}a^{-2}K_5(1+au)
+ =u^2-(B_1+B_2-\epsilon)u
+       +B_1B_2+\epsilon\frac{B_1-sB_2}{s-1}.
+\]
+The same limit holds for $P_i=1+aB_i+O(a^2)$, since
+$L_5=I+O(a)$ and its first derivative determines the scaled pencil.
+By \eqref{eq:plate-tcm-momenta} the coefficient of $-u$ is
+$v_1+v_2$ and the constant term is $v_1v_2+\epsilon^2s/(s-1)^2$.
+The quadratic energy is therefore exactly $H_8$ in
+\eqref{eq:plate-nodal-energy}, including the sign of the interaction.
+
+On $7\to9$ take $h_7=ah$, $P_i=1+aB_i$,
+$\lambda=1+au$ at fixed $c_i,h$. The identity
+\[
+ a^{-2}K_7(1+au)=(u-B_1)(u-B_2)
+           +h\frac{B_2-B_1}{\Delta}(1+au)
+\]
+gives the rational CM pencil. More explicitly, its matrix is
+$\lim_{a\to0}(L_7-I)/a$. By \eqref{eq:plate-rrs-matrix} the diagonal
+momenta and the off-diagonal product are
+\begin{equation}\label{eq:plate-rcm-momenta}
+ v_1=B_1+\frac{h}{\Delta},\qquad
+ v_2=B_2-\frac{h}{\Delta},\qquad
+ (L_9)_{12}(L_9)_{21}=-\frac{h^2}{\Delta^2}.
+\end{equation}
+This is the rank-two normalization of \cite[(4.21), (4.23)]{Zoo}.
+The quadratic particle energy is therefore
+\[
+ H_9=\frac{v_1^2}{2}+\frac{v_2^2}{2}-\frac{h^2}{\Delta^2}
+     =\tfrac12(B_1+B_2)^2-\det L_9,\qquad \Delta=c_2-c_1 .
+\]
+On $8\to9$ choose the branch of the logarithm with $\log 1=0$ and set
+$2\pi i u_i=\log(1+bc_i)$ and $\epsilon=bh$.
+In this chart $s=e^{2\pi i(u_1-u_2)}=(1+bc_1)/(1+bc_2)$.
+The shifts in \eqref{eq:plate-tcm-momenta} tend to those
+in \eqref{eq:plate-rcm-momenta}, and exactly
+\[
+ \frac{\epsilon^2s}{(s-1)^2}
+ =\frac{h^2(1+bc_1)(1+bc_2)}{(c_1-c_2)^2}.
+\]
+Thus \eqref{eq:plate-nodal-energy} tends to $H_9$. At fixed $b$ the position
+differentials satisfy $(2\pi i/b)\,du_i=dc_i/(1+bc_i)$.
+With this rescaling the symplectic form also
+tends to the one in the additive coordinates $(c_i,v_i)$.
+Both paths preserve the entire monic quadratic. In particular one
+can take the quadratic energy limit directly in the two RS invariants.
+Writing $D_j=\det L_j$ and $J_{2,j}=H_j^2/2-D_j$, one has
+\[
+ \lim_{a\to0}\frac{J_{2,j}-H_j+1}{a^2}=H_k,
+ \qquad (j,k)=(5,8),\ (7,9).
+\]
+Indeed for spectral roots $\lambda_i=1+a\mu_i$ the numerator
+is $\frac12\sum_i(\lambda_i-1)^2$. The common scaling
+$q=1+abh$, $s=(1+bc_1)/(1+bc_2)$ and $P_i=1+aB_i$ gives these four
+edges by restriction to the two axes, as in the arbitrary-rank
+interpolation formula~\eqref{eq:lower-classical-square}.

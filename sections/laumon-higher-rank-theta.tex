@@ -1,0 +1,100 @@
+\paragraph{The particle wave at one simple root.}
+We give a local polynomial characterization of the stationary particle
+wave valid for $N\ge3$. It uses the integer coupling $t=Q^{r+1}$.
+In the cyclic variables put $Y_i=X_{i+1}/X_i$ for $i<N$ and
+$Y_N=pX_1/X_N$, so that $p=\prod_jY_j$. Fix $i<N$, write $Y=Y_i$,
+and set
+\[
+ B_i=\prod_{h=-r}^{r}\Theta_p(Q^hY),\qquad
+ G=B_if,\qquad c=Q^r s_i/s_{i+1}.
+\]
+Here $f$ is the particle wave with its shift character removed and
+with position-constant term one. Fix the powers $b=(d_j)_{j\ne i}$
+of the other cyclic variables and let $G_b(Y)$ be their coefficient.
+Write $D=d_{i-1}+d_{i+1}$ with cyclic indices. Then
+\begin{equation}\label{eq:laumon-higher-rank-particle-slice}
+ G_b(Y)\in\mathbb Q(Q,s)[Y],\qquad
+ \deg_Y G_b\le r+D,\qquad
+ G_b(Q^j)=(cQ^D)^jG_b(Q^{-j})\quad(1\le j\le r).
+\end{equation}
+This also holds at the affine simple root by cyclic permutation. In
+particular the evaluations compare transposed positions. If $Y=Q^j$,
+interchanging $X_i$ and $X_{i+1}$ takes $Y$ to $Q^{-j}$
+and multiplies both adjacent cyclic variables by $Q^j$.
+This accounts for the factor $Q^{Dj}$ in the coefficient identity.
+
+To prove the assertion, write the first stripped particle operator as
+\[
+ \sum_{l=1}^N s_l t^{-(N-l)}
+       \prod_{h\ne l}
+       \frac{\Theta_p(tX_l/X_h)}{\Theta_p(X_l/X_h)}T_l,
+ \qquad (T_lF)(X)=F(X_1,\ldots,QX_l,\ldots,X_N).
+\]
+In its conjugate by $B_i$, the pair $i,i+1$ has parameter $Q^{-r}$.
+All other pair factors are unchanged. The two scalar coefficients
+outside the products become
+\[
+ s_i Q^r t^{-(N-i-1)},\qquad s_{i+1}t^{-(N-i-1)}.
+\]
+This follows by canceling the end factors in $B_i/(T_lB_i)$.
+Consequently, if $\sigma$ interchanges the two positions, the map
+$G(X)\mapsto Y^rG(\sigma X)$ intertwines the conjugated operators
+with the two framings exchanged. On the coefficient in degree $b$
+this map is $G_b(Y)\mapsto Y^{r+D}G_b(1/Y)$.
+
+Consider series whose coefficients belong to the spaces on the
+right of \eqref{eq:laumon-higher-rank-particle-slice}. The conjugated
+operator preserves these spaces. To check the evaluations compare its
+values at $X$ and $\sigma X$ on $Y=Q^j$. The terms shifting either
+of the two positions interchange, and use the input evaluations at
+$j-1$ and $j+1$. The ratio of their scalar coefficients is $c$.
+At $j=1$ no relation is needed at $Y=1$ to compare the inner
+shifts. At $j=r$ the coefficient of the outer shift vanishes.
+Each of the other shifts commutes with $\sigma$ and its product of
+pair factors is invariant under $\sigma$.
+In the expansion in the variables other than $Y$ the only possible
+finite pole away from zero is a simple pole at $Y=1$ from the
+paired terms. Their residues cancel by the input relation at $j=1$.
+All other root factors can be expanded in the remaining cyclic
+variables, since both cyclic intervals joining their endpoints
+contain a variable different from $Y$. The operator is regular in
+the cyclic chamber at zero. Its intertwining under
+$G(X)\mapsto Y^rG(\sigma X)$ gives the same regularity for
+$Y^{r+D}$ times the coefficient evaluated at $1/Y$. This bounds
+the output degree as claimed.
+
+For completeness the normalized particle wave belongs to these
+invariant spaces. For fixed $b$ the coefficients of $Y^n$ with
+$0\le n\le D$ are independent coordinates. Indeed the evaluation
+matrix on the remaining columns $n=D+1,\ldots,D+r$ has entries
+$Q^{jn}-(cQ^D)^jQ^{-jn}$. Removing the column factors
+$Q^n-cQ^{D-n}$ gives a Vandermonde determinant in
+$Q^n+cQ^{D-n}$, up to triangular row operations.
+It is nonzero for generic parameters. In a finite transverse box,
+solve the eigenvalue equation in increasing total transverse degree
+and then in increasing $n$ in these coordinates. The operator has
+nonnegative cyclic exponents and diagonal entries
+$\sum_l s_lQ^{d_{l-1}-d_l}$, since $B_i$ is a chamber unit.
+Only $d_1=\cdots=d_N=k$ has leading eigenvalue $\sum_l s_l$, and
+the balanced coordinate $n=k$ is among those used, since $D=2k$.
+Multiplication by $p^k$ preserves the spaces in
+\eqref{eq:laumon-higher-rank-particle-slice}. The energy
+coefficient at positive balanced degree multiplies the leading
+coefficient one and is uniquely determined. The free balanced
+coefficient of $G$ is fixed by the constant term of $G/B_i$.
+The residual belongs to the same polynomial space in each slice.
+Vanishing of its coefficients through $n=D$ therefore makes the
+whole polynomial zero. This constructs the normalized eigenfunction
+by uniqueness of the chamber recurrence.
+
+The interchange of the two framings therefore gives the particle
+reflection up to an invertible scalar series in $p$. Indeed the
+intertwiner produces another regular chamber eigenfunction, and its
+new leading coefficient is the highest coefficient in transverse
+degree zero, nonzero by the Vandermonde determinant on columns
+$0,\ldots,r-1$. Divide the reflected section by $B_i$ and normalize the resulting
+wave by its position-constant series. Uniqueness identifies it with
+the particle wave in the exchanged framing. To pass to $i=N$, replace $(X_1,\ldots,X_N)$ by
+$(X_2,\ldots,X_N,pX_1)$ and rotate the framings.
+Theta quasiperiodicity preserves the displayed stripped operator
+under this change, and the cyclic normalization is preserved.

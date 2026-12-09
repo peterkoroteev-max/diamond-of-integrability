@@ -1,0 +1,291 @@
+\paragraph{The position coefficients of the Laumon series at positive integer coupling.}
+Fix $t=Q^{r+1}$ with $r\ge1$. In winding $k$ the stable
+Laumon coefficient, \emph{before} constant-term division and at
+generic finite $\kappa$, is a Laurent polynomial in $x=Q^m$ supported
+in $[-r,r]$. Here the two cyclic degrees are $(m+k,k)$ and stability
+means $m\ge k$. The same assertion holds after constant-term division
+and passage to $\kappa=1$. The bound is independent of $k$.
+
+We use the Ext operator of Negu\c{t}
+\cite[(2.47), (2.51)--(2.57), Proposition~2.72 and (4.20)]{QEllNegut},
+with quantum group parameter $h$ satisfying $h^2=Q$. The torus
+convention is important. Invert the geometric equivariant characters in
+\cite[Theorem~3.3]{QEllShiraishi}. More explicitly, use $h^2=Q$, $\bar h^2=\kappa^2$, and
+$u_i^2=C\kappa^{-i}/s_i$ in Negu\c{t}'s notation, with $C$ any
+common scalar. On writing the boxes in row $j$ as a geometric sum
+in $Q$, the products of their ext weights from (4.20) are the two
+row intervals in \cite[Definition~1.1 and Proposition~3.1]{QEllShiraishi}.
+Equivalently, in this convention the tangent weights $w$ on the diagonal are the monomials in the denominator of
+Shiraishi's Nekrasov product, since the character map $L$ of his
+Section~3.1 inverts these monomials. The horizontal tangent weight
+of the one-box partition is $Q^{-1}=h^{-2}$. Set the two framings on
+the source and target of the Ext operator equal, and take its mass
+index to be $r$. In cyclic degree $\mathbf d$ its diagonal class
+contains the scalar $h^{-2r|\mathbf d|}$ from (2.51). Since there
+are $2|\mathbf d|$ tangent weights, its fixed-point contribution is
+\[
+ h^{-2r|\mathbf d|}\prod_w\frac{1-h^{2r}/w}{1-1/w}
+ =\beta^{-|\mathbf d|}\prod_w\frac{1-\beta w}{1-w},
+ \qquad \beta=Q^{-r}.
+\]
+Thus the trace of the degree-diagonal block of this operator is
+precisely the raw Laumon coefficient in our cyclic variables.
+
+First consider one matrix entry of the operator at unequal degrees.
+For each framing let $L_j,M_j$ be the row lengths, starting at $j=0$,
+of the target and source, respectively. The Ext bundle is an actual
+bundle, and a weight $Q^r$ in it kills this matrix entry. To find
+these weights, keep the terms in (4.20) with trivial framing ratio
+and trivial power of the second rotation. With
+$S_l=1+Q+\cdots+Q^{l-1}$, $S_0=0$, the contribution of this framing is
+\begin{align*}
+ S_{L_0}+(1-Q^{-1})\sum_{j\ge0} S_{L_j}
+       (S_{M_{j-1}}^*-S_{M_j}^*)
+ &=\sum_{j\ge0} Q^{-M_j}(S_{L_j}-S_{L_{j+1}}).
+\end{align*}
+Here $M_{-1}=0$ and the star inverts $Q$. Indeed the box weights
+in \cite[(3.52)--(3.53)]{LaumonVerma} pair equal rows in
+$V_i/(V'_i)$ and adjacent rows in $V_i/(V'_{i-1})$. The framing
+term $V_i/u_i^2$ supplies the initial row. Each interval on the
+right contains the powers from $L_{j+1}-M_j$ to $L_j-1-M_j$.
+If $L_j>M_j+r$ for any $j$, the last such row gives an interval
+containing $r$. The entry can therefore survive only if
+$L_j\le M_j+r$ for every row in every framing. At fixed second
+cyclic degree $k$, at most $k$ first-color boxes occur below the
+unbounded first row of the first partition or in the other
+partition, by pairing each such box with a second-color box.
+Hence, for each fixed source and fixed target second degree, only
+finitely many target first degrees can have nonzero matrix entries.
+
+Write $e_1$ for the simple generator that increases the first cyclic
+degree. It acts injectively at generic framing. For example a weight
+vector in its kernel would generate a finite-dimensional module for
+the horizontal $U_h(\mathfrak{sl}_2)$, since the opposite generator
+decreases that degree. Its highest weight would have to be integral,
+which the generic framing excludes. At fixed second degree $k$ choose
+a complement to the image of $e_1$ in each first degree. Its basis
+vectors give strings $v,e_1v,e_1^2v,\ldots$. Only finitely many
+strings start, since the number of fixed points is constant for
+first degree $m+k\ge2k$ by the partition count above.
+
+On one such string denote by $u_{i,n}$ the coefficient of $e_1^i v$
+in the projection of $A_r e_1^n v$ to second degree $k$, in the basis
+of all the strings. Only finitely many $u_{i,0}$ are nonzero by the
+row bound. Put $[z]=(z-z^{-1})/(h-h^{-1})$. The Cartan weights (2.47)
+and the commutator (2.57) give, for a constant $B$ on this string,
+\[
+ u_{i,n+1}=u_{i-1,n}-[Bh^{i+n}]u_{i,n},\qquad u_{-1,n}=0 .
+\]
+In fact the first Cartan weight of $e_1^n v$ is $h^n$ times its
+value on $v$, and the second weight of $e_1^i v$ is $h^{-i}$ times
+its initial value. This also shows that the projected relation
+introduces no coefficients from other strings.
+
+For $d\ge0$ the solution has the following closed form, with the
+symmetric Gaussian binomial coefficient.
+\[
+ u_{n+d,n}=\sum_{j=0}^n(-1)^j {n\brack j}_h
+           \prod_{l=0}^{j-1}[Bh^{n+d+l}]\,u_{d+j,0},
+ \qquad
+ {n\brack j}_h=\prod_{l=0}^{j-1}\frac{[h^{n-l}]}{[h^{j-l}]} .
+\]
+For induction factor the common $j-1$ brackets from the two terms
+of the recurrence. The remaining identity is
+\[
+ {n+1\brack j}_h [Bh^{n+d+j}]
+ ={n\brack j}_h[Bh^{n+d}]
+  +{n\brack j-1}_h[Bh^{2n+d+1}],
+\]
+which follows by comparing the coefficients of $B$ and $B^{-1}$
+in the two Gaussian Pascal identities. At $d=0$ the sum can be
+extended over the finite support of $u_{j,0}$, since the product for
+the binomial coefficient vanishes for $j>n\ge0$. Its product with
+the $j$ brackets has even exponents in $h^n$. Thus the diagonal
+contribution of the string is a Laurent polynomial in $Q^n$ as
+soon as the string starts. At each degree the trace sums this
+formula over exactly those strings which have started. In
+particular it also gives the boundary coefficients without
+continuing a string to negative $n$. In the stable range all
+strings are present and $n-m$ is fixed on each string. This proves
+Laurent polynomiality in $x=Q^m$. In fact there is a common
+involution on these Laurent polynomials. If the string starts in
+degree $(b,k)$, (2.47) gives
+\[
+ B=h^{r+1}(u_1/u_2)Q^{b-k},\qquad
+ BQ^n=h^{r+1}(u_1/u_2)x.
+\]
+The raw horizontal one-box weights $Q^{-1},a/(Q\kappa)$ give
+$u_2^2/u_1^2=a/\kappa$ by (4.20). The factors of the Gaussian
+coefficient pair with those of the second product since
+\[
+ (h-h^{-1})^2[h^{n-l}][Bh^{n+l}]
+  = BQ^n+B^{-1}Q^{-n}-Bh^{2l}-B^{-1}h^{-2l}.
+\]
+Each diagonal contribution is consequently a polynomial in
+$BQ^n+(BQ^n)^{-1}$ whenever the string is present. The stable sum
+is invariant under $x\mapsto a/(\kappa t x)$, independently of
+the winding and of the choice of string origins.
+
+To bound its degree, use the fixed-point calculation once more. At
+integer coupling the one-row product telescopes at finite rotation,
+\[
+ c_m(\kappa)=x^r\prod_{j=1}^{r}
+ \frac{(1-Q^{-j}/x)(1-aQ^{-j}/(\kappa x))}
+      {(1-Q^{-j})(1-aQ^{-j}/\kappa)} .
+\]
+After removing this product, each stable tail consists of finitely
+many integral powers of $(1-\beta z)/(1-z)$ with $z$ a monomial
+in $Q,a,\kappa,x$. Terms vanishing identically at the specialization can be omitted.
+Every factor with nonzero $x$ exponent has nonzero finite limits
+at zero and infinity.
+Thus the trace grows at most as $x^{r}$ at infinity and as $x^{-r}$
+at zero. These two bounds prove the assertion about its exponents.
+Constant-term division only multiplies and adds lower-winding
+coefficients with position-independent scalars. Finally interpolate
+the normalized stable Laurent polynomial at $2r+1$ distinct
+$x=Q^m$ in the stable range. The coefficients at these points are
+regular at $\kappa=1$ by Theorem~\ref{thm:ers-laumon-stationary}
+also at $\beta=Q^{-r}$. Indeed the diagram denominators
+do not involve $\beta$, and the constant term used in the
+normalization is a power series with leading term $1$.
+Thus coefficientwise regularity at $\kappa=1$ specializes, and
+the Laurent coefficients are regular as well. The normalized stationary polynomials inherit
+the involution $x\mapsto a/(t x)$.
+
+The involution proves all $r$ evaluation identities in
+\eqref{eq:ers-integer-resonance} for the Laumon function. To see
+this, write its normalized stable coefficient at winding $k$ as
+$\sum_{i=-r}^r A_{k,i}x^i$. Then
+$A_{k,-i}=(a/t)^i A_{k,i}$. In the rational function of $y$ at
+that winding, the coefficient of $(1-Q^i y)^{-1}$ is $A_{k,i}$,
+since removing any finite number of initial Fourier modes changes
+only a Laurent polynomial. Thus $B_r(y)f(y,p)$ can be evaluated
+at $Q^{\pm j}$ order by order. The quotient of the factors of
+$B_r$ left after canceling the simple pole is
+\[
+ \frac{\prod_{h\ne-j}\Theta_p(Q^{h+j})}
+      {\prod_{h\ne j}\Theta_p(Q^{h-j})}=Q^{(2r+1)j},
+ \qquad -r\le h\le r .
+\]
+Here the common factor $\lim_{z\to1}\Theta_p(z)/(1-z)$ cancels,
+and theta inversion proves the displayed identity. Combining it
+with the relation between $A_{k,-j}$ and $A_{k,j}$ gives
+$g(Q^j)=(aQ^r)^j g(Q^{-j})$ for $1\le j\le r$. Finite
+boundary corrections do not affect this argument. This proves
+the evaluation part of the elliptic construction in every winding.
+
+\paragraph{Exchanging the framings in a stable Laumon coefficient.}
+There is a second symmetry which holds for generic $\beta=Q/t$,
+before taking the stationary limit. Divide each fixed-point
+contribution to the raw stable coefficient by its one-row weight
+$c_m(\kappa)$ and write $H_k(x;a,\kappa,\beta)$ for the sum
+of these quotients. We claim
+\begin{equation}\label{eq:ers-laumon-pure-framing}
+ H_k(x;a,\kappa,\beta)
+   =H_k(\kappa x/a;\kappa^2/a,\kappa,\beta).
+\end{equation}
+This identity preserves the individual fixed-point contributions
+after a permutation of the stable shapes.
+
+To see this, write a stable pair as $((L,A),B)$, where $L$ is
+the long row and $A,B$ are the two remaining partitions. Index
+their rows starting at zero and pad them with zeros. Then
+\[
+ k=\sum_{i\ge0}(A_{2i}+B_{2i}),\qquad
+ L=m+j,\qquad j=k-\sum_{i\ge0}(A_{2i+1}+B_{2i+1}).
+\]
+In particular $j$ and $k$ are unchanged by exchanging $A,B$.
+Put $U=u_1^2$, $V=u_2^2$, so that $V/U=a/\kappa$, and put
+$R=\bar h^2=\kappa^2$. The two tautological characters in
+\cite[(3.52)--(3.53)]{LaumonVerma} are
+\begin{align*}
+ S=V_2&=\sum_{i\ge0}R^i\big(U S_{A_{2i}}+V S_{B_{2i}}\big),\\
+ W=V_1&=U S_L+\sum_{i\ge0}R^{i+1}
+                \big(U S_{A_{2i+1}}+V S_{B_{2i+1}}\big).
+\end{align*}
+As before $S_n=(1-Q^n)/(1-Q)$. Read $Q^L=Q^jx$ throughout.
+Simultaneously exchange $A,B$ and $U,V$, and replace $x$ by
+$Ux/V$. The character $S$ stays fixed and $W$ becomes $W+\Delta$,
+where
+\[
+ \Delta=\frac{V-U}{1-Q}.
+\]
+Indeed the two bounded sums are unchanged, and the transformed
+long row has $VQ^{L'}=UQ^L$. This is an identity of rational
+characters. It does not require $L'$ to be an integer for a
+generic choice of framings.
+
+Write $J=1-Q^{-1}$, $\alpha=R^{-1}$, and take the star to
+invert the torus variables and $x$. By periodicity,
+$V_0^*=\alpha S^*$ and $u_3^2=\alpha U$. On the diagonal
+\cite[(4.20)]{QEllNegut} becomes
+\[
+ T(W,S;U,V)
+ =J(\alpha WS^*-WW^*+SW^*-SS^*)
+     +\frac{V}{Q}W^*+\frac{W}{U}
+     +\frac{\alpha U}{Q}S^*+\frac{S}{V}.
+\]
+In $T(W+\Delta,S;V,U)-T(W,S;U,V)$ the coefficient of $W$
+is $-J\Delta^*+V^{-1}-U^{-1}$ and that of $S$ is its
+negative. The coefficient of $W^*$ is $-J\Delta+(U-V)/Q$
+and that of $S^*$ is $-\alpha$ times this expression. All four
+vanish. The difference is therefore independent of $W,S$.
+
+For the reference one-row partition $W_0=U(1-x)/(1-Q)$ and
+$S=0$. It transforms by exactly the same addition $\Delta$.
+It follows that
+\[
+ T(W,S;U,V)-T(W_0,0;U,V)
+\]
+is invariant under the exchange. This relative character is a
+finite Laurent polynomial in the torus variables and $x$.
+Indeed $S_L-S_m=x(1-Q^j)/(1-Q)$ is a finite sum, so $W-W_0$
+and $S$ are finite. The remaining cross terms use $JW_0$ or
+$JW_0^*$, in which the denominators cancel.
+Thus the equality of characters implies equality of the relative
+Euler products, by sending each weight $w$ to
+$(1-\beta w)/(1-w)$ multiplicatively, including weights with
+negative multiplicity. The common degree factor is $\beta^{-2k}$.
+Exchanging the two tails is a bijection on stable shapes, which
+proves \eqref{eq:ers-laumon-pure-framing}.
+
+Return to $\beta=Q^{-r}$. The one-row coefficient has the same
+involution as the full stable coefficient. Their quotient therefore
+satisfies $H_k(x;a,\kappa,\beta)=
+H_k(a/(\kappa t x);a,\kappa,\beta)$.
+Applying this involution on the right of
+\eqref{eq:ers-laumon-pure-framing} gives
+\[
+ H_k(x;a,\kappa,\beta)=
+ H_k\!\left(\frac{\beta}{Qx};\frac{\kappa^2}{a},
+                            \kappa,\beta\right).
+\]
+In fact this last rational identity also extends to generic $\beta$
+by interpolation over all $r\ge1$. Only the integer specializations
+are needed below.
+
+For clarity let $F_a(y,p;\kappa)$ denote the \emph{raw} series
+at integer coupling. At fixed winding it defines a rational function
+of $y$, since its infinite positive tail has denominator dividing
+$\prod_{i=-r}^r(1-Q^iy)$ and the other terms are a Laurent
+polynomial. The reflection in these rational functions is
+\begin{equation}\label{eq:ers-laumon-integer-horizontal}
+ F_a(1/y,p;\kappa)
+   =-c_{-r-1}(\kappa)\,y^{r+1}F_{\kappa^2/a}(y,p;\kappa).
+\end{equation}
+Here $c_{-r-1}(\kappa)$ is the one-row Laurent polynomial in $x$
+evaluated at $Q^{-r-1}$ with framing $a$. Its product formula gives
+\[
+ c(Q^{-r-1}/x;a,\kappa)
+     =c_{-r-1}(\kappa)\,c(x;\kappa^2/a,\kappa),
+\]
+as can also be seen by comparing the roots and setting $x=1$.
+Multiplying the reflected $H_k$ by this formula proves the stable
+coefficient identity in \eqref{eq:ers-laumon-integer-horizontal}
+at every winding. The minus sign comes from expanding
+$(1-Q^i/y)^{-1}$ at $y=0$. The boundary calculation below extends
+the equality to the full rational functions through winding $k$
+whenever $r\ge2k$. This range already suffices for interpolation.
+For small fixed $r$, the stability calculation on its own
+does not compare the finitely many boundary coefficients of
+\eqref{eq:ers-laumon-integer-horizontal} at all windings.

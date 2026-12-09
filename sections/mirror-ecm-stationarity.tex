@@ -1,0 +1,76 @@
+\subsubsection{The two-particle wave at fixed elliptic parameter}
+\label{sec:mirror-ecm-stationarity}
+Take the wave of Theorem~\ref{thm:oval-four-joint-wave} and put
+$k=g/h$, $m=k-1$, $x=a_1-a_2$ and $s=c_1-c_2$. Remove the center
+factor $\exp[-(a_1+a_2)(c_1+c_2)/2]$. With $T(x)=x b(x)$ as in
+Section~\ref{sec:oval-four-joint-wave}, $T$ is odd, $T'(0)=1$, and the
+remaining wave is $I(x,s)/I(x,0)$, where
+\begin{equation}\label{eq:mirror-ecm-relative-integral}
+ I(x,s)=\int_0^x [T(v)T(x-v)]^m e^{s(v-x/2)}\,dv .
+\end{equation}
+The powers use the branch of the interlacing integral.
+A scalar gauge for the family is a nonvanishing multiplier in the
+labels, independent of $c$. It may depend on $h,k,\omega$.
+A factor depending only on $c$ has no effect on a label equation.
+
+\begin{proposition}\label{prop:mirror-ecm-stationary-two}
+Let $h>0$, $k>0$, $k\ne1$, and fix a sufficiently small nonzero
+$\omega$. On no open interval of distinct real labels can a scalar
+gauge turn the relative wave into a family of eigenfunctions of
+$-\partial_x^2+V(x)$ with energy depending only on $s$.
+In particular this fails for the stationary elliptic Calogero-Moser
+Hamiltonian, for any choice of its additive energy constant.
+\end{proposition}
+
+\begin{proof}
+Absorb $I(x,0)$ into the multiplier and write the candidate as
+$G(x)I(x,s)$. It suffices to allow any twice differentiable
+nonvanishing $G$. The wave is entire in $s$. Eliminating the energy
+between two fixed values of $x$ extends the putative equation from any
+open set of spectral parameters to the large positive $s$ used below.
+
+Put $L=T'/T$. At $s\to+\infty$ only the endpoint $v=x$ contributes
+to algebraic orders after removing $e^{sx/2}$. Set $u=x-v$ and
+expand $T(u)/u$ and $T(x-u)$ at $u=0$. Integrating $u^{k-1+j}e^{-su}$
+gives $\Gamma(k+j)s^{-k-j}$. Hence
+\begin{align*}
+ \log I(x,s)&=sx/2-k\log s+\log\Gamma(k)+m\log T(x)
+                  +f_1(x)/s+f_2(x)/s^2+O(s^{-3}),\\
+ f_1&=-km L,\qquad
+ f_2=\tfrac12 k(k+1)m L'+\tfrac12 km^2 L^2+\mathrm{const}.
+\end{align*}
+This expansion and its first two $x$ derivatives are uniform on
+compact regular subintervals. One may fix a cutoff near $u=0$ and,
+at the other endpoint, use $v$ as the coordinate there. Its integral
+and its derivatives are exponentially smaller.
+
+In $(GI)''/(GI)-V$ the coefficient of $s$ is
+$(\log(GT^m))'$. It must be a constant $d$, so
+$G$ is proportional to $e^{dx}T^{-m}$. The term of order one forces
+$V=-km L'+\mathrm{const}$. This is precisely the ordinary Lam\'e
+potential up to a constant, since $-L'$ differs from $\wp$ on the
+label lattice by a constant. The next coefficient must also be
+independent of $x$. It is
+\begin{equation}\label{eq:mirror-ecm-relative-obstruction}
+ f_2'+2d f_1'+f_1''
+ =\frac{k m^2}{2}\left(\frac{T''}{T}\right)'-2d k m L'.
+\end{equation}
+Here $T''/T$ is even and regular at zero, whereas
+$L'(x)=-x^{-2}+O(1)$. Meromorphic continuation to zero first forces
+$d=0$. Oddness then forces $(T''/T)'=0$. This is impossible on the
+elliptic curve. Indeed, $P=-\log(\omega)/h$ satisfies
+$T(x+P)=\mathrm{const}\, e^{hx}T(x)$ by theta quasiperiodicity.
+Translation by $P$ adds $2hL+h^2$ to $T''/T$, and $L$ has a pole.
+\end{proof}
+
+One can see when the failure first occurs. The theta product gives
+\[
+ T(x)=\frac{2}{h}\sinh(hx/2)
+     \bigl[1-2\omega(\cosh(hx)-1)+O(\omega^2)\bigr].
+\]
+With $d=0$, the obstruction \eqref{eq:mirror-ecm-relative-obstruction}
+is $-2k(k-1)^2 h^3\omega\sinh(hx)+O(\omega^2)$.
+Thus a fixed-parameter comparison succeeds at the trigonometric
+boundary and fails already at first elliptic order for an interacting
+pair. The following calculation identifies the differential equation
+that the same wave does satisfy.

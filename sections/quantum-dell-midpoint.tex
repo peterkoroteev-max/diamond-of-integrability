@@ -1,0 +1,56 @@
+\subsubsection{The semiclassical commutator at generic coupling}
+\label{sec:dell-quantum-midpoint}
+There is a second expansion which keeps the classical coupling and both
+elliptic parameters. Put $Q=e^\hbar$, take $X_a=\log x_a$, and write
+$V(X)=\Delta_p(e^X)$. Multiplying every mode on the left by $V$ gives
+$A_r=V D_r$, with $A_0^{-1}A_r=H_r$. In logarithmic coordinates let
+$\xi_a$ be conjugate to $X_a$, with $\{\xi_a,X_b\}=\delta_{ab}$.
+For a single translation use the Weyl convention
+\[
+ \operatorname{Op}_{\hbar}\big(f(X)e^{n\cdot\xi}\big)
+       =f(X+\tfrac12\hbar n)T^n .
+\]
+
+\begin{proposition}\label{prop:dell-quantum-midpoint}
+On the regular classical chart of
+Corollary~\ref{cor:dell-centered-integrability}, at generic fixed
+coupling $t$ the Weyl symbol of $[H_r,H_s]$ is $O(\hbar^3)$ for all
+$r,s$. The identity is local off the poles and coefficientwise in
+the momentum elliptic parameter. For two particles the normalized
+modes already commute by the central-shift recurrence.
+\end{proposition}
+\begin{proof}
+First hold $\nu$ fixed and put $t=\exp(\nu+\hbar/2)$. The Weyl symbol
+of $A_r$ is then independent of $\hbar$ and is exactly
+\[
+ a_r(X,\xi;\nu)=\sum_{|n|=r}\omega^{d(n)}
+                      V(X+\nu n)e^{n\cdot\xi}.
+\]
+Here $|n|=\sum_i n_i$ as in \eqref{eq:qup-dell-current}.
+Denote the Weyl product by $\star_\hbar$. Changing $\hbar$ to
+$-\hbar$ reverses this product, as follows directly on two elementary
+translations from the displayed Weyl convention. In particular the
+symbol $b$ of $A_0^{-1}$, the two-sided $\star_\hbar$-inverse of
+$a_0$, is even in $\hbar$. It exists locally since $a_0=V+O(\omega)$.
+The Weyl symbol of $A_0[H_r,H_s]$ is therefore odd in $\hbar$:
+\[
+ a_r\star_\hbar b\star_\hbar a_s
+       -a_s\star_\hbar b\star_\hbar a_r .
+\]
+Its linear coefficient is $a_0\{a_r/a_0,a_s/a_0\}$. The two
+quotients are precisely the classical symbols in
+\eqref{eq:qup-dell-symbol} at $t=e^\nu$. Their bracket vanishes on the
+regular centered chart by Corollary~\ref{cor:dell-centered-integrability}.
+This also holds before fixing the center. The quotients are invariant
+under simultaneous translation of all $X_i$, and a common translation
+of all $\xi_i$ multiplies each quotient by a constant. Thus the center
+pair contributes nothing to the bracket and its relative part is the
+centered bracket up to scalar factors. Oddness now removes the quadratic
+term. Undoing the left multiplication by $A_0$ preserves $O(\hbar^3)$.
+Finally substitute $\nu=\log t-\hbar/2$ in this identity at generic
+$\nu$ to recover the assertion at fixed $t$.
+\end{proof}
+At fixed $\nu$, parity and classical involution give the cubic
+coefficient as the first one requiring a quantum argument.
+Theorem~\ref{thm:dell-full-quantum} shows that it and all subsequent
+coefficients vanish.

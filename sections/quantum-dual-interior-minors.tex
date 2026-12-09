@@ -1,0 +1,226 @@
+\subsubsection{The two interior minors and the four-particle pencil}
+\label{sec:dual-gl3-minors}
+\begin{theorem}\label{thm:dual-gl3-interior-minors}
+For $n=3$, both interior omitted-column identities
+\eqref{eq:dual-ers-omitted-pieri} hold for every partition $\mu$ at
+generic $Q,t$, identically in the momentum elliptic parameter $\omega$.
+Consequently the four-particle normalized Hamiltonians of oval~2 commute
+as difference operators to every order in $\omega$. In each polynomial
+degree the branching formula of Proposition~\ref{prop:dual-ers-conditional-branch}
+gives a monic joint eigenbasis, with scalar section
+$d_\lambda(z)/[z^0]d_\lambda(z)$.
+\end{theorem}
+
+We give a proof by elliptic interpolation. The only finite calculation
+uses signed products of theta functions in six independent multiplicative
+variables. Its size is independent of the partition. We first describe
+two reductions that explain the choice of variables.
+
+\paragraph{Complement and evaluation at a spectral zero.}
+In rank $n$ put $X_0=\prod_a x_a$, choose $K\ge\mu_1$ and set
+$\mu^c_i=K-\mu_{n+1-i}$. On the monic joint waves and their alternating
+outputs, when these exist uniquely, inversion gives
+\[
+ P_{\mu^c}(x)=X_0^K P_\mu(x^{-1}),\qquad
+ G_{\mu^c}(x)=(-1)^{\binom n2}X_0^{K+n-1}G_\mu(x^{-1}).
+\]
+Indeed reversal of the ordinary staircase columns and theta inversion
+give the ordinary eigenvalue identity, and the leading monomial fixes
+the scalar by uniqueness. For the extended columns $0,\ldots,n$ the
+same calculation replaces each column power $h$ by $n-h$ and $z$ by
+$(zt^nQ^K)^{-1}$. On a homogeneous input, theta inversion supplies
+the common factor $(-z)^n t^{\sum h}Q^{|\mu^c|}$.
+An added strip $I$ goes to the reversal of its complement, since the
+output partition $\mu+e_I$ uses the rectangle of width $K+1$.
+Every ordered pair in its Pieri weight is reversed and interchanged,
+with its ratio of spectral characters unchanged. This proves the
+equivalence of the identities for strips of sizes $r$ and $n-r$,
+including the admissibility conditions. We use this with the joint
+waves of Theorem~\ref{thm:dual-ers-rank-three-branch}.
+
+For three particles write $V_i=t^{3-i}Q^{\mu_i}$. Denote the alternant
+with descending column powers $h_1,h_2,h_3$ by $A_{h_1h_2h_3}$.
+The one-box identity is equivalent to the three equations
+\begin{equation}\label{eq:dual-minor-three-evaluations}
+ A_{310}(V_i^{-1})P_\mu
+ =
+ \frac{\Theta(t)}{\Theta(Q)}
+ \prod_{j<i}\psi(V_j/V_i)\,
+ A_{210}(V_i^{-1})P_{\mu+e_i},\qquad 1\le i\le3 .
+\end{equation}
+The right side means zero if the box is inadmissible. At $z=1/V_i$
+only that box can survive in \eqref{eq:dual-ers-omitted-pieri}.
+The ratio of its theta section to the unshifted alternant section
+of the new partition is $\Theta(t)/\Theta(Q)$. Conversely the
+difference has degree three and Abel product $1/(t\prod_i V_i)$.
+The three distinct points $1/V_i$ have product $1/\prod_i V_i$.
+At generic $t$ the evaluation map on this space is injective.
+
+\input{sections/dual-minor-pair-expansion}
+
+\paragraph{Projection onto the two-particle outputs.}
+Use the monic two-particle waves
+$P_{a,b}=Y^bF_{a-b}/b_{a-b}$ and their outputs
+$G_{a,b}=Y^bG_{a-b}/b_{a-b}$. For $h>l$ put $d=h+l-1$.
+In $A_{hl}(z)P_{a,b}$ the output labels have the form
+$(a+d-p,b+p)$ with $l\le p<h$ and ordered parts. This follows
+from Lemma~\ref{lem:dual-rs-missing-column},
+\eqref{eq:dual-rs-a30-minor} and
+$A_{hl}(z)=Y^l A_{h-l,0}(zt^l)$ for all pairs used here.
+
+For use in the three-particle calculation we give one formula for
+the coefficients of all these pairs. Put $w=Q^{a-b}$ and define
+\begin{align*}
+ p_k(w)&=\prod_{j=0}^{k-1}
+  \frac{\Theta(tQ^j)\Theta(wQ^{-j})}
+       {\Theta(Q^{j+1})\Theta(swQ^{-j})},\\
+ g_k(w)&=Q^k p_k(w)
+ \frac{\Theta(s)\Theta(wQ^{1-2k})}
+      {\Theta(wQ^{1-k})\Theta(sQ^k)}\quad(k\ge1),
+ \qquad g_0=p_0=1 .
+\end{align*}
+Here $g_k$ is the coefficient at distance $k$ from the leading
+monomial of $G_{a,b}$, by the coefficient formula for
+$G_m$ in Lemma~\ref{lem:dual-rs-missing-column}. In $g_k$, cancel
+$\Theta(wQ^{1-k})$ against the last numerator of $p_k$. This gives
+a regular formula for every integral gap at generic $t,Q$.
+The coefficient $L_p$ of $G_{a+d-p,b+p}$ is given in increasing
+order of $p$ by
+\begin{align*}
+ L_p(h,l;a,b;z)
+ ={}&p_{p-l}(w)\Theta(zt^h Q^{a+l-p})\Theta(zt^l Q^{b+p-l})\\
+ &-\sum_{j=l}^{p-1}L_j(h,l;a,b;z)\,
+                    g_{p-j}(wQ^{d-2j}).
+\end{align*}
+Indeed, take the coefficient of $x^{a+d+1-p}y^{b+p}$. Since $p<h$,
+the reversed assignment of the two columns contributes zero. The
+alternating outputs form a triangular basis with leading coefficient
+one. Subtracting
+the preceding outputs gives the displayed recursion. When the
+output is ordered, all preceding outputs in this recursion are
+ordered as well.
+
+\paragraph{A single identity independent of the partition.}
+Fix an ordered output $(A,B)$ in the two tail variables and put
+$U=(tQ^A,Q^B)$. Let $C(V,U)$ denote the monic branching coefficient
+of Proposition~\ref{prop:dual-ers-conditional-branch}. We first work
+away from its walls. Write
+\[
+ R_{ab}(V,U)=\frac{C(V,(Q^{-a}U_1,Q^{-b}U_2))}{C(V,U)} .
+\]
+All these ratios are obtained by successive single decrements.
+Writing $v=U_1/U_2$, their elementary factors are
+\[
+ \frac{C(V,U/Q^{e_j})}{C(V,U)}
+ =s^j\prod_{h=1}^3\frac{\Theta(U_j/V_h)}{\Theta(sU_j/V_h)}
+ \begin{cases}
+ \Theta(sv)/\Theta(v), & j=1,\\
+ \Theta(Qv)/\Theta(tv), & j=2 .
+ \end{cases}
+\]
+Here division by $Q^{e_j}$ changes only the $j$th coordinate.
+The other required ratio comes from raising one top part,
+\begin{equation}\label{eq:dual-minor-top-ratio}
+ \prod_{h<i}\psi(V_h/V_i)\frac{C(Q^{e_i}V,U)}{C(V,U)}
+ =
+ \prod_{h\ne i}\frac{\Theta(V_i/(sV_h))}{\Theta(V_i/V_h)}
+ \prod_{b=1}^2\frac{\Theta(V_i/U_b)}{\Theta(V_i/(sU_b))}.
+\end{equation}
+Both formulas follow from $f(Qv)/f(v)=\Theta(Qv)/\Theta(tv)$.
+In the second, the pairs $h<i$ supply one factor $s$ each after
+theta inversion, and the mixed pairs $b<i$ each supply $s^{-1}$.
+
+Expand the alternant along the first row and divide the coefficient
+of the tail output $G_{A,B}$ by $C(V,U)$. For a column triple $H$
+let $S_H(V,U;z)$ denote the resulting sum. If $h_0$ is the
+$(b_0+1)$st member of $H$ and $h>l$ are the two remaining powers,
+the terms contributed by $h_0$ are
+\[
+ (-1)^{b_0}\sum_{p=l}^{h-1}
+ R_{d-p,p}(V,U)\,
+ \Theta\!\left(zt^{h_0}Q^{|\mu|-A-B+d}\right)
+ L_p(h,l;A-d+p,B-p;z).
+\]
+All have the same first-variable exponent on the two sides of
+\eqref{eq:dual-minor-three-evaluations}. In this formula
+$Q^{|\mu|-A-B}=\prod_h V_h/(t^2 U_1 U_2)$, so the sum is defined
+in independent characters. With $z=1/V_i$, what remains is
+\begin{equation}\label{eq:dual-interior-local-identity}
+ S_{310}(V,U;z)=
+ \frac{\Theta(t)}{\Theta(Q)}
+ \left(\prod_{h\ne i}\frac{\Theta(V_i/(sV_h))}{\Theta(V_i/V_h)}
+       \prod_{b=1}^2\frac{\Theta(V_i/U_b)}{\Theta(V_i/(sU_b))}\right)
+ S_{210}(Q^{e_i}V,U;z).
+\end{equation}
+
+Here are details of the finite theta identity in
+\eqref{eq:dual-interior-local-identity}. They give an exact
+certificate for all six characters. Divide $V$ and $U$ by $Q^B$,
+absorbing the same scale in $z$. The characters are now
+$(Q,t,X,V_i,R,S)$, where $X=Q^{A-B}$ and $R,S$ are the other two
+top characters after rescaling. Substitute the preceding formulas,
+using only $\Theta(y^{-1})=-y^{-1}\Theta(y)$ to orient arguments.
+Collect equal terms in the difference of the two sides.
+Write
+$a^u\prod_b\Theta(a^b)^{n_b}$ for a monomial, where $a$ is the ordered
+list of characters. Remove the common character and subtract the
+minimum exponent of each theta factor over the terms. The result
+is holomorphic on each elliptic fiber. In variable $a_j$ every term
+has the same degree $d_j=\sum_b n_b b_j^2$ and the same multiplier,
+as one checks by comparing $\sum_b n_b b_jb_l$ for every $l$ and
+$2u_j+\sum_b n_b b_j$. For instance the first variable eliminated is $R$, of degree six. Use
+the seven generically distinct points
+\[
+  R=s^2X,\quad 1,\quad V_i,\quad t/Q^2,\quad s^2X/S,\quad tX,\quad stX .
+\]
+For each surviving sum
+repeat the same operation on one remaining variable. One may use
+$d$ distinct zeros for a section of degree $d$ if their product
+differs from its Abel product modulo periods. For a product as above
+the latter is $\prod_{l\ne j}a_l^{-\sum_b n_b b_jb_l}$ modulo the
+period. A nonconstant character ratio is nontrivial at generic
+values of the remaining variables.
+
+The ancillary calculation records the interpolation nodes as integer
+exponent vectors. Each final sum cancels by theta inversion and
+collection of identical products. At every node the calculation
+verifies the common degree and multiplier in the selected variable.
+This proves \eqref{eq:dual-interior-local-identity} as an identity of
+meromorphic functions. No Fourier coefficient or numerical value of
+the parameters is used.
+
+\paragraph{Specialization to the walls.}
+We must restore the factor $C(V,U)$ before specializing. For
+$|Q|,|\omega|<1$ we may take
+$f(v)=\Gamma(Qv;Q,\omega)/\Gamma(tv;Q,\omega)$, since its
+one-step ratio is the required one and the initial values cancel
+on the partition lattice. At $v=Q^k$, $f$ is finite and nonzero for
+$k\ge0$, and has a simple pole for $k<0$. On
+$t^jQ^{\mathbb Z}$ for the positive $j$ occurring here it is finite
+and nonzero at generic parameters.
+
+Consequently each unnormalized coefficient $C(V,U')$ is regular and
+vanishes if the tail $U'$ violates interlacing. Indeed the two
+equal-index mixed denominators for row $j$ have arguments
+$Q^{\mu_j-\nu_j}$ and $Q^{\nu_j-\mu_{j+1}}$, while all other mixed factors
+have positive $t$ exponent. This argument applies to $Q^{e_i}V$
+when the raised top partition is admissible. If $\mu_{i-1}=\mu_i$
+and $i>1$, its top-pair numerator $f(V_{i-1}/(tQV_i))$ has a simple
+pole. The factor $\Theta(V_{i-1}/(tV_i))$ in $\psi(V_{i-1}/V_i)$
+cancels it before the limit. Every integral tail then violates
+$\mu_i+1\le\nu_{i-1}\le\mu_{i-1}$, so at least one reciprocal mixed
+factor still vanishes. The entire right side specializes to zero.
+
+After the cancellation specified in $g_k$, the denominators of $L_p$
+at integral gaps involve only positive powers of $Q$ alone or a
+nonzero power of $t$. Hence there are no further poles at generic parameters. Thus the regular expression
+specializes term by term even at coincident walls. A surviving tail is
+a genuine partition, and the coefficient recursion applies to every
+ordered output, including $A=B$. This proves
+\eqref{eq:dual-minor-three-evaluations} on the full partition chamber.
+Meromorphic continuation gives the generic identity and its formal
+expansion at $\omega=0$. Complementation gives the two-box identity.
+The outside columns follow from the ordinary pencil and a common
+shift, so Proposition~\ref{prop:dual-ers-conditional-branch} now
+proves the four-particle assertion of
+Theorem~\ref{thm:dual-gl3-interior-minors}.

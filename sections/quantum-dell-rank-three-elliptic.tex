@@ -1,0 +1,110 @@
+\subsubsection{The rank-three commutator through order \texorpdfstring{$\omega^2$}{omega squared}}
+\label{sec:dell-rank-three-elliptic}
+\begin{proposition}\label{prop:dell-rank-three-elliptic}
+For three particles and independent $Q=q_{\rm s}$ and $t$, the
+normalized KS Hamiltonians satisfy
+\[
+ [H_1,H_2]=O(\omega^3).
+\]
+Each of its first two corrections vanishes identically as a meromorphic
+function of the positions, $Q,t$, and the position elliptic parameter
+$p$ for $0<|p|<1$. The identity also holds at $p=0$.
+\end{proposition}
+
+\begin{proof}
+Multiply the commutator on the left by $D_0$. Its constant term
+vanishes by the ordinary eRS commutation theorem. Write $A=D_1^{(0)}$,
+$B=D_2^{(0)}$, $A'=D_1^{(1)}$, $B'=D_2^{(1)}$, and $C=D_0^{(1)}$.
+The coefficient at first order is
+\begin{equation}\label{eq:dell-rank-three-six}
+ AB'-B'A+A'B-BA'-ACB+BCA .
+\end{equation}
+Write $X=(x_1/x_2,x_2/x_3,Q,t)$ and $p=e^{2\pi i\tau}$.
+A term in a product in \eqref{eq:dell-rank-three-six} specifies
+successive shifts $n$, with total $m$. Just before applying the factor
+indexed by $n$, denote the sum of the preceding shifts by $l$.
+For each pair $i<j$ with $n_i\ne n_j$, put
+\[
+ v=(\delta_{i,1},\delta_{j,3},l_i-l_j,0).
+\]
+Here $\delta_{i,j}$ is the Kronecker delta. The pair contributes $\Theta_p(X^{v+(n_i-n_j)e_4})/\Theta_p(X^v)$,
+where $X^v=\prod_i X_i^{v_i}$. All monomial factors of $t$ in the
+product together give $t^{\sum_{i<j}m_j}$, common to this net shift.
+Take the maximum multiplicity of every denominator factor over its
+terms to obtain a common denominator. Clearing it gives a signed sum
+of products $\prod_{v\in V}\Theta_p(X^v)$ with multiplicities in $V$.
+
+For a fixed $m$, the lists $V$ have common length $M$, sum of vectors,
+and Gram matrix $G=\sum_{v\in V}vv^{\mathsf T}$. These assertions can
+be checked during enumeration. To see why the quadratic index agrees,
+start each list at the common denominator and replace each used
+denominator vector by its numerator vector. The sums linear in
+$n_i-n_j$ are fixed by $m$. The new squared fourth components sum to
+\[
+ \sum_{n}\sum_{i<j}(n_i-n_j)^2
+ =3\sum_n\|n\|^2-\sum_n |n|^2,\qquad
+ \sum_n\|n\|^2=2+|m|,\quad \sum_n |n|^2=1^2+2^2 .
+\]
+The sums here are over the successive shifts of the term, with
+$|n|=\sum_i n_i$. The mixed entry in the third and fourth components
+is the sum of the products $(l_i-l_j)(n_i-n_j)$. Twice this sum is
+$\sum_{i<j}(m_i-m_j)^2$ minus the preceding squared sum.
+These identities apply at any fixed order $\omega^k$ and between any
+two modes $r,s$, with $N$ in place of $3$, $2k+|m|$ in place of
+$2+|m|$, and $r^2+s^2$ in place of $1^2+2^2$.
+
+Here is a finite bound on the required expansion in $p$. Take
+$X_i=e^{2\pi iz_i}$ and replace each factor by the odd Jacobi theta
+function $\vartheta(v\cdot z\mid\tau)$. The replacement multiplies
+every summand by the same factor, a constant times
+$p^{M/8}\exp(-\pi i\sum_{v\in V}v\cdot z)$ in the Fourier convention
+of \eqref{eq:qup-dell-current}. Let $F$ be the resulting sum.
+Each term has the same elliptic and modular transformation laws.
+Its degree in $z_i$ with the other variables fixed is $G_{ii}$.
+If $F$ is nonzero, differentiate first in $z_1$ until the restriction
+at $z_1=0$ is nonzero as a function of the remaining variables and
+$\tau$. At most $G_{11}$ derivatives are needed, by the zero count on
+the elliptic curve. Proceed through the variables in order. At each
+restriction, derivatives falling on an automorphy factor multiply
+earlier vanishing derivatives. Thus the restricted function retains
+the theta transformation law in its remaining variables, and the
+final nonzero derivative at $z=0$ is a holomorphic modular form of
+weight $M/2+\sum_i k_i$, with $k_i\le G_{ii}$, up to the finite
+multiplier of the odd theta function. Its twenty-fourth power has
+trivial multiplier on $\mathrm{SL}_2(\mathbb Z)$. The valence formula
+bounds the order of this derivative at the cusp by
+$(M/2+\operatorname{tr}G)/12$. Consequently it suffices to verify
+that the cleared multiplicative theta identity has zero coefficients
+from $p^0$ through
+\[
+ p^{\left\lfloor(\operatorname{tr}G-M)/12\right\rfloor}.
+\]
+
+For example, the first-order net shift $m=(2,1,0)$ has $M=14$
+and $\operatorname{diag}G=(9,9,23,10)$, so the bound requires
+coefficients through $p^3$. This is the largest order needed among
+the five first-order shift orbits.
+For reproducibility, begin each product with $a_{0,0}=1$ and all other
+$a_{j,b}=0$. For each vector $v$ in its list replace the array by
+\[
+ a'_{j,b}=\sum_{n(n-1)/2\le j}(-1)^n
+                  a_{j-n(n-1)/2,b-nv},
+ \qquad b\in\mathbb Z^4 .
+\]
+Adding the arrays with the signs of \eqref{eq:dell-rank-three-six}
+gives zero for each orbit through its bound.
+
+At order $\omega^2$ expand the middle inverse in
+$D_1D_0^{-1}D_2-D_2D_0^{-1}D_1$ by the formal geometric series.
+A term with $h$ interior factors has sign $(-1)^h$, in addition to
+the sign of the ordering of the two end factors. Distribute total
+order two among the factors, assigning positive order to each
+interior factor. This accounts also for products of two first-order
+terms. Collect identical terms and divide out theta factors common
+to all numerators before computing the Gram matrix. Of the eight shift orbits, one cancels in identical pairs. For the
+others the largest bound is nine, attained at $m=(1,1,1)$. The same
+integer recurrence gives zero through the bound in each case.
+The ancillary files give the orbit tables and the exact coefficient
+calculation. The valence bound extends both identities to every $p$
+in the stated domain.
+\end{proof}

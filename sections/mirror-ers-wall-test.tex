@@ -1,0 +1,47 @@
+\subsubsection{The two-particle obstruction away from the walls}
+\label{sec:mirror-ers-interior}
+Could a pole on a partition wall supply a missing term when a shift
+coefficient vanishes? In two particles the obstruction can be detected
+using only strictly dominant labels.
+
+\begin{proposition}\label{prop:mirror-ers-interior}
+For the generic parameters of
+Proposition~\ref{prop:ers-mirror-polynomial-obstruction}, suppose the
+wave at the five labels
+\[
+ (2,0),\quad (3,0),\quad (4,0),\quad (2,1),\quad (3,1)
+\]
+is a nonzero scalar multiple of the corresponding monic KS
+polynomial at each label. Then the first ordinary eRS equation cannot
+hold at both $(2,0)$ and $(3,0)$ with the same eigenvalue $E(x)$.
+No assumption on the wave at a wall or outside the dominant chamber
+is required.
+\end{proposition}
+\begin{proof}
+Write $P_{(d)}$ for the two-variable one-row wave and $e_2=x_1x_2$.
+Both forward shifts at each of the two test points have finite,
+generically nonzero coefficients and lead to the listed labels. The
+two eRS equations would give scalars $a,b,c,d$ with $a,c\ne0$ such that
+\[
+ \begin{aligned}
+ E(x)P_{(2)}&=aP_{(3)}+b\,e_2P_{(1)},\\
+ E(x)P_{(3)}&=cP_{(4)}+d\,e_2P_{(2)} .
+ \end{aligned}
+\]
+The homogeneous polynomials $P_{(2)}$ and $P_{(3)}$ are generically
+coprime. Indeed, at $t=Q$ they become
+$\sum_{j=0}^{m} x_1^{m-j}x_2^j$ for $m=2,3$. Their dehomogenizations
+have as roots the nonidentity third and fourth roots of unity,
+respectively, and neither form vanishes at $[1:0]$. Thus their
+resultant is generically nonzero. The first equation expresses $E$
+as a rational function, and its reduced denominator must divide both
+$P_{(2)}$ and $P_{(3)}$. Consequently $E$ is a symmetric homogeneous
+polynomial of degree one. Its $x_1$ coefficient is $a\ne0$, so
+$E=a(x_1+x_2)$. The second equation now contradicts
+\eqref{eq:ers-mirror-forbidden-wave}.
+\end{proof}
+A common determinant twist translates all five labels by $(n,n)$
+and multiplies their waves by $e_2^n$. The same test therefore works
+with both parts positive. Any different boundary prescription that
+retains a scalar common wave must change some of its strictly
+dominant KS specialization data.

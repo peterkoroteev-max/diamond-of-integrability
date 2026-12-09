@@ -1,0 +1,109 @@
+\subsubsection{The electric levels in magnetic variables}
+\label{sec:mirror-ers-electric-levels}
+On the regular marked chart there is a formula for every electric
+Hamiltonian in the magnetic data $(t_a,x_a)$. We use the additive
+Wronskians $D_k$ of Section~\ref{sec:dual2-exact-symplectic}, the
+compatible lifts used there and the electric coupling $-h$. Take the
+empty Wronskian to be one and put
+\[
+ F_k(v)=\frac{D_k(v+h)D_{k-1}(v)}
+               {D_k(v)D_{k-1}(v+h)},\qquad
+ f(v)=\frac{\vartheta(v)}{\vartheta(v+h)} .
+\]
+Choose disjoint small disks around the lifted zeros of $D_N$ at a
+reference configuration. They contain no zeros of $D_{N-1}(v+h)$,
+and differences of points of the disks avoid the poles of $f$.
+Let $\Gamma$ be the union of their positively oriented boundaries.
+The same contours work throughout a neighborhood of that configuration.
+
+\begin{proposition}\label{prop:mirror-ers-electric-levels}
+For $1\le r\le N$, the pullback of the $r$th ordinary eRS Hamiltonian
+under the site-kernel map is
+\begin{equation}\label{eq:mirror-ers-electric-levels}
+ \frac{1}{r!}
+ \left(\frac{x_N\vartheta'(0)}{\vartheta(h)}\right)^{\!r}
+ \int_{\Gamma^r}
+ \prod_{a=1}^{r} F_N(v_a)\frac{dv_a}{2\pi i}
+ \prod_{a\ne b} f(v_a-v_b).
+\end{equation}
+Fixing these $N$ values fixes the whole electric characteristic
+polynomial as a function of its spectral parameter. The last value is
+$\prod_a x_a$. Prescribing this central momentum leaves $N-1$
+electric levels to fix.
+\end{proposition}
+\begin{proof}
+By \eqref{eq:dual2-cofactor-momentum} the residue $r_i$ in the electric
+matrix is $x_N\operatorname{res}_{v=z_i}F_N(v)\,dv$. For any index set
+$I$ of size $r$, the elliptic Cauchy determinant gives
+\[
+ \det [B_{ij}(u)]_{i,j\in I}
+ =\frac{\vartheta(w+rh)}{\vartheta(w)}
+   \left(\frac{\vartheta'(0)}{\vartheta(h)}\right)^{\!r}
+   \prod_{i\in I}r_i\prod_{\substack{i\ne j\\i,j\in I}} f(z_i-z_j),
+ \qquad w=u-(N-1)h .
+\]
+The $f$ factors cancel the interactions between pairs inside $I$ in
+the product of the diagonal residues, leaving exactly the eRS product
+over $i\in I$, $j\notin I$. Summing the principal minors therefore
+gives the electric Hamiltonian times $\vartheta(w+rh)/\vartheta(w)$.
+In the multiple residue, repeated sites contribute zero because
+$f(0)=0$. Each remaining subset occurs $r!$ times, proving the formula.
+The top coefficient follows from $\det B$ in
+Proposition~\ref{prop:oval-two-kernel-lax}. The resulting functions
+commute on the chart and are independent on a dense open subset by
+local symplecticity and generic independence of the ordinary eRS
+Hamiltonians.
+\end{proof}
+
+These observables can be distinguished directly from the normalized
+magnetic Hamiltonians $\Omega_j/\Omega_0$ of
+\eqref{eq:diamond-abel-ell}. A common rescaling $x_a\mapsto c x_a$
+multiplies $D_k$ by $c^{\binom{k}{2}}$. It leaves the magnetic current
+$\mathcal O$ and every $F_k$ unchanged, while
+\eqref{eq:mirror-ers-electric-levels} scales by $c^r$. There is also
+a distinction after fixing the electric central momentum. Fixing the
+magnetic levels fixes the unordered divisor of $D_N$. On the marked
+chart its ordered zeros $z_i$ and the electric momenta $Y_i$ are local
+coordinates by \eqref{eq:dual2-exact-symplectic}. At fixed $z$ the
+$r$th electric Hamiltonian is a sum of nonzero multiples of
+$\prod_{i\in I}Y_i$ over $|I|=r$. For $0<r<N$ these monomials
+remain distinct and nonconstant on each torus $\prod_iY_i=\mathrm{const}$.
+Thus even on this slice none of the first $N-1$ electric levels is
+determined by the magnetic Hamiltonian values alone. The adjacent
+Wronskian in the residue formula supplies the additional flag data.
+
+For the two-particle trace one can dispense with the site disks
+altogether. Choose a period parallelogram with lower edge
+$[v_0,v_0+1]$ containing the chosen two site lifts and $t_1-h$ in
+its interior. On this branch
+\begin{equation}\label{eq:mirror-ers-trace-period}
+ H=x_1+\frac{x_2\vartheta'(0)}{\vartheta(h)}
+       \frac{1-e^{-2\pi i h}}{2\pi i}
+       \int_{v_0}^{v_0+1}
+       \frac{D_2(v+h)\vartheta(v-t_1)}
+            {D_2(v)\vartheta(v+h-t_1)}\,dv .
+\end{equation}
+Indeed $F_2(v+1)=F_2(v)$ and $F_2(v+\tau)=e^{-2\pi i h}F_2(v)$.
+At the third pole $t_1-h$ the residue of $x_2 F_2(v)\,dv$ is
+$-x_1\vartheta(h)/\vartheta'(0)$, since
+$D_2(t_1)/D_2(t_1-h)=x_1/x_2$. Integrating around the
+parallelogram gives \eqref{eq:mirror-ers-trace-period}. This is
+the trace \eqref{eq:rank-two-mirror-trace}, evaluated without solving
+for either site. In the weak-step limit the integrand tends to one
+on the contour and $H$ tends to $x_1+x_2$. At finite step the integral
+retains the dependence on the magnetic momenta.
+
+The same residue argument computes the first Hamiltonian by a single
+contour at each successive rank. At a zero $y$ of $D_{k-1}$,
+the adjacent-minor relation of Section~\ref{sec:dual2-exact-symplectic}
+gives
+\[
+ x_k\operatorname*{res}_{v=y-h} F_k(v)\,dv
+   =-x_{k-1}\operatorname*{res}_{v=y}F_{k-1}(v)\,dv .
+\]
+Thus the first Hamiltonian at rank $k$ is the first at rank $k-1$ plus
+the lower-edge integral in \eqref{eq:mirror-ers-trace-period} with
+$x_2 F_2$ replaced by $x_k F_k$, whenever the chosen lifts of the
+zeros of $D_k(v)$ and $D_{k-1}(v+h)$ lie in that parallelogram.
+The initial value at rank one is $x_1$. These formulas give the
+electric levels on the marked cover and retain its choice of lifts.

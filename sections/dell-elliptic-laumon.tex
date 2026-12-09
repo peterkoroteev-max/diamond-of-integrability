@@ -1,0 +1,50 @@
+\subsubsection{The stationary elliptic genus in arbitrary rank}
+\label{sec:dell-elliptic-laumon}
+Two questions enter Conjecture~\ref{conj:apex-laumon-state}. Does the
+normalized elliptic genus have a stationary limit? Does the KS current
+act on this limit by a scalar pencil? The first question admits the same
+answer as for the ordinary Euler characteristic. Theorem~\ref{thm:dell-all-rank-laumon} answers the second question
+affirmatively at generic framing and coupling in every rank.
+
+\begin{proposition}\label{prop:dell-stationary-elliptic-genus}
+At generic framing and coupling the normalized full-flag elliptic genus
+has a coefficientwise stationary limit in every rank, formally in the
+cyclic degrees and in $\omega$. Division by the position-constant
+series and division by the uninserted elliptic bulk series give the
+same line, up to an invertible series in $p$ independent of position.
+\end{proposition}
+\begin{proof}
+Use the elliptic genus of the affine Laumon spaces
+\cite[\S8]{LaumonELS}. In the conventions of
+Theorem~\ref{thm:ers-laumon-stationary}, put $\beta=Q/t$. Each
+denominator monomial $M$ of the ordinary fixed-point formula gives the ratio
+$\Theta_\omega(\beta M)/\Theta_\omega(M)$ in the elliptic formula.
+Indeed the KS odd theta ratio with tangent weight $1/M$ gives this
+ratio times $-\beta^{-1/2}$. The projected tangent dimension is twice
+the number of boxes, as in Proposition~\ref{prop:dell-equal-shift-laumon}.
+This gives the same factor $\beta^{-1}$ per box as on the eRS boundary.
+The bulk has dimension $2Nk$ in degree $k$.
+
+Relative to its value at $\omega=0$ the Euler factor is multiplied by
+\[
+ \prod_{l\ge1}
+ \frac{(1-\omega^l\beta M)(1-\omega^l/(\beta M))}
+      {(1-\omega^l M)(1-\omega^l/M)} .
+\]
+This is a formal unit even at $M=1$. Write $M=M_0 e^{h\epsilon}$
+with $\epsilon=\log\kappa$. For fixed $M_0$ its logarithmic
+coefficient at order $\epsilon^j$ is a scalar times $h^j$,
+coefficientwise in $\omega$. The characterwise moment bounds in the
+proof of Theorem~\ref{thm:ers-laumon-stationary} therefore apply to the
+additional factors. In that proof the leading constants $c_{a,w}$ now
+belong to the coefficient ring completed in $\omega$. The factorials
+from the trivial limiting characters are unchanged. The logarithmic
+corrections still have degree at most $j+1$ in the row multiplicities,
+and their changes on inserting a remainder have degree at most $j$.
+The same bounds hold for the change of framing powers of $\kappa$
+between the empty remainder and the ordinary bulk sum. Thus the
+cancellation of components disjoint from the remainder proves both
+assertions over this completed ring. Its normalized constant term
+is one in degree zero. This argument gives formal regularity and
+does not assert convergence at nonzero elliptic parameters.
+\end{proof}

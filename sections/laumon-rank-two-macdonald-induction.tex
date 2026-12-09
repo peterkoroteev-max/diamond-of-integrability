@@ -1,0 +1,85 @@
+\paragraph{Induction in the trigonometric Macdonald basis.}
+There is an independent way to construct the rational function which the
+positive Laumon modes must reproduce. It gives a finite-dimensional
+calculation at each order, even for nonintegral spectral weight.
+Remove the center-of-mass character, put $z^2=X_1/X_2$, $h^2=Q$ and
+$u=\lambda_1-\lambda_2$, so $a=tQ^u$. The trigonometric wave of
+leading degree $u$ is
+\[
+ \phi_u(z)=z^u\sum_{m\ge0}c_m(a)z^{-2m},\qquad
+ C(z)=\frac{1-tz^2}{1-z^2},\qquad (T\phi)(z)=\phi(hz).
+\]
+Here $c_m(a)$ is the one-row product in
+Theorem~\ref{thm:ers-laumon-rank-two}. On these waves
+$C(z)T+C(z^{-1})T^{-1}$ has eigenvalue $t h^u+h^{-u}$.
+Restoring the center-of-mass character multiplies the relative energy
+by $Q^{(\lambda_1+\lambda_2)/2}$, giving $s_1+s_2$ at $p=0$.
+Multiplication by $M=z+z^{-1}$ satisfies
+\[
+ M\phi_u=\phi_{u+1}
+    +\big(1+c_1(a)-c_1(Qa)\big)\phi_{u-1}.
+\]
+Indeed, at nonnegative integral $u$ the one-row product terminates,
+and for $u\ge1$ the identity is the rank-one Macdonald Pieri rule
+\cite[Ch.~VI, \S6]{MacdonaldBook}. The coefficient shown follows by
+comparing $z^{u-1}$. For each relative degree both sides are rational
+in $a$, so the identities at $a=tQ^u$ imply the formula at generic $a$.
+
+For the two shift terms set
+\[
+ L_n=z^n C(z)T+z^{-n} C(z^{-1})T^{-1},\qquad n\in\mathbb Z .
+\]
+Then $ML_n=L_{n+1}+L_{n-1}$ and
+$L_nM=hL_{n+1}+h^{-1}L_{n-1}$. Solving these two equations,
+starting with the diagonal action of $L_0$, shows that $L_n\phi_u$
+uses only $\phi_{u+d}$ with $|d|\le |n|$ and $d\equiv n\pmod2$.
+The coefficient multiplying $C(z)T$ in the elliptic deformation is
+\[
+ \prod_{r\ge1}
+ \frac{(1-tp^rz^2)(1-p^r/(tz^2))}
+      {(1-p^rz^2)(1-p^r/z^2)}.
+\]
+Its coefficient of $p^j$ is a Laurent polynomial in $z^2$ supported
+in $[-j,j]$. In the other shift term one inverts $z$.
+Consequently the coefficient of the operator at $p^j$ is a linear
+combination of $L_{2l}$ for $|l|\le j$.
+
+It follows by induction that the coefficient of the particle
+eigenfunction at $p^k$ is a linear combination of the $2k+1$ waves
+$\phi_{u+2l}$ with $|l|\le k$. In fact the right side of the
+order-$k$ perturbation equation belongs to this span by the preceding
+support bound. Its $\phi_u$ component fixes the energy correction.
+For $l\ne0$ one divides by
+\[
+ t h^{u+2l}+h^{-u-2l}-t h^u-h^{-u},
+\]
+which is nonzero at generic framing. The free $\phi_u$ coefficient
+is fixed by the zero position-constant term after removal of $z^u$.
+This proves the assertion at $k$, starting from $\phi_u$ at $k=0$.
+
+In particular, write $v_{k,l}$ for the thus determined coefficients.
+For $m\ge k$ the normalized relative coefficient of the particle
+eigenfunction is the rational function of $x=Q^m$ given by
+\begin{equation}\label{eq:ers-laumon-pieri-target}
+ \sum_{l=-k}^{k}v_{k,l}\,
+       \frac{c_{m+l}(Q^{2l}a)}{c_m(a)} .
+\end{equation}
+Rationality follows by canceling common factors in the two finite
+products for $c$. Their endpoints differ by fixed integers. For
+$m<k$ the same expression before division is valid with $c_i=0$ for
+$i<0$. Thus the particle side supplies a rational solution of the
+positive-mode difference equation at every degree. On the Laumon
+side the required identity is that the normalized sum over partition
+tails equals \eqref{eq:ers-laumon-pieri-target}, with the indicated
+boundary values. More explicitly, Theorem~\ref{thm:ers-laumon-stationary} gives the
+geometric side by summing
+$W_\sigma(0;0)\exp(V_\sigma(T))$ times the cyclic monomial of
+$\sigma$ and dividing by the position-constant term of that sum.
+Both sides can thus be computed from lower degrees using different
+recursions. A direct comparison would require an identity relating the
+row multiplicities in the first recursion to the Pieri coefficients
+in the second. Proposition~\ref{prop:ers-laumon-framing-induction}
+proves the comparison instead by exchanging the two framing weights.
+Regularity and color symmetry alone do not imply it. For example, adding $p^k(y+p/y)$ to the stripped
+wave preserves its constant term and its symmetry while changing
+its degree-$k$ positive mode.

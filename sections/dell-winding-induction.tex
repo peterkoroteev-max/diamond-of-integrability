@@ -1,0 +1,45 @@
+\paragraph{Induction on the position winding.}
+\begin{proposition}\label{prop:dell-winding-jacobi-test}
+Suppose that the two normalized waves agree modulo $p^k$, with $k\ge1$.
+Agreement modulo $p^{k+1}$ is equivalent to finitely many rational-function
+identities at generic $a,Q,t$. The number of position modes to consider
+is at most $k+1$, counting the stable formula in the independent variable
+$x$ once and using exchange of framings for the negative modes. A bound on the required order in $\omega$ for each test can be
+computed from the fixed-point weights at windings at most $k$.
+\end{proposition}
+\begin{proof}
+The spectral line at winding $k$ is fixed by its zero mode, since
+$J_0(Q)$ is a unit. The evaluation argument of
+Theorem~\ref{thm:dell-laumon-second-winding} reduces the pencil to
+\begin{equation}\label{eq:dell-winding-evaluation}
+ [p^k]\bigl(J_m(1)J_0(Q)-J_m(Q)J_0(1)\bigr)=0 .
+\end{equation}
+The zero mode is automatic and the negative modes follow by exchange of
+framings. A shift $j$ uses a wave coefficient at winding
+$d\le k-j(j-1)/2$ and mode $m-j$. For $m\ge k+1$ one has $m-j\ge d$.
+The two partitions then share the same one-row factors as their
+one-row reference through length $m-j-d$. Removing them leaves only
+finitely many endpoints of the form $h$ or $m+h$, with $h$ bounded in
+terms of $k$. Thus one expression in $x=Q^m$ treats all these modes.
+The other $k$ positive modes use their actual diagrams.
+
+To see why each test is finite also in $\omega$, let $A,L,B$ be additive
+coordinates for $a,Q,\beta$. A wave term of mode $n$ and winding $d$
+has stationary quadratic exponent
+\[
+  2(n+2d)B^2+2B\bigl(nA-(n+2d+n^2)L\bigr)
+\]
+by \eqref{eq:dell-period-tangent-det}. The kernel of shift $j$ adds
+$(z+mL-jB)^2+(z+A-mL+jB)^2$, where $z$ is the additive spectral
+coordinate. With $n=m-j$ and $d=h-j(j-1)/2$, their sum is independent
+of $j$, linear in $h$, and has $z$-dependent part $2z^2+2zA$.
+The two products in \eqref{eq:dell-winding-evaluation} therefore have
+the same index. The stable expression has the same property for
+independent $x$, since its quadratic exponents agree at every
+$\log x=mL$ in the stable range. Stationary regularity there follows
+by evaluating each possible rotation pole on this infinite orbit.
+After clearing the finitely many theta denominators, the valence
+bound in Theorem~\ref{thm:dell-laumon-second-winding} applies to
+each test. Its required Fourier coefficients are rational functions
+by the theta product. Chamber uniqueness gives the equivalence.
+\end{proof}

@@ -1,0 +1,119 @@
+\paragraph{The new framing poles in rank two.}
+By homogeneity take $(s_1,s_2)=(a,1)$. Write $E(a;p)=E_1((a,1);p)$
+and $\mathcal L(a;p)=\mathcal L_1((a,1);p)$. For every $l\ge1$, the
+first coefficient at which the resonance $a=Q^l$ can occur has the same
+principal part on the two sides. More precisely, with
+$(x;Q)_l=\prod_{j=0}^{l-1}(1-xQ^j)$, we have
+\begin{equation}\label{eq:wilson-rank-two-leading-residue}
+ \mathop{\rm Res}_{a=Q^l}[p^l]E(a;p)
+  =\mathop{\rm Res}_{a=Q^l}[p^l]\mathcal L(a;p)
+  =\frac{1}{1-Q^{-l}}
+       \left(\frac{(t;Q)_l(Q/t;Q)_l}{(Q;Q)_{l-1}^{\,2}}\right)^2 .
+\end{equation}
+The mirror pole at $Q^{-l}$ follows by interchanging the two framings.
+Here $Q$ and $t$ are generic. On the line side we take the stationary
+limit of the normalized series as in
+Proposition~\ref{prop:wilson-stationary-moments}. The calculation of its
+framing residue below only uses the coefficient of $(q_2-1)^0$ of
+the finite-rotation quotient.
+
+To see the resonance on the particle side put $h^2=p$ and
+$X_2/X_1=hY$. Multiply the chamber equation by
+$\vartheta_p(hY)$, with the multiplicative Jacobi series normalized to
+$\sum_j(-1)^j h^{j^2}Y^j$. In the basis of integer powers of $Y$, the
+entry from column $m$ to row $m+j$ of the resulting eigenvalue equation
+is
+\[
+ (-1)^j h^{j^2}\bigl(aQ^{-m}t^{-j}+Q^m t^j-E\bigr).
+\]
+At $a=Q^l$ the modes $0,l$ have the same unperturbed energy $a+1$.
+All other diagonal entries are units locally at this energy. Eliminating
+these other modes by formal inversion gives a matrix of size two.
+Only finitely many paths contribute in each power of $h$. Each
+off-diagonal entry starts at order $h^l$, since an increment $j$ costs
+$j^2\ge |j|$. At the first possible order the path from $0$ to $l$
+uses $l$ successive steps of size one. The reverse path has the same
+weight at the resonance under $m\mapsto l-m$. Up to the common sign,
+the leading entry there is
+\[
+ \frac{\prod_{m=0}^{l-1}(Q^{l-m}/t+Q^m t-Q^l-1)}
+      {\prod_{m=1}^{l-1}(Q^{l-m}+Q^m-Q^l-1)} .
+\]
+Solving the determinant at the branch through $E=a+1$ divides its
+square by the energy difference
+$(1-Q^{-l})(a-Q^l)$. Factoring each term in the product gives
+\eqref{eq:wilson-rank-two-leading-residue}.
+
+On the line side use $q_1=Q^{-1}$, $u=t/Q$ and
+$\epsilon=q_2-1$. A tangent factor for weight $w$ is
+$(w-u)/(w-1)$, with the common multiplier $u^{-2d}$ in size $d$.
+At total size $d<l$ no mixed tangent weight specializes to one at
+$\epsilon=0$, $a=Q^l$. Indeed, the horizontal index of any box
+runs from zero to $d-1$ in the tangent character. If both colors
+occur then the largest horizontal index is at most $d-2$.
+For $d=l$ the only possible mixed zero comes from a single row of
+length $l$ in the first color. Its mixed weights are
+$a^{-1}Q^j$ and $aQ^{-1-j}q_2$ for $0\le j<l$. Its same-color
+weights are $Q^{-1-j}$ and $Q^j q_2$ in the same range. These lists
+also show directly that the other assignment of the long row is regular
+at $a=Q^l$. All lower-order terms coming from the division by the bulk
+series and the abelian factor in
+\eqref{eq:wilson-fundamental-exact-factor} are regular there. The
+difference between the first-color row insertion and the empty insertion
+is $\epsilon a(1-Q^{-l})$. It cancels the single second-rotation pole
+of this row. The remaining mixed pole is simple. Its residue is
+\[
+ Q^{2l}(1-Q^{-l})u^{-2l}(1-u)^2
+ \left(\prod_{\substack{-l\le n\le l-1\\n\ne0}}
+                  \frac{Q^n-u}{Q^n-1}\right)^2 .
+\]
+Substitution of $u=t/Q$ gives exactly
+\eqref{eq:wilson-rank-two-leading-residue}.
+
+\paragraph{Repeated resonances.}
+The two-mode calculation also bounds the possible poles of the spectral
+coefficients to all orders. At $a=Q^l$, the pole order of $[p^d]E$
+is at most $2\lfloor d/l\rfloor-1$ for $d\ge l$. It is regular
+there for $d<l$. To prove the bound, denote the two diagonal entries of
+the matrix after elimination by $D_0,D_l$. They are series in $p$ since
+a closed path has even total cost. Reflection about $l/2$ at $a=Q^l$
+interchanges these entries for every $E$. Solve $D_0=0$ alone for its
+regular branch $E_*(a,p)=a+1+O(p)$, using
+$\partial_E D_0=-1$ at $p=0$. Consequently
+$D_l(E_*)$ is $a-Q^l$ times a unit. Put $w=E-E_*$ and $\delta=a-Q^l$.
+The determinant equation has the form
+\[
+ w\bigl(\delta b+w c(w)\bigr)=p^l d(w)
+\]
+where all coefficients are regular in $(\delta,p)$ and $b$ is a unit.
+The product of the two off-diagonal entries is a multiple of $p^l$
+since their paths have the parity of $l$. Introduce an auxiliary
+variable in place of the explicit factor $p^l$ and apply Lagrange
+inversion in that variable. Its coefficient of degree $n\ge1$ is
+\[
+ \frac1n [w^{n-1}]\frac{d(w)^n}{(\delta b+w c(w))^n}.
+\]
+It has a pole of order at most $2n-1$. Restoring $p^l$ proves the bound.
+Interchanging the two framings gives the reciprocal bound. The
+nonresonant diagonal denominators show that no other finite nonzero
+framing poles occur. The spectral normalization at $a=0$ is also
+explicit. There the equation has just one shift and its coefficient
+is $\vartheta_p(thY)/\vartheta_p(hY)$. The logarithm of this ratio has
+zero $Y$-constant term by the Jacobi product. The shift of the normalized
+wave likewise has zero constant term after taking its logarithmic
+difference. Thus $E(0;p)=1$. The decoupled full line has the same normalization by
+the rank-one comparison. The framing symmetry
+$E(a;p)=aE(a^{-1};p)$, and likewise for the full line, controls the
+behavior at infinity.
+
+A comparison based only on these partial fractions would also require
+the principal parts at the repeated resonances and control of any
+extraneous Wilson poles.
+Equation~\eqref{eq:wilson-rank-two-leading-residue}
+settles the two newly appearing poles at every degree.
+
+An independent calculation in the ancillary files compares the full
+fundamental line with the particle energy through $p^7$ over
+$\mathbb Q(Q,t,s_1/s_2)$, including the repeated resonances. It uses
+the Jacobi equation on the particle side and stationary localization
+at fixed points on the line side.

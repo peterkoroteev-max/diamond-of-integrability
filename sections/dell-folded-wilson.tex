@@ -1,0 +1,193 @@
+\paragraph{An eigenfunction from the elliptic bulk character in every winding.}
+The bulk construction has an all-orders consequence for the two-particle
+spectrum. We use the regularity of the elliptic $\widehat A_0$
+$qq$-character \cite[\S\S4.3, 4.5]{WilsonKPell}. Its fixed-point
+expression and stationary specialization are given in
+\cite[(52)--(69)]{LaumonGrekov}. Here $\omega$ is the elliptic
+parameter in the index, and $p$ counts both ordinary and auxiliary
+instantons. We specify the normalization because a change of their
+relative fugacities would change the spectral section.
+
+Write $q=Q^{-1}$, $u=t/Q$, $v=1/t$ and use the short theta
+$T(b)=(b;\omega)_\infty(\omega/b;\omega)_\infty$. The constant
+relating this theta to its Fourier series cancels from the normalized
+current. Let $Y(w)$ be the stationary bulk value of the elliptic
+universal-sheaf insertion, with vacuum value \(e(w)=T(ws_1)T(ws_2)\). For a partition
+$\lambda$ use its corner character
+\[
+ C_{u,v}(\lambda)=1-(1-u)(1-v)
+          \sum_{(i,j)\in\lambda}u^{i-1}v^{j-1}.
+\]
+For a finite character $C=\sum_b m_b b$ and a function $B$, write
+$[C]_B(w)=\prod_b B(bw)^{m_b}$ as in
+Theorem~\ref{thm:wilson-folded-two}. In this notation the normalized
+stationary bulk character is
+\begin{equation}\label{eq:dell-elliptic-qq-section}
+ \chi(w)=\frac{\sum_\lambda p^{|\lambda|}[C_{u,v}(\lambda)]_Y(w)}
+                 {\sum_\lambda p^{|\lambda|}} .
+\end{equation}
+The auxiliary arm and leg factors of the elliptic character are all
+one at stationarity because their scattering ratios have factors
+$T(bq)T(bq_2)/(T(b)T(bqq_2))$ at generic mass and $q_2=1$.
+Each added auxiliary box therefore inserts the two numerator shifts
+$u,v$ and the two denominator shifts $1,q$. The ordinary tangent
+factors are those of Proposition~\ref{prop:dell-stationary-elliptic-genus}.
+The auxiliary denominator is independent of the spectral parameter.
+
+\input{sections/dell-elliptic-bulk-regularity}
+
+\begin{proposition}\label{prop:dell-folded-wilson}
+For generic two-particle parameters, the relative energy and all the
+modes of the normalized KS current are the modes of
+$\chi(z)/[z^0]\chi(z)$, coefficientwise in $p$ and $\omega$.
+A normalized chamber eigenfunction is obtained from the residues
+in \eqref{eq:dell-folded-residue-wave} below.
+\end{proposition}
+\begin{proof}
+We describe the elliptic modification of the bulk column determinant.
+First take $|q|,|\omega|<1$ and multiplicatively nonresonant
+parameters. Let $T_{i,d}=O(p^d)$ be the rooted series of the stationary
+bulk calculation of Theorem~\ref{thm:ers-laumon-stationary}, now with
+elliptic Euler factors. Set
+\[
+ \begin{aligned}
+ B_0(w)&=\prod_{i=1}^2\Gamma(ws_i;\omega,q)^{-1},\\
+ B(w)&=B_0(w)\prod_{i=1}^2\prod_{c\ge0}
+ \frac{T(ws_i q^c\exp(-2\sum_{d>c}T_{i,d}))}{T(ws_i q^c)}.
+ \end{aligned}
+\]
+The elliptic gamma convention is $\Gamma(qb)=T(b)\Gamma(b)$.
+Thus $B_0(w)/B_0(qw)=e(w)$. At order $p^k$ only $c<k$ can
+contribute to the correction product. At finite rotation the corresponding
+factor has $q_2^{h_{i,c}}$ inside the numerator, where $h_{i,c}$ is
+the column height. Its ratio to the expression with $w$ replaced
+by $qw$ is the elliptic Euler evaluation of the finite virtual
+universal-sheaf character. The marked-component calculation of
+Proposition~\ref{prop:wilson-stationary-moments} applies with the
+elliptic weights by Proposition~\ref{prop:dell-stationary-elliptic-genus}.
+It substitutes $\exp(-2\sum_{d>c}T_{i,d})$ for $q_2^{h_{i,c}}$.
+Indeed the proof applies termwise to Taylor coefficients at column
+variable one, with meromorphic coefficients in $w$. In fixed bulk
+degree only finitely many orders survive the stationary pole bound.
+It follows that $Y(w)=B(w)/B(qw)$ and that products of finitely
+many shifted insertions factor in this limit.
+
+By the residue cancellation above, the finite-rotation coefficients
+before the stationary limit have no spectral poles. Each term has
+the degree-two multiplier of $e(w)$, since $uv=q$ at stationarity
+(and the two numerator shifts have product equal to the denominator
+shift already at finite rotation). The finite-rotation product of
+the two vacuum framing weights is fixed, or can be held fixed by a
+central rescaling. The limit stays in this space of holomorphic sections. Indeed its values
+at two generic points have finite limits by the column calculation,
+and evaluation there is an isomorphism on this two-dimensional space.
+Consequently, for a scalar $c(p)$,
+\[
+ \chi(w)=c(p)T(ws_2/Z_*)T(ws_1Z_*),\qquad Z_*=1+O(p).
+\]
+This follows by lifting the simple vacuum zero and using the multiplier
+to determine the other zero.
+
+Define $\mathcal X(w)=\sum_\mu p^{|\mu|}
+[(u-1)C_{Q,v}(\mu)]_B(w)$. The involution of
+\cite[Appendix~A]{GN}, in the form proved in
+\eqref{eq:wilson-folded-bilinear}, gives
+\[
+ \sum_{j\in\mathbb Z}(-1)^j p^{j(j-1)/2}
+       \chi(wu^j)\mathcal X(wQ^{-j})=0 .
+\]
+The paired virtual characters are identical before applying $[\,\cdot\,]_B$.
+Thus the identity is unchanged by the replacement of the bulk determinant.
+
+Take the logarithmic residues $x_n$ of $\mathcal X(w)$ at
+$w_n=Q^n/s_1$. We spell out why the elliptic images introduce no
+additional chamber terms. On the orbit of $s_1^{-1}$ the factor
+$1/\Gamma(ws_1;\omega,q)$ has simple zeros for $n\ge0$ and no
+poles. Indeed its zeros have $ws_1=q^{-i}\omega^{-l}$, $i,l\ge0$,
+and its poles have $ws_1=q^{i+1}\omega^{l+1}$. The poles of
+$[p^k](B/B_0)$ and its formal inverse are confined to
+$ws_i=q^{-c}\omega^{\mathbb Z}$, $0\le c<k$. Genericity excludes
+every new period translate on the orbit under consideration.
+For a diagram $\mu$ its corner product is
+\[
+ \prod_{(i,j)\in A(\mu)}\frac{B(ubw)}{B(bw)}
+ \prod_{(i,j)\in R(\mu)}\frac{B(bw/u)}{B(bw)},
+ \qquad b=Q^{i-1}v^{j-1}.
+\]
+For large $n$, only the first-column denominators have zeros on this
+orbit. There is one addable box in that column. If a removable box
+also occurs there, the numerator of the addable box in column two
+has a zero because $uv=Q^{-1}$. Hence there is at most a simple pole
+for large $n$. For $n<-k$ there is no pole in degree $p^k$,
+since $i-1\le|\mu|\le k$ and the remaining shifted column exponents
+on the orbit are also negative. If at an intermediate point a
+higher-order pole first occurred in degree $p^k$, its highest
+principal coefficients would satisfy
+$e(w_n)h_n=e(uw_n)h_{n-1}$ by the bilinear identity and
+holomorphy of $\chi$. They vanish for large $n$ and $e(uw_n)\ne0$,
+so descending induction rules out all such poles.
+
+In particular $x_n=O(p^{\max(0,-n)})$ and $x_0$ has nonzero
+vacuum value. Define the stripped wave by
+\begin{equation}\label{eq:dell-folded-residue-wave}
+ [y^n]F=u^{-n}x_n/x_0 .
+\end{equation}
+Inversion of theta gives
+$\chi(w)/w=-c(p)s_2 F_{Z_*}(s_1w)/Z_*$.
+Taking the residue of the bilinear identity at $w_n$ therefore gives
+exactly \eqref{eq:dell-rank-two-root-recurrence} at $Z=Z_*$ for
+each $n$. This proves the pencil equation by degree-two evaluation.
+Proposition~\ref{prop:dell-unique-chamber} identifies its normalized
+particle solution. At fixed $p$-degree the theta identities have
+expansions at $\omega=0$, and the chamber recursion has unit diagonal
+gaps there. This gives the stated formal result.
+\end{proof}
+This is a construction from a bulk character and a folded partition
+sum. Conjecture~\ref{conj:apex-laumon-state} prescribes a different
+geometric expression for the same coefficients, namely the full-flag
+orbifold genus. Theorem~\ref{thm:dell-rank-two-laumon} identifies the full-flag genus
+with this eigenfunction in the same position-constant normalization.
+Thus \eqref{eq:dell-folded-residue-wave} computes its coefficients in
+every degree.
+
+\paragraph{The full-flag coefficients and the folded residues.}
+The partition involution in the proof of
+Theorem~\ref{thm:wilson-folded-two} preserves a virtual character
+before any Euler class is applied. Its cancellation therefore still
+holds for a multiplicative evaluation in theta functions wherever
+the products are defined. Theorem~\ref{thm:dell-rank-two-laumon} and
+Proposition~\ref{prop:dell-folded-wilson} identify the same normalized
+chamber solution. In the frame $\operatorname{CT}_y f=1$ their equality
+gives, for every $m\in\mathbb Z$,
+\[
+ \lim_{\kappa\to1}[y^m]\frac{f_\kappa}{\operatorname{CT}_y f_\kappa}
+ =
+ u^{-m}\frac{\operatorname{Res}_{w=Q^m/s_1}\mathcal X(w)\,dw/w}
+                {\operatorname{Res}_{w=1/s_1}\mathcal X(w)\,dw/w}.
+\]
+Here $f_\kappa$ is the elliptic full-flag series, with the leading
+character removed. Regularity of a degree-two spectral section
+determines its form once its zero is known. It does not identify
+these relative-position coefficients.
+
+One can read the first correction to this identity directly from the
+coefficient of $\omega$ at each position winding. A fixed-point
+summand acquires, relative to its $K$-theory value, the coefficient
+\[
+ (1-\beta)\sum_M \big(M-\beta^{-1}M^{-1}\big)
+\]
+from its elliptic Euler factors, where $M$ runs over the reciprocal
+tangent weights with multiplicity. Division by the normalizing series
+subtracts its corresponding insertion. In two particles $D_1^{(1)}=0$
+in \eqref{eq:qup-dell-current}, since no shift of total degree one
+has $d(n)=1$. Consequently the normalized
+tangent insertion $\Psi^{(1)}$ satisfies
+\[
+ (D_1^{(0)}-E^{(0)})\Psi^{(1)}
+   =(E^{(1)}+E^{(0)}D_0^{(1)})\Psi^{(0)}
+\]
+at every winding. The eRS theorem supplies $\Psi^{(0)}$.
+
+Appendix~\ref{app:dell-winding-checks} compares the two waves through the fourth
+winding with the momentum elliptic parameter exact. The ancillary calculations
+also verify the tangent insertion through $p^3$ in every position mode.

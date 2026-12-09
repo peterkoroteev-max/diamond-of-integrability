@@ -1,0 +1,69 @@
+\paragraph{Recovering the energies from the framing orbits.}
+For $u=t/Q$, write $z_a=1/s_a$ and
+$\chi_0(w)=\prod_{i=1}^N(1-s_iw)$.
+The following uniqueness argument is independent of the origin of
+the polynomial. A candidate $P(w;p)$ has vacuum value $\chi_0$,
+constant term $P(0;p)=1$, and leading coefficient
+$(-1)^N\prod_i s_i$ independent of $p$. On orbit $a$ the equation is
+\begin{equation}\label{eq:wilson-orbit-reconstruction}
+ \sum_{j\in\mathbb Z}(-1)^j p^{j(j-1)/2}
+     P(z_a Q^n u^j;p)\,x^{(a)}_{n-j}=0,\qquad
+ x^{(a)}_0=1,\qquad x^{(a)}_n\in p^{\max(0,-n)}\mathbb K[[p]],
+\end{equation}
+over the generic coefficient field $\mathbb K=\mathbb Q(Q,t,s_1,\ldots,s_N)$
+or an extension. We assume $\chi_0(z_aQ^n)\ne0$ for $n\ne0$.
+
+\begin{lemma}\label{lem:wilson-orbit-uniqueness}
+If such sequences exist on any $N-1$ distinct framing orbits,
+they determine $P(w;p)$ uniquely to all orders. Once $P$ is
+given, the normalized sequence on each orbit is unique.
+\end{lemma}
+\begin{proof}
+At $p=0$ only $j=0,1$ occur. The negative modes vanish and the
+positive modes follow successively from $x_0^{(a)}=1$. Now fix
+$k\ge1$. In degree $k$, the new sequence coefficients enter only
+as $\chi_0(z_aQ^n)[p^k]x_n^{(a)}$ and
+$-\chi_0(z_aQ^nu)[p^k]x_{n-1}^{(a)}$. If $n<0$, the
+new polynomial coefficient $P_k=[p^k]P$ multiplies vacuum
+modes at $n$ or $n-1$, both zero. Starting at $n=-k$ and
+increasing $n$, division by $\chi_0(z_aQ^n)$ determines all
+the new negative modes. This uses only lower instanton degrees
+and the support condition. The equation at $n=0$ now gives
+\begin{equation}\label{eq:wilson-zero-mode-value}
+ P_k(z_a)=R_{a,k},\qquad
+ R_{a,k}=-[p^k]\sum_{j\in\mathbb Z}(-1)^jp^{j(j-1)/2}
+       P_{<k}(z_a u^j;p)x^{(a)}_{-j},
+\end{equation}
+where $P_{<k}=\sum_{l<k}p^lP_l$. There is no term
+$P_k(z_a u)x_{-1}^{(a)}|_{p=0}$. The right side is now known.
+Indeed $j=1$ uses the negative mode just computed, $j=0$ uses the
+normalization, and all other terms use lower degrees.
+Since $P_k(0)=0$ and $\deg P_k\le N-1$, the polynomial
+$P_k(w)/w$ has degree at most $N-2$ and is determined by its
+values $R_{a,k}/z_a$ at $N-1$ distinct $z_a$. Substitution into
+the positive-mode equations then gives each new positive mode,
+in order, by the same nonzero diagonal divisor. This proves the
+two assertions by induction.
+\end{proof}
+
+For three particles, write
+$P(w;p)=1-C_1(p)w+C_2(p)w^2-s_1s_2s_3w^3$.
+Put $d_a=R_{a,k}/z_a$. Then the zero modes at any two distinct
+framings give the two noncentral coefficients
+\begin{equation}\label{eq:wilson-three-energies}
+ [p^k]C_1=\frac{z_1d_2-z_2d_1}{z_2-z_1},
+ \qquad [p^k]C_2=\frac{d_2-d_1}{z_2-z_1}.
+\end{equation}
+The third equation tests $d_3=-[p^k]C_1+z_3[p^k]C_2$.
+For instance, at $k=1$ the two modes needed on orbit $a$ are
+$[p]x^{(a)}_{-1}=\chi_0(z_a/(Qu))/\chi_0(z_a/Q)$ and
+$x^{(a)}_1|_{p=0}=\chi_0(z_aQu)/\chi_0(z_aQ)$. Hence
+\[
+ R_{a,1}
+  =\frac{\chi_0(z_a u)\chi_0(z_a/(Qu))}{\chi_0(z_a/Q)}
+   +\frac{\chi_0(z_a/u)\chi_0(z_aQu)}{\chi_0(z_a Q)} .
+\]
+The determinant supplies the cubic coefficient without a further
+normalization. To identify $C_1,C_2$ with the actual particle
+energies we now derive \eqref{eq:wilson-orbit-reconstruction}
+independently from the joint particle equations.

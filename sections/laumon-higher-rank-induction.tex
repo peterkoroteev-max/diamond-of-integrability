@@ -1,0 +1,159 @@
+\paragraph{The two walls and their intersection for three particles.}
+Fix $Y=y_1$ and let the powers of $y_2,y_3$ be $b,c$. Put
+$M=\max(b,c)$ and $D=b+c$. Suppose that the two normalized waves
+agree at every degree whose two smallest entries have sum less than
+$b+c$. The discrepancy at $(n,b,c)$ therefore vanishes for $n<M$.
+The reflection in the other framing gives the same vanishing at the
+opposite end of the polynomial obtained after multiplication by
+$B_1$. More precisely, its possible exponents are
+\[
+              M,\ M+1,\ldots,\ r+b+c-M.
+\]
+The proof below takes account of the scalar in that reflection. When
+$b\ne c$ this interval has at most $r$ entries, so the $r$ theta
+evaluations determine them all. For $b=c=h$ there are $r+1$ entries.
+The coefficient at the first exponent is the discrepancy at
+$(h,h,h)$, which vanishes by position-constant normalization. This
+is the extra datum needed where the two walls meet. For example,
+at $(n,2,1)$ there are $r$ entries, from $2$ to $r+1$. At $(n,2,2)$
+there are $r+1$ entries, from $2$ to $r+2$, and the coefficient at
+$(2,2,2)$ supplies the missing condition.
+
+\begin{theorem}\label{thm:ers-laumon-all-ranks}
+Let $N\ge2$, and let the shift $Q$, coupling $t$, and ordered
+spectral weights $s$ be generic. In the normalization of
+Section~\ref{sec:ers-laumon-wave-proof}, the coefficientwise stationary
+affine Laumon series, with its character $X^\lambda$ restored,
+is the formal joint eigenfunction of the elliptic Ruijsenaars
+Hamiltonians in the homogeneous cyclic chamber. The assertion
+holds in every cyclic degree and specializes to $t=Q^{r+1}$ for
+every $r\ge1$ at generic $Q,s$.
+\end{theorem}
+
+\begin{proof}
+The case $N=2$ is Theorem~\ref{thm:ers-laumon-rank-two}. Let
+$N\ge3$. Write $f^{\rm L}_s$ and $f^{\rm P}_s$ for the normalized
+geometric and particle waves with their common leading character
+removed. Both have position-constant series one. Fix an integer
+$S_0\ge0$ and take $r\ge\max(1,S_0)$. We prove equality on the
+whole set
+\[
+   S(d):=\sum_j d_j-\max_j d_j\ \le S_0 .
+\]
+Each step compares infinitely many degrees along a simple root, with
+all the other degrees fixed. We work simultaneously at every permuted
+framing. For a chosen simple root let $b=(d_j)_{j\ne i}$,
+$Y=y_i$, $M=\max_{j\ne i}d_j$, and $D=d_{i-1}+d_{i+1}$.
+In what follows $\sum_{j\ne i}d_j=S\le S_0$, so $D\le r$.
+Rotate the cyclic cut to make this root an ordinary adjacent pair.
+
+For each of the two waves put $G_s=B_i f_s$, and let $w_i$ stand
+for the interchange of the two adjacent positions or framings.
+On the finite set of transverse degrees of sum at most $S_0$,
+the preceding calculations give
+\begin{align}
+ G_{s,b}(Q^j)
+   &=\left(Q^{r+D}s_i/s_{i+1}\right)^jG_{s,b}(Q^{-j}),
+       &&1\le j\le r,\label{eq:ers-all-rank-nodes}\\
+ Y^r G_s(w_i X)&=C_{i,s}(p)G_{w_i s}(X).
+       \label{eq:ers-all-rank-reflection}
+\end{align}
+The scalar in the second equation can be different for the two
+waves and has invertible constant term. It suffices to retain its
+coefficients for $(N-1)h\le S_0$. On the geometric side these formulas
+follow from \eqref{eq:ers-higher-raw-nodes} and
+\eqref{eq:ers-higher-raw-slice}. Indeed $B_i/B_r^0(Y)$ is invariant
+under $Y\mapsto1/Y$ with $p$ fixed, and
+$B_i(1/Y)=-Y^{-(2r+1)}B_i(Y)$. On the particle side they follow
+from the local construction above. In particular each $G_{s,b}$
+is a polynomial. For the geometric series its only possible finite
+poles in $Y$ were cleared by $B_r^0(Y)$, and its formal expansion at
+the origin has nonnegative powers.
+
+Induct on $S$. Assume equality of the two waves when $S(d)<S$,
+and equality of their scalar coefficients in
+\eqref{eq:ers-all-rank-reflection} at $(N-1)h<S$ for every
+simple root. There are no such assumptions at $S=0$.
+Let $P_{s,b}(Y)$ be the difference of the two gauged polynomials in
+degree $b$. Every smaller transverse sum has already been settled,
+independently of the exponent of $Y$. Consequently
+\[
+ P_{s,b}(Y)= B_r^0(Y)\,[y^b](f^{\rm L}_s-f^{\rm P}_s),
+ \qquad Y^M\mid P_{s,b}(Y).
+\]
+Here $[y^b]$ extracts only the transverse variables. The divisibility
+follows since $n<M$ implies $S(d)<S$. It holds in the exchanged
+framing as well.
+
+Now subtract \eqref{eq:ers-all-rank-reflection} in transverse degree
+$b$. Its left side is $Y^{r+D}P_{s,b}(1/Y)$. On the right, a scalar
+coefficient at $p^h$ raises every transverse degree, and the exponent
+of $Y$, by $h$. Contributions from an unaccounted scalar difference
+can therefore occur only if $b_j\ge h$ for all $j\ne i$ and
+$(N-1)h\ge S$. Together these imply $b_j=h=M$ for every
+$j\ne i$. Such a contribution is a multiple of
+$Y^M G_{w_i s,0}(Y)$ for one of the two waves. All other surviving
+terms come from the difference polynomial in the exchanged framing
+multiplied by a constant. The right side is thus divisible by $Y^M$,
+also when $S=0$. We have proved the support bound
+\begin{equation}\label{eq:ers-all-rank-wall-bound}
+    \operatorname{supp}_Y P_{s,b}\subseteq
+        [M,r+D-M]\cap\mathbb Z .
+\end{equation}
+
+Let $A=Q^{r+D}s_i/s_{i+1}$. The matrix of
+\eqref{eq:ers-all-rank-nodes} on the remaining exponents has entries
+$Q^{jn}-A^jQ^{-jn}$. Any $l\le r$ distinct columns are independent. Indeed, in the first $l$ rows factor $Q^n-AQ^{-n}$ from column $n$. The
+remaining entries are monic polynomials of successive degrees in
+$Q^n+AQ^{-n}$. These arguments are distinct at generic $Q,s$.
+If $D<2M$, the interval in \eqref{eq:ers-all-rank-wall-bound}
+has at most $r$ entries, so $P_{s,b}=0$. This settles these slices
+first, for every $i$ and every framing at the current $S$.
+
+The only remaining case is $D=2M$, with both neighbors equal to $M$.
+There are at most $r+1$ entries, and the coefficient at $n=M$ is
+the ungauged discrepancy there because $B_r^0(0)=1$. If all degrees
+equal $M$, it vanishes by normalization. Otherwise, at the tuple
+with $n=M$, choose a position of maximum degree next to a smaller
+degree on the cyclic diagram. There is another position of maximum
+degree, since the original root and both of its neighbors had value
+$M$. For this new choice of root the maximum among the other
+positions is still $M$, the transverse sum is still $S$, and the
+sum of the two neighboring degrees is strictly less than $2M$.
+That slice was just settled. For example, at $(M,M,M,l)$ with
+$l<M$, the middle of the three consecutive maxima has two maximal
+neighbors. The first maximum has neighbors $l,M$ and determines
+the same coefficient. In both cases the first coefficient
+in \eqref{eq:ers-all-rank-wall-bound} is zero, and the remaining
+at most $r$ coefficients vanish by the same matrix calculation.
+Every tuple of index $S(d)=S$ lies on one of these slices, by
+choosing any maximal position. Since $B_r^0(0)=1$, the vanishing
+of the gauged difference implies equality of the ungauged waves.
+
+To complete the simultaneous induction when $S=(N-1)h$, compare
+\eqref{eq:ers-all-rank-reflection} on the slice
+$b_j=h$ for all $j\ne i$. The waves now agree throughout this
+slice, and their lower scalar coefficients agree by induction. The
+new scalar difference multiplies $Y^hG_{w_i s,0}(Y)$, whose first
+nonzero coefficient is one before the multiplication by $Y^h$.
+Thus the scalar coefficients agree at $p^h$ also. This includes
+the initial scalar at $S=0$ and completes the integer-coupling proof
+on the asserted set.
+
+Finally fix a single cyclic degree $d$. We have proved equality there
+at infinitely many $\beta=Q^{-r}$ with $r\ge\max(1,S(d))$. The
+unscaled Laumon coefficient is Laurent polynomial in $\beta$ over
+$\mathbb Q(Q,s)$ after the stationary limit. Indeed, the fixed-point Euler
+denominators are independent of $\beta$, and the scalar used for
+normalization has constant coefficient one. The particle coefficient
+is rational in $t=Q/\beta$ by the chamber recurrence. Its off-diagonal
+divisors are $\sum_l s_l(Q^{d_{l-1}-d_l}-1)$ and are independent
+of $t$. Equality over the rational function field follows, and it
+specializes back to every regular integer coupling, without any
+bound on $d$. Restoring the character gives the first stationary
+eRS equation. Each of the commuting higher Hamiltonians preserves
+the simple normalized first eigenline at generic framing. Equivalently,
+subtract its position-constant eigenvalue times the wave and apply
+the same triangular first-operator recurrence with zero balanced
+coefficients. The residual is zero. This proves the joint statement.
+\end{proof}

@@ -1,0 +1,200 @@
+\paragraph{The opposite integer specialization and its boundary coefficients.}
+The alternative sequence $t=Q^{-r}$, $r\ge1$, gives direct information
+on the Laumon coefficients at arbitrarily large winding. Mironov,
+Morozov, Popolitov and Zakirova describe the polynomial reduction
+at each level and its finite-root evaluation relations in
+\cite[(23)--(25)]{DELLTriads}. They point out that these evaluations
+leave positive levels undetermined. We give the exact support
+boundary and its stationary coefficients in two particles. Here
+$\beta=Q^{r+1}$, and the ungauged equation for $f$ is already
+\eqref{eq:ers-integer-lame}. In the fixed-point sum each row drop $d$,
+which is the multiplicity of a column height, contributes the self factors
+$h(Q^{-s})$ for $1\le s\le d$ from equal row indices in the first
+product. Hence $d>r$ gives zero even before the stationary limit.
+
+For a pair of partitions with all drops at most $r$, record the
+multiplicity of height $2j+1$ in the first partition by $N_j$ and
+the multiplicity of the same height in the second by $r-N_{-j-1}$
+for $j\ge0$. Thus $0\le N_j\le r$. Subtract the sequence with
+$N_j=r$ for $j<0$ and $N_j=0$ for $j\ge0$, and denote the
+difference by $\delta N_j$. An odd column in the first partition
+contributes $+1$ to its position exponent, and one in the second
+contributes $-1$. Their total position exponent and winding are
+\[
+ m=\sum_{j\in\mathbb Z}\delta N_j,\qquad
+ k_{\rm odd}=\sum_{j\in\mathbb Z}j\,\delta N_j.
+\]
+Even columns add only nonnegative winding. Translating $N_j$ to
+$N_{j-1}$, keeping the even columns fixed, gives a bijection on the
+admissible shapes under $(m,k)\mapsto(m+r,k+m)$.
+For $m=i+lr$, $0\le i<r$, the minimum possible winding is therefore
+\[
+ k_{\min}(m)=li+rl(l-1)/2.
+\]
+Indeed for $0\le i<r$ its minimum is zero and is achieved only by
+the one-row pair $((i),\varnothing)$. This proves that at each winding
+the specialized Laumon wave has finite Laurent support in $y$,
+including after constant-term division. This bound agrees with the
+Fourier support of a degree-$r$ theta section.
+
+We can compute its coefficient at this boundary in every winding.
+Writing $c_i(a)$ for the one-row coefficient specialized to
+$\beta=Q^{r+1}$, the result is
+\begin{equation}\label{eq:ers-laumon-integer-edge}
+ f_{k_{\min}(m),m}=c_i(a)c_r(a)^l,\qquad m=i+lr,\qquad l\in\mathbb Z .
+\end{equation}
+For $m\ge0$ the unique minimizing shape is $(\lambda_m,\varnothing)$.
+Its first row has length $m$, followed by two rows of each positive
+length $m-r,m-2r,\ldots$. Thus $\lambda_{m+r}$ prepends the two rows
+$m+r,m$ to $\lambda_m$, including the case $m=0$ with a zero row omitted.
+The constant-term division cannot change its coefficient since lower
+winding at the same $m$ is absent.
+
+For details of the comparison of weights let $L_j=m-rj$ run over its
+positive lengths and put $d_j=\min(r,L_j)$. The drop $d_j$ is at
+row $2j$ in zero-based indexing. On inserting the two rows the ratio
+of the first-color self factors is
+\begin{align*}
+ &\prod_{s=1}^r h(Q^{-s})\!
+ \prod_{j:L_j>0}\prod_{v=0}^{d_j-1}
+ h(Q^{-r(j+1)-d_j+v}\kappa^{2(j+1)})
+ h(Q^{rj+v}\kappa^{-2(j+1)})
+   =\beta^m\prod_{s=1}^r h(Q^{-s}).
+\end{align*}
+Indeed for the old drop $d_j$ the partners in the first self product
+have even indices $0,2,\ldots,2j$, and those in the second have odd
+indices $1,3,\ldots,2j-1$. Moving this drop to $2j+2$ adds precisely
+the end partners shown. Pair $v$ in the first factor with $d_j-1-v$
+in the second and use $h(v)h(1/(\beta v))=\beta$.
+For the mixed products the new and old factors have a regular nonzero
+ratio at generic framing. At $\kappa=1$ this ratio is
+\[
+ \prod_{s=1}^{m+r}h(aQ^{-s})\prod_{s=0}^{m-1}h(a^{-1}Q^s)
+       =\beta^m\prod_{s=1}^r h(aQ^{-s}).
+\]
+In fact the new top drop gives the arguments $aQ^{-s}$ for
+$m+1\le s\le m+r$. Each old drop adds one mixed partner of each
+orientation, with exponents $-L_j+v$ and $L_j-d_j+v$,
+$0\le v<d_j$. The $2m+r$ additional boxes carry the factor
+$\beta^{-2m-r}$. Combining these three results gives precisely
+$c_r(a)$ per translation and proves \eqref{eq:ers-laumon-integer-edge}
+for $m\ge0$. Exchanging the two colors gives the negative exponents,
+since the same elementary pairing gives
+$c_{r-i}(a^{-1})=c_i(a)/c_r(a)$.
+
+This matches the leading coefficient of every Fourier mode of the
+particle theta section in \eqref{eq:ers-integer-resonance}:
+at $p=0$ its coefficients are $c_0,\ldots,c_r$ with $\mu(0)=c_r$.
+On the interior the shape bijection alone does not transport the
+weights by a common factor. For example, at $r=1$ the pair $((1),(1))$
+maps to $((1,1,1),\varnothing)$. The former weight is regular and the
+latter has a pole at $\kappa=1$ at generic framing. The pair
+$((1,1),\varnothing)$ maps to $((2,1),\varnothing)$, changing a
+singular weight into a regular one. Therefore an extension from the
+boundary would require cancellation between different fixed points.
+Even on this sequence interpolation is legitimate for each fixed
+$(k,m)$ using the unscaled Laurent-polynomial bound. The long one-row
+factor used for the stable range vanishes on this specialization and
+must not be divided out there.
+
+
+\paragraph{Finite-root evaluations from the Ext commutator.}
+The evaluations at the untranslated root of the opposite grid can
+also be proved in the affine Laumon module. Use the torus convention
+of the Ext calculation above, with $h^2=Q$. To specialize to $t=Q^{-r}$
+take Negu\c{t}'s mass index $-r-1$. For a fixed second cyclic degree
+$k$ and $0\le d\le r$ form the weighted diagonal trace
+\[
+ C_d(z)=\sum_{n\ge0} z^{n-k}
+ \operatorname{Tr}_{(n,k)}(e_1^d A_{-r-1}).
+\]
+The trace here means the projection back to $(n,k)$ before taking
+the trace. In particular $C_0$ is the raw winding-$k$ polynomial.
+Each $C_d$ is a Laurent polynomial, also at finite $\kappa$.
+Indeed, in a diagonal term the sequence of $d$ elementary Hecke
+modifications after the Ext matrix entry adds precisely $d$ boxes.
+If $M,L$ denote the first diagrams before and after the Ext entry,
+respectively, then $L\subseteq M$ and $0\le M_0-L_0\le d$,
+using zero-based row indices. This follows from the flag inclusion
+in the Hecke correspondence, which is inclusion of the associated
+monomial ideals on fixed points. For $n$ large at fixed $k$ one has
+$M_0\ge n-k$ and $L_1\le k$. The exponent interval
+$[L_1-M_0,L_0-1-M_0]$ in the Ext bundle therefore contains
+$-r-1$. Its Euler factor at this mass vanishes. Hence the diagonal
+trace has finite support in $n$.
+
+Put $\zeta=h^{-r}u_1/u_2$ and $c_d=Q^d\zeta^{-2}$.
+Multiplying the simple-root commutator
+\cite[(2.57)]{QEllNegut} on the left by $e_1^d$ and taking these
+traces gives, for $d<r$,
+\[
+ (1-z^{-1})(h-h^{-1}) C_{d+1}(z)
+     = h^{-d}\zeta\,C_d(Qz)-h^d\zeta^{-1}C_d(z/Q).
+\]
+The $z^{-1}$ arises by cycling one $e_1$ to the left.
+In the Cartan term the intermediate first degree is $n-d$, giving
+the factor $h^{-d}$. All reindexings involve finite traces.
+At $z=1$ this implies $C_d(Q)=c_d C_d(Q^{-1})$ for $d<r$.
+More generally compare the recurrence at $z=Q^j$ and $Q^{-j}$.
+Since $c_{d+1}=Qc_d$, the evaluation at $j$ for $C_{d+1}$
+and the one at $j-1$ for $C_d$ imply the one at $j+1$ for $C_d$.
+Starting with $j=1$ gives
+\[
+ C_0(Q^j)=\big(aQ^r/\kappa\big)^j C_0(Q^{-j}),
+ \qquad 1\le j\le r .
+\]
+These identities hold in every winding before constant-term
+division. The scalar division preserves them. The finite Laurent
+support established above allows passage to the stationary limit,
+giving the second equation of \eqref{eq:ers-integer-resonance} for
+the ungauged Laumon wave on the opposite grid.
+
+\paragraph{A sufficient family of evaluation identities.}
+The parabolic support bound gives a way of reconstructing the
+opposite-grid wave without assuming a theta transformation law for it.
+For a formal series $f$ with that support, suppose that
+\begin{equation}\label{eq:ers-all-affine-evaluations}
+ f(p^hQ^j)=\big(aQ^{r-2rh}\big)^j f(p^hQ^{-j})
+ \qquad (h\in\mathbb Z,\ 1\le j\le r).
+\end{equation}
+Both sides are well-defined Laurent series in $p$. The contributions
+to a fixed coefficient have $k+hm$ fixed and
+$k\ge k_{\min}(m)$, which allows only finitely many $m$.
+The particle theta section satisfies all these identities by
+\eqref{eq:ers-integer-resonance}.
+
+In fact \eqref{eq:ers-all-affine-evaluations} and the normalization
+$f_{k,0}=\delta_{k,0}$ determine every coefficient.
+Compare two such series and induct on $d=k-k_{\min}(m)$.
+For any $h$, the minimum of $k_{\min}(m)+hm$ is achieved on the $r+1$
+consecutive integers from $m_0=-hr$ to $m_0+r$. Take the coefficient
+of $p^{d+\min_m(k_{\min}(m)+hm)}$ in \eqref{eq:ers-all-affine-evaluations}.
+All terms outside that interval agree by induction, since their
+depth is strictly smaller. For the differences at the $r+1$ positions
+of the interval the $r$ homogeneous equations have columns proportional,
+by row scaling independent of the column, to
+\[
+ \big(Q^{jn}-c^jQ^{-jn}\big)_{1\le j\le r},
+ \qquad m=m_0+n,\quad 0\le n\le r,\quad c=aQ^r .
+\]
+Indeed $aQ^{r-2rh}=cQ^{2m_0}$. Omitting either endpoint leaves an
+invertible Vandermonde matrix as above. At $m=0$ the difference
+vanishes by normalization. Propagate first through the intervals on
+either side of zero and then through all their neighbors, using the
+shared endpoint at each step. This proves equality at depth $d$ and
+completes the induction.
+
+Formula \eqref{eq:ers-all-affine-evaluations} is thus a sufficient
+geometric target, including all boundary modes. The finite-root
+relations at $h=0$ and their color exchange at $h=1$ leave the other
+intervals to be determined. We have not derived the family at general
+$h$ from the fixed-point formula.
+There is evidence for the stronger version at finite rotation:
+in the unnormalized sum replace $aQ^{r-2rh}$ by
+$(aQ^r/\kappa)(\kappa Q^{-r})^{2h}$. At $Q=2/3$, $a=7/5$,
+$\kappa=5/4$ the ancillary calculation verifies this directly from
+the diagram weights for $r=1,2$, $-2\le h\le3$, and the first four
+powers after shifting the lowest power of $p$ to zero. The charge
+translation above enumerates every contributing shape in these
+finite tests. We do not assume a reflection identity for individual
+fixed-point contributions.

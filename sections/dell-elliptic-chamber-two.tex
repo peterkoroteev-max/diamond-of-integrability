@@ -1,0 +1,110 @@
+\subsubsection{The two-particle chamber wave and the stationary series}
+\label{sec:dell-two-particle-chamber-wave}
+For two particles write $y=x_1/x_2=X_2/X_1$ in the reversed flag,
+so that the cyclic degrees are $y$ and $p/y$. Remove the leading
+character with shift weights $(s_2,s_1/t)$ in the KS order. For use
+in the recursion put
+\[
+ A_j(u)=\sum_{n_1+n_2=j}\omega^{d(n)}s_2^{n_1}s_1^{n_2}u^{n_1-n_2}.
+\]
+Let $F$ be the stripped wave, normalized by $\operatorname{CT}_y F=1$.
+After multiplication on the left by $\Theta_p(y)$, the coefficient
+equation for $D_1 F=E D_0 F$ in this frame is
+\begin{equation}\label{eq:dell-genus-chamber-recurrence}
+ \sum_{k\in\mathbb Z}(-1)^k p^{k(k-1)/2}
+ \bigl(A_1-E A_0\bigr)\bigl(Q^m(t/Q)^k\bigr)
+ [y^{m-k}]F=0,\qquad m\in\mathbb Z.
+\end{equation}
+Indeed the theta multiplier contributes $y^k t^{(n_1-n_2)k}$
+and the shift on the input contributes $Q^{(n_1-n_2)(m-k)}$.
+The scalar $E$ can itself depend on $p$. The other modes follow
+from the central simultaneous shift and the Fourier recurrence.
+
+\begin{proposition}\label{prop:dell-unique-chamber}
+At a generic spectral ratio there is a unique solution $(F,E)$ of
+\eqref{eq:dell-genus-chamber-recurrence} in this normalized formal
+chamber, to all orders in both elliptic parameters.
+\end{proposition}
+\begin{proof}
+Order the monomials $y^a(p/y)^b$ by $a+b$. The $k$th theta monomial
+adds $\bigl(k(k+1)/2,k(k-1)/2\bigr)$ to $(a,b)$, which strictly raises
+the total degree unless $k=0$. At $(0,0)$ the equation gives
+$E|_{p=0}=A_1(1)/A_0(1)$. For $m=a-b\ne0$ the multiplier on the
+unknown coefficient of $F$ has constant term at $\omega=0$
+\[
+ (Q^m-1)(s_2-Q^{-m}s_1).
+\]
+It is a unit at generic framing and $Q$. For $a=b>0$ the coefficient
+of $F$ is zero by normalization. The multiplier on the new energy
+coefficient is $-A_0(1)$, whose constant term after the minus sign is $-1$. All other terms have already been determined. This proves
+existence and uniqueness recursively.
+\end{proof}
+The recurrence determines the particle wave without reference to a
+moduli space. Theorem~\ref{thm:dell-rank-two-laumon} identifies its off-diagonal
+coefficients with the stationary limits of the full-flag elliptic genera.
+
+\paragraph{All position windings to first order in the coupling at $t=1$.}
+Write $\theta=\Theta_\omega$, with $\theta'(1)$ the derivative with
+respect to its argument. For $a\ne b$ in $\{1,2\}$ put
+\[
+ B_M(a,b)=\frac{\theta'(1)}{\theta(Q^M)}
+           \frac{\theta(s_a/s_b)}{\theta(Q^{-M}s_a/s_b)} .
+\]
+\begin{proposition}\label{prop:dell-laumon-linear}
+At fixed $s_1,s_2$, modulo $(t-1)^2$, the position-constant-normalized
+stationary elliptic genus and the stripped particle wave both equal
+\[
+ 1+(t-1)\sum_{M\ge1}
+  \frac{B_M(1,2)y^M+B_M(2,1)(p/y)^M}{1-p^M}.
+\]
+In this quotient $E=A_1(1)/A_0(1)$, with no restriction on either
+elliptic degree.
+\end{proposition}
+\begin{proof}
+At each fixed cyclic bidegree and $\omega$-degree the localization
+coefficients before the stationary limit are Laurent polynomials in
+$\beta$ with denominators independent of $t$. This property persists
+after division by the position-constant series since its empty
+coefficient is one. Thus the coefficientwise cancellation of stationary
+poles at generic $t$ also permits specialization and differentiation
+at $t=1$.
+
+Each positive row drop supplies a zero $\theta(1/t)$. To first order
+only one rectangle of width $M$ and height $L$ survives. For a block
+of initial weight $C$ the products at $t=1$ telescope to
+$R(C)=\theta(Q^M C)/\theta(C)$. The interior blocks pair to
+$R(C)R(Q^{-M}/C)=Q^M$ by theta inversion. In the exceptional
+self block the linear coefficient is $-\theta'(1)/\theta(Q^{-M})$.
+The last block and the scalar per box are as in the rectangle calculation
+of Proposition~\ref{prop:ers-laumon-linearized}. For odd $L$, after
+multiplication by $Q^{-ML}$ the result is $B_M(a,b)$ with $b$ the
+other color. The position-constant term removes every even height.
+Summing the heights $L=2j+1$ gives the asserted denominator.
+
+For the particle calculation the stripped position factor in a summand
+of shift difference $h=n_1-n_2$ is
+$\Theta_p(t^h y)/\Theta_p(y)$. Its first variation at $t=1$ on $1$ is
+$h\,y\partial_y\log\Theta_p(y)$, where
+\[
+ y\partial_y\log\Theta_p(y)
+ =-\sum_{M\ge1}\frac{y^M-(p/y)^M}{1-p^M}.
+\]
+The free pencil is diagonal in $y^m$. Its diagonal gap is independent
+of $p$. There is no constant term in the variation, so the first
+variation of $E$ vanishes. Each positive Fourier amplitude is its
+$p=0$ value multiplied by $1/(1-p^M)$. To identify that value, at
+$p=0$ the one-row recursion gives successive coefficients in ratio
+\[
+ \beta^{-1}
+ \frac{\theta(\beta Q^{-m})\theta(\beta Q^{-m}s_1/s_2)}
+      {\theta(Q^{-m})\theta(Q^{-m}s_1/s_2)},\qquad m\ge1 ,
+\]
+as in \cite[(4.17), version 3]{KS}. This follows also by factoring
+$A_1(u)-E|_{p=0} A_0(u)$ into the two theta factors with zeros
+$1,s_1/s_2$. Differentiating the triangular recursion at $t=1$
+gives the positive rectangular coefficient already computed. For
+the negative modes interchange the two framings. Indeed
+$A_j(u;s_2,s_1)=A_j(1/u;s_1,s_2)$, so the free gaps are interchanged
+and the forcing changes sign through $h\mapsto-h$. This accounts for
+the coefficient of $(p/y)^M$ and completes the proof.
+\end{proof}

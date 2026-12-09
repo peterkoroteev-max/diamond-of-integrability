@@ -1,0 +1,13 @@
+{
+  "relative_or_absolute_errors": {
+    "theta_automorphy": 3.1184972356423753e-16,
+    "rho_telescope": 5.257822376759729e-16,
+    "scalar_elimination": 4.440892098500626e-16,
+    "Desnanot_Jacobi_j1": 5.561946577567963e-17,
+    "Desnanot_Jacobi_j2": 3.656318114310038e-17,
+    "theta_Vandermonde_N3": 3.330770716278224e-16,
+    "top_Wronskian_automorphy": 1.1141671253715303e-15
+  },
+  "tolerance": 1e-10,
+  "all_pass": true
+}

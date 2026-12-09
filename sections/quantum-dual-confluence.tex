@@ -1,0 +1,85 @@
+\paragraph{The additive limit of the normalized commutator.}
+Put $H_r=C_0^{-1}C_r$ in this section. Shifting every $n_a$ by one
+preserves the additive Vandermonde ratio and gives
+$C_{r+N}=\omega^r(\prod_aU_a)C_r$. The simultaneous shift is
+central. Thus in rank two the normalized modes commute at every
+coupling and to every order, with just one relative Hamiltonian.
+
+\begin{corollary}\label{cor:dual-cm-ordered}
+At generic positions and arbitrary $g,h$, the full difference
+operators at oval~4 obey
+\[
+ [H_r,H_s]=0\qquad (N\geq1).
+\]
+\end{corollary}
+\begin{proof}
+Use $x_i=e^{\epsilon c_i}$, $t=e^{\epsilon g}$,
+$Q=e^{\epsilon h}$. After any preceding shifts $a$, the next
+coefficient is regular at $\epsilon=0$ as a meromorphic function
+of the $c_i$. Its value there is
+\[
+ \frac{\Delta(c+ha+gn)}{\Delta(c+ha)} .
+\]
+The shifts are exactly $U^n$ for every $\epsilon$. At each fixed
+order in $\omega$ there are finitely many words in
+$D_rD_0^{-1}D_s$ because $D_0=1+O(\omega)$. Its specialization
+is therefore $C_rC_0^{-1}C_s$, in the same operator order.
+Thus specialization preserves products, zero-mode inverses and
+commutators. Theorem~\ref{thm:dual-all-rank-pieri} gives the multiplicative
+operator identity in every rank. At each order it is a rational
+identity in $Q,t,x_i$, so it specializes along the stated path for
+arbitrary $g,h$ at generic $c_i$. At $h=0$ the shifts are the identity
+and commutativity also follows directly.
+\end{proof}
+For three particles, the direct additive calculation in the ancillary
+files independently verifies the commutator through order five in
+$\omega$. At that order it checks
+$25$ orbits of shifts and the full cleared polynomials in the two
+position differences and the coupling.
+
+The direct block argument of
+Proposition~\ref{prop:dell-coupling-rank-reduction} gives a further
+check. After conjugation by $\Delta(c)$ its pair factor is
+\[
+ 1+(g-h)\frac{n_i-n_j}{c_i-c_j+h(n_i-n_j)} .
+\]
+Around $g=0$ the unconjugated current has denominator $c_i-c_j$.
+Setting interblock parameters to zero factors either current. The
+rank-four commutator therefore checks independently all terms of
+degree at most three about $g=h$ and $g=0$, in every rank and
+without truncation in $\omega$.
+
+\paragraph{The Fourier representation and its three-particle determinant.}
+Corollary~\ref{cor:dual-cm-ordered} has a differential realization
+in every rank. Take $h\ne0$ and realize
+$c_i=-h\partial_{u_i}$, $U_i=e^{u_i}$, which preserves
+$U_i c_i=(c_i+h)U_i$. Set $f_i=\Theta_\omega(ze^{u_i})$ and
+$\alpha=1-g/h$. Before division by $\Delta(c)$ the column with
+staircase power $j$ in \eqref{eq:qup-dualcm} has entries
+\[
+ (-h)^j\sum_{l=0}^j\binom jl\alpha^l f_i^{(l)}\partial_{u_i}^{\,j-l}.
+\]
+Indeed $(c_i+gn)^j U_i^n$ becomes
+$(-h)^j e^{nu_i}(\partial_{u_i}+\alpha n)^j$.
+In rank three write $A(z)=\Delta(c)\mathcal C_{\omega,g,h}(z)$,
+$A_0=[z^0]A(z)$. On a chart where the powers of $f_i$ are defined,
+the reversed staircase gives
+\[
+ A(z)=h^3\Bigl(\prod_i f_i^{1-\alpha}\Bigr)
+ \det_{1\le i\le3}
+ \left[\,1,\ \partial_{u_i},\
+ \partial_{u_i}^2+\alpha(\alpha-1)\partial_{u_i}^2\log f_i\,\right]
+ \Bigl(\prod_i f_i^\alpha\Bigr).
+\]
+Each determinant term uses one entry from each row. Expanding the
+right multiplication by $f_i^\alpha$ recovers the three columns
+above. The last potential is a translate of the negative Weierstrass
+$\wp$ function times $\alpha(\alpha-1)$, up to a constant that drops
+out of the determinant. The resulting Fourier identity is
+\[
+ A(z)A_0^{-1}A(w)=A(w)A_0^{-1}A(z).
+\]
+Here the algebra is localized at the image of $\Delta(c)$, so
+$A_0^{-1}$ exists formally in $\omega$. The two outside multiplication
+operators depend on the spectral argument. Both enter the Fourier
+identity, along with the inverse zero mode.

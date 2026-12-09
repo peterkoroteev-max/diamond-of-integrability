@@ -1,0 +1,66 @@
+\subsubsection{Quantum commutativity at \(t=q_{\rm s}\)}
+\label{sec:dell-equal-shift}
+Let $Q=q_{\rm s}$ be the quantum shift, independent of $p$ and $\omega$.
+On the multiplicative position cover write
+\[
+ \Delta_p(x)=\prod_{a<b}(-x_b)\Theta_p(x_a/x_b).
+\]
+The factor $-x_b$ fixes the monic normalization $\Delta_0(x)=\Delta(x)$.
+For an integer vector $n$ let $t^n x=(t^{n_a}x_a)_a$. At every coupling
+the coefficient $F(n;x)$ in \eqref{eq:qup-dell-current} is exactly
+$\Delta_p(t^n x)/\Delta_p(x)$. We work away from its poles and read
+the mode expansions coefficientwise in $\omega$.
+
+\begin{theorem}\label{thm:dell-quantum-equal-shift}
+At $t=Q$ the full quantum DELL current satisfies
+\begin{equation}\label{eq:dell-equal-shift-conjugation}
+ \mathcal D_{p,\omega}(z)=
+ \Delta_p(x)^{-1}\left(\prod_{a=1}^N\Theta_\omega(zT_a)\right)\Delta_p(x).
+\end{equation}
+For every $N$ all its modes $D_r$ commute. The normalized Hamiltonians
+$H_r=D_0^{-1}D_r$ commute as well, with both elliptic parameters present.
+The assertion for the normalized Hamiltonians applies also in the
+original KS frame \eqref{eq:qup-dell-gauge}.
+\end{theorem}
+\begin{proof}
+At $t=Q$ the numerator of $F(n;x)$ is $T^n\Delta_p(x)$. Thus the
+entire weighted translation $F(n;x)T^n$ is the conjugate of $T^n$ by
+the same multiplication operator for every positive or negative shift.
+Summing in the independent indices $n_a$ gives
+\eqref{eq:dell-equal-shift-conjugation}. The Laurent coefficients of
+the product belong to the commutative algebra of constant-coefficient
+translations completed in $\omega$. The constant mode is $1+O(\omega)$,
+so its inverse belongs to that algebra. In the original frame the common
+left factor cancels in each quotient, leaving only a scalar per mode.
+\end{proof}
+
+For example, for distinct integers $\ell_1,\ldots,\ell_N$ the symmetric
+meromorphic function
+\[
+ \Psi_\ell(x)=\frac{\det[x_a^{\ell_b}]_{a,b=1}^N}{\Delta_p(x)}
+\]
+has scalar current $\prod_b\Theta_\omega(zQ^{\ell_b})$. Each term of
+the alternant has the same unordered set of shift eigenvalues.
+The normalized energies are the signed modes of this scalar current
+divided by its constant mode. The total shift acts by
+$Q^{\sum_b\ell_b-\binom N2}$ on the quotient. These formulas give
+states on the cover. A Hilbert space or period condition can impose
+further restrictions on them. At $\omega=0$ the conjugation reduces
+to that for ordinary eRS, and at $p=0$ the determinant quotient
+is the usual Schur character for $\ell_b=\lambda_b+N-b$.
+
+The same conjugation in two sets of variables also gives a scalar
+bispectral kernel at this coupling. On compatible logarithmic covers,
+take $Q\ne1$ and set
+\begin{equation}\label{eq:dell-full-schur-kernel}
+ \Psi(x,a)=\frac{\det[\exp(\log x_i\,\log a_j/\log Q)]_{i,j=1}^N}
+                  {\Delta_p(x)\Delta_\omega(a)} .
+\end{equation}
+After shifting an $x_i$ by $Q$, each term of the determinant gains its
+assigned $a_j$. Shifting an $a_j$ gives the assigned $x_i$.
+Consequently $\mathcal D^{(x)}_{p,\omega}(z)$ has scalar current
+$\prod_i\Theta_\omega(za_i)$ on this wave, and
+$\mathcal D^{(a)}_{\omega,p}(z)$ has scalar current
+$\prod_i\Theta_p(zx_i)$. This exchanges both elliptic parameters in
+arbitrary rank at $t=Q$. It gives no extension to a fixed nonzero
+classical interaction as $Q\to1$.

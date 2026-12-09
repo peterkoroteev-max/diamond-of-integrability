@@ -1,0 +1,80 @@
+\paragraph{A scalar theta equation at \(t=Q^{-1}\).}
+\begin{lemma}\label{lem:dell-integer-scalar-equation}
+At $r=1$ the particle wave has coefficients $f_m=p^{d_m}\mu^m$,
+where $d_m=m(m-1)/2$. The multiplier is the unique formal solution of
+\begin{equation}\label{eq:dell-one-gap-scalar}
+ \sum_{h\in\mathbb Z}p^{d_h}(Q\mu)^{-h}
+                       \Theta_\omega(aQ^{2h-1})=0,\qquad
+ \mu(0)=-\frac{\Theta_\omega(aQ)}{Q\Theta_\omega(a/Q)} .
+\end{equation}
+\end{lemma}
+\begin{proof}
+To eliminate the spectral zero from the two representative equations,
+take the determinant of $J_1$ and $J_0$ with the kernel $\Delta$ in
+\eqref{eq:dell-winding-determinant}. Their respective summands are
+\[
+ (-1)^j p^{j(j-1)}\mu^{1-j}F_Z(Q^{1-2j}),\qquad
+ (-1)^l p^{l^2}\mu^{-l}F_Z(Q^{-2l}).
+\]
+Put $h=j+l$ and $d=j-l$. Their parities agree. The summand of the
+determinant is
+\[
+ (-1)^h\mu^{1-h}p^{d_h+d_d}Q^{d-h}
+   \Theta_\omega(Q^{1-2d})\Theta_\omega(aQ^{2h-1}).
+\]
+Under $d\mapsto1-d$ the factor
+$p^{d_d}Q^d\Theta_\omega(Q^{1-2d})$ changes sign by theta inversion.
+The odd $d$ sum is the negative of the even $d$ sum. This cancels
+the parity sign of $h$. The common even sum has vacuum value
+$\Theta_\omega(Q)$, a unit at generic $Q$, which proves
+\eqref{eq:dell-one-gap-scalar}. Its vacuum equation contains only
+$h=0,1$ and has a simple root. Equivalently, expanding the second
+theta function gives the double series, up to an invertible factor,
+\[
+ \sum_{h,n\in\mathbb Z}(-1)^n p^{d_h}\omega^{d_n}
+          (Q\mu)^{-h}(a/Q)^nQ^{2hn}=0 .
+\]
+
+\end{proof}
+
+Changing $h$ to $1-m$ in \eqref{eq:dell-one-gap-scalar} gives a
+linear identity in the position coefficients,
+\begin{equation}\label{eq:dell-one-gap-linear}
+ \sum_{m\in\mathbb Z} Q^m\Theta_\omega(aQ^{1-2m}) f_m=0 .
+\end{equation}
+The parabolic support makes this a finite sum at every winding. At
+$\omega=0$ it reads $f(Q)=aQ f(Q^{-1})$. For generic $\omega$
+its Fourier expansion involves $f(Q^{1-2n})$ for every integer $n$.
+
+\paragraph{The translated evaluations.}
+At $t=Q^{-1}$ one can characterize the particle wave by linear
+equations without a multiplier. For a series with
+$[p^k]f_m=0$ whenever $k<d_m$, and with $f_0=1$, the full set of tests is
+\begin{equation}\label{eq:dell-one-gap-affine-tests}
+ \sum_{m\in\mathbb Z} p^{hm}Q^m
+          \Theta_\omega(aQ^{1-2h-2m}) f_m=0
+              \qquad(h\in\mathbb Z).
+\end{equation}
+The negative powers of $p$ are bounded below for each fixed $h$.
+For the particle solution, reindex by $m+h$ and use
+$p^{hm} f_m=\mu^{-h}p^{-d_h} f_{m+h}$ to reduce every test to
+\eqref{eq:dell-one-gap-linear}. Conversely, compare two solutions by
+induction on $d=k-d_m$. At the power
+$p^{d+\min_m(d_m+hm)}$ the two consecutive modes $m=-h,1-h$
+are the only ones that can differ at depth $d$. Every other mode
+contributes a coefficient at smaller depth. Denote by $e_m$ the
+difference of the coefficients at depth $d$. The test gives
+\[
+ \Theta_\omega(aQ)e_{-h}
+        + Q\Theta_\omega(a/Q)e_{1-h}=0 .
+\]
+Thus $e_{m+1}=\mu(0)e_m$ for all $m$. The position-constant
+normalization gives $e_0=0$, and the vacuum unit $\mu(0)$ gives
+equality for every $m$. Theorem~\ref{thm:dell-one-gap-geometric-wave}
+below identifies the stationary geometric series with this solution.
+If the left side is denoted by $A_h(a)$, color exchange and theta
+inversion give
+\[
+                A_{1-h}(a^{-1})=-a^{-1}Q^{2h-1}A_h(a).
+\]
+The unshifted test therefore gives its neighbor $h=1$.

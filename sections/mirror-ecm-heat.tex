@@ -1,0 +1,159 @@
+\subsubsection{The elliptic Calogero-Moser heat equation in the spectral labels}
+\label{sec:mirror-ecm-heat}
+The interlacing integral gives an equation in the labels in every rank.
+Let $h>0$, $k=g/h>0$, $m=k-1$, and use the normalized odd theta factor
+$T(x)=x b(x)$ of Section~\ref{sec:oval-four-joint-wave}. In this paragraph write
+$L=T'/T$ and $C=T'''(0)/3$, so that $T'(0)=1$. In the additive label
+coordinate the periods of the Weierstrass function form the zero lattice of $T$, generated
+by $2\pi i/h$ and $-(\log\omega)/h$. Its Laurent expansion and theta
+quasiperiodicity give $L'(x)=-\wp(x)+C$.
+Hence, in units with kinetic coefficient $-1/2$, the Hamiltonian
+\[
+ -\tfrac12\sum_{i=1}^r\partial_{a_i}^2
+       -k(k-1)\sum_{i<j} L'(a_i-a_j)
+\]
+is the quadratic operator of \eqref{eq:quantum-ecm-H} on this lattice,
+up to the scalar $-\binom r2 k(k-1)C$. Explicitly, take
+$z_i=-ha_i/(2\pi i)$, $e^{2\pi i\tau}=\omega$, and $g/\hbar=k$
+in \eqref{eq:quantum-ecm-H}. Multiplying that operator by
+$(-h/(2\pi i\hbar))^2$ and subtracting $\binom r2 k(k-1)C$ gives the label operator above.
+
+\begin{theorem}\label{thm:mirror-ecm-heat}
+For strictly ordered real $A=(a_1,\ldots,a_N)$ and sufficiently small
+$|\omega|$, put
+\[
+ \Psi_N(A;c)=\Delta(A)^k F_N(A;c)
+      =\Delta(A)^k F_N(A;0)\Phi_A(c).
+\]
+Then the following identity holds for all $c\in\mathbb C^N$.
+\begin{equation}\label{eq:mirror-ecm-heat}
+ \left[-\tfrac12\sum_i\partial_{a_i}^2
+       -k(k-1)\sum_{i<j}L'(a_i-a_j)
+       -(k-1)h^2\omega\partial_\omega\right]\Psi_N
+    =-\tfrac12\sum_i c_i^2\,\Psi_N .
+\end{equation}
+In particular the equation holds coefficientwise in $\omega$.
+\end{theorem}
+
+\begin{proof}
+Write $H_r$ for the displayed $r$-particle Hamiltonian and
+$D=\omega\partial_\omega$. At a link $B\prec A$ of lengths $r-1,r$,
+the Vandermondes in the Dixon-Anderson density and the factors in
+\eqref{eq:oval-four-branch-tilt} cancel to give the recursion
+\[
+ \Psi_r(A;c)
+ =\frac{\Gamma(rk)}{\Gamma(k)^r}\!
+  \int_{B\prec A} e^{-c_1(|A|-|B|)}\mathcal K(A,B)
+       \Psi_{r-1}(B;c_2,\ldots,c_r)\,dB ,
+\]
+where
+\[
+ \mathcal K(A,B)=
+ \left[
+ \frac{\prod_{i,j}T(|a_i-b_j|)}
+ {\prod_{i<j}T(a_i-a_j)\prod_{i<j}T(b_i-b_j)}
+ \right]^m .
+\]
+Complex powers use the branch continued from $\omega=0$.
+The kernel identity for successive ranks is a specialization of
+the elliptic source identity \cite{MirrorLangmannKernel}. Related
+integral constructions for the nonstationary elliptic Calogero-Sutherland
+equation appear in \cite{MirrorAtaiLangmann}. In the present normalization
+the identity reads
+\begin{equation}\label{eq:mirror-ecm-heat-kernel}
+ \bigl(H_r(A)-H_{r-1}(B)-m h^2D\bigr)\mathcal K(A,B)=0 .
+\end{equation}
+Combine the entries of $A,B$ into variables $z_i$, with charges $\sigma_i=1$
+on $A$ and $-1$ on $B$. On the interior, logarithmic differentiation
+of the kernel gives
+$\partial_i\log\mathcal K=-m\sigma_i\sum_{j\ne i}\sigma_j L(z_i-z_j)$.
+Use two theta identities. The Fourier series of $e^{hx/2}\Theta_\omega(e^{-hx})$,
+divided by its derivative at zero, gives
+\[
+ T''(x)/T(x)=2h^2D\log T(x)+3C .
+\]
+For three distinct indices write $L_{ij}=L(z_i-z_j)$. The Weierstrass
+addition formula $(\zeta(u)+\zeta(v)-\zeta(u+v))^2
+=\wp(u)+\wp(v)+\wp(u+v)$, with $L(x)=\zeta(x)+Cx$, gives
+\[
+ 2\bigl(L_{ij}L_{i\ell}+L_{ji}L_{j\ell}+L_{\ell i}L_{\ell j}\bigr)
+ =\sum_{\{d,e\}\subset\{i,j,\ell\}}
+      \left(\frac{T''(z_d-z_e)}{T(z_d-z_e)}-C\right).
+\]
+In the sum $\sum_i\sigma_i\partial_i^2\mathcal K/\mathcal K$,
+this replaces each product involving three indices by pair terms.
+With $M=\sum_i\sigma_i$, the coefficient of $T''/T$ for the
+pair $i,j$ is $m^2 M\sigma_i\sigma_j$, and that of $L'$ is
+$-k m(\sigma_i+\sigma_j)$. Substitution of the heat identity leaves
+a scalar $m^2 C M(M^2-1)$. Here $M=1$, so the scalar vanishes and
+the modulus term is $-2m h^2D\log\mathcal K$.
+This proves \eqref{eq:mirror-ecm-heat-kernel}.
+
+We justify differentiation and integration by parts first for real $k>3$.
+On a bounded interlacing region let $\delta$ be the smallest gap
+between successive entries of the merged row. The expression inside
+the power in $\mathcal K$ is $O(\delta)$, uniformly up to simultaneous
+collisions. To see this, replace each $T(x)$ by $x$ for the estimate
+(their ratio is bounded above and away from zero). Each distance in the
+merged row is comparable to the largest consecutive gap it contains.
+Split the row recursively at its largest gap. The exponent of that gap
+from pairs across a split is minus the product of the two sums of
+charges on either side of the split. The charges alternate, so this
+exponent is zero or one. A cluster consisting only of minimum gaps
+contains a two-point split, contributing one power of $\delta$.
+The remaining factors are bounded. Logarithmic derivatives of order
+$j=1,2$ cost at most $O(\delta^{-j})$.
+Thus $\mathcal K$ and its first two derivatives extend by zero
+continuously across the boundary for $m>2$. The same estimates apply
+to every link in the finite array. At a fixed compact set of top rows
+all integration variables then lie in a common bounded set.
+The terms involving inverse-square potentials are locally integrable
+by the same bound. These observations allow derivatives to pass under
+the integrals and give integration by parts without boundary terms.
+
+The kernel is invariant under simultaneous translation of the two
+rows, hence $\sum_i\partial_{a_i}\mathcal K=-\sum_j\partial_{b_j}\mathcal K$.
+Using this equality on differentiating the exponential, and integrating
+by parts in $B$, gives for the integral operator $J_r(c_1)$ above
+\[
+ (H_r-m h^2D)J_r(c_1)f
+    =J_r(c_1)(H_{r-1}-m h^2D)f
+       -\tfrac12 c_1^2 J_r(c_1)f .
+\]
+The two occurrences of $D$ implement the product rule on the kernel
+and the input. Starting with $e^{-a c}$ gives
+\eqref{eq:mirror-ecm-heat} by induction.
+
+Finally, pair the identity with a smooth test function supported on
+strictly ordered top rows. Both sides are holomorphic in $k$ for
+$\operatorname{Re} k>0$. Indeed, on compact parameter sets the product
+of link weights is bounded in absolute value by a constant times the
+real weight at a fixed $0<k_0\le\operatorname{Re} k$: the ratios
+of $T(x)$ to $x$ are bounded on the integration region, and the
+ratios of products of distances at each link are bounded by the preceding
+gap estimate. The dominating integral is finite, uniformly on this
+support, by the Dixon-Anderson normalization. The same argument on
+a smaller disk in $\omega$ applies to its derivatives by Cauchy's
+formula. Continuation proves the distributional identity for every
+real $k>0$. It holds classically in the interior: the wave and all
+its modulus derivatives are locally bounded, and applying interior
+elliptic regularity to the identity and its modulus derivatives
+successively gives smoothness in the top labels.
+\end{proof}
+
+For two particles let $x=a_1-a_2$, $s=c_1-c_2$ and remove the center
+factor $e^{-(a_1+a_2)(c_1+c_2)/2}$ from $\Psi_2$. Denote the
+remaining wave by $\psi(x;s)$. Its equation is
+\[
+ \left[-\partial_x^2-k(k-1)L'(x)
+       -(k-1)h^2\omega\partial_\omega\right]\psi
+       =-\tfrac14s^2\psi .
+\]
+At $k=1$ the heat term and the potential vanish for every $\omega$.
+In every rank $\Psi_N$ is then proportional, by a factor independent
+of $A$, to $\det[e^{-a_i c_j}]$ at distinct $c_j$ and the normalized
+wave extends to coincident $c_j$ by taking limits. At $\omega=0$ the
+wave is holomorphic in $\omega$, so $D\Psi_N$ vanishes there for every
+$k>0$. Since $-L'(x)=(h/2)^2/\sinh^2(hx/2)$ on that boundary,
+\eqref{eq:mirror-ecm-heat} gives the stationary hyperbolic
+Calogero-Moser equation in the spectral labels.

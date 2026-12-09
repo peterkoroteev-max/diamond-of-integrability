@@ -1,0 +1,76 @@
+\paragraph{A connected interval containing a three-column partition.}
+In rank three the full degree-five space admits a joint eigenbasis at
+generic parameters. Here the four partitions below $(5)$ form the
+connected interval from $(2,2,1)$ to $(4,1,0)$. With the notation
+$F_{abc}$ of the degree-four example, order the rows and columns by
+$410,320,311,221$, abbreviating a triple of parts by its digits.
+Enumerating the staircase assignments gives the alternant matrix
+\[
+ \begin{pmatrix}
+ F_{410}&0&0&0\\
+ -F_{140}&F_{320}&0&0\\
+ -F_{041}&-F_{302}&F_{311}&0\\
+ F_{104}&-F_{203}&-F_{131}&F_{221}
+ \end{pmatrix}.
+\]
+For the top column put $v=(Qt)^{-1}$ and set
+\[
+ b=\frac{F_{140}(v)}{F_{320}(v)},\qquad
+ c=\frac{F_{041}(1)+bF_{302}(1)}{F_{311}(1)},\qquad
+ e=\frac{-F_{104}(1)+bF_{203}(1)+cF_{131}(1)}{F_{221}(1)}.
+\]
+On multiplying by $(1,b,c,e)^{\mathsf t}$ each row vanishes at
+$z=1,v$. For the last two rows at $z=v$ the identities needed are
+\begin{align*}
+ F_{041}(v)+bF_{302}(v)&=0,\\
+ F_{104}(v)-bF_{203}(v)-cF_{131}(v)+eF_{221}(v)&=0 .
+\end{align*}
+The first follows by theta inversion. We give the exact finite check
+for the second below. All rows have the multiplier of $F_{410}$.
+Dividing by the two known zero factors leaves sections of a common
+degree-one line, so all four rows are proportional to $F_{410}$.
+
+For the $320$ column use $(0,1,c',e')^{\mathsf t}$ with
+$c'=F_{302}(1)/F_{311}(1)$ and
+$e'=(F_{203}(1)+c'F_{131}(1))/F_{221}(1)$.
+The required zeros are $1$ and $w=(Q^3t^2)^{-1}$.
+Only the last row at $w$ remains to check. Its equation is
+$-F_{203}(w)-c'F_{131}(w)+e'F_{221}(w)=0$.
+
+For reproducibility, clear the displayed denominators and write
+$[a,b]=(Q^at^b)^{-1/2}\Theta(Q^at^b)$.
+Theta inversion gives $[-a,-b]=-[a,b]$. In each row evaluation the
+sum of the three $Q$ exponents and the sum of the three $t$ exponents
+are independent of the matrix entry. Thus passing to these odd
+factors removes the same monomial from every term. Collect identical
+products and divide out common factors. For the $410$ column the
+third-row identity cancels in pairs. The two remaining calculations
+are as follows. Here $M$ is the number of factors per term and
+$G=\sum (a,b)^{\mathsf t}(a,b)$.
+\[
+ \begin{array}{c|c|c|c|c}
+ \text{column, row}&\text{products}& M &(G_{11},G_{12},G_{22})
+ &\text{last required elliptic order}\\ \hline
+ 410,\ 4&8&9&(34,12,12)&3\\
+ 320,\ 4&4&6&(16,6,7)&1
+ \end{array}
+\]
+The Gram matrix agrees across every product within each sum.
+Possible elliptic signs under integral translations agree as well,
+since a sum of integer exponents equals the sum of their squares
+modulo two. The modular bound of
+Section~\ref{sec:dell-rank-three-elliptic} gives the last column as
+$\lfloor(\operatorname{tr}G-M)/12\rfloor$. To reproduce the finite
+arithmetic, multiplication by $[a,b]$ adds
+$(n(n-1)/2,(2n-1)a,(2n-1)b)$ to the exponent triple in
+$(\omega,Q^{1/2},t^{1/2})$ with sign $(-1)^n$. The integer
+coefficients vanish through the indicated orders. The ancillary files verify the staircase assignments,
+the common Gram matrices and the complete Laurent coefficients.
+
+Taking zero modes now gives the normalized pencil eigenvectors for
+$410$ and $320$. The two remaining weights $311$ and $221$ are
+obtained from the degree-two eigenvectors by multiplication by
+$x_1x_2x_3$. The one-row theorem supplies $(5)$.
+This construction determines a joint eigenline at $320$; identifying
+a specified array polynomial with that line also requires matching
+its coefficients.

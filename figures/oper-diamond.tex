@@ -1,0 +1,78 @@
+\begin{DiamondPlate}{Opers and their flags}{fig:oper-diamond}{%
+At~1 take the common kernel of the first $k$ orbit rows. On a curve
+take the span of the first $k$ translates or jets on the regular locus.
+At~3 and~6 the spectral line $\mathcal L_x=\mathcal M_0
+\otimes\pi^*\mathcal O_{\mathcal{E}}([x]-[0])$ varies on the spectral
+cover at fixed marked points $P_a$. The normalized section allows a
+simple pole at $P_+$, and evaluation gives the flag on the $x$-curve.
+Write $u_a=\pi(P_a)$, $B_\delta=\mathcal O_{\mathcal{E}}([\delta]-[0])$ and
+$\lambda_a=\lambda(P_a)$. The evaluated sections at~3 and the stripped
+sections $\chi_a=e^{-x\gamma_a}\psi_0(x,P_a)$ at~6 have period
+multipliers $(1,e^{2\pi i u_a})$. At~6, $\gamma_a=
+\lambda(P_a)/\nu+\vartheta'(u_a)/\vartheta(u_a)$.
+The starred arrows degenerate spectral data in the Baker-Akhiezer
+(BA) frame. Their comparison with a polynomial Miura flag also needs
+the marking described in Section~\ref{sec:geometric-edges}. The lower
+arrows use the two-parameter chart \eqref{eq:lower-whole-square}.}
+
+\DiamondOval{1}{Marked cyclic surface oper}{%
+  Deck group $\mathbb Z/N$ on $A$,\quad
+  $\sigma(z,y)=(z-\tau,y+\eta)$\\
+  Orbit row $\bigl(\xi_a^j s_a(\sigma^j u)\bigr)_a$,
+  \quad$\xi_a=e^{2\pi i q_a}$\\
+  $N-1$ marked columns, top theta line of type $(1,N)$}
+
+\DiamondOval{2}{Elliptic $q$-oper}{%
+  $\mathcal{E}=\mathbb C^\times/\omega^{\mathbb Z}$,\quad $[z]\mapsto[qz]$\\
+  $(T^j s)_a(z)=\xi_a^j s_a(q^jz)$\\
+  Theta frame $s_a(\omega z)=C_a z^{-d}s_a(z)$}
+
+\DiamondOval{3}{Elliptic BA difference flag}{%
+  $\mathcal L_x\mapsto\mathcal L_{x+\delta}
+       \simeq\mathcal L_x\otimes\pi^*B_\delta$ in $\operatorname{Pic}(C)$\\
+  $x\mapsto x-\eta$,\quad $(T f)_a(x)=\lambda_a f_a(x-\eta)$\\
+  Orbit entries $\lambda_a^j\psi_0(x-j\eta,P_a)$}
+
+\DiamondOval{4}{Elliptic Floquet oper}{%
+  $D_a=\partial_u+c_a$, jets $D_a^j s_a$\\
+  $s_a(u+1)=A_a s_a(u)$\\
+  {\footnotesize $s_a(u+\tau)=B_a e^{-2\pi i d u}s_a(u)$}}
+
+\DiamondOval{5}{Multiplicative $q$-oper}{%
+  $z\in\mathbb C^\times$, \ $z\mapsto qz$\\
+  $(T^j s)_a(z)=\xi_a^j s_a(q^j z)$\\
+  Cyclic polynomial section}
+
+\DiamondOval{6}{Elliptic differential oper}{%
+  $\mathcal L_x\mapsto\mathcal L_{x+\delta}$\\
+  $f_a(x)\mapsto e^{b\gamma_a} f_a(x+b)$\\
+  BA jets $(\partial_x+\gamma_a)^j\chi_a$\\
+  Divisor $Nm[0]$ in the one-point family}
+
+\DiamondOval{7}{Trigonometric differential oper}{%
+  $s_a(z)\mapsto e^{b g_a}s_a(e^b z)$, \ $b\in\mathbb C$\\
+  Generator $z\partial_z+g_a$ on $\mathbb C^\times$\\
+  Weighted action through one turn gives $e^{2\pi i g_a}$}
+
+\DiamondOval{8}{Additive difference oper}{%
+  $z\in\mathbb A^1$,\quad $z\mapsto z+\epsilon$\\
+  $(T^j s)_a(z)=\xi_a^j s_a(z+j\epsilon)$\\
+  Cyclic polynomial section}
+
+\DiamondOval{9}{Rational differential oper}{%
+  $s_a(z)\mapsto e^{b g_a}s_a(z+b)$, \ $b\in\mathbb C$\\
+  Generator $\partial_z+g_a$ and polynomial jets on $\mathbb A^1$\\
+  Double pole at $\infty$ for generic twist}
+\DiamondEdge{1}{2}{$p\to0$\\theta orbit on $\mathcal{E}_{\tau_\omega}$}
+\DiamondEdge{1}{3}{$\omega\to0$\\cokernel line}
+\DiamondEdge{2}{4}{$h\to0$\\theta jets}
+\DiamondEdge{2}{5}{$\omega\to0$\\polynomial sections}
+\DiamondEdge{3}{5}{$p\to0$\\nodal gluing$^*$}
+\DiamondEdge{3}{6}{$\eta\to0$\\BA jets}
+\DiamondEdge{4}{7}{$\omega\to0$\\logarithmic jets}
+\DiamondEdge{5}{7}{$b\to0$\\logarithmic jets}
+\DiamondEdge{5}{8}{$a\to0$\\additive shift}
+\DiamondEdge{6}{8}{$p\to0$\\nodal jets$^*$}
+\DiamondEdge{7}{9}{$a\to0$\\zoom at $z=1$}
+\DiamondEdge{8}{9}{$b\to0$\\ordinary jets}
+\end{DiamondPlate}

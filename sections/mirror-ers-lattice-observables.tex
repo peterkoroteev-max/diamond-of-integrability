@@ -1,0 +1,34 @@
+\subsubsection{The spectral operator forced by the two-particle KS waves}
+There is an exact alternative if one keeps the KS waves and asks which
+operator on their spectral labels has eigenvalue $x_1+x_2$.
+For a dominant pair $(m,n)$ put $d=m-n$. By
+Proposition~\ref{prop:dual-rs-one-row} its monic wave is
+$(x_1x_2)^n P_{(d)}(x)$. In this normalization the required operator
+on functions of the labels is
+\begin{equation}\label{eq:mirror-ers-lattice-observable}
+ f(m,n)\ \longmapsto\
+ \sum_{j=0}^{\lfloor(d+1)/2\rfloor} A_{d,j}\,
+                 f(m+1-j,n+j).
+\end{equation}
+Its coefficients are determined without solving any difference
+equations. Write $c_{d,k}=b_kb_{d-k}/b_d$ for $0\le k\le d$ and set
+it to zero otherwise. Starting at $k=0$, take
+\[
+ A_{d,k}=c_{d,k}+c_{d,k-1}
+          -\sum_{j=0}^{k-1} A_{d,j}c_{d+1-2j,k-j},
+ \qquad 0\le k\le\lfloor(d+1)/2\rfloor .
+\]
+Indeed the symmetric homogeneous polynomials
+$(x_1x_2)^jP_{(d+1-2j)}$ have distinct leading monomials and form a
+basis in degree $d+1$. Expanding $(x_1+x_2)P_{(d)}$ in that basis
+and comparing coefficients of $x_1^{d+1-k}x_2^k$ gives the recursion.
+The second operator $f(m,n)\mapsto f(m+1,n+1)$ has eigenvalue
+$x_1x_2$. It commutes with \eqref{eq:mirror-ers-lattice-observable}
+because $d$ is unchanged. These two operators and the specified KS
+pencil consequently have a common wave on the dominant lattice for
+generic coupling. At $(3,0)$ the coefficient of the shift to $(2,2)$,
+which is absent in ordinary eRS, is $A_{3,2}=R$ in \eqref{eq:ers-mirror-forbidden-wave}. This
+construction determines the spectral operator on the lattice.
+Section~\ref{sec:mirror-ers-label-transform} gives its relation to the
+ordinary lattice eRS operators. Section~\ref{sec:ers-generic-character-test}
+extends the shift formula to a formal wave at continuous characters.

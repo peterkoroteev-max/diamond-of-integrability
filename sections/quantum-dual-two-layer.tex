@@ -1,0 +1,294 @@
+\paragraph{Connected intervals with two possible first parts.}
+There are connected three-row intervals of unbounded length on which the
+theta cancellation can be performed uniformly. In the two remaining
+variables $x,y$ put $Y=xy$, $Q=q_{\rm s}$, $a=t/Q$, and
+$\Theta=\Theta_\omega$. Use the coefficients $b_j$ of
+Proposition~\ref{prop:dual-rs-one-row}, with $b_j=0$ for $j<0$, and set
+\[
+ F_m(x,y)=\sum_{k=0}^m b_k b_{m-k}x^ky^{m-k},\qquad
+ A_{ij}(z)=\det_{v=x,y}
+       [v^i\Theta(zt^iT_v),\ v^j\Theta(zt^jT_v)]\quad(i>j).
+\]
+Thus $A_{10}$ includes the two-variable Vandermonde. The one-row
+identity gives an alternating polynomial $G_m$, independent of $z$,
+such that
+\[
+ A_{10}(z) F_m=\Theta(z)\Theta(ztQ^m)G_m .
+\]
+
+\begin{lemma}\label{lem:dual-rs-missing-column}
+There are constants $c_m,e_m$, independent of $z$, for which
+\begin{align*}
+ A_{20}(z)F_m={}&
+ c_m\Theta(z)\Theta(zt^2Q^m)G_{m+1}\\
+ &+e_m\Theta(zt)\Theta(ztQ^m)Y G_{m-1}.
+\end{align*}
+Here
+\[
+ c_m=\frac{\Theta(Q^{m+1})}{\Theta(aQ^{m+1})},\qquad
+ e_m=\frac{\Theta(a^2Q^{m+1})}{\Theta(aQ^{m+1})}.
+\]
+For $m=0$ the second term is omitted.
+\end{lemma}
+\begin{proof}
+For $u=Q^\beta$, $v=Q^\gamma$, $\beta+\gamma=k+1$, the coefficient
+of $x^\beta y^\gamma$ in $G_k$ is
+\[
+ \Theta(a)b_\beta b_\gamma\,
+ \frac{v\Theta(u/v)}{\Theta(au)\Theta(av)}.
+\]
+Indeed use $b_{\beta-1}/b_\beta=\Theta(u)/\Theta(au)$ in
+$A_{10}(z)F_k$. After clearing the two denominators its alternating
+theta numerator is
+\[
+ \Theta(u)\Theta(zau)\Theta(av)\Theta(zv)
+ -\Theta(v)\Theta(zav)\Theta(au)\Theta(zu).
+\]
+Riemann's theta addition formula gives a constant multiple of
+$v\Theta(u/v)\Theta(z)\Theta(zauv)$. The remaining factor depends
+only on $a$ and equals $\Theta(a)$ by setting $z=1/v$. Since $auv=tQ^k$ this gives the stated coefficient.
+
+Now impose $uv=Q^{m+2}$ and put
+\[
+ f(u)=\Theta(u)\Theta(u/Q)\Theta(za^2u),\qquad
+ g(u)=\Theta(au)\Theta(au/Q)\Theta(zu).
+\]
+For $\beta+\gamma=m+2$ and $\beta\ne\gamma$, divide the coefficient of
+$A_{20}(z)F_m$ by the corresponding coefficient of $G_{m+1}$.
+The result is
+\[
+ \frac{f(u)g(v)-f(v)g(u)}
+ {\Theta(a)v\Theta(u/v)\Theta(au/Q)\Theta(av/Q)}.
+\]
+The factors $b_{\beta-2}/b_\beta$ give this expression also at $\beta=0,1$,
+where the negative-index coefficients vanish. Regard it now as a
+function of $u$ with $v=Q^{m+2}/u$. Both $f$ and $g$ are sections of
+degree three with the same multiplier. The numerator therefore
+vanishes whenever $u/v\in\omega^{\mathbb Z}$. Under
+$(u,v)\mapsto(\omega u,\omega^{-1}v)$ the numerator and the denominator
+both acquire $\omega^{-3}(v/u)^3$. The quotient is elliptic, with at
+most two simple poles at $au/Q=1$ and $av/Q=1$ modulo periods.
+At generic parameters this space has basis
+\[
+ 1,\qquad
+ \frac{\Theta(u)\Theta(v)}{\Theta(au/Q)\Theta(av/Q)} .
+\]
+The second basis element is $Q$ times the
+coefficient ratio of $YG_{m-1}$ to $G_{m+1}$ by the same formula
+for $G$. It vanishes on the boundary $\beta\gamma=0$.
+At $u=1$ the second element is zero and $f(1)=0$, so the constant
+coefficient in this expansion is proportional to
+$\Theta(z)\Theta(za^2Q^{m+2})$.
+At $u=Q/a$ comparison of residues gives the other coefficient
+proportional to $\Theta(zaQ)\Theta(zaQ^{m+1})$, since $g(Q/a)=0$.
+Evaluating the remaining factors gives respectively $c_m,e_m$ above,
+using $v=Q^{m+2}$ at the first evaluation and $v=aQ^{m+1}$ at the
+second. Equal exponents give zero by alternation.
+For $m=0$ all nonzero alternating coefficients are on the boundary,
+where only the first basis element contributes.
+\end{proof}
+
+\begin{proposition}\label{prop:dual-rs-two-layer}
+For $M\ge1$ and $L\ge M+3$ the normalized modes commute, at generic
+$Q,t$ and to all orders in $\omega$, on the interval in rank three with
+endpoints
+\[
+ (L,M,0),\qquad
+ \bigl(L-1,\lceil(M+1)/2\rceil,\lfloor(M+1)/2\rfloor\bigr).
+\]
+These intervals have strict inequalities at both interior prefix sums
+and contain $M+2$ partitions.
+\end{proposition}
+\begin{proof}
+The first part is $L$ or $L-1$, and all two-row tails of the required
+sum occur. Since the first part strictly exceeds every tail part,
+the two coefficients $f,h$ of $x_1^L,x_1^{L-1}$ give independent
+coordinates on the quotient. They range over symmetric polynomials
+in $x=x_2,y=x_3$ of degrees $M,M+1$, respectively. Counting tails
+gives $\lfloor M/2\rfloor+1+\lfloor(M+1)/2\rfloor+1=M+2$.
+The two highest output coefficients of the alternant, in the same order,
+are
+\begin{align*}
+ &\Theta(zQ^Lt^2) A_{10}(z) f,\\
+ &\Theta(zQ^{L-1}t^2) A_{10}(z) h-
+     \Theta(zQ^Lt) A_{20}(z) f .
+\end{align*}
+They correspond to powers $L+2,L+1$ of $x_1$ by expansion of the
+determinant in its first row. Division by the Vandermonde changes
+this output basis by a fixed invertible map. Indeed the leading
+coefficient of $\Delta(x_1,x,y)$ is $x-y$ and the next one is
+$-(x+y)(x-y)$.
+
+The lower layer alone has the usual rank-two common basis. In the
+upper layer choose $f=Y^b F_m$ for $m+2b=M$. Multiplication by
+$Y^b$ replaces $z$ by $zQ^b$ in both two-variable minors. The
+upper output is therefore a fixed polynomial times the section
+\[
+ d(z)=\Theta(zQ^L t^2)\Theta(ztQ^{m+b})\Theta(zQ^b).
+\]
+By the lemma the second output with $h=0$ belongs to the two
+alternating lines generated by $Y^bG_{m+1}$ and $Y^{b+1}G_{m-1}$.
+In the first line its scalar section, $d(z)$, and the section
+obtained there from $h=Y^b F_{m+1}$ all contain $\Theta(zQ^b)$.
+In the second line the analogous three sections, using
+$h=Y^{b+1}F_{m-1}$, all contain $\Theta(ztQ^{m+b})$.
+In either case the three sections have the same multiplier, since
+each product of their three theta arguments is $z^3t^3Q^{L+M}$.
+On division by the given common factor the degree is two. The
+upper and lower diagonal sections have different zero divisors
+at generic parameters, as their staircase-two exponents are $L$ and
+$L-1$. They span this two-dimensional space. A constant coefficient
+of the corresponding summand of $h$ consequently makes the result in
+that line proportional to $d(z)$. The two choices are independent,
+since the lower rank-two wave basis has independent alternating
+outputs (evaluate its invertible zero mode). When $m=0$ only the
+first choice is needed. Thus every upper basis vector lifts to a
+common eigenvector of the normalized pencil. The lower basis and
+these lifts span the interval.
+\end{proof}
+
+\subsubsection{Quantum commutativity of the full three-particle pencil}
+\label{sec:quantum-dual-three-branch}
+The same minor formula permits branching through all powers of the
+first variable. We first record the theta cancellation that replaces
+the two-dimensional interpolation used above.
+
+\begin{lemma}\label{lem:dual-rs-subset-interpolation}
+Choose $V_0,\ldots,V_n$, $U_1,\ldots,U_n$ and $s$ in
+$\mathbb C^\times$, and put $U_0=\prod_r V_r/\prod_{i=1}^n U_i$,
+$H(v)=\prod_{r=0}^n\Theta(v/V_r)$. For $I\subset\{1,\ldots,n\}$,
+$k=|I|$, set
+\[
+ W_I=s^{k(k+1)/2}\prod_{i\in I}\frac{H(U_i)}{H(sU_i)}
+            \prod_{i\in I,j\notin I}\frac{\Theta(sU_i/U_j)}{\Theta(U_i/U_j)} .
+\]
+At regular parameters the section below belongs to the
+line spanned by $\prod_{r=0}^n\Theta(zV_r)$.
+\[
+ \sum_I(-1)^{|I|} W_I\,
+ \Theta(zU_0s^{-|I|})
+ \prod_{i\in I}\Theta(zsU_i)\prod_{i\notin I}\Theta(zU_i).
+\]
+\end{lemma}
+\begin{proof}
+Take a basis $\phi$ of the degree-$(n+1)$ theta space containing $H$
+as its first member. Use as rows $\phi(U_i)-H(U_i)\phi(sU_i)/H(sU_i)$,
+followed by $\phi(1/z)$. Expansion in the first column gives a constant
+times $H(1/z)$. Alternatively expand multilinearly in the rows and
+apply the elliptic alternant formula
+\[
+ \det[\phi_j(v_i)]\ \propto\ 
+ \Theta\!\left(\prod_i v_i/\prod_r V_r\right)
+ \prod_{i<j}v_j\Theta(v_i/v_j).
+\]
+A shifted pair within $I$ contributes $s$ and a mixed pair contributes
+$\Theta(sU_i/U_j)/\Theta(U_i/U_j)$ with $i\in I$. Inverting the
+first theta argument contributes $s^{|I|}$. The factors from the
+last row supply the displayed $z$ dependence, with a common power
+$z^{-(n+1)}$ on both sides. This proves the assertion including the
+case of a zero proportionality constant.
+\end{proof}
+
+\begin{theorem}\label{thm:dual-ers-rank-three-branch}
+For three particles and generic $Q,t$ the left-normalized quantum
+Hamiltonians of oval~2 commute to every order in $\omega$. In each
+polynomial degree there is a monic triangular joint basis indexed by
+partitions $\lambda$ with at most three parts, with eigenvalue
+$d_\lambda(z)/[z^0]d_\lambda(z)$ for the normalized current.
+\end{theorem}
+\begin{proof}
+Fix a partition $(L,a_1,b)$ in three parts. Write $s=t/Q$ and use
+the $F_m,G_m$ of Lemma~\ref{lem:dual-rs-missing-column}. For each
+interlacing pair $L\ge A\ge a_1\ge B\ge b$, set
+\begin{align*}
+ C(A,B)={}&
+ \frac{b_{L-A} b_{A-a_1} b_{a_1-B} b_{B-b}}
+      {b_{L-a_1} b_{a_1-b} b_{A-B}}\,
+ \frac{f(tQ^{A-B}) f(tQ^{L-b})}
+      {f(tQ^{L-B}) f(tQ^{A-b})},\qquad
+ \frac{f(Qv)}{f(v)}=\frac{\Theta(Qv)}{\Theta(tv)} .
+\end{align*}
+Only ratios of $f$ along a single $Q$-orbit occur. The formula uses
+finite products, with zero coefficient outside the interlacing rectangle.
+Let $d=L+a_1+b$. Consider the homogeneous polynomial
+\[
+ P=\sum_{A,B} C(A,B) x_1^{d-A-B}Y^B F_{A-B}(x_2,x_3).
+\]
+We first work before symmetrization. Expand $\Delta D(z)P$ in its
+first row. For each fixed power of $x_1$, use alternating output
+vectors $Y^B G_{A-B}$ in the other two variables.
+The coefficient of $x_1^{d-A-B+2}Y^B G_{A-B}$ receives contributions
+from precisely the four possible predecessors
+$(A,B),(A-1,B),(A,B-1),(A-1,B-1)$, with any absent term zero.
+Indeed the three first-row column choices give $A_{10},-A_{20},A_{21}$
+in the remaining two rows, and $A_{21}(z)=Y A_{10}(zt)$.
+The two terms of the middle minor are given by the lemma.
+
+Put $U_1=tQ^A$, $U_2=Q^B$ and
+$(V_0,V_1,V_2)=(t^2Q^L,tQ^{a_1},Q^b)$. Relative to the coefficient
+$C(A,B)$, the four unsigned weights in that order are
+\[
+ 1,\qquad c_{A-B-1}\frac{C(A-1,B)}{C(A,B)},\qquad
+ e_{A-B+1}\frac{C(A,B-1)}{C(A,B)},\qquad
+ \frac{C(A-1,B-1)}{C(A,B)} .
+\]
+They equal $W_\varnothing,W_{\{1\}},W_{\{2\}},W_{\{1,2\}}$ of
+Lemma~\ref{lem:dual-rs-subset-interpolation}. This follows by cancelling
+adjacent $b$ and $f$ factors, using theta inversion for factors with
+argument $V_r/U_i$. For example the first nontrivial weight is
+\[
+ \frac{\Theta(tQ^{L-A})\Theta(Q^{A-a_1})
+       \Theta(t^2 Q^{A-B-1})\Theta(tQ^{A-b})}
+      {\Theta(Q^{L-A+1})\Theta(tQ^{A-a_1-1})
+       \Theta(tQ^{A-B})\Theta(t^2 Q^{A-b-1})}.
+\]
+The theta factor from the first variable in the term $I$ is
+$\Theta(zU_0 s^{-|I|})$. In the tails a moved index replaces $U_i$
+by $s U_i$. The interpolation identity therefore gives the same
+spectral factor $\prod_r\Theta(zV_r)$ for every output coefficient.
+
+For an output on the enlarged rectangle let $J$ consist of the indices
+at their upper walls $A=L+1$ or $B=a_1+1$. The predecessor obtained
+by decreasing exactly these coordinates is always present for
+$A\ge B$. Divide the subset identity by $W_J$ before setting
+$sU_1=V_0$ or $sU_2=V_1$ at these walls, perturbing the two $V$
+parameters independently if necessary. Only terms with $I\supset J$
+survive. For these terms, the ratio to the base predecessor is given
+by the same cancellations of adjacent $b$ and $f$ factors, now
+along the coordinates outside $J$. At lower walls $A=a_1$ or $B=b$
+the corresponding $H(U_i)$ vanishes, suppressing unavailable
+predecessors. The only conflicting lower and upper conditions on a
+single $V_r$ would be $A=a_1$, $B=a_1+1$, excluded by $A\ge B$.
+In particular, if $A=B$ while a predecessor exists then $A=B=a_1$
+or $a_1+1$. In the first case the lower wall forbids decreasing
+$A$ alone, and in the second the upper wall requires decreasing $B$.
+No $F_{-1}$ term is used. Outside the enlarged rectangle every
+contribution is zero. This argument also covers rectangles of width
+or height zero.
+
+Thus $D(z)P$ is the fixed spectral section times a rational function
+independent of $z$. Since $D(z)$ is permutation equivariant, averaging
+$P$ over all permutations gives the same pencil identity for a
+symmetric polynomial. All its monomials are dominated by $(L,a_1,b)$:
+each individual exponent is at most $L$, each is at least $b$, and
+their total is $d$. Its coefficient at that partition is generically
+nonzero. For example at $\omega=0$, $0<Q,t<1$, all interlacing
+coefficients and all $b_j$ are positive. The term $(A,B)=(a_1,b)$
+already contains the required monomial. The symmetric waves
+consequently form a triangular basis in each degree. In fact $P$ itself
+is symmetric. For a nonzero polynomial input with this scalar pencil,
+let $x^\alpha$ be its lexicographically largest monomial. In the
+alternant its largest output exponent is uniquely $\alpha+\delta$,
+where $\delta=(2,1,0)$. Its coefficient is a nonzero constant times
+$\prod_i\Theta(zt^{\delta_i}Q^{\alpha_i})$. Proportionality to the
+given scalar section forces $\alpha=(L,a_1,b)$ at generic parameters because
+the ordered staircase powers distinguish all zero factors. Canceling
+the leading coefficient proves that the space of polynomial inputs
+for this section is at most one-dimensional. It contains both $P$ and
+its nonzero symmetric average, hence $P$ is symmetric. Taking the
+zero mode proves commutativity there. A finite sum of shifts with
+rational coefficients which kills all symmetric polynomials vanishes. Indeed, at a generic point the distinct shifted unordered configurations can
+be separated by interpolation in the elementary symmetric functions.
+Apply this at each degree in $\omega$ to obtain the asserted difference
+operator identity.
+\end{proof}

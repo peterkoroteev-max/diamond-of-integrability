@@ -1,0 +1,178 @@
+\subsubsection{Proof of quantum commutativity for the full DELL current}
+\label{sec:dell-full-quantum}
+% The number allocated at the proof is printed at the statement after the pencil.
+\refstepcounter{theorem}\label{proof:dell-full-quantum}
+For $N=4$ and $s=2$, the coefficient of the shift $(2,1,0,0)$ at the
+first possible nonzero order of $[H_1,H_2]$ has at most two simple poles
+on the elliptic curve of $Q$, at $x_3/x_1$ and $x_4/x_1$ modulo
+$p^{\mathbb Z}$. The lower-rank result gives a zero of order at least
+three at $Q=t$, so this degree-zero section vanishes.
+
+We first bound the support at the earliest order where commutativity
+could fail. This step applies separately to each subset of particles.
+
+\input{sections/quantum-dell-first-support}
+
+\paragraph{The poles of a single shift coefficient.}
+For $m$ in the support of $[\omega^k]R_{rs}$ consider the coefficient
+of $T^m$ as a meromorphic function of $Q$ at fixed generic $x,t,p$.
+It is a meromorphic section of a degree-zero line bundle on
+$\mathbb C^\times/p^{\mathbb Z}$. In fact, by
+\eqref{eq:dell-q-period-commutator}, its multiplier at $Q\mapsto pQ$
+is a scalar independent of $Q$. The calculation applies to $R_{rs}$
+as written since every word has the same net shift, the same winding,
+and end modes of degrees $r,s$.
+
+\begin{lemma}[Regularity and the poles of a shift coefficient]\label{lem:dell-shift-collision-pole}
+\leavevmode
+\begin{enumerate}
+\item At a generic point of $Q^a x_i/x_j=1$, with $a\in\mathbb Z$ and
+$i<j$, every finite product of raw mode coefficients acts regularly
+on symmetric Laurent polynomials. In particular
+$[\omega^k]R_{rs}f$ is regular there for every such $f$.
+\item A coefficient of $T^m$ in $[\omega^k]R_{rs}$ can have poles
+only at $Q^a x_i/x_j\in p^{\mathbb Z}$. Along any one such divisor
+it has at most a simple pole, and is regular unless the support of the
+operator also contains the distinct shift $m'$ obtained by replacing
+\[
+             (m_i,m_j)\longmapsto(m_j+a,m_i-a).
+\]
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+\emph{Regularity at the translated diagonals.}
+Induct on the number of raw mode coefficients in a product, starting
+with a symmetric Laurent polynomial. At each stage the result is
+symmetric, since each raw mode preserves symmetry. At the generic
+point of $Q^a x_i/x_j=1$, a summand of the next raw mode evaluates
+its input on another translated diagonal, with exponent
+$a-(n_i-n_j)$ for a shift $T^n$. The induction hypothesis gives
+regularity at each of the finitely many evaluations. If $a\ne0$,
+the denominator $\Delta_p(x)$ of the raw mode is nonzero there at
+generic parameters. If $a=0$, it has a simple zero along $x_i=x_j$.
+After multiplying by $\Delta_p(x)$ the output is holomorphic there
+and alternating, so it vanishes along $x_i=x_j$. This cancels the
+denominator and completes the induction. At fixed winding the
+geometric expansion of $D_0^{-1}$ gives a finite sum of such products,
+proving the last assertion of part~(1).
+
+\emph{Interpolation for one shift.}
+The denominators in the finite sum of words give the list of possible
+divisors in part~(2). First take $Q^a x_i/x_j=1$. At a generic point
+the unordered configurations $Q^m x$ and $Q^l x$ can agree for $l\ne m$
+only when $l=m'$ as in the statement. In that case the difference
+between the sums of their coordinates is
+\[
+             (Q^{m_i}-Q^{m_j+a})(x_i-Q^{-a}x_j).
+\]
+The prefactor is nonzero, so the two configurations separate to first
+order transverse to the divisor. Choose a symmetric polynomial $g$
+whose values separate all the distinct unordered configurations and
+preserve this simple splitting at every reflected pair. Such a choice
+exists among generic linear combinations of the elementary symmetric
+polynomials, since those polynomials separate unordered configurations
+and their first member gives the displayed difference.
+
+If the support has size $L$, evaluate the operator on
+$1,g,\ldots,g^{L-1}$. These values are regular by part~(1).
+Lagrange interpolation for the coefficient of $T^m$ uses the
+denominator
+\[
+             \prod_{l\ne m}\bigl(g(Q^m x)-g(Q^l x)\bigr),
+\]
+where $l$ ranges over the other shifts in the support. At most one
+factor vanishes, and it then has a simple zero. Without the distinct
+partner the denominator is a unit. This proves the two pole assertions
+on $Q^a x_i/x_j=1$.
+Under $x_i\mapsto px_i$ each word with net shift $m$
+is multiplied by $t^{r+s-Nm_i}$, by the quasiperiodicity of its
+position factors. The same order bound holds at every period translate.
+No additional pole arises on varying $Q$ for fixed generic positions.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:dell-full-quantum}]
+We induct on particle number. The one-particle case is empty.
+For two particles there is one relative mode and the central
+simultaneous shift. Suppose the result holds for every smaller rank
+and let $N\ge3$. Proposition~\ref{prop:dell-coupling-rank-reduction}
+with $d=N-2$ then gives
+\begin{equation}\label{eq:dell-rank-forced-zero}
+ [H_r,H_s]\big|_{t=Qe^\epsilon}=O(\epsilon^{N-1})
+ \quad\text{to every order in }\omega .
+\end{equation}
+The same holds after multiplication on the left by $D_0$.
+The coefficients are regular at generic points of the divisor $t=Q$.
+Thus \eqref{eq:dell-rank-forced-zero} is also a zero of order at least
+$N-1$ when $t$ is held fixed and $Q$ varies.
+
+The ordinary elliptic Ruijsenaars theorem \cite{HasegawaRS} supplies commutativity at
+$\omega=0$. Suppose inductively that all pairs commute modulo
+$\omega^k$. Apply Lemma~\ref{lem:dell-first-hypersimplex} with $r=1$
+and $2\le s<N$. Consider first a shift with one entry $2$, $s-1$
+entries $1$, and $N-s$ entries $0$. Apart from interchanging two
+entries at $a=0$, the only reflection in
+Lemma~\ref{lem:dell-shift-collision-pole} that stays in the permitted
+support replaces $(2,0)$ by $(1,1)$, or does so with the coordinates
+reversed. Splitting a different pair $(1,1)$ would introduce a
+second $2$. Hence there is at most one pole in $Q$ per zero entry.
+The exponent $a$ there is $1$ or $-1$, so each such equation gives
+one point on the elliptic curve of $Q$. The $a=0$ divisors concern the
+positions only and are avoided at fixed generic $x$.
+The coefficient is therefore a degree-zero section with at most
+$N-s$ simple poles. Equation~\eqref{eq:dell-rank-forced-zero} gives
+at least $N-1$ zeros counted with multiplicity. Since
+\[
+                        N-s<N-1,\qquad 2\le s<N ,
+\]
+the section vanishes identically. This removes every shift of the
+first type. For the remaining binary shifts the only distinct
+reflections within their support transpose a $0$ and a $1$ with
+$a=0$. Their coefficients have no poles in $Q$ and still vanish
+at $Q=t$. They too are zero. We have proved
+$[H_1,H_s]=0\bmod\omega^{k+1}$ for every $s$.
+
+It remains to justify using the induction hypothesis for \emph{all}
+pairs at the next order. Work temporarily over the double formal
+expansion at $p=\omega=0$ on symmetric Laurent polynomials. Each
+coefficient of a raw mode preserves this space. Indeed, after
+multiplication by $\Delta_p$ its output is alternating coefficient
+by coefficient and is divisible by $\Delta=\Delta_0$ in the Laurent
+polynomial ring. Also $\Delta_p/\Delta$ has invertible constant
+term and symmetric Laurent polynomial coefficients. The same
+preservation holds for $D_0^{-1}$ in the formal expansion.
+
+The constant term of $H_1$ is the first Macdonald operator \cite[Ch.~VI]{MacdonaldBook}. On each
+homogeneous component it has simple eigenvalues
+$\sum_i t^{N-i}Q^{\lambda_i}$ for generic $t,Q$, indexed by
+dominant integral weights $\lambda$. Multiplication by a power of
+$\prod_i x_i$ reduces the Laurent statement to the ordinary
+polynomial basis. Construct a formal eigenvector of $H_1$ from each
+Macdonald eigenvector by recursion in total $(p,\omega)$ degree.
+At each step the coefficient along the initial vector gives the next
+eigenvalue coefficient. On its complement divide by the distinct
+constant eigenvalue differences. Only finitely many Laurent monomials
+occur in each step. The resulting change of basis and its inverse
+therefore act on the completed space, even though no bound on negative
+Laurent powers is imposed across degrees in $p$.
+In this basis the eigenvalue differences are units also modulo
+$\omega^{k+1}$. Every $H_s$ commuting with $H_1$ modulo this ideal
+acts diagonally modulo the ideal. Thus all pairs commute through
+order $k$ as formal series in $p$.
+
+At a generic position the finitely many shifted unordered
+configurations at fixed winding are distinct. Symmetric Laurent
+polynomials separate them, so vanishing on this space is
+coefficientwise vanishing of the difference operator. Its coefficients
+are finite sums of theta quotients in $p$, regular near $p=0$ at
+generic parameters. Their zero Taylor series gives meromorphic
+vanishing for $0<|p|<1$. This closes the induction in winding and
+then in rank. Finally the simultaneous-shift recurrence following
+\eqref{eq:qup-dell-current} supplies the other Fourier modes.
+\end{proof}
+
+This proves Conjecture~1.1 of \cite{KS} in the formal momentum
+expansion of \eqref{eq:qup-dell-current}. The diagonalization in the
+proof constructs formal continuations of Macdonald eigenvectors.
+The eigenfunction identification for the normalized affine Laumon
+series uses the localization weights. Theorem~\ref{thm:dell-all-rank-laumon}
+proves this identification at generic framing and coupling in every rank.

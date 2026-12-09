@@ -1,0 +1,87 @@
+\subsubsection{The transform at a generic spectral character}
+\label{sec:ers-shifted-transform}
+The partition wall provided an initial value for
+\eqref{eq:ers-lattice-monic-recurrence}. Away from the wall we can
+specify the initial values on a single ratio $u=u_0$ instead. Keep
+the notation of \eqref{eq:ers-generic-character-wave} and let $T_i$
+multiply $s_i$ by $Q$. First work on a shifted integral lattice on
+which $u$ ranges over $u_0Q^{\mathbb Z}$. Choose it to avoid the
+zeros of the theta denominators and leading gauge factors at every
+shift. Put
+\[
+ a(u)=\frac{\Theta_p(t^2u)}{\Theta_p(tu)},\qquad
+ U_{\rm el}(u)=\frac{\Theta_p(t^2u/Q)\Theta_p(u)}
+                     {\Theta_p(tu/Q)\Theta_p(tu)} .
+\]
+The second coefficient of the raw electric operator is
+$t\Theta_p(u)/\Theta_p(tu)$. Taking a nonzero $G$ with
+$G(Qu)=G(u)/a(u)$ gives the gauge $g(s)=t^{-\alpha_2}G(u)$ on the
+chosen lifts. The two gauged electric operators become
+$T_1+U_{\rm el}(u)T_2$ and $T_1T_2$, as in
+\eqref{eq:ers-lattice-two-shifts}.
+
+To obtain a wave with eigenvalues $e_1,e_2$, write it in this gauge as
+$W_s=x_1^{\alpha_1}x_2^{\alpha_2}\sum_{k\ge0}w_k(u)y^k$. Start
+with $w_0=1$. The first equation is equivalent at each $k\ge1$ to
+\begin{equation}\label{eq:ers-shifted-wave}
+ w_k(Qu)-w_k(u)=w_{k-1}(u)-U_{\rm el}(u)w_{k-1}(u/Q).
+\end{equation}
+Once $w_k(u_0)$ is chosen, finite sums along the orbit determine
+$w_k$ in both directions. For instance one may prescribe
+$w_k(u_0)=C_k(u_0)$ from the KS wave. The second electric equation
+holds since $T_1T_2$ preserves $u$ and multiplies the leading
+character by $e_2$.
+
+Put $R=T_1^{-1}T_2$. The operator $R^j$ on the KS wave multiplies
+its leading character by $y^j$ and replaces $u$ by $Q^{-2j}u$.
+Consequently there is a unique series of shifts $S$ with constant
+term one taking $\Psi_s$ of \eqref{eq:ers-generic-character-wave}
+to $W_s$. Its coefficients are
+\begin{equation}\label{eq:ers-shifted-transform}
+ S=\sum_{j\ge0} S_j(u)R^j,\qquad S_0=1,\qquad
+ S_k(u)=w_k(u)-\sum_{j=0}^{k-1}S_j(u)C_{k-j}(Q^{-2j}u)
+ \quad(k\ge1).
+\end{equation}
+Both $S$ and its triangular inverse act coefficient by coefficient in
+$y$. If $L$ denotes the shift operator on the right of
+\eqref{eq:ers-character-shifts}, then
+\[
+ (T_1+U_{\rm el}(u)T_2)S=SL,\qquad (T_1T_2)S=S(T_1T_2).
+\]
+Indeed the two sides of the first identity agree on $\Psi_s$ by
+\eqref{eq:ers-shifted-wave}. Their difference is a sum of shifts
+$T_1R^j$ with coefficients depending on $u$. The least $j$ with a
+nonzero coefficient would give an uncanceled leading term of order
+$y^j$ after removal of $x_1^{\alpha_1+1}x_2^{\alpha_2}$. This proves
+the identity of formal operators. The second identity follows from
+invariance of $u$ under simultaneous shifts.
+
+Write $\kappa_s(v)=d_s(v)/[v^0]d_s(v)$ and assume the normalizing
+constant modes are nonzero on the shifted orbit. On the transformed
+column $W_s$ the normalized KS pencil acts by
+$S\,\kappa_s(v)\,S^{-1}$, with $\kappa_s(v)$ acting by multiplication.
+The coefficient of $R$ is
+$S_1(u)(\kappa_{(Q^{-1}s_1,Qs_2)}(v)-\kappa_s(v))$. This is already
+nonzero generically as a function on the lattice. Indeed the increment
+of $S_1=w_1-C_1$ is fixed by \eqref{eq:ers-shifted-wave}, independently
+of the initial value. At $u=Q$ that increment is the degree-two
+mixing coefficient $C_{2,1}$ in
+Proposition~\ref{prop:ers-label-transform}, which is generically
+nonzero at $p=\omega$. Thus the transform intertwines the two spectral
+shift operators while also changing the diagonal KS spectral action.
+
+For fixed $Q\in\mathbb C^\times$ with $|Q|\ne1$, the coefficients of the transform can be
+chosen meromorphic in $u\in\mathbb C^\times$. Praagman's fundamental
+matrix theorem \cite[Theorem~3]{MirrorPraagman} applies to each
+equation $w(Qu)-w(u)=b(u)$ with meromorphic $b$. In the system with
+matrix $\left(\begin{smallmatrix}1&b\\0&1\end{smallmatrix}\right)$,
+take a column of a meromorphic fundamental matrix with nonzero second
+entry. That entry is $Q$-periodic and the first divided by the second
+solves the scalar equation. Starting at $w_0=1$ gives meromorphic
+choices at each order. The rank-one case of the same theorem supplies
+$G$. Values on an orbit require avoiding poles of the chosen
+coefficients. The choices are noncanonical because at each stage one
+can add a meromorphic $Q$-periodic function. This proves meromorphicity
+coefficient by coefficient in the chamber variable. Convergence in
+$y$, global Bloch conditions for the wave and an analytic kernel for
+the original scalar pair remain separate questions.

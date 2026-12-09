@@ -1,0 +1,222 @@
+\paragraph{Simple reflections of the full-flag genus.}
+Use \(y_i=x_i/x_{i+1}\) for \(i<N\) and \(y_N=p x_N/x_1\) in the
+KS order. In the fixed-point formula \(s_i\) denotes the framing of
+color \(i\), namely \(a_i\) of Conjecture~\ref{conj:apex-laumon-state}
+up to a common factor. Thus \(s_i t^{i-1}Q^{\ell_i}\) is independent
+of \(i\). For three particles at \(t=Q^{-1}\), freeze colors two and three.
+If \(d_2,d_3\) are their degrees, exchanging the first two framings
+pairs degree \(d_1\) with \(1+d_2+d_3-d_1\). Inside the same
+slice the elliptic root equation reads
+\[
+ \sum_{d_1\ge0}Q^{d_1}
+  \Theta_\omega\bigl((s_1/(\kappa s_2))Q^{1+d_2+d_3-2d_1}\bigr)
+   B_{(d_1,d_2,d_3)}(s,\kappa)=0 ,
+\]
+where \(B\) denotes the raw fixed-point coefficient and \(\kappa\)
+is the rotation taken to \(1\) in the stationary limit. Cyclic
+permutation gives the other two equations. The following proof treats
+every cyclic color and every integer \(r\).
+Work at \(t=Q^{-r}\), \(\beta=Q^{r+1}\), with \(r\ge1\). Let
+\(B_{\mathbf d}(s,\kappa)\) be the raw elliptic genus in cyclic degree
+\(\mathbf d=(d_1,\ldots,d_N)\), with value zero for a negative degree.
+Fix all degrees except \(n=d_i\), and put \(D=d_{i-1}+d_{i+1}\),
+with cyclic indices. Rotate the colors so that \(i<N\), and write
+\(U=u_i^2,\ V=u_{i+1}^2\), so \(V/U=s_i/(\kappa s_{i+1})\).
+Write \(s'\) for the parameters with
+\((s'_i,s'_{i+1})=(\kappa s_{i+1},s_i/\kappa)\) and the other entries
+fixed. Use \(H(z)=\beta^{-1/2}\Theta_\omega(\beta z)/\Theta_\omega(z)\).
+
+\begin{proposition}\label{prop:dell-affine-laumon-reflections}
+For \(N\ge3\) the neighboring framing exchange sends \(n\) to
+\(r+D-n\). In the resulting degree \(\mathbf d'\) one has
+\begin{align}
+ B_{\mathbf d}(s,\kappa)&=
+ (-1)^r\prod_{l=1}^r H((V/U)Q^{-l})\,
+ B_{\mathbf d'}(s',\kappa),                                      \label{eq:dell-N-frozen-reflection}\\
+ \sum_{n\ge0}P(Q^n)B_{\mathbf d}(s,\kappa)&=0,\qquad
+      P\in V_{r+1}^-\bigl((V/U)Q^{r+D}\bigr).                  \label{eq:dell-N-frozen-moments}
+\end{align}
+The second statement holds with every row of color other than \(i\)
+fixed. At \(r=1\) the test is
+\[
+  \sum_{n\ge0} Q^n\Theta_\omega\bigl((V/U)Q^{1+D-2n}\bigr)
+                         B_{\mathbf d}(s,\kappa)=0 .
+\]
+\end{proposition}
+\begin{proof}
+Use the characters \(V_j=\kappa^{-j}B_j/(1-Q)\) and framings
+\(u_j^2=\kappa^{-j}/s_j\) from the diagonal Ext calculation in the
+proof of Theorem~\ref{thm:ers-laumon-stationary}
+(p.~\pageref{page:laumon-periodic-characters}). The adjacent-color
+calculation on p.~\pageref{page:laumon-adjacent-color-characters}
+leading to \eqref{eq:ers-higher-stable-exchange} uses
+\(V_{j+N}=\kappa^{-N}V_j\) across the cyclic cut. Abbreviate
+\(A=V_{i-1},\ W=V_i,\ B=V_{i+1}\), with periodic lifts at the cut.
+Freeze all rows except those of color \(i\). In each partition,
+two adjacent retained rows whose drop exceeds \(r\) give a zero
+contribution throughout the slice. Such a pair stays adjacent under
+the tail exchange below. Discard these zero contributions. In the
+remaining partitions,
+the unfrozen rows other than the top row of framing \(i\) lie
+between retained lengths \(l\ge l'\). Row drops are at most \(r\);
+the range for the intervening length is therefore
+\([L,L']=[\max(l',l-r),\min(l,l'+r)]\). Both sides have empty
+contribution when a retained gap exceeds \(2r\). Call the character
+of boxes between \(l'\) and \(L\) in these rows \(C\).
+The boxes between \(L\) and \(L'\) give optional strings.
+Let \(s_0\) denote the length below the top row of framing \(i\),
+and \(t_0\) the top length of framing \(i+1\). There is an additional
+top string \(\alpha,\ldots,\alpha Q^{r-1}\), \(\alpha=UQ^{s_0}\).
+Write \(b=VQ^{t_0}\), let \(S\) be the sum of all optional characters,
+and put \(h=\dim S\).
+
+For the minimum \(W_0\) the row-by-row differences are
+\begin{align*}
+ W_0-B&=C-V[t_0]_Q,&
+ W_0-A&=U[s_0]_Q-S+\alpha[r]_Q-Q^r C,\\
+ n_0&=d_{i+1}+\dim C-t_0,&
+ h+2\dim C&=r+d_{i-1}-d_{i+1}+s_0+t_0 .
+\end{align*}
+Indeed \(B\) lists the following rows, together with the unpaired top
+row of framing \(i+1\). The predecessor rows in \(A\) have the same
+characters per column as their successors in \(W\) in the periodic lift.
+In each intervening gap
+\([l]_Q-[L']_Q=Q^r([L]_Q-[l']_Q)\), where
+\([v]_Q=(1-Q^v)/(1-Q)\). These facts give the two character
+differences and their dimensions. In particular
+\((V/U)Q^{r+D-2n_0}=Q^h b/\alpha\).
+
+Retain in the diagonal Ext character all terms involving \(W,U,V\).
+With \(J=1-Q^{-1}\), their sum is
+\[
+ J(WA^*+BW^*-WW^*)+W/U+VW^*/Q+UA^*/Q+B/V .
+\]
+For one box of color \(i\), \(A=B=0\) and \(W=U\), so its two
+denominator weights are \(Q^{-1}\) and \(V/(QU)=s_i/(\kappa Qs_{i+1})\).
+At \(r=1\) we have \(\beta=Q^2\), and theta inversion gives
+\(H(Q^{-1})=-1\). Relative to the empty diagram \(B_{\mathbf 0}=1\),
+the one-box coefficient is therefore
+\[
+ B_{e_i}(s,\kappa)
+   = H(Q^{-1})H(V/(QU))
+   =-\frac{\Theta_\omega(QV/U)}{Q\,\Theta_\omega(V/(QU))}.
+\]
+This is \eqref{eq:dell-N-frozen-reflection} at \(n=1,D=0\), and the
+two terms of \eqref{eq:dell-N-frozen-moments} cancel at these framings.
+
+For a selection \(X\) from the optional strings, insertion of \(W_0+X\)
+and use of the two character differences change this sum by
+\[
+ X/(Q^r\alpha)+(b/Q)X^*+JX(S-X)^*
+                  +J(Q^{-r}XC^*-CX^*) .
+\]
+The last term cancels in reciprocal pairs under \(H\). Thus the
+relative subset weights are precisely
+\eqref{eq:dell-integer-frozen-subset}. Different slots outside the
+top string either have distinct framing or rotation characters, or
+belong to one string of length at most \(r\). The specialization is
+therefore regular as in Proposition~\ref{prop:dell-integer-frozen-moments}.
+The theta identity proved there gives \eqref{eq:dell-N-frozen-moments}
+with its stated center after shifting \(n=n_0+|X|\).
+
+Exchange the tail strictly below the top row of framing \(i\) with the
+whole partition of framing \(i+1\), exchanging \(U,V\) at the same time.
+More precisely, exchange their retained rows and then sum again over
+the intervening rows. The initial colors of the two tails agree and
+their rotation powers agree in the periodic lift. Thus every frozen
+tautological character, \(C\), and the lower optional strings are
+unchanged. The new top string starts at \(b\); \(s_0,t_0\) interchange.
+The exchanged minimum degree \(\widetilde n_0\) satisfies
+\(n_0+\widetilde n_0+h=D+r\). Complementation of selected slots
+in \eqref{eq:dell-fused-complement} compares the original sum relative
+to its minimum with the exchanged sum relative to its maximum.
+
+For clarity the two extreme characters, in the common framing scale, are
+\[
+ W_0=B+C-\frac{V-b}{1-Q},\qquad
+ W'=A-Q^rC+\frac{V-Q^r b}{1-Q}.
+\]
+The second follows by adding \(S-\alpha[r]_Q+b[r]_Q\) to the
+exchanged minimum \(B+C-U[s_0]_Q\). In the preceding Ext expression
+let \(e\) be its value at \(W_0;U,V\) minus its value at \(W';V,U\).
+Substitution gives
+\[
+ e-\beta^{-1}e^*
+ =\frac{(Q^r-1)(V/U-U/V)}{Q^r(Q-1)}
+ =\sum_{l=1}^r\left((V/U)Q^{-l}-\beta^{-1}(U/V)Q^l\right).
+\]
+Thus all other factors cancel in reciprocal pairs, with the sign
+\((-1)^r\) from the parity of the dimension as in
+\eqref{eq:dell-integer-extreme-ratio}. All contributions independent
+of \(W,U,V\) were the same before and after the exchange, so this
+is the full ratio. It is independent of the retained rows. Summing
+over them proves \eqref{eq:dell-N-frozen-reflection}.
+
+For \eqref{eq:dell-N-frozen-moments}, division by the position-constant
+series is a convolution with powers \(p^l\). In each summand replacing
+\(n\) by \(n-l\) changes \(D\) to \(D-2l\), and the test
+\(P(Q^lx)\) is odd with center \((V/U)Q^{r+D-2l}\). Thus the
+same moment holds after normalization. The explicit spanning products
+for these odd tests in Proposition~\ref{prop:dell-integer-frozen-moments}
+vary regularly with the center. Taking \(\kappa\to1\) gives all
+stationary moments with center \((s_i/s_{i+1})Q^{r+D}\).
+\end{proof}
+
+\paragraph{Translations in the relative position modes.}
+After setting \(p=\prod_i y_i\), write \(m_j=d_j-d_N\)
+for \(1\le j<N\), and let \(f_m\) be the stationary Laumon
+coefficient with the position-constant series divided out. In these
+coordinates a finite simple reflection preserves \(d_N\) and changes
+\(m_i\) to \(r+m_{i-1}+m_{i+1}-m_i\), where \(m_0=m_N=0\).
+Denote the resulting vector by \(m'\) and the transposition of the
+two stationary framings by \(\sigma_i\). The normalized reflection is
+\begin{equation}\label{eq:dell-N-normalized-framing-reflection}
+ f_m(s)=\frac{f_{m'}(\sigma_i s)}{f_{r e_i}(\sigma_i s)} .
+\end{equation}
+Indeed the raw reflection of mode zero gives \(r e_i\) on the
+exchanged side. Dividing by this identity at finite rotation expresses
+the quotient solely in normalized coefficients at \(s'\); the vacuum
+of the denominator is a nonzero one-row weight. This gives the
+stationary formula without taking a limit of a ratio of two raw
+series separately. Put
+\(\gamma_{ij}=N\min(i,j)-ij\), and denote column \(j\) by
+\(\gamma_j\). Then
+\begin{equation}\label{eq:dell-N-relative-translations}
+              f_{m+r\gamma_j}=p^{m_j}f_{r\gamma_j} f_m,
+              \qquad 1\le j<N .
+\end{equation}
+In particular in three particles at \(t=Q^{-1}\),
+\[
+ f_{(m_1+2,m_2+1)}=p^{m_1}f_{(2,1)}f_{(m_1,m_2)},\qquad
+ f_{(m_1+1,m_2+2)}=p^{m_2}f_{(1,2)}f_{(m_1,m_2)}.
+\]
+These translations leave three classes of modes, indexed by
+\(m_1+m_2\bmod 3\).
+
+To derive the formulas put \(k=d_N\), \(h_i=d_i-d_{i-1}\),
+\(d_0=d_N\). A finite simple reflection acts on
+\((h_i,h_{i+1})\) by \((h_{i+1}+r,h_i-r)\); equivalently it
+permutes \(h_i+r(i-1)\) and \(h_{i+1}+ri\).
+Apply the finite permutation moving the first \(j\) entries to the
+end, followed by the inverse cyclic relabeling of the degrees and
+framings. The finite permutation fixes \(k\). Its first \(N-j\)
+differences are \(h_{i+j}+rj\), so the relabeling sends
+\[
+     (m,k)\longmapsto
+       (m-r\gamma_j,\ k-m_j+rj(N-j)).
+\]
+The net framing shift multiplies the first \(j\) entries by
+\(\kappa^{-(N-j)}\) and the others by \(\kappa^j\). Its product
+of framing factors in \eqref{eq:dell-N-frozen-reflection} is
+independent of degree. Apply the identity with input mode
+\(m+r\gamma_j\) and sum in \(k\). Since
+\((\gamma_j)_j=j(N-j)\), the other winding is \(k-m_j\).
+Dividing by the same formula with \(m=0\) cancels the framing
+factors and gives \eqref{eq:dell-N-relative-translations} at finite
+rotation with the shifted framings on the last factor.
+Proposition~\ref{prop:dell-stationary-elliptic-genus} allows the
+stationary limit at generic framing, including these shifts.
+Specialization to \(\beta=Q^{r+1}\) preserves this regularity since
+the raw denominators in each bidegree are independent of \(\beta\).
+The multipliers \(f_{r\gamma_j}\) are units since the finite-rotation
+reflection factors at winding zero are nonzero at generic framing.

@@ -1,0 +1,83 @@
+\subsubsection{An obstruction on the partition lattice}
+\label{sec:ers-mirror-polynomial-test}
+Consider the stationary pencil \eqref{eq:dual-ers-partition-pencil} in
+$x$ and the first ordinary eRS operator \eqref{eq:quantum-ers-family}
+in $s$. Put $Q=q_{\rm s}$ and take $s_i=t^{N-i}Q^{\lambda_i}$. The
+usual Macdonald boundary condition asks that the wave at this point
+be a nonzero scalar times a monic homogeneous symmetric polynomial
+with leading monomial symmetric function $m_\lambda$ and the dual
+eigenvalue prescribed by $d_\lambda$. Allow the scalar to depend
+on the partition and all parameters. The eRS eigenvalue may be any
+function of $x$. Assume the boundary is regular, so that values of the
+wave across a wall are finite wherever an outgoing coefficient vanishes.
+These conditions already give a test independent of the choice of the
+scalars.
+
+\begin{proposition}\label{prop:ers-mirror-polynomial-obstruction}
+For generic $Q,t$ and a formal nonzero elliptic parameter $\omega$,
+the two stationary equations admit no common wave with this partition
+boundary condition, in any rank $N\ge2$. The conclusion includes the
+mirror specialization $p=\omega$ of the parameter in the ordinary
+eRS operator.
+\end{proposition}
+\begin{proof}
+At the empty partition only the shift of $s_1$ survives in
+$\mathsf D_1(p)$. Indeed, every later shift has the numerator
+$\Theta_p(ts_i/s_{i-1})=\Theta_p(1)=0$. Since the vacuum polynomial
+is $1$ and the next one is $e_1(x)=\sum_i x_i$, the eRS eigenvalue
+is a nonzero constant times $e_1(x)$. At the partition $(3)$ the
+only surviving shifts give $(4)$ and $(3,1)$. Consequently
+$e_1P_{(3)}$ must be in the span of those two waves.
+
+First set $N=2$ and write $e_2=x_1x_2$. The wave at $(3,1)$ is the
+determinant twist $e_2P_{(2)}$ by Proposition~\ref{prop:dual-rs-one-row}
+and generic simplicity at the trigonometric point. With the $b_j$ of
+that proposition put $c_m=b_1 b_{m-1}/b_m$ and $d_4=b_2^2/b_4$.
+Comparing the coefficients of $x_1^4$ and $x_1^3x_2$ forces the two
+coefficients in the putative relation. The middle monomial gives
+\begin{equation}\label{eq:ers-mirror-forbidden-wave}
+ e_1P_{(3)}-P_{(4)}-(1+c_3-c_4)e_2 P_{(2)}=R e_2^2,\qquad
+ R=2c_3-d_4-(1+c_3-c_4)c_2 .
+\end{equation}
+At $\omega=0$ the residual coefficient $R$ vanishes. To compute its
+first correction, use $b_j/b_{j-1}=\Theta_\omega(tQ^{j-1})/\Theta_\omega(Q^j)$
+and $\Theta_\omega(v)=1-v+\omega(v^2-v^{-1})+O(\omega^2)$. Substitution gives
+\begin{equation}\label{eq:ers-mirror-forbidden-coefficient}
+ [\omega]R=
+ \frac{(t-Q)^2(Q-1)^3(Q+1)(t-1)(Q^3t+1)(Q^2+Q+1)}
+      {Q^4t(Qt-1)(Q^2t-1)} .
+\end{equation}
+This coefficient is generically nonzero, so the span misses the $(2,2)$ wave. Rescaling individual lattice values
+preserves their span.
+
+To see why the two-variable test also applies in higher rank, set the
+last $x$ variable to zero. For any homogeneous polynomial $f$ write
+$f|_0$ for its restriction. In the last row of the alternant
+\eqref{eq:qup-alternant} only the entry of degree zero survives.
+For $\lambda_N=0$ this gives
+\[
+ \left.(D_N(v)f)\right|_0=\Theta_\omega(v)D_{N-1}(tv)(f|_0),
+ \qquad
+ d_{\lambda,N}(v)=\Theta_\omega(v)d_{\lambda,N-1}(tv),
+\]
+where the subscripts on $D_N(v)$ and $d_{\lambda,N}(v)$ here indicate
+the number of variables. Equivalently, in the sum over shifts the Vandermonde quotient
+contributes the extra factor $t^{\sum_{i<N}n_i}$, changing $v$ to $tv$
+in the lower-rank current. The pencil says that $D_N(v)f/d_{\lambda,N}(v)$
+is independent of $v$. Restriction therefore gives the lower-rank
+pencil, with its constant mode obtained in the argument $tv$.
+The leading monomial survives for every partition of length at most
+two used above. Iteration gives the same monic
+rank-two waves. Indeed the ordinary Macdonald eigenvalues at $\omega=0$ are
+simple on each fixed degree for generic $Q,t$, so their normalized
+eigenvectors have at most one formal continuation. The hypothesized
+eRS span relation would restrict to \eqref{eq:ers-mirror-forbidden-wave}
+with zero right side.
+\end{proof}
+For the Schur-dual functions $E_\lambda$, the elliptic Pieri rule in
+\cite[(32)--(37)]{QUpMMZ} gives precisely the allowed shifts of the
+ordinary eRS operator. Proposition~\ref{prop:ers-mirror-polynomial-obstruction}
+identifies what goes wrong if one uses the KS polynomial in its place.
+The next test isolates the role of the walls. We then compute the change
+of polynomial basis in two variables and test ordinary eRS on the KS
+wave at generic spectral characters.

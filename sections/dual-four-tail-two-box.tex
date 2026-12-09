@@ -1,0 +1,243 @@
+\subsubsection{The two-box identity on a four-particle tail}
+\label{sec:dual-four-tail-two-box}
+Take $n=4$, $j=2$ in \eqref{eq:dual-ers-omitted-pieri}.
+The minor on the left has column powers $(4,3,1,0)$. Its ordinary
+counterpart has powers $\delta=(3,2,1,0)$. We use the monic waves of
+Theorem~\ref{thm:dual-gl3-interior-minors} and put
+$u_i=t^{4-i}Q^{\mu_i}$. At $z=u_i^{-1}$ only pairs containing $i$
+contribute. Substituting the ordinary alternant for each $G_{\mu+e_I}$
+gives the four equations
+\[
+ A_{4310}(u_i^{-1})P_\mu
+ =
+ \sum_{\substack{|I|=2,\ i\in I\\ \mu+e_I\text{ a partition}}}
+ \left(\prod_{b\in I}\prod_{a<b,\,a\notin I}\psi(u_a/u_b)\right)
+ \prod_{b\in I}\frac{\Theta(tu_b/u_i)}{\Theta(Qu_b/u_i)}
+ A_{3210}(u_i^{-1})P_{\mu+e_I}.
+\]
+Each monomial coefficient of the original difference is a section
+of degree four in $z$ with Abel product $(t^2\prod_i u_i)^{-1}$.
+The product of the four evaluation points is $(\prod_i u_i)^{-1}$.
+Thus these evaluations suffice at generic parameters, including when
+some parts of $\mu$ agree. At an interior partition up to three pairs
+can contribute to a single evaluation.
+
+\begin{proposition}\label{prop:dual-four-tail-two-box}
+Let $\lambda=\mu+(1,1,0,0)$. For a partition $\nu\leq\lambda$ in
+dominance order put
+\[
+ d_k=\sum_{i=1}^k(\lambda_i-\nu_i),\qquad 1\leq k\leq3.
+\]
+The coefficient of $x^{\delta+\nu}$ in the four-particle two-box
+identity \eqref{eq:dual-ers-omitted-pieri} agrees on both sides if any
+$d_k=0$, if $d_2\leq2$, or if both $d_1$ and $d_3$ are at most two. These statements hold
+for every $\mu$ at generic $Q,t$ and identically in $\omega$.
+Moreover the entire two-box identity holds if $\mu_1-\mu_4\leq4$.
+\end{proposition}
+\begin{proof}
+Both sides are alternating and have highest possible dominant exponent
+$\delta+\lambda$. Consequently the indicated coefficients determine the
+identity when all of them are available.
+
+\emph{A cut after row $k$.}
+Suppose $d_k=0$ and put $l=4-k$. Only the component of maximal degree
+in $x_1,\ldots,x_k$ can contribute. In $P_\mu$ this component is
+$P_{(\mu_1,\ldots,\mu_k)}P_{(\mu_{k+1},\ldots,\mu_4)}$ in the
+two sets of variables. Indeed, after $k$ branchings the remaining
+partition must be the smallest allowed tail $(\mu_{k+1},\ldots,\mu_4)$.
+Interlacing forces this same suffix at every preceding level. In the
+branching product of Proposition~\ref{prop:dual-ers-conditional-branch},
+each frozen index $j$ satisfies $U_j=V_{j+1}$, and its four-factor
+ratios cancel. The unrestricted part of the product is exactly the
+smaller branching coefficient.
+
+The largest $k$ column powers must likewise be assigned to the first
+$k$ variables. Put $r=\min(k,2)$. Removing the common power $l$ from
+these columns contributes $(x_1\cdots x_k)^l$ and changes their
+spectral argument to $zt^l$. The two blocks have respective strip
+sizes $r$ and $2-r$. Applying the same argument to the ordinary
+alternant gives the corresponding factorization of $G$ since its
+scalar section factors with the same shift. On the right only strips
+with $|I\cap\{1,\ldots,k\}|=r$ survive. Hence no factor
+$\psi(u_a/u_b)$ crosses the cut. At $k=1$ the second block uses the
+three-particle one-box identity. At $k=2$ both blocks use outside
+columns. At $k=3$ the first block uses the three-particle two-box
+identity. This proves the assertion for every cut, also at ties.
+
+\emph{The first coefficients involving all four particles.}
+We treat the eight triples with $d_k\in\{1,2\}$ by a calculation
+uniform in the partition. During branching
+write a tail as $(\mu_2+L_1,\ldots,\mu_n+L_{n-1})$. To compute the
+coefficient at exponent $\mu+b$, its first coordinate fixes
+$\sum L_i=-b_1$. Sum over these nonnegative $L_i$ and recurse with
+offsets $(b_2-L_1,\ldots,b_n-L_{n-1})$. A positive initial sum of
+offsets gives zero by dominance. For an alternant term with assigned
+column powers $h_i$, the offsets are obtained by subtracting $h_i$
+and the input parts from the prescribed exponent. The corresponding
+theta product is $\prod_i\Theta(zt^{h_i}Q^{\mu_i+b_i})$.
+
+For clarity, all branching factors in this computation are finite.
+In the formula for $C$ in Proposition~\ref{prop:dual-ers-conditional-branch}
+put $U_i^0=V_{i+1}$ and $U_i=Q^{L_i}U_i^0$. At $L=0$ the coefficient
+is one. For $i\leq j$, write $a=U_i^0/U_j^0$, $b'=V_i/(tU_j^0)$.
+The factor relative to $L=0$ is
+\[
+ \frac{f(aQ^{L_i-L_j})}{f(aQ^{L_i})}
+ \frac{f(b')}{f(b'Q^{-L_j})}.
+\]
+Each ratio uses only the stated one-step rule for $f$. For $i<j$
+both arguments have positive $t$ exponent. For $i=j$ the second
+ratio contains the numerator factors
+$\Theta(Q^{\mu_i-\mu_{i+1}-L_i+h})$, $1\leq h\leq L_i$.
+They kill inadmissible $L_i$ before any specialization of the
+remaining finite factors. All denominators at equal indices are
+theta values at a nonzero $t$ power or at $Q^h$ with $h\ne0$.
+This also gives regularity at coincident walls. An inadmissible
+raised partition on the right has an adjacent tied pair crossing
+into $I$ and therefore a zero in its Pieri weight.
+
+After a common determinant shift, use
+$Q^{\mu_1-\mu_4},Q^{\mu_2-\mu_4},Q^{\mu_3-\mu_4}$ as independent
+characters. The recursions above give a finite sum of signed theta
+products for each row and each of the four evaluations. The ancillary
+calculation clears common factors and interpolates as in
+Section~\ref{sec:dual-gl3-minors}, checking the elliptic degree and
+multiplier before each interpolation. At the last two independent characters the remaining
+identities can be evaluated on the generic Weierstrass curve
+\[
+ y^2=4x^3+\alpha x^2+(c^2-b^2-4-\alpha)x+b^2
+\]
+with marked points $(0,b)$ and $(1,c)$. Here $b,c,\alpha$ are indeterminates.
+Translation and scaling of the Weierstrass coordinate give this chart
+when the two marked points have distinct $x$ coordinates. The sigma
+addition formula evaluates each normalized sigma value at an integral
+combination of these points. Equality of theta degrees, linear
+characters and quadratic exponents on each group of terms cancels
+the normalization factors. The resulting rational numerators vanish
+identically for all eight triples. For $(1,1,1)$ theta inversion and
+interpolation alone give the four cancellations.
+
+\emph{Allowing one partial sum to vary.}
+Suppose first that $d_1,d_2\in\{1,2\}$ and write $d_3=m$. The first
+two branchings in the preceding calculation still have bounded
+offsets. At the last step the two-variable coefficient is
+$p_{m+b}(wQ^h)$, in the notation of
+Section~\ref{sec:dual-gl3-minors}, with $w=Q^{\mu_3-\mu_4}$.
+The integers $b,h$ depend on the two short branchings and the column
+assignment. Divide by the common factor $p_m(w)$ and put $X=Q^m$.
+The product defining $p_m$ gives
+\begin{align*}
+ \frac{p_{m+b}(wQ^h)}{p_m(w)}
+ &=\prod_{j=1}^{b}\frac{\Theta(tXQ^{j-1})}{\Theta(XQ^j)}
+   \prod_{j=1}^{h}\frac{\Theta(wQ^j)}{\Theta(swQ^j)}
+   \prod_{j=1}^{h-b}\frac{\Theta(swQ^j/X)}{\Theta(wQ^j/X)},
+ & s&=t/Q .
+\end{align*}
+Products with negative upper endpoint have the usual reciprocal
+orientation. All three lengths are bounded independently of $m$.
+The four evaluations are now finite theta identities in the three
+input characters, $Q,t$, and the independent character $X$.
+For $(d_1,d_2)=(1,1)$ all four evaluations cancel by theta inversion
+after interpolation. The same procedure, with the generic marked curve for
+the last two variables when necessary, verifies the other three
+choices of $(d_1,d_2)$ in $\{1,2\}^2$.
+
+To specialize, fix $m$, restore $p_m(w)$ with $w$ still generic,
+and then take the integral input parts. This order avoids division
+by a coefficient that vanishes on a wall. For $m+b\geq0$ the
+restored coefficient is the finite product $p_{m+b}(wQ^h)$.
+If $m+b<0$ the first product on the right has a zero at $X=Q^m$,
+which gives the absent coefficient. The finite calculation at
+$d_k\in\{1,2\}$ also checks the positive values below the stable
+range in the last-coordinate calculation. Complementing the input in
+a rectangle and the output in the rectangle one column wider reverses
+$(d_1,d_2,d_3)$. Since the two-box strip is its own complementary
+size, this takes care of arbitrary $d_1$ with $d_2,d_3\in\{1,2\}$.
+
+Finally take $d_2=m$ with $d_1,d_3$ fixed. Branch first in $x_1$
+near the largest possible exponent and then in $x_4$ near the
+smallest one. For the latter operation invert the three remaining
+variables and complement the three-part partition as above. Both
+outer offsets are bounded, since the first and last partial-sum
+differences were fixed. The remaining two-variable coefficient is
+again $p_{m+b}(wQ^h)$, now with $w=Q^{\mu_2-\mu_3}$.
+The same displayed ratio and specialization apply. The ancillary
+calculation forms the four theta identities by these two branchings
+at independent $X$. For outer differences $(1,1)$ and $(1,2)$ it
+verifies all four evaluations. Reversal covers $(2,1)$. For $(2,2)$
+the second and third evaluations suffice because complement preserves
+this pair of outer differences. Theta inversion in
+Section~\ref{sec:dual-gl3-minors} takes the zeros at $u_2^{-1},u_3^{-1}$
+for the complementary input to the zeros at $(tu_3)^{-1},(tu_2)^{-1}$
+for the original input. The four zeros together have product
+$(t^2u_2^2u_3^2)^{-1}$. At independent input characters this differs
+from $(t^2\prod_i u_i)^{-1}$, so the section vanishes. Restoration
+of $p_m(w)$ before specialization again gives the result on all walls.
+Equivalently, for each fixed $m$ the formal $\omega$ coefficients are
+rational functions of the three input characters. Large strictly
+decreasing partitions away from $u_1u_4=u_2u_3$ are Zariski dense
+in those characters, so the equality also specializes across this
+extra divisor wherever the original coefficients are regular.
+
+\emph{Two independent outer differences.}
+Fix $d_2=1$ or $2$ and put $d_1=m$, $d_3=n$. For each column
+assignment the four input offsets have the form
+$(c_1-m,c_2+m,c_3-n,c_4+n)$ with fixed integers $c_i$.
+In the first branch $L_1+L_2+L_3=m-c_1$. Write $J=L_2+L_3$.
+The first exponent of the tail wave cannot exceed its first part,
+which gives
+\[
+   c_2+m-L_1\leq0,\qquad 0\leq J\leq-c_1-c_2.
+\]
+Thus only $L_1=m-c_1-J$ can grow. At equal indices $i=j=1$ its
+branching factor is $p_{L_1}(Q^{\mu_1-\mu_2+h})$, with $h$ the
+bounded shift from a raised input. In each factor with $i=1<j$ the
+ratio $f(aQ^{L_1-L_j})/f(aQ^{L_1})$ has length $L_j\leq J$.
+After the next bounded branch the bottom pair is treated in precisely
+the same way as for one unbounded outer difference above.
+
+Divide by $p_m(Q^{\mu_1-\mu_2})p_n(Q^{\mu_3-\mu_4})$.
+The endpoint formula now leaves finite products in two independent
+characters $Q^m,Q^n$ and the five previously used characters.
+For $d_2=1,2$ the ancillary interpolation and generic-curve
+calculations give zero at all four evaluations.
+The terminal transfers are nonnegative throughout for $m,n\ge d_2+1$.
+If an outer difference is smaller, it is zero or at most two.
+The cut or one-variable calculation above then applies with the other
+outer difference arbitrary. As before, both common factors are
+restored before taking any integral input.
+
+\emph{A bound on the spread of the input.}
+The common determinant shift takes $\mu_4$ to zero and rescales $z$.
+Branch the full wave for every partition
+$4\geq\mu_1\geq\mu_2\geq\mu_3\geq0$. At each of the four
+evaluations retain every strictly decreasing exponent on either side.
+The ancillary calculation finds that every resulting numerator
+vanishes identically on the generic marked curve. This proves the full
+identity on the stated range without a truncation in either elliptic
+or spectral variables.
+\end{proof}
+
+At $t=Q$ one can verify the identity for every partition without
+bounding the output. In a monomial term whose input exponents are
+$a_i$ and whose assigned columns are $h_i$, the $i$th spectral
+factor is $\Theta(zQ^{a_i+h_i})$. It depends only on the output
+exponent and can be removed from each coefficient on both sides.
+Here $P_\mu=s_\mu$, $G_\mu=\Delta s_\mu$, and the admissible
+Pieri weights are one. The remaining identity is the ordinary
+Schur Pieri rule for $e_2s_\mu$, multiplied by $\Delta$.
+
+Theorem~\ref{thm:dual-all-rank-pieri} proves the two-box identity for
+every partition at generic coupling. The coefficients outside the
+direct calculations above have
+$d_1,d_3>0$, $d_2\geq3$, and $\max(d_1,d_3)\geq3$.
+There is a finite reduction at each fixed $d_2$, with both outer
+differences unbounded. Indeed, in the last branching calculation
+$-c_1-c_2\leq d_2$ by the maximal sum of the first two column
+powers. Thus for any fixed $d_2$ there are four finite identities
+in seven characters in the stable range. At each smaller fixed
+outer difference the preceding one-variable reduction applies.
+The general theorem proves these cancellations for every $d_2$.
+Its one-box formula on the
+same four-particle tail supplies the other interior strip size needed
+for the five-particle branching step, up to complement.

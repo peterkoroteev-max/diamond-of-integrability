@@ -1,0 +1,84 @@
+\paragraph{The integer-coupling equation on the elliptic curve.}
+At $t=Q^{r+1}$, $r\ge1$, the particle side of the proposed
+interpolation can be constructed at every order from $r$ evaluations.
+Put $c=aQ^r$ and multiply the stripped wave by the product
+\[
+ B_r(y)=\prod_{i=-r}^r\Theta_p(Q^iy),\qquad g(y)=B_r(y)f(y).
+\]
+The two ratios $B_r(y)/B_r(Q^{\pm1}y)$ telescope.
+Consequently the equation for $g$ is
+\begin{equation}\label{eq:ers-integer-lame}
+ a\Theta_p(Q^r y)g(y/Q)+\Theta_p(Q^{-r}y)g(Qy)
+       =(E_1/s_2)\Theta_p(y)g(y).
+\end{equation}
+This is the difference Lam\'e operator with integer parameter, written
+in multiplicative variables and with the chamber character removed.
+Its algebraic integrability and its description by theta-function
+eigenvectors are due to Krichever and Zabrodin and to Felder and
+Varchenko \cite{KricheverZabrodinRS,FVB,FVIntegerLame}.
+Here the ordered framing selects a specific branch at $p=0$.
+
+For generic $a,Q$, this branch is characterized, up to an overall
+scalar, by the two conditions
+\begin{equation}\label{eq:ers-integer-resonance}
+ g(py)=\mu^{-1}y^{-r}g(y),\qquad
+ g(Q^j)=c^j g(Q^{-j})\quad(1\le j\le r),
+\end{equation}
+where $g$ is holomorphic on $\mathbb C^\times$ and the nonzero
+multiplier $\mu$ is determined with $g$. We give a direct construction
+near $p=0$. Write $g=\sum_n g_n y^n$ and set $g_0=1$.
+The first equation gives $g_{n+r}=\mu p^n g_n$. The independent
+variables are $g_1,\ldots,g_{r-1},\mu$. At $p=0$ only the
+coefficients with $0\le n\le r$ remain, and $g_r=\mu$.
+The Jacobian of the $r$ evaluation equations in these variables is
+\[
+ \big(Q^{jn}-c^jQ^{-jn}\big)_{1\le j,n\le r}.
+\]
+Factoring $Q^n-cQ^{-n}$ out of column $n$ leaves monic polynomials
+of degrees $0,\ldots,r-1$ evaluated at $Q^n+cQ^{-n}$.
+The resulting Vandermonde determinant is nonzero at generic
+framing and shift. The same determinant with columns
+$n=0,\ldots,r-1$ is nonzero, so the initial $\mu$ is nonzero.
+The implicit function theorem gives a unique solution near $p=0$.
+Indeed the coefficient of $y^{i+lr}$, $0\le i<r$, is
+\[
+ g_i\mu^l p^{li+rl(l-1)/2},\qquad l\in\mathbb Z.
+\]
+These series converge normally on compact subsets of
+$\mathbb C^\times$ for small $|p|$. Equivalently the construction
+works order by order in $p$ over $\mathbb Q(Q,a)$.
+
+To verify \eqref{eq:ers-integer-lame}, apply its left side divided
+by $\Theta_p(y)$ to $g$. The relation for $j=1$ removes the pole at
+$y=1$, since $\Theta_p(Q^{-r})=-Q^{-r}\Theta_p(Q^r)$.
+Its elliptic translates are removable by the multiplier relation,
+which the resulting function also satisfies. It retains all the
+evaluation relations. Indeed, at $y=Q^{-j}$ inversion exchanges
+the two shift coefficients, multiplying their theta ratios by
+$Q^r$ and $Q^{-r}$, respectively. The relations at $j-1$ and
+$j+1$ then give the relation at $j$ for the output. At $j=1$
+the relation at zero is the identity. At $j=r$ the coefficient
+of $g(Q^{r+1})$ vanishes, as does its partner at $Q^{-r}$.
+For the fixed $\mu$ the space satisfying both conditions has dimension
+one. A solution with $g_0=0$ must vanish, by the nonsingular minor on
+$n=1,\ldots,r-1$ at $p=0$, which persists near $p=0$.
+Thus the operator acts on $g$ by a scalar. Dividing by $B_r$,
+expanding in the cyclic chamber and normalizing by the position-constant
+term gives the particle branch of the preceding construction.
+At $p=0$ its leading coefficient is one and the energy is $s_1+s_2$.
+
+For example, if $r=1$ one has $g(y)\propto\Theta_p(by)$, where
+\[
+  Qa\,\Theta_p(b/Q)=\Theta_p(Qb),\qquad
+  b\big|_{p=0}=\frac{1-aQ}{Q-a}.
+\]
+This gives the complete particle wave as the position-constant
+normalization of $\Theta_p(by)/B_1(y)$. At arbitrary $r$ the
+Fourier construction likewise fixes every mode, including the first
+few position exponents where formulas for long partition rows need
+separate evaluation. For the Laumon sum we first need to make sense of
+evaluation at $Q^{\pm j}$ outside its original formal chamber. The
+Ext calculation below gives a rational continuation at each winding
+and proves all $r$ evaluation identities. The framing exchange and Proposition~\ref{prop:ers-laumon-framing-induction}
+then identify the geometric and particle sections, including their
+transformation under $y\mapsto py$.

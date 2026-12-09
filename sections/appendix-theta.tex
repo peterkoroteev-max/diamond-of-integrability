@@ -1,0 +1,137 @@
+\section{Theta functions, principal parts and the elliptic Cauchy determinant}
+\label{sec:amsreader-theta}
+Two facts about an elliptic curve enter the oper construction. On a
+nontrivial line bundle of degree zero, prescribed principal parts determine
+a unique meromorphic section with no other poles. The Frobenius determinant
+\eqref{eq:amsreader-frobenius} then evaluates the elliptic Cauchy minors
+that occur in the Ruijsenaars matrices.
+Let $\mathcal{E}=\mathbb C/(\mathbb Z+\tau\mathbb Z)$ with
+$\operatorname{Im}\tau>0$. We use the odd Jacobi theta function with
+periods in its argument normalized by
+\[
+ \vartheta(v+1)=-\vartheta(v),\qquad
+ \vartheta(v+\tau)=-e^{-\pi i\tau-2\pi i v}\vartheta(v).
+\]
+Its zeros are simple and occur at lattice points. A common scalar in
+$\vartheta$ cancels in the formulas below. In multiplicative notation
+$\omega=e^{2\pi i\tau}$ and
+$\theta_\omega(z)=\sum_{n\in\mathbb Z}\omega^{n(n-1)/2}(-z)^n$.
+Reindexing gives $\theta_\omega(\omega z)=-z^{-1}\theta_\omega(z)$.
+Thus a shift $v\mapsto v+\eta$ acts by multiplication by
+$e^{2\pi i\eta}$ on $z=e^{2\pi iv}$. For the position theta in
+Figure~\ref{amsframe:diamond}, Section~\ref{sec:two-body-edge-limits}
+uses $\theta(z\mid p_{\rm fig})=\theta_{p_{\rm fig}^2}(z)$ in this Fourier
+normalization.
+
+\subsection*{Abel sums and principal parts}
+Suppose a nonzero holomorphic theta section $Q$ has degree $d$ and
+period laws $Q(v+1)=A Q(v)$, $Q(v+\tau)=B e^{-2\pi i d v}Q(v)$.
+Integrating $Q'/Q$ around a period parallelogram shows that $Q$ has
+$d$ zeros counted with multiplicity. For chosen lifts $s_1,\ldots,s_d$
+of these zeros one has
+\[
+ Q(v)=c e^{\beta v}\prod_{b=1}^d\vartheta(v-s_b),\qquad
+ A=(-1)^d e^\beta,\qquad
+ B=(-1)^d e^{\beta\tau-\pi i d\tau+2\pi i\sum_b s_b}.
+\]
+Indeed the quotient by the theta product has no zeros or poles. Its
+logarithmic derivative is holomorphic and doubly periodic and hence
+constant. This proves the product formula and exhibits the Abel sum
+in the second period law. Moving a lift by $\tau$ changes the
+exponential frame accordingly. Equalities of sections in a fixed frame
+therefore require both automorphies, in addition to equality of degrees.
+
+Let $F$ be a nontrivial holomorphic line of degree zero on $\mathcal{E}$. A
+nonzero holomorphic section would have no zeros and would trivialize
+$F$. Thus $H^0(\mathcal{E},F)=0$. Since $K_{\mathcal{E}}$ is trivial, Serre duality gives
+$H^1(\mathcal{E},F)=0$ as well. For any effective divisor $D$ the sequence
+\[
+ 0\longrightarrow F\longrightarrow F(D)
+   \longrightarrow F(D)|_D\longrightarrow0
+\]
+now identifies meromorphic sections with poles bounded by $D$ with
+their principal parts at $D$. This gives both existence and uniqueness
+in the nonresonant pole-matching argument for elliptic minors. When
+$F=\mathcal O_{\mathcal{E}}$, the boundary map pairs those principal parts with
+$dv$ by the sum of residues. Its vanishing gives existence, and a
+constant may be added to a solution.
+
+For example let $\mathcal{E}=\mathbb C^*/\omega^{\mathbb Z}$ and let a flat
+line have multiplier $w$ under $z\mapsto\omega z$. It is
+holomorphically trivial precisely when $w=\omega^m$ for some
+$m\in\mathbb Z$. In that case $z^m$ provides a trivializing section.
+Conversely a holomorphic nowhere-vanishing frame with this constant
+multiplier has invariant logarithmic derivative $z f'(z)/f(z)$.
+This descends to a holomorphic function on $\mathcal{E}$ and is constant, and
+single-valuedness on $\mathbb C^*$ forces its value to be an integer.
+This identifies the exceptional multipliers in the reconstruction
+of the difference flag.
+
+\subsection*{The Kronecker kernel}
+For $[u]\ne0$ take the degree-zero line with multipliers
+$(1,e^{-2\pi i u})$ in $v$. Its unique meromorphic section with a
+single simple pole of residue one at $v=0$ is
+\[
+ \Phi(v,u)=\frac{\vartheta'(0)\vartheta(v+u)}
+                  {\vartheta(v)\vartheta(u)} .
+\]
+The two theta period laws give its multipliers directly. The identical
+formula with $u$ and $v$ interchanged describes its dependence on the
+other elliptic coordinate. Near $v=0$ one has
+$\Phi(v,u)=v^{-1}+\vartheta'(u)/\vartheta(u)+O(v)$.
+Consequently $\Phi(v,u)\Phi(-v,u)$ is elliptic and even in $v$ and
+has principal part $-v^{-2}$. Adding $\wp(v)$ removes its pole.
+Evaluation at $v=-u$ fixes the constant, giving
+\[
+ \Phi(v,u)\Phi(-v,u)=\wp(u)-\wp(v).
+\]
+The identity extends meromorphically through coincident values. In
+particular for diagonal momenta $(p,-p)$ and off-diagonals
+$\nu\Phi(v,u),\nu\Phi(-v,u)$ the eCM characteristic polynomial is
+$a^2-p^2-\nu^2(\wp(u)-\wp(v))$ in the holomorphic coupling convention.
+
+\subsection*{The determinant and the Ruijsenaars signs}
+For $x_i-y_j$ away from the lattice and $[u]\ne0$, the Frobenius
+elliptic Cauchy identity in the present normalization reads
+\begin{equation}
+\begin{split}
+ \det_{1\le i,j\le k}\Phi(x_i-y_j,u)
+ &=\vartheta'(0)^k
+   \frac{\vartheta(u+\sum_i(x_i-y_i))}{\vartheta(u)}
+   \\[-2pt]
+ &\hspace{6mm}\cdot\frac{\prod_{i<j}\vartheta(x_i-x_j)
+                                  \vartheta(y_j-y_i)}
+                            {\prod_{i,j}\vartheta(x_i-y_j)} .
+\end{split}
+\label{eq:amsreader-frobenius}
+\end{equation}
+To prove it, start with $k=1$, which is the kernel formula. As
+functions of $x_k$ both sides have the same flat multipliers
+$(1,e^{-2\pi i u})$. At $x_k=y_k$ the residue of the determinant is
+the determinant with the last row and column removed. On the right
+the factors involving a single index $k$ cancel in pairs, while the
+simple pole of $1/\vartheta(x_k-y_k)$ cancels one $\vartheta'(0)$.
+The residues agree by induction. Both expressions are alternating in
+the $y_j$, so the residues at every $x_k=y_j$ agree with their
+respective cofactor signs. Their difference is a holomorphic section
+of the same nontrivial flat line and vanishes. Meromorphic continuation
+gives the identity at all arguments for which the two sides are
+defined.
+
+For the ordinary eRS matrix put $x_i=z_i$, $y_i=z_i+\eta$ and
+multiply each entry of the kernel by $\vartheta(-\eta)/\vartheta'(0)$.
+For two particles, $v=z_1-z_2$, formula~\eqref{eq:amsreader-frobenius}
+gives the determinant of this kernel matrix as
+\[
+ \frac{\vartheta(u-2\eta)}{\vartheta(u)}
+ \frac{\vartheta(v)^2}{\vartheta(v-\eta)\vartheta(v+\eta)} .
+\]
+The column factors of the Lax matrix are
+$Y_1\vartheta(v+\eta)/\vartheta(v)$ and
+$Y_2\vartheta(v-\eta)/\vartheta(v)$. They cancel the last quotient,
+leaving the coefficient $Y_1Y_2\vartheta(u-2\eta)/\vartheta(u)$
+with positive sign in $\det(aI-L^R(u))$. In a principal minor of
+higher rank this cancellation occurs for every pair of indices inside
+the minor. The surviving factors have one particle inside the chosen
+subset and the other outside, which gives the Ruijsenaars subset
+Hamiltonians.

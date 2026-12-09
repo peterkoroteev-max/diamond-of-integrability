@@ -1,0 +1,425 @@
+% Supplement to Section 3: independent coefficient calculations in earlier
+% versions of the manuscript. This source fragment is not input by main.tex.
+% Its subsection titles, notation, and cross-references refer to the main text.
+% The programs reproducing the checks are in ancillary/calculations.
+
+% Source fragment: sections/laumon-rank-two-first-winding.tex
+The proof at order two uses an exact symbolic computation. For
+$m\ge2$ the charge $(m+2,2)$ has fourteen tails. To enumerate them,
+write the top row of the first partition as $m+j$, $0\le j\le2$.
+Distribute the remaining $4-j$ boxes between its tail and the second
+partition, retaining the pairs with exactly two boxes of the second
+color. For each pair evaluate the two Nekrasov products of Definition~1.1
+after dividing by $c_m(\kappa)$. A string of factors with exponents
+$u,u+1,\ldots,v-1$ of $Q$ is recorded by $+1$ at $u$ and $-1$ at
+$v$, with the framing and $\kappa$ powers fixed. Its endpoints are affine
+in $m$. Subtract the endpoints from $c_m(\kappa)$ and collect endpoints
+of equal slope. Their multiplicities sum to zero at each slope,
+leaving finitely many factors of $h(a^i Q^l x^j\kappa^h)$ with
+$x=Q^m$. This gives the fourteen rational weights without specializing
+$m$.
+
+Let $H_{k,m}$ denote the sum of these ratios at charge $(m+k,k)$
+before the stationary limit, and $H_{k,0}$ the raw balanced weight.
+Thus $H_{0,m}=1$. The normalized coefficient at degree two, still
+divided by $c_m(\kappa)$, is
+\[
+ H_{2,m}-H_{2,0}-H_{1,0}\big(H_{1,m}-H_{1,0}\big).
+\]
+In the ancillary calculation each summand is expanded in
+$v=\log\kappa$ through its finite part, retaining the linear term
+of $H_{1,m}-H_{1,0}$. The lowest possible degree of each weight at
+instanton degree $k\le2$ is $-k$. Both negative Laurent coefficients
+of the displayed expression vanish in $\mathbb Q(a,Q,t,x)$.
+Denote its finite part by $g_2(x)$. Writing $R_0=R(x)$,
+$R_-=R(x/Q)$ and $R_+=R(Qx)$, the coefficient of $p^2 y^m$
+divided by $c_m$ gives the rational identity
+\begin{align*}
+ A_0(x)\big(g_2(x)-g_2(x/Q)\big)
+ &= A_1(Qx)R_+ g(Qx)
+   -\frac{A_{-2}(x/Q^2)g(x/Q^2)}{R_0R_-}\\
+ &\quad+e\left(g(x)-\frac{g(x/Q)}{R_0}
+                   +\frac{1}{R_0R_-}-R_+\right)
+           +\epsilon_2(1-1/R_0).
+\end{align*}
+The ancillary files clear denominators and verify that the
+numerator of the difference is the zero polynomial in $a,Q,Q/t,x$.
+At generic $a,Q,t$ a factor acquiring an additional pole on
+specializing $x=Q^m$ can occur in the order-two tail only for
+$m\in\{-2,-1,0,1\}$, and in the order-one tail only for
+$m\in\{-1,0\}$. This follows by inspecting the factors independent
+of $a$ with nonzero slope in the endpoint lists. All terms in the
+identity therefore specialize directly for $m\ge4$. For
+$-2\le m\le3$ the calculation uses the actual integer row lengths,
+checks the pole cancellation before the limit and verifies the
+coefficient of the theta-cleared equation over $\mathbb Q(a,Q,t)$.
+Lower relative exponents cannot occur at this order. This completes
+the verification of the full degree-two wave.
+
+% Source fragment: sections/laumon-rank-two-third-winding.tex
+\paragraph{The cubic term in rank two.}
+Keep $a=s_1/s_2$, $\beta=Q/t$, and the position-constant normalization
+of Theorem~\ref{thm:ers-laumon-rank-two}. In the Jacobi triple product
+the exponent of $p$ in the $j$th term is $j(j-1)/2$. For $k=3$ the terms
+$j=-2,3$ enter the theta recurrence for the first time. Their
+contribution to \eqref{eq:ers-laumon-theta-recursion} is
+\[
+ A_2(Q^{m+2})c_{m+2}-A_{-3}(Q^{m-3})c_{m-3},
+\]
+where $c_l=0$ for $l<0$. The $m=0$ equation fixes $\epsilon_3$
+from the waves at degrees zero, one and two. In fact $f_{3,0}=0$
+and $f_{3,-1}(a)=f_{2,1}(a^{-1})$ by cyclic exchange.
+
+To compute the geometric coefficient, use the endpoint calculation
+above with $k=3$. For $m\ge3$ it gives forty pairs of partitions.
+At $m=0,1,2$ the respective counts are $27,36,39$.
+Use $H_{k,m}$ for the raw fixed-point sums divided by $c_m(\kappa)$.
+For $m\ge0$ write $G_{k,m}$ for the corresponding coefficient after
+position-constant division, still divided by $c_m(\kappa)$.
+At finite $\kappa$ the exact cubic subtraction is
+\[
+ G_{3,m}=H_{3,m}-H_{3,0}-H_{1,0}G_{2,m}-H_{2,0}G_{1,m}.
+\]
+The individual summands have at most triple poles in $v=\log\kappa$.
+After extracting $\beta^{-6}$, each cubic weight is a product
+of the $h(M e^{d v})$ above with integer multiplicities, $M=a^iQ^l x^j$, $x=Q^m$. For $M\ne1$ the cubic
+coefficient of its logarithm is
+\[
+ \frac{d^3}{6}
+ \left(\frac{M(1+M)}{(1-M)^3}
+       -\frac{\beta M(1+\beta M)}{(1-\beta M)^3}\right).
+\]
+At $M=1$ use the elementary expansion
+\[
+ h(e^{d v})=\frac{\beta-1}{d v}
+ \left(1+\frac{1+\beta}{2(\beta-1)}d v+
+          \frac{d^2v^2}{12}+O(v^4)\right).
+\]
+These formulas give all terms required for the finite part, including
+the quadratic term of $G_{1,m}$ and the linear term of $G_{2,m}$.
+
+In the ancillary calculation every negative Laurent coefficient of
+$G_{3,m}$ vanishes. For the forty stable pairs this is a calculation
+in $\mathbb Q(a,Q,\beta,x)$. In the theta recurrence divide the
+coefficient of $p^3y^m$ by $c_m$ and shift $x$ to $x/Q^j$ in each
+term indexed by $j$. The factors $c_{m-j}/c_m$ are finite products
+of $R$ or $1/R$. Clearing denominators gives zero identically in
+the same four indeterminates. The $a$-independent factors of nonzero
+slope in the table at degree $k=1,2,3$ can give additional poles
+at $x=Q^m$ only for $-k\le m\le k-1$. Thus all the shifted tables
+in the cubic identity specialize directly for $m\ge4$. The
+remaining exponents $-3\le m\le3$ are verified with their actual
+row lengths in $\mathbb Q(a,Q,\beta)$, using cyclic exchange at
+negative $m$. This proves the joint eigenfunction equation modulo
+$p^4$ at generic spectral weights and coupling. It is a calculation
+of the full position-dependent cubic coefficient. By color exchange
+this also proves the wave comparison in every cyclic degree
+$(d_1,d_2)$ with $\min(d_1,d_2)\le3$.
+
+% Source fragment: sections/laumon-uniform-induction.tex
+ At degree three
+the two pairs $n=1,2$ give
+\begin{align*}
+ \epsilon_3={}&-A_1(Q)f_{2,1}(a)-A_{-1}(Q^{-1})f_{2,1}(a^{-1})
+       +e\big(b_1(a)+b_1(a^{-1})\big)\\
+ &+\epsilon_2\big(c_1(a)+c_1(a^{-1})\big)
+       +A_2(Q^2)c_2(a)+A_{-2}(Q^{-2})c_2(a^{-1}).
+\end{align*}
+All $A_j$ here use the original framing $a$. There is no need to
+specialize the generic tail $g_2(x)$ at the exceptional point $x=Q$.
+The proved quadratic equation at $y^2$ gives the boundary value
+\begin{align*}
+ A_{-1}(Q)f_{2,1}(a)={}&A_0(Q^2)c_2g_2(Q^2)-A_1(Q^3)b_3\\
+     &-e(b_2-b_1+1-c_3)-\epsilon_2(c_2-c_1).
+\end{align*}
+Inverting $a$ in this entire identity gives its other boundary value.
+Thus the quadratic Laumon wave already determines the cubic energy
+of the particle branch.
+
+At degree four the same two pairs contribute.
+By Theorem~\ref{thm:ers-laumon-rank-two}, the cubic Laumon wave
+therefore determines the quartic particle energy by
+\begin{align*}
+ \epsilon_4={}&-A_1(Q)f_{3,1}(a)-A_{-1}(Q^{-1})f_{3,1}(a^{-1})
+       +e\big(f_{2,1}(a)+f_{2,1}(a^{-1})\big)\\
+ &+\epsilon_2\big(b_1(a)+b_1(a^{-1})\big)
+       +\epsilon_3\big(c_1(a)+c_1(a^{-1})\big)\\
+ &+A_2(Q^2)b_2(a)+A_{-2}(Q^{-2})b_2(a^{-1})
+       -e\big(c_2(a)+c_2(a^{-1})\big).
+\end{align*}
+The positive-mode equations at this degree require the separate
+calculation in \eqref{eq:ers-quartic-grid}.
+
+% Source fragment: sections/laumon-rank-two-fourth-winding.tex
+\paragraph{The quartic equation by interpolation.}
+We prove the rank-two Laumon wave equation modulo $p^5$ at generic
+$Q,t,a$, using the preceding bound. In particular it holds to this
+order at every $t=Q^{r+1}$, $r\ge1$, for generic $Q,a$.
+We first perform exact calculations on the five fibers
+$\beta=Q^{-r}$, $1\le r\le5$, and at the eleven constant values
+\begin{equation}\label{eq:ers-quartic-grid}
+ \beta\in\{-3,-2,2,3,4,5,7,11,13,17,2/3\}.
+\end{equation}
+In every calculation $a,Q$ remain independent, and the position
+variable is unrestricted. In the
+notation of the cubic calculation the fourth normalized coefficient
+before specialization to $\kappa=1$ is
+\[
+ G_{4,m}=H_{4,m}-H_{4,0}-H_{1,0}G_{3,m}
+                     -H_{2,0}G_{2,m}-H_{3,0}G_{1,m}.
+\]
+The finite tables have $69,91,101,104$ pairs of partitions for
+$m=0,1,2,3$, respectively, and $105$ pairs for $m\ge4$.
+Specialization in the coupling can produce zeros as well as poles
+of an individual Euler factor. To handle both, split
+$h(M e^{dv})$ into its two binomials and combine their integer
+multiplicities before expanding. For $M=1$, $d\ne0$, the requisite
+logarithmic expansion after extracting the leading term of the
+binomial is
+\[
+ \log\frac{1-e^{dv}}{-dv}
+   =\frac{dv}{2}+\frac{d^2v^2}{24}-\frac{d^4v^4}{2880}+O(v^6).
+\]
+An identically vanishing numerator contributes zero. For $M\ne1$
+one differentiates $\log(1-Me^{dv})$ formally. This determines
+the raw sums from order $-k$ through $4-k$ at each $1\le k\le4$,
+which suffices for the division above.
+
+The ancillary calculation verifies that all negative powers cancel.
+It determines the energies at the constant mode and verifies
+\eqref{eq:ers-laumon-theta-recursion} for $-4\le m\le5$ directly
+at the original integer row lengths. For the remaining positions
+it substitutes $x/Q^j$ in each of the six terms indexed by
+$-2\le j\le3$, using the symbolic endpoint tables.
+The numerator of the resulting residual vanishes in
+$\mathbb Q[a,Q,x]$. No additional pole is introduced at a positive
+$m\ge6$. In a table of degree $k$, a position-dependent finite
+binomial that can vanish in a denominator either has $M=1$ in a
+positive factor $h(M)$ or $\beta M=1$ in an inverse factor.
+The endpoint list places all the corresponding integral positions
+below $k$. All shifted inputs are therefore regular in this range.
+
+
+The reciprocal of each certified constant supplies one further fiber.
+In fact the substitution
+$(Q,a,\kappa,\beta)\mapsto(Q^{-1},a^{-1},\kappa^{-1},\beta^{-1})$
+inverts each monomial $M$ of an Euler factor, and
+$h_{\beta^{-1}}(M^{-1})=\beta^{-1}h_\beta(M)$ with
+$h_\beta(M)=(1-\beta M)/(1-M)$. A tuple of $S$ boxes has $2S$ such
+factors, so its scalar $\beta^{-S}$ compensates for this change.
+Both the constant-term-normalized coefficient and its stationary
+limit are consequently unchanged. The two shift multipliers in
+\eqref{eq:ers-laumon-theta-recursion} are interchanged up to a
+common $a^{-1}$. Its normalized energies transform by the same
+factor, as follows successively from the zero mode. Hence vanishing
+of the residual transfers to the reciprocal constant.
+
+This gives $22+5=27$ distinct elements of $\mathbb Q(Q)$. For the
+symbolic tail of the quartic residual the one-row division above
+gives a polynomial of degree at most $26$ after clearing a Laurent
+monomial in $\beta$. At every listed specialization the divisor
+is nonzero as a rational function for sufficiently large integer
+$m$. For each of the finite modes $0\le m\le5$ the unscaled residual
+has degree at most $2(m+8)\le26$ after the same kind of clearing.
+Thus all these polynomials vanish identically. Cyclic exchange
+supplies the negative modes, also checked in the calculation.
+This proves the quartic claim and, by the constant-mode equation,
+determines the quintic particle energy from the Laumon series.
+
+At the first integer coupling $t=Q^2$, the same calculation continues
+through $p^6$. At degree five there are $252$ stable pairs and
+$161,213,238,248,251$ pairs at $m=0,1,2,3,4$. At degree six the
+corresponding counts are $574$ and $361,473,534,560,570,573$ for
+$m=0,1,2,3,4,5$. The checks cover $-5\le m\le6$ and
+$-6\le m\le7$, respectively. Both symbolic tails vanish in
+$\mathbb Q(a,Q,x)$, including the two new terms $j=-3,4$ of the
+Jacobi series at degree six. This last
+calculation is a specialization in the coupling.
+
+% Source fragment: sections/laumon-rank-two-fifth-winding.tex
+\paragraph{The quintic equation from four positive modes.}
+The finite list \eqref{eq:ers-laumon-interior-strip} gives a shorter
+proof in the next winding. At $k=5$ its four exponents are
+$m=1,2,3,4$. The raw fixed-point lists at these exponents have
+$213,238,248,251$ terms. Expand in $v=\log\kappa$ through the finite
+part, dividing by the constant term before taking $v=0$. The energy
+$\epsilon_5$ is already fixed by the quartic wave. For each of these
+four exponents the unscaled quintic residual is a Laurent polynomial
+in $\beta$ supported in $[-(m+10),m+10]$. Thus $29$ distinct evaluations
+suffice simultaneously, with $Q$ and $a$ indeterminate.
+
+Use the five integer fibers and eleven constant representatives of the
+quartic calculation, adding $\beta=3/4$ as a twelfth constant.
+On each of these seventeen fibers the numerator in $\mathbb Q[a,Q]$
+of the residual vanishes in all four modes. The reciprocal symmetry
+then gives $24+5=29$ distinct values of $\beta$. This proves the four
+identities over $\mathbb Q(a,Q,\beta)$. The nonresonant coefficient
+$A_0(Q^m)$ determines the degree-five wave successively at these
+modes starting from its normalized constant term. The boundary
+argument establishing \eqref{eq:ers-laumon-interior-strip} therefore
+proves the entire quintic Laumon eigenfunction equation at generic coupling, including every boundary position.
+The zero-mode recurrence consequently gives the sextic particle energy.
+
+% Source fragment: sections/laumon-rank-three-checks.tex
+\paragraph{Two independent position variables in three particles.}
+Write $y_i=X_{i+1}/X_i$ for $i=1,2$ and $y_3=pX_1/X_3$.
+Thus $p\,y_1^u y_2^v$ has cyclic degree $(u+1,v+1,1)$.
+At generic coupling and framing the rank-three Laumon series satisfies
+both noncentral particle equations on the entire rays
+\[
+  (M,1,1),\qquad (M,2,1),\qquad (M,1,2),
+       \qquad M\ge0 ,
+\]
+and their cyclic rotations. These include both coordinate directions
+out of the first balanced degree and the adjacent parallel rays.
+The determinant operator is the total shift throughout. A separate
+calculation checks all coefficients at cyclic degrees in $[0,4]^3$
+with at least one coordinate at most one, as well as both energies
+through $p^2$. In particular this compares the diagonal first-winding
+coefficients $[p y_1^u y_2^u]f$ through $u=3$. These finite diagonal
+checks do not cover the unbounded diagonal.
+
+Here are details of the rational identities used for the rays.
+In the degree $(M,b,c)$, delete the first row of the first diagram.
+Every remaining box of color one has a box of color three directly
+above it. Thus there are at most $c$ such boxes. Enumerate the three
+remaining partitions with exactly $b,c$ boxes of the last two colors.
+If they contain $u$ boxes of the first color, the removed row has
+length $M-u$. For large $M$ this imposes no further restriction.
+Let $x=Q^M$. Divide the raw fixed-point sum by the contribution of a
+single row of length $M$ at finite rotation. Its two strings are
+\[
+ c_M(\kappa)=\beta^{-M}\prod_{j=1}^{M}
+ h(Q^{-j})h(s_1Q^{-j}/(s_2\kappa)),\qquad
+ h(z)=\frac{1-\beta z}{1-z},\qquad\beta=Q/t.
+\]
+After subtraction of these two strings, the endpoints in each of
+Shiraishi's products with the same framing and rotation powers cancel
+separately at each slope in $M$. This gives rational weights in
+$x,\kappa,Q,\beta,s_1/s_3,s_2/s_3$. There are nine stable tuples
+for $(b,c)=(1,1)$ and eighteen for each of $(2,1),(1,2)$. Each raw
+weight has at most a simple stationary pole in these degrees. To
+compute the normalized coefficient subtract the raw balanced weight
+of degree $(1,1,1)$ times the raw wave at $(M-1,b-1,c-1)$ at
+finite rotation. This includes the linear term in $\log\kappa$ of
+the second factor. All the stationary residues cancel identically.
+
+To check the finite parts, clear the common denominator
+$\Theta_p(y_1)\Theta_p(y_2)\Theta_p(y_1y_2)$ in the two particle
+equations. If the three Jacobi indices are $j_{12},j_{23},j_{13}$,
+put $h=\sum_{i<j}j_{ij}(j_{ij}-1)/2$. Their shift in cyclic degree
+is
+\[
+ \big(h+j_{12}+j_{13},\ h+j_{23}+j_{13},\ h\big).
+\]
+For the shift on particles $I$ the same term acquires the coupling
+factor $t^{\sum_{i<j}j_{ij}(\chi_I(j)-\chi_I(i))}$.
+Here $\chi_I$ is the characteristic function of the selected particle labels. The common
+sign is $(-1)^{\sum_{i<j}j_{ij}}$. Only finitely many triples can
+occur when $c$ is fixed. Substitution of the normalized sums gives
+zero residuals as rational functions of all five independent
+variables for $|I|=1,2$ after summing over $I$. All shifted tables for
+the three indicated rays specialize directly for $M\ge3,4,4$,
+respectively. These lower bounds follow by checking the nonnegative
+top-row drop and the factors whose limiting monomial could equal one.
+Below each bound the computation uses the original integer lengths.
+The same construction gives a finite test for any fixed pair $(b,c)$:
+the number of boxes outside the first row is at most $b+2c$, the
+maximum possible stationary pole order is $\min(b,c)$ and $h\le c$
+in the cleared equation. Division by the position-constant term at
+finite rotation uses only the same finite collection of rows at
+lower transverse degrees. The order of the required expansion in
+$\log\kappa$ is therefore bounded independently of $M$. No uniform
+vanishing of the resulting positive-mode identities is assumed.
+For the three rays above the calculation also checks every smaller
+transverse degree, so triangularity
+identifies the actual wave coefficients on these rays.
+
+The finite-box computation works independently from the ray reduction.
+It expands each theta ratio in the cyclic variables and applies it to
+the stationary finite parts of the uncompressed fixed-point products,
+over $\mathbb Q(Q,\beta,s_1/s_3,s_2/s_3)$. For example, at
+$Q=2$, $t=2/3$, $(s_1,s_2,s_3)=(5,7,1)$, the normalized wave has
+\[
+ [p y_1]f=\frac{31428604}{20371905},\qquad
+ [p y_2]f=-\frac{1050668}{3553875},\qquad
+ [p y_1y_2]f=-\frac{59940883708}{59587822125}.
+\]
+The ancillary files reproduce the symbolic identities and include
+the changes of framing on the individual stable tuples.
+
+% Source fragment: sections/wilson-first-comparison.tex
+ The full-line coefficients at these two points agree with
+the particle energies also at the next order.
+\[
+\begin{array}{c|cc}
+ \lambda & [p^2]E_1=[p^2]\mathcal L_1 & [p^2]E_2=[p^2]\mathcal L_2 \\ \hline
+ (2,0,0)&8830984452662/28501571401875&6604642328942/85504714205625\\
+ (1,1,0)&3934935988/6164353125&1589439854/18493059375
+\end{array}
+\]
+For the fundamental coefficient a second calculation uses
+symmetric Laurent polynomials on the particle side and only bulk
+fixed points together with $\mathcal A_1$ on the gauge side.
+
+\paragraph{Checks beyond one instanton.}
+The table gives the largest power of $p$ checked for the line at
+each rank. At each of $(Q,t)=(1/2,1/3),(2/3,3/5)$ the calculation
+uses the displayed framing $s$ and the second framing obtained by
+multiplying $s_1$ by $17$ and dividing $s_N$ by $17$.
+In every entry the equality tested is $\mathcal L_r=E_r$ in absolute
+normalization, for each $1\le r<N$.
+\[
+\begin{array}{c|l|c}
+ N & s & \text{line and energy agree through} \\ \hline
+ 2 &(5,7)&p^5\\
+ 3 &(5,7,11)&p^4\\
+ 4 &(5,11,29,83)&p^3\\
+ 5 &(5,11,29,83,241)&p^2
+\end{array}
+\]
+On the particle side the ancillary calculations expand the theta
+operators in the cyclic chamber variables and solve the eigenvalue
+equations. On the line side they sum the bulk and auxiliary
+partitions in the full insertion below, using Newton's identities to
+take exterior coefficients. The bulk division is performed at finite
+second rotation and every negative Laurent coefficient is checked to
+vanish before taking the stationary limit. All comparisons use exact
+rational arithmetic. The rank-four $r=2$ check in particular probes an
+exterior coefficient independent of the fundamental and its conjugate.
+
+The wave admits a separate check at the first framing in each of
+ranks two, three and four and at both parameter pairs above. Form the
+series from \cite[Definitions~1.1--1.2]{QEllShiraishi}, divide by
+its position-independent term at finite $\kappa$, and compare the
+$\kappa\to1$ limit with the normalized eRS chamber expansion. For
+cyclic monomials with $0\le d_i\le k$ the coefficients agree for
+$(N,k)=(2,4),(3,3),(4,2)$, respectively. These are $25$, $64$ and
+$81$ chamber coefficients at each parameter pair. At fixed instanton
+number the relative position degrees can be arbitrarily large. This
+finite comparison uses Shiraishi's normalization throughout.
+
+% Source fragment: sections/wilson-rank-two-checks.tex
+\paragraph{An exact generic comparison through seven instantons.}
+For rank two the full fundamental line and the chamber energy satisfy
+\[
+ \mathcal L_1((s_1,s_2);p)=E_1((s_1,s_2);p)\pmod {p^8}
+\]
+over the rational function field in $Q,t,s_1/s_2$, with the overall
+factor $s_2$ restored by homogeneity. The ancillary calculation gives a
+finite algebraic certificate. On the particle side it applies the Jacobi
+equation above on all cyclic degrees $(i,j)$ with $0\le i,j\le7$, fixing
+the nonconstant balanced wave coefficients to zero. At degree $d$ the
+balanced equation gives the energy coefficient. On the line side it sums
+all ordered pairs of partitions of total size $d\le7$. Multiplication by
+$\epsilon^d$ makes each tangent weight product regular in $\epsilon$.
+For the difference from the empty insertion, one more power of $\epsilon$
+is explicit. The calculation stores the coefficients of
+$\epsilon^d$ times each raw summand through degree seven, divides by the
+uninserted series at finite $\epsilon$, and verifies that the coefficients
+below degree $d$ in the resulting scaled difference vanish. Its degree
+$d$ is the desired stationary value. Multiplication by
+\eqref{eq:wilson-fundamental-exact-factor} and subtraction of the particle
+coefficient gives the zero numerator in all eight degrees. In particular
+the comparison includes the principal parts at the repeated resonances
+through this order.

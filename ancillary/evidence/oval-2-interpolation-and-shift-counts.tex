@@ -1,0 +1,66 @@
+% Companion to the finite-rank verifications in Section 2. This file is not input by main.tex.
+\paragraph{Interior minors in three particles.}
+The initial difference contains 16 theta monomials. The six initial degrees are respectively
+\[
+                      48,\quad43,\quad14,\quad7,\quad6,\quad6 .
+\]
+The following first interpolation, in $R$, already eliminates one
+variable. The second row counts the products left after substituting,
+orienting arguments, and combining equal terms.
+\[
+\begin{array}{c|ccccccc}
+ R&s^2X&1&V_i&t/Q^2&s^2X/S&tX&stX\\ \hline
+ \text{terms}&0&4&5&6&6&8&6
+\end{array}
+\]
+Seven distinct zeros suffice for degree six. 
+The subsequent branches required $3,4,6,6,4,5$ evaluations, and thirteen distinct
+evaluations at the next level. To print the interpolation nodes as exponent
+vectors run \texttt{python3 ancillary/calculations/prove\_dual\_gl3\_minor.py --verbose}
+from the manuscript directory.
+
+\paragraph{Direct calculations for the normalized difference operators.}
+The tuples record the rank, pair of modes, elliptic order, number of shift
+orbits and maximum number of binomial factors in a numerator term.
+\[
+\begin{array}{c|c|c|r|r}
+N&(r,s)&k&\text{shift orbits}&\text{factors}\\ \hline
+3&(1,2)&3&13&39\\
+3&(1,2)&4&18&63\\
+4&(1,2)&1&6&26\\
+4&(1,3)&1&6&27\\
+4&(2,3)&1&6&26
+\end{array}
+\]
+
+\paragraph{Four-particle tail with a two-box strip.}
+In spectral evaluation order $u_1^{-1},\ldots,u_4^{-1}$, the signed
+product counts after theta inversion and collection are as follows.
+For $(d_1,d_2,d_3)=(1,1,1)$ and $(2,2,2)$ they are $(0,22,6,6)$
+and $(106,96,35,48)$. For $(d_1,d_2)=(1,1)$ with $Q^{d_3}$ independent
+they are $(0,30,12,12)$. With both outer characters independent the counts
+for $d_2=1,2,3$ are $(44,44,16,16)$, $(148,148,76,76)$, and
+$(388,388,236,236)$, respectively. The last row is for $d_1,d_3\geq4$.
+The determinant shift reduces the direct spread-four check to 35 partitions.
+Their four evaluations give 796 nonempty row comparisons, of which 422
+sums remain after collection. Their rational numerators vanish identically
+on the generic marked Weierstrass curve.
+
+\paragraph{Additional specializations.}
+The ancillary calculation compares the two three-particle interior identities
+at $(Q,t)=(2/3,3/5)$ and $(3,2)$ for nine weights, including weights on
+partition walls, through $\omega^2$ in every spectral Laurent coefficient.
+The example at $(Q,t,z)=(2/3,3/5,5/3)$ gives $14/2475$ for the middle
+contribution on the trigonometric boundary.
+
+\paragraph{Reproducing the tables.}
+From the manuscript directory, the following commands reproduce the
+three-particle interpolation tree, the four evaluations for the first
+four-particle row, and the commutator orbit counts, respectively.
+\begin{verbatim}
+python3 ancillary/calculations/prove_dual_gl3_minor.py --verbose
+python3 ancillary/calculations/prove_dual_four_tail_outputs.py --deficits 1,1,1
+python3 -B ancillary/calculations/verify_quantum_dual_boundaries.py
+\end{verbatim}
+The manuscript README lists the prerequisites and the other four-particle
+certificates.

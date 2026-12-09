@@ -1,0 +1,74 @@
+\subsubsection{A quantum shift equal to a momentum period}
+There is a second specialization at arbitrary coupling on which the
+normalized modes commute. Here it is natural to fix $0<|\omega|<1$
+and to use formal series in the position elliptic parameter $p$.
+The coefficients of a wave of degree $d$ will be symmetric Laurent
+polynomials, homogeneous of total degree $d$. In particular their
+individual exponents can have either sign.
+
+\begin{proposition}\label{prop:dell-quantum-momentum-period}
+Let $Q=\omega^\ell$ for an integer $\ell$. For every particle number
+and generic $t$, all the left-normalized KS modes commute on the
+space just described, to every order in $p$. On each homogeneous
+degree one diagonal change of the Laurent monomial basis takes the
+modes to multiplication by symmetric Laurent series in $p$.
+\end{proposition}
+
+\begin{proof}
+Write $A(z)=\Delta_p\mathcal D_{p,\omega}(z)$ and expand
+$\Delta_p(x)=\sum_\alpha c_\alpha(p)x^\alpha$. Each $p$ coefficient
+has finite support and every $\alpha$ has total degree
+$M=\binom N2$. Summing the momentum indices first on a monomial gives
+\[
+ A(z)x^\beta
+  =\sum_\alpha c_\alpha(p)x^{\alpha+\beta}
+     \prod_{i=1}^N\Theta_\omega(zt^{\alpha_i}Q^{\beta_i}) .
+\]
+At $Q=\omega^\ell$ the product in this formula equals
+\[
+ (-z)^{-\ell d}\omega^{-\sum_i\binom{\ell\beta_i}{2}}
+ t^{-\ell\sum_i\alpha_i\beta_i}
+ \prod_i\Theta_\omega(zt^{\alpha_i}),\qquad d=\sum_i\beta_i .
+\]
+Introduce the diagonal maps
+\[
+ \Gamma x^\beta=t^{-\ell\sum_i\binom{\beta_i}{2}}x^\beta,
+ \qquad Sx^\beta=\omega^{-\sum_i\binom{\ell\beta_i}{2}}x^\beta .
+\]
+Both are invertible on Laurent polynomials and respect symmetry and
+alternation. Define the alternating function
+\[
+ \Phi(z,x)=\sum_\alpha c_\alpha(p)x^\alpha\,
+     t^{\ell\sum_i\binom{\alpha_i}{2}}
+     \prod_i\Theta_\omega(zt^{\alpha_i}) .
+\]
+The binomial identity for $\alpha_i+\beta_i$ now gives, on degree $d$,
+\[
+ A(z)=\Gamma\,M_{(-z)^{-\ell d}\Phi(z,x)}\,\Gamma^{-1}S ,
+\]
+where $M_f$ means multiplication by $f$. The scalar functions
+in this multiplication identity can be divided before conjugating.
+Indeed, at $p=0$ the exponents in $\Delta$ are the permutations of
+$(N-1,\ldots,0)$. Hence $[z^0]((-z)^{-\ell d}\Phi)$ has leading
+term a nonzero scalar times $\Delta$. The relevant Fourier coefficient
+of $\prod_{j=0}^{N-1}\Theta_\omega(zt^j)$ is nonzero for generic
+parameters, since for $0<\omega,t<1$ its summands have one sign.
+Every alternating Laurent polynomial is divisible by $\Delta$ in
+the Laurent polynomial ring. After division, the leading scalar is
+a unit in the formal $p$ expansion.
+
+The normalized current $A_0^{-1}A(z)$ on degree $d$ is consequently
+the conjugate by $\Gamma^{-1}S$ of multiplication by
+\[
+ \frac{(-z)^{-\ell d}\Phi(z,x)}
+      {[z^0]\bigl((-z)^{-\ell d}\Phi(z,x)\bigr)} .
+\]
+Its coefficients commute, as asserted.
+\end{proof}
+At $\ell=0$ all translations are the identity. For $\ell\ne0$
+the translations generally have infinite order on the position
+elliptic curve, and the assertion uses the left normalization.
+It is an identity for the current summed in the momentum variable.
+Substituting $Q=\omega^\ell$ in the coefficients changes their
+$\omega$ orders, so this specialization alone does not settle any
+given order at independent $Q$.

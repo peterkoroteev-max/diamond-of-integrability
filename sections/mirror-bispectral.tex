@@ -1,0 +1,135 @@
+\section{Three-dimensional mirror symmetry and bispectral duality}
+\label{sec:mirror-bispectral}
+
+The reflection in Figure~\ref{fig:mirror-diamond} takes a system with
+elliptic positions and multiplicative momenta to one with multiplicative
+positions and elliptic momenta. What would identify the two systems?
+At the classical level one asks for a canonical map that takes the
+position functions in one polarization to a complete family of commuting
+Hamiltonians in the other. Prescribing positions then corresponds to
+prescribing a Hamiltonian level. Ruijsenaars realized this exchange by
+constructing action-angle maps for Calogero-Moser systems and their
+relativistic generalizations \cite{MirrorRuijI,HistRuijIII}. For the quantum particles the question
+is whether one wavefunction solves the spectral equations in each of
+its two sets of arguments, with eigenvalues given by functions of the
+other set. This is the bispectral problem of Duistermaat and
+Gr\"unbaum \cite{MirrorDG}, here allowing difference as well as
+differential operators. On the spin side the corresponding assertion
+identifies joint eigenvalues, or Bethe algebras on specified weight
+spaces, as sites and twists exchange roles. The three statements
+require different data. In particular the quantum/classical
+correspondence within a single oval identifies a spin spectrum with a
+classical particle fiber. It does not by itself produce a common
+eigenfunction for the quantizations of two reflected particle systems.
+
+\par\smallskip\noindent\textbf{Summary of the results.}
+For the elliptic Ruijsenaars pair, Proposition~\ref{prop:mirror-ers-electric-levels}
+recovers every electric Hamiltonian from Wronskian residues on the
+marked chart. Proposition~\ref{prop:mirror-ers-schur} gives a common
+wave for both quantum systems at $t=q_{\rm s}$ in every rank. At
+generic coupling and formal nonzero $\omega$, a power series in
+$x_{j+1}/x_j$ with the prescribed single leading character cannot
+solve both the KS pencil and the first ordinary eRS equation with
+eigenvalue depending only on $x$
+(Corollary~\ref{cor:ers-ordinary-chamber-rank}).
+For the elliptic Calogero-Moser pair, Theorem~\ref{thm:oval-four-joint-wave}
+gives the dual joint wave with $N-1$ independent relative energies on
+its real parameter chamber. After a scalar conjugation in the labels it
+satisfies the quadratic eCM heat equation
+(Theorem~\ref{thm:mirror-ecm-heat}). At $g/h\ne1$ and small nonzero
+$\omega$, no scalar conjugation in the labels makes the quadratic
+equation stationary (Corollary~\ref{cor:mirror-ecm-stationary-rank}). Even the two-body electric energy varies at fixed
+$A$-cycle exponent. At the double-elliptic apex the
+coordinate-momentum exchange is known for the relative two-body family.
+Its extension to the marked system in higher rank remains open.
+Table~\ref{tab:elliptic-mirror} records the scope of each elliptic
+comparison. For the lower ovals we recall Macdonald evaluation
+symmetry at oval~5, the Heckman-Opdam kernel shared by ovals~7 and~8,
+and the symmetry of the rational Dunkl kernel at oval~9
+(Sections~\ref{sec:mirror-trigonometric-self}--\ref{sec:mirror-rational-self}).
+
+\begin{table}[!htbp]
+\caption{The elliptic reflections for the particle Hamiltonians
+and markings of this paper.}
+\label{tab:elliptic-mirror}
+\centering\small
+\begin{tabularx}{\linewidth}{@{}l >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X@{}}
+\toprule
+Ovals & What is known & What remains to be identified \\
+\midrule
+\hyperref[sec:mirror-elliptic-rs]{\shortstack[l]{$2\leftrightarrow3$\\ {\scriptsize\S\,\ref*{sec:mirror-elliptic-rs}}}}
+ & All electric levels are residues of Wronskian ratios on the marked
+   chart. There is a common wave at $t=q_{\rm s}$ in every rank.
+   At generic coupling a rank-two transform mixes the partition
+   labels and gives a matrix for the KS current.
+ & A scalar common wave at generic coupling would need different
+   asymptotics. The usual power series with one leading character
+   fails in every rank. An analytic kernel for the transform
+   remains open. \\
+\addlinespace
+\hyperref[sec:mirror-elliptic-cm]{\shortstack[l]{$4\leftrightarrow6$\\ {\scriptsize\S\,\ref*{sec:mirror-elliptic-cm}}}}
+ & The two-body eCM admits a classical dual in action coordinates.
+   At oval~4, Theorem~\ref{thm:zotov-oval4} proves classical involution
+   and Corollary~\ref{cor:dual-cm-ordered} proves commutativity of the
+   normalized quantum modes. Theorem~\ref{thm:oval-four-joint-wave}
+   gives their joint wave for positive $h,g/h$ and small $|\omega|$.
+   Its label equation is the quadratic eCM heat equation in every rank
+   (Theorem~\ref{thm:mirror-ecm-heat}).
+ & Recover the electric level from the marked period data. A common
+   stationary wave at interacting elliptic parameters would require
+   more than a scalar gauge of this family
+   (Corollary~\ref{cor:mirror-ecm-stationary-rank}). \\
+\addlinespace
+\hyperref[sec:mirror-apex]{\shortstack[l]{$1\leftrightarrow1$\\ {\scriptsize\S\,\ref*{sec:mirror-apex}}}}
+ & The relative two-body DELL family admits coordinate-momentum exchange.
+   In higher rank the support curve describes the regular centered KS levels.
+ & Relate the marked KS system to the proposed self-dual family.
+   Identify the proposed spin dual and its two Ruijsenaars limits. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{The geometric meaning of the reflection}
+\label{sec:mirror-geometry}
+Three-dimensional mirror symmetry was introduced by Intriligator and
+Seiberg as an exchange of Higgs and Coulomb branches
+\cite{MirrorIS}. The brane construction of Hanany and Witten and the
+duality of boundary conditions studied by Gaiotto and Witten give the
+exchange of flavor masses and Fayet-Iliopoulos parameters a geometric
+origin \cite{IntroHW,IntroGWBoundary,IntroGW}. For three-dimensional type-$A$ linear
+quiver theories compactified on a circle, Gaiotto and the author identified the two parameter
+sets with the sites and twists of the XXZ equations and with the two
+spectra on a trigonometric Ruijsenaars level \cite{IntroGK}. For the
+full flag one can see the identification in the oper itself. Fixing
+the zeros of the top Wronskian fixes one unordered spectrum. Fixing
+the diagonal twist fixes the other. The proper Wronskians record the
+relative positions of the flags in the chosen presentation
+\cite{IntroKSZ,IntroKZMirror,Zoo}. To transport an individual Bethe
+solution one must also say how the two flags and their markings change.
+
+There is an enumerative test in precisely this example. The torus fixed
+points of $T^*\mathrm{Fl}(\mathbb C^N)$ are indexed by permutations. The
+restriction of each elliptic stable envelope to these fixed points gives
+a column of a matrix depending on equivariant and K\"ahler parameters
+\cite{IntroAO}. Rim\'anyi, Smirnov, Varchenko and Zhou proved that, with
+the mirror identification of fixed points and parameters, the restriction
+matrix of the full flag is its mirror transpose \cite{MirrorRSVZ}.
+Dinkins proved the corresponding statement for the vertex functions.
+One first changes from the basis of solutions regular in the K\"ahler
+chamber to the basis regular in the equivariant chamber using the
+normalized stable-envelope matrix. The second basis consists of the
+mirror vertices after exchanging parameters \cite{MirrorDinkins}. This
+change of basis matters even at a self-mirror variety. An individual
+vertex at one fixed flag need not be symmetric in its two sets of
+arguments. Botta and Dinkins establish the analogous comparison for
+finite type-$A$ bow varieties \cite{MirrorBottaDinkins}.
+
+The flag example relates two questions raised by
+Figure~\ref{fig:eigenfunction-diamond}. Termination asks which spectral
+parameters make one chamber expansion a polynomial. Bispectrality asks
+which operators act when those parameters themselves become variables.
+At oval~5 both questions can be answered on the same set of dominant
+integral weights. We start with that case and follow its two
+degenerations before returning to the elliptic systems.
+\input{sections/mirror-rational-trigonometric}
+\input{sections/mirror-elliptic}

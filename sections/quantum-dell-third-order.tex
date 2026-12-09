@@ -1,0 +1,120 @@
+\subsubsection{A recurrence for the boundary of the full commutator}
+\label{sec:dell-omega-boundary}
+We keep both elliptic parameters. Put $d(n)=\sum_i n_i(n_i-1)/2$
+as in \eqref{eq:qup-dell-current}, and use the raw modes with the
+Fourier signs removed. Write
+\[
+ R=D_1D_0^{-1}D_s-D_sD_0^{-1}D_1=D_0[H_1,H_s],
+ \qquad 1\leq s<N .
+\]
+The inverse $D_0^{-1}$ introduces arbitrarily long products as the
+order in $\omega$ increases. Near an extreme net shift one can use
+$D_1$ in its place and obtain a finite calculation valid at every
+order in $\omega$. This gives an independent check on
+Theorem~\ref{thm:dell-full-quantum}. It also explains why direct
+expansion near the boundary of the set of shifts requires only
+a bounded number of winding coefficients.
+
+\begin{proposition}\label{prop:dell-boundary-pivot}
+Choose two distinct particle indices, numbered $1$ and $N$.
+For a contribution $\omega^kT^m$ to $R$ put
+$e=2k+2-(m_1-m_N)$. All contributions have $e\geq0$.
+Fix $b\geq0$. If every coefficient with $e\leq b$ and $k\leq b+1$
+vanishes, then every coefficient with $e\leq b$ vanishes for
+arbitrary $k$. The same assertion holds for $[H_1,H_s]$.
+\end{proposition}
+
+\begin{proof}
+Introduce a formal variable $u$. Replace $\omega$ by $u^2\omega$,
+$T_1$ by $u^{-1}T_1$, and $T_N$ by $uT_N$. Also multiply each of
+the two nonzero modes by $u$. Denote the resulting modes $D_0,D_1,D_s$
+by $X,Y,Z$, respectively. The power of $u$ in
+$YX^{-1}Z-ZX^{-1}Y$ is precisely $e$. In a nonzero mode a raw
+summand has $u$-degree $j=2d(n)+1-(n_1-n_N)$ and hence $d(n)\leq j$.
+Indeed $d(n)\geq n_1-n_N-1$ follows from
+$n_1(n_1-1)/2-n_1\geq-1$ and $n_N(n_N-1)/2+n_N\geq0$.
+For the zero mode the same bound gives $d(n)\leq j+1$.
+Its summands also have $j\geq0$, since $n=0$ is the only zero-mode
+shift with $d(n)=0$.
+
+The $u^0$ coefficient of $Y$ has $d(n)=0$, $|n|=1$ and $n_1-n_N=1$.
+Thus it is a single invertible meromorphic multiplier times $T_1$.
+Consequently $Y^{-1}$ exists as a series in $u$, and its coefficient
+of $u^j$ is a polynomial in $\omega$ of degree at most $j$. This
+follows recursively by taking coefficients in $YY^{-1}=1$.
+The inverse of $X$ exists in the joint completion, since its constant
+term in $\omega$ is one. Now exchange the two denominators:
+\[
+ X Y^{-1} Z-ZY^{-1}X
+ = - X Y^{-1}\bigl(YX^{-1}Z-ZX^{-1}Y\bigr)Y^{-1}X .
+\]
+The coefficient of $u^j$ on the left is a polynomial of degree at
+most $j+1$ in $\omega$. By hypothesis the right side vanishes
+modulo $(u^{b+1},\omega^{b+2})$. The degree bound makes the left
+side zero modulo $u^{b+1}$ without any restriction on $\omega$.
+Undoing the invertible factors proves the assertion for $R$.
+Multiplication by $X$ or $X^{-1}$ preserves both truncations, which
+proves it for the normalized commutator as well.
+\end{proof}
+
+A second expansion relates opposite extreme shifts and improves the
+cutoff when all net coefficients are known through a given order.
+
+\begin{proposition}\label{prop:dell-two-winding}
+Suppose $[H_1,H_s]=O(\omega^{K+1})$ as a meromorphic operator
+identity. At every higher order $k$, its coefficient at $T^m$ is
+zero whenever
+\[
+                   \max_i m_i-\min_i m_i\ \geq\ 2k+2-2K .
+\]
+In particular, the inductive step from order $K$ to order $K+1$
+only involves shifts of spread at most three.
+\end{proposition}
+\begin{proof}
+Put $\alpha=e_1-e_N$ and write $F(n;x)=\Delta_p(t^n x)/\Delta_p(x)$.
+In independent formal parameters $a,b$ set
+\[
+ P_r^\alpha(a,b;x)=\sum_{|n|=r}a^{d(n)}b^{d(n-\alpha)}F(n;x)T^n .
+\]
+Both exponents are nonnegative, and their difference is controlled by
+$d(n-\alpha)=d(n)+1-(n_1-n_N)$. The constant term of $P_1^\alpha$
+is the single summand $n=e_1$, so $P_1^\alpha$ is invertible in the
+ring of formal series in $a,b$ with difference-operator coefficients.
+For $-\alpha$ the corresponding summand is $n=e_N$.
+Consider the regular series
+\[
+ P_0^\alpha(P_1^\alpha)^{-1}P_s^\alpha-
+ P_s^\alpha(P_1^\alpha)^{-1}P_0^\alpha .
+\]
+At $(a,b)=(\omega u,u)$ it is $u$ times the left side of the pivot
+identity in Proposition~\ref{prop:dell-boundary-pivot}. Since the
+original commutator vanishes through $\omega^K$, this implies
+divisibility by $a^{K+1}$. Indeed a monomial $a^i b^j$ becomes
+$\omega^i u^{i+j}$, so no two coefficients are identified.
+
+For the other parameter, translate $n$ by $\alpha$ in every mode.
+The resulting identity of difference operators is
+\[
+ P_r^\alpha(a,b;x)=F(\alpha;x)T^\alpha
+                 P_r^{-\alpha}\bigl(b,a;(t/Q)^\alpha x\bigr).
+\]
+Here the argument changes only the coefficient functions inside
+$P_r^{-\alpha}$. The shift $T^\alpha$ translates those coefficients
+by $Q^\alpha$, so the two position factors multiply exactly to
+$F(n;x)$. The same left multiplier therefore factors from the
+three-mode difference, including its middle inverse. Applying the
+first divisibility statement with the opposite ordered pair and
+the translated positions proves divisibility by $b^{K+1}$ as well.
+After substituting $(\omega u,u)$ and dividing by $u$, the pivot
+difference has $u$-order at least $2K+1$. Undoing the two invertible
+factors preserves this order. Permuting the chosen pair proves the
+claim for the largest spread.
+
+The first cancellation in this argument can be seen directly.
+At $b=0$, the surviving shifts are $n=\alpha+e_I$, $|I|=r$.
+The common left factor is $a F(\alpha;x)T^\alpha$.
+After dividing by it the modes are the ordinary eRS modes at
+$(t/Q)^\alpha x$ with twists $T_i\mapsto a^{\alpha_i}T_i$.
+The zero mode is one, so their ordinary commutation theorem gives
+the vanishing at $b=0$ in the Laurent series field in $a$.
+\end{proof}

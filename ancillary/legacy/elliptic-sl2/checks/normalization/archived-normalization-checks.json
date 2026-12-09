@@ -1,0 +1,16 @@
+{
+  "errors": {
+    "Q_additive_conversion": 0.0,
+    "rho_additive_conversion": 2.1602459580211218e-16,
+    "Baxter_FV_normalization": 7.376145397762941e-16,
+    "Bethe_conversion_1": 2.6468828875427815e-15,
+    "Bethe_conversion_2": 2.7755575615628914e-16,
+    "dynamical_translation": 2.252768435490507e-16,
+    "dynamical_cancellation": 1.3877787807814457e-16,
+    "full_automorphy_1": 7.076311083754595e-17,
+    "full_automorphy_tau": 2.8867293405277065e-15,
+    "general_cancellation_factor_elliptic": 1.401931349334615e-15
+  },
+  "tolerance": 1e-10,
+  "all_pass": true
+}

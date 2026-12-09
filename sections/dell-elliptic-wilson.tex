@@ -1,0 +1,74 @@
+\paragraph{The elliptic Wilson observable at one instanton.}
+The displacement of the spectral zero has an independent bulk
+calculation. Use the one-box term of the elliptic
+$\widehat A_0$ $qq$-character of Kimura and Pestun
+\cite[(4.29)--(4.32)]{WilsonKPell}. In our multiplicative coordinate
+write $q=Q^{-1}$, $u=t/Q$, $v=1/t$, so that $uv=q$, and put
+\[
+ e(z)=T(zs_1)T(zs_2),\qquad L(b)=b\partial_b\log T(b).
+\]
+Divide by the uninserted bulk series. Remove the auxiliary scalar
+$1+p+O(p^2)$ as on the ordinary eRS boundary.
+For $j\ne i$ define
+\[
+ \rho_i=\frac{T(\beta)}{\beta^2 T'(1)}
+         h(q) h(s_j/s_i)h(qs_i/s_j).
+\]
+Through degree one the resulting spectral section is
+\begin{equation}\label{eq:dell-elliptic-line-one}
+ \begin{aligned}
+ \chi(z)={}&e(z)+p\left\{
+ e(z)\sum_{i=1}^2\rho_i\big[L(zs_i)-L(qzs_i)\big]
+ +\frac{e(uz)e(vz)}{e(qz)}-e(z)\right\}+O(p^2).
+ \end{aligned}
+\end{equation}
+Indeed let the reciprocal second rotation be $e^\epsilon$. At the
+ordinary box of color $i$ the reciprocal tangent characters are
+$q,e^\epsilon,s_j/s_i,qe^\epsilon s_i/s_j$.
+The stationary pole of the weight is $\rho_i/\epsilon$. The
+elliptic universal-sheaf insertion divided by its empty value equals
+\[
+ \frac{T(qzs_i)T(e^\epsilon zs_i)}
+      {T(zs_i)T(qe^\epsilon zs_i)}.
+\]
+Subtracting one before taking the limit gives the logarithmic
+derivatives in \eqref{eq:dell-elliptic-line-one}. The first reflected
+term of the $qq$-character gives $e(uz)e(vz)/e(qz)$ on the empty
+bulk diagram. Here the two shifts of the numerator have product $q$,
+and the one-box scattering factor tends to one when the second
+rotation tends to one. The auxiliary normalization subtracts $e(z)$.
+Changing this last scalar has no effect on the normalized spectral current.
+
+\begin{proposition}\label{prop:dell-first-wilson}
+For two particles the elliptic line \eqref{eq:dell-elliptic-line-one},
+divided by its constant spectral mode, is the scalar KS spectral
+current of Proposition~\ref{prop:dell-laumon-first-position}
+modulo $p^2$, identically in $\omega$.
+\end{proposition}
+\begin{proof}
+Put $b=s_j/s_i$. At $z=1/(qs_i)$ the logarithmic residue of
+$e(uz)e(vz)/(e(qz)e(z))$ is
+\[
+ \frac{T(t)T(\beta)}{T(Q)T'(1)}
+ \frac{T(tb)T(\beta b)}{T(Qb)T(b)}=\rho_i
+\]
+by theta inversion. It cancels the pole of $-\rho_i L(qzs_i)$.
+At $z=1/s_i$ the prefactor $e(z)$ already removes the poles of
+the logarithmic derivatives. These and their period translates
+exhaust the possible poles of the section. Since $uv=q$ and
+$L(\omega b)=L(b)-1$, every term has the multiplier of $e(z)$.
+
+To determine the line in this two-dimensional space, evaluate the
+first variation at $z_0=1/s_2$. The ordinary box gives
+$\rho_2\, z_0\partial_z e(z_0)$. The auxiliary term divided by
+$z_0\partial_z e(z_0)$ is
+\[
+ \frac{T(u)T(v)T(ua)T(va)}
+      {T(q)T(qa)T'(1)T(a)}=-\rho_1,\qquad a=s_1/s_2.
+\]
+Thus the displaced zero is $zs_2=1+(\rho_1-\rho_2)p+O(p^2)$.
+In the notation of the preceding proof $\rho_1=AC B_2$ and
+$\rho_2=AC B_1$. This gives exactly $Z_*$. The other zero follows
+from the multiplier, and normalization by the constant mode fixes
+the remaining scalar.
+\end{proof}

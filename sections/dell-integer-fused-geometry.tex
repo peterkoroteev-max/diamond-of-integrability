@@ -1,0 +1,158 @@
+\paragraph{The fixed-point identities at \(t=Q^{-r}\).}
+Take \(r\ge1\), \(\beta=Q^{r+1}\), \(R=\kappa^2\), \(V=a/\kappa\), and put
+\[
+ H(z)=\beta^{-1/2}\frac{\Theta_\omega(\beta z)}{\Theta_\omega(z)},
+ \qquad v(z)=H(z)/H(z/Q).
+\]
+All fixed-point weights have even dimension. Retain rows \(2i+1\) of
+the first partition and rows \(2i\) of the second, of lengths \(s_i,t_i\)
+as above, so that \(\sum_i(s_i+t_i)=k\). Put
+\(\alpha=Q^{s_0}\) and \(b=VQ^{t_0}\).
+
+\begin{proposition}\label{prop:dell-integer-frozen-moments}
+For each pair of retained sequences at winding \(k\), its contributions
+to the raw coefficients \(B_{m,k}(\kappa)\) satisfy
+\[
+ \sum_m P(Q^m) B_{m,k}(\kappa)=0,
+ \qquad P\in V_{r+1}^-(VQ^r).
+\]
+Consequently the position-constant-normalized stationary genus satisfies
+the same equations with center \(aQ^r\) at every winding.
+\end{proposition}
+\begin{proof}
+Each row drop is at most \(r\). Between retained lengths \(l\ge l'\)
+the intervening row can take the consecutive lengths from
+\(L=\max(l',l-r)\) to \(L'=\min(l,l'+r)\). Gaps greater than \(2r\)
+give no diagrams. The boxes from \(l'\) to \(L\) are forced and
+the boxes from \(L\) to \(L'\) can be added in order. The top first
+row has \(r\) such boxes of characters
+\(\alpha,Q\alpha,\ldots,Q^{r-1}\alpha\). Denote the sums of all forced
+and all optional box characters by \(D\) and \(U\), where forced boxes
+are counted above the lower retained length. The optional characters
+form strings of lengths at most \(r\), with successive ratio \(Q\).
+Writing \(n=\dim U\), the row sums give
+\begin{align*}
+ S&=\sum_{i\ge0}R^i\bigl([s_i]_Q+V[t_i]_Q\bigr),&
+ W_0-S&=D-V[t_0]_Q,\\
+ W_0-RS&=[s_0]_Q-U+\alpha[r]_Q-Q^rD,&
+ m_0&=\dim D-t_0.
+\end{align*}
+Indeed \([l]_Q-[L']_Q=Q^r([L]_Q-[l']_Q)\). Also
+\(n+2\dim D=r+s_0+t_0\), since the two force counts and the
+optional count exhaust each gap. In particular
+\(VQ^{r-2m_0}=Q^n b/\alpha\).
+
+If \(X\) is a choice of prefixes of these strings, then \(W=W_0+X\).
+The change in the diagonal Ext character is
+\[
+ \frac{X}{Q^r\alpha}+\frac{b}{Q}X^*
+ +(1-Q^{-1})X(U-X)^*
+ +(1-Q^{-1})(Q^{-r}XD^*-DX^*).
+\]
+The last term is invariant under \(z\mapsto\beta^{-1}/z\) and has
+dimension zero. Its factors cancel since
+\(H(z)H(\beta^{-1}/z)=1\). Writing \(I\) for the chosen labels in
+the list of optional characters \(w_1,\ldots,w_n\), its weight relative
+to the minimum is therefore
+\begin{equation}\label{eq:dell-integer-frozen-subset}
+ \prod_{i\in I}g(w_i)
+ \prod_{i\in I,\,j\notin I}v(w_i/w_j),\qquad
+ g(z)=\frac{H(z/(Q^r\alpha))}{H(z/(Q^rb))}.
+\end{equation}
+Every nonprefix selection has weight zero by \(v(Q)=0\).
+One can keep the \(n-r\) characters outside the top string
+independent until the end. In a string its two distinct indices differ
+by at most \(r-1\), so none of the denominators of \(v\) vanishes
+on specializing these characters. Different row gaps have generic
+relative rotation or framing weights.
+
+Put \(c=Q^n b/\alpha\) and let \(P_b\) range over the sections
+\[
+ P_b(x)=x\Theta_\omega(c/x^2)
+    \prod_{h=1}^{r-1}\Theta_\omega(z_hx)\Theta_\omega(z_hc/x).
+\]
+These span \(V_{r+1}^-(c)\). Indeed an odd section vanishes at the
+four fixed points of \(x\mapsto c/x\). Division by
+\(x\Theta_\omega(c/x^2)\) gives an even section whose zeros pair
+under the involution, giving the displayed factorization. Replacing a
+section with center \(VQ^r\) by its value at \(Q^{m_0}x\) produces
+precisely the center \(c\).
+
+Sum \eqref{eq:dell-integer-frozen-subset} times \(P_b(Q^{|I|})\) over
+all subsets and call this sum \(M(b)\). It is a meromorphic theta
+section of degree \(r\) in \(b\). Indeed under \(b\mapsto\omega b\)
+the product of the \(g\)'s contributes \(Q^{-(r+1)|I|}\), canceled
+by the factor \(x^{r+1}\) in the multiplier of \(P_b(x)\) at
+\(x=Q^{|I|}\). Its possible poles are simple at \(b=Qw_l\) modulo
+the elliptic period.
+
+We induct on the number of characters outside the top string. At a
+pole from such a character \(w_l\), only subsets containing \(l\)
+contribute. Remove it, using
+\[
+ v(w_l/z)=\frac{H(z/(Q^rw_l))}{H(z/(Q^{r+1}w_l))}.
+\]
+After a common factor is removed the residue is the sum for the shorter
+list at \(b'=w_l\), tested by \(P_b(Qx)\). Its center is
+\(c/Q^2=Q^{n-1}w_l/\alpha\) there. The induction hypothesis makes
+the residue zero.
+
+At a pole \(b=\alpha Q^s\), \(1\le s\le r\), the pole can only
+come from selecting \(\alpha Q^{s-1}\). This forces the first \(s\)
+top slots. Their interaction with any unchosen remaining character
+\(z\) is \(\prod_{i=0}^{s-1}v(\alpha Q^i/z)=g(z)\) at this value of
+\(b\), by the same identity. Thus all remaining single-character
+factors are common. Only the pair products in
+\eqref{eq:dell-integer-frozen-subset} depend on the remaining subset.
+For a list of \(N\) characters the sums of these products in sizes
+\(j\) and \(N-j\) agree. To see this, take complementary shift sets
+in the coefficient of the simultaneous shift in the ordinary elliptic
+Ruijsenaars commutator of orders \(j,N-j\), with coupling \(\beta\)
+and shift \(Q^r\) \cite{QEllRuij}. Its pair factor is
+\(H(z)H(Q^{-r}/z)=v(z)\).
+Now \(N=n-s\) and \(P_b(Q^sx)\) is odd with center \(Q^{n-s}\),
+so the contributions of complementary sizes cancel. This proves
+regularity at the top-string poles, also when the top string is the
+entire list.
+
+Finally take \(b=\alpha Q^{-s}\), \(0\le s\le r\). For \(s>0\),
+\(g(\alpha Q^{r-s})=0\) forces the last \(s\) top slots to be
+absent. Their interaction with every selected character \(z\) is
+\(\prod_{i=r-s}^{r-1}v(z/(\alpha Q^i))=1/g(z)\). Thus the remaining
+size sums are again equal in complementary sizes, and \(P_b\) is
+odd with center \(Q^{n-s}\). This includes \(s=0\), when \(g=1\).
+The holomorphic degree-\(r\) section has \(r+1\) distinct zeros at
+generic \(Q\), and therefore vanishes. This completes the induction,
+including its initial case with no additional characters. Restoring the
+minimum weight proves the assertion at finite rotation. Position-constant
+division preserves the equations by linearity at each \(k\). Taking
+the stationary limit gives the stated center and completes the proof.
+\end{proof}
+
+The corresponding extreme weights under exchange of the retained
+sequences have a uniform ratio. Keep the common scale in which the
+exchanged framings are \(V,1\). Its maximum \(W'\) has the optional
+list \(U-\alpha[r]_Q+b[r]_Q\) added to its minimum
+\(S+D-[s_0]_Q\). Consequently
+\[
+ W_0=S+D-\frac{V-b}{1-Q},\qquad
+ W'=RS-Q^rD+\frac{V-Q^r b}{1-Q}.
+\]
+Write \(e=T(W_0;1,V)-T(W';V,1)\) for the difference of the two
+diagonal Ext characters. The formula above for \(T\) gives
+\[
+ e-\beta^{-1}e^*
+ =\frac{(Q^r-1)(V-V^{-1})}{Q^r(Q-1)}
+ =\sum_{s=1}^r\bigl(VQ^{-s}-\beta^{-1}V^{-1}Q^s\bigr).
+\]
+In \(e-\sum_{s=1}^rVQ^{-s}\), distinct reciprocal monomials
+give product one. A fixed monomial in the character lattice can
+only be \(Q^{-(r+1)/2}\), and its value under \(H\) is \(-1\)
+by theta inversion. The multiplicity of the fixed monomial is
+congruent to \(r\) modulo two since both Ext dimensions are even.
+The resulting identity is
+\begin{equation}\label{eq:dell-integer-extreme-ratio}
+ \frac{\text{weight of the original minimum}}
+      {\text{weight of the exchanged maximum}}
+ =(-1)^r\prod_{s=1}^r H(VQ^{-s}).
+\end{equation}

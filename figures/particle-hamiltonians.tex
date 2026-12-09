@@ -1,0 +1,70 @@
+\begin{DiamondPlate}{Two-body Hamiltonians}{amsframe:diamond}{%
+Ovals~1, 2 and~4 give the relative Hamiltonian after dividing out
+the common momentum.
+At~1 the genus-two theta is written in the relative coordinates of
+\cite[(3.10)--(3.13), v3]{KS} and the translated frame
+\eqref{eq:plate-reciprocal-theta}. Here $p=e^{\pi i\tau}$, so the
+KS current has parameters $(p_{\rm KS},w_{\rm KS})=(p^2,w)$ and coupling $t$. At~2 and~4, $T_0,T_{1/2}$ are the
+momentum theta series with integral and half-integral summation indices.
+At~3, $\eta$ is the additive lift of the DELL coupling $t$.
+Multiplying $X=x_1/x_2=e^{2\pi i(u_1-u_2)}$ by $t$ shifts $u_1-u_2$ by $\eta$.
+Here $\theta_1(z)=\vartheta_1(z\mid\tau)$
+is the odd Jacobi theta for the lattice $\mathbb Z+\tau\mathbb Z$.
+On $3\to6$, $F_\tau=\pi i+\theta_1'(u_1-u_2)/\theta_1(u_1-u_2)$.
+The upper sign is for particle~1. Write $\xi_i=e^{2\pi i u_i}$. Along the additive position limit,
+$\xi_i=1+bc_i$ and $g=-h_7$.
+At~5, $q=1+abh$. On $5\to8$,
+$(f_1,f_2)=\epsilon(\xi_1,-\xi_2)/(\xi_1-\xi_2)$. The $v_i$ at~6, 8 and~9
+are additive particle momenta. Section~\ref{sec:two-body-edge-limits}
+restores the common momentum on the outgoing arrows and computes the energy shift at the node.}
+\DiamondOval{1}{DELL}{%
+  $\displaystyle H=
+     \frac{\Theta^{(2)}_{\frac12,\frac12}
+                   \!\left(\frac{x_2}{x_1},\frac{p_2}{p_1}\,\middle|\,p,t,w\right)}
+          {\Theta^{(2)}_{\frac12,0}
+                   \!\left(\frac{x_2}{x_1},\frac{p_2}{p_1}\,\middle|\,p,t,w\right)}$}
+\DiamondOval{2}{dual eRS}{%
+  $\displaystyle H=\frac{\tfrac{x_2}{x_1}T_{1/2}\bigl(\tfrac{p_2}{p_1}\bigr)
+                              -T_{1/2}\bigl(\tfrac{p_2}{t^2p_1}\bigr)}
+                        {\tfrac{x_2}{x_1}T_0\bigl(\tfrac{p_2}{p_1}\bigr)
+                              -T_0\bigl(\tfrac{p_2}{t^2p_1}\bigr)}$\\[2pt]
+  {\footnotesize $T_\beta(z)=\sum_{\ell\in\mathbb Z+\beta}
+             w^{\ell^2-\beta^2}z^\ell,\quad\beta=0,\tfrac12$}}
+\DiamondOval{3}{eRS}{%
+  {\footnotesize $\displaystyle
+    \begin{aligned}
+    H={}&e^{\pi i\eta}\frac{\theta_1(u_1-u_2+\eta)}{\theta_1(u_1-u_2)}\,p_1\\
+        &+e^{-\pi i\eta}\frac{\theta_1(u_1-u_2-\eta)}{\theta_1(u_1-u_2)}\,p_2
+    \end{aligned}$}\\[2pt]
+  {\footnotesize $t=e^{2\pi i\eta}$}}
+\DiamondOval{4}{dual eCM}{%
+  {\footnotesize $\displaystyle H=\frac{\mathcal D T_{1/2}(V)}
+        {\mathcal D T_0(V)},\quad V=\frac{p_2}{p_1}$}\\[2pt]
+  {\footnotesize $\mathcal D=c_2-c_1+2gV\partial_V$}}
+\DiamondOval{5}{tRS}{%
+  {\footnotesize $\displaystyle H=\frac{q^{-1}\xi_1-\xi_2}{\xi_1-\xi_2}\,P_1+
+       \frac{\xi_1-q^{-1}\xi_2}{\xi_1-\xi_2}\,P_2$}}
+\DiamondOval{6}{eCM}{%
+  {\footnotesize $\displaystyle H=\frac{v_1^2}{2}+\frac{v_2^2}{2}
+      +\nu^2\wp(u_1-u_2\mid\tau)$}}
+\DiamondOval{7}{rRS}{%
+  $\displaystyle H=\left(1+\frac{h_7}{c_2-c_1}\right)P_1+
+        \left(1-\frac{h_7}{c_2-c_1}\right)P_2$}
+\DiamondOval{8}{tCM}{%
+  $\displaystyle H=\frac{v_1^2}{2}+\frac{v_2^2}{2}
+     +\frac{\epsilon^2}{4\sin^2\!\bigl(\pi(u_1-u_2)\bigr)}$}
+\DiamondOval{9}{rCM}{%
+  $\displaystyle H=\frac{v_1^2}{2}+\frac{v_2^2}{2}-\frac{h^2}{(c_2-c_1)^2}$}
+\DiamondEdge{1}{2}{$p\to0$}
+\DiamondEdge{1}{3}{$w\to0$}
+\DiamondEdge{2}{4}{$b\to0,\ X=\xi_1/\xi_2$\\$t=(1-bg)^{-1}$}
+\DiamondEdge{2}{5}{$w\to0$\\$q=t^{-1}$}
+\DiamondEdge{3}{5}{$p\to0$\\$q=t^{-1}$}
+\DiamondEdge{3}{6}{$a\to0,\quad\eta/a\to i\nu$\\$\log p_{1,2}=av_{1,2}\mp\eta F_\tau$}
+\DiamondEdge{4}{7}{$w\to0$}
+\DiamondEdge{5}{7}{$b\to0$\\$q=1+bh_7$}
+\DiamondEdge{5}{8}{$a\to0,\ q=1+a\epsilon$\\$a^{-1}\log P_i\to v_i+f_i$}
+\DiamondEdge{6}{8}{$p\to0$\\$\epsilon=2\pi\nu$}
+\DiamondEdge{7}{9}{$a\to0,\ h_7=ah$\\$a^{-1}\log P_{1,2}\to v_{1,2}\mp h/(c_2-c_1)$}
+\DiamondEdge{8}{9}{$b\to0,\ \epsilon=bh$\\$2\pi i u_i=\log(1+bc_i)$}
+\end{DiamondPlate}

@@ -1,0 +1,200 @@
+[
+  {
+    "test": "elliptic Cauchy subset sum",
+    "N": 2,
+    "residual": 4.956831887092855e-64,
+    "tolerance": 1e-45
+  },
+  {
+    "test": "nodal RS endpoint interpolation",
+    "N": 2,
+    "residual": 2.3738919364399497e-65,
+    "tolerance": 1e-45
+  },
+  {
+    "test": "RS endpoint gauge to oval 5",
+    "N": 2,
+    "residual": 1.6226033276737612e-64,
+    "tolerance": 1e-45
+  },
+  {
+    "test": "CM endpoint gauge to oval 8",
+    "N": 2,
+    "residual": 7.596454196607839e-65,
+    "tolerance": 1e-45
+  },
+  {
+    "test": "nodal CM rank-one interpolation",
+    "N": 2,
+    "residual": 3.397237594315736e-64,
+    "tolerance": 1e-45
+  },
+  {
+    "test": "elliptic matrix derivative",
+    "N": 2,
+    "residual": 1.321702065518743e-20,
+    "tolerance": 1e-16
+  },
+  {
+    "test": "elliptic normalized pencil",
+    "N": 2,
+    "residual": 1.3450617323179331e-20,
+    "tolerance": 1e-15
+  },
+  {
+    "test": "trigonometric matrix derivative",
+    "N": 2,
+    "residual": 1.3511035167714023e-20,
+    "tolerance": 1e-16
+  },
+  {
+    "test": "trigonometric normalized pencil",
+    "N": 2,
+    "residual": 1.4389423720908536e-20,
+    "tolerance": 1e-15
+  },
+  {
+    "test": "elliptic Cauchy subset sum",
+    "N": 3,
+    "residual": 3.7543534397080426e-64,
+    "tolerance": 1e-45
+  },
+  {
+    "test": "nodal RS endpoint interpolation",
+    "N": 3,
+    "residual": 4.084198117213226e-65,
+    "tolerance": 1e-45
+  },
+  {
+    "test": "RS endpoint gauge to oval 5",
+    "N": 3,
+    "residual": 2.148601710157764e-64,
+    "tolerance": 1e-45
+  },
+  {
+    "test": "CM endpoint gauge to oval 8",
+    "N": 3,
+    "residual": 1.5970560796718982e-64,
+    "tolerance": 1e-45
+  },
+  {
+    "test": "nodal CM rank-one interpolation",
+    "N": 3,
+    "residual": 4.561827288789398e-64,
+    "tolerance": 1e-45
+  },
+  {
+    "test": "elliptic matrix derivative",
+    "N": 3,
+    "residual": 1.2685207370117514e-20,
+    "tolerance": 1e-16
+  },
+  {
+    "test": "elliptic normalized pencil",
+    "N": 3,
+    "residual": 2.247899008325764e-20,
+    "tolerance": 1e-15
+  },
+  {
+    "test": "trigonometric matrix derivative",
+    "N": 3,
+    "residual": 1.3082506157349663e-20,
+    "tolerance": 1e-16
+  },
+  {
+    "test": "trigonometric normalized pencil",
+    "N": 3,
+    "residual": 2.7558635764354455e-20,
+    "tolerance": 1e-15
+  },
+  {
+    "test": "elliptic Cauchy subset sum",
+    "N": 4,
+    "residual": 6.29475395395585e-64,
+    "tolerance": 1e-45
+  },
+  {
+    "test": "nodal RS endpoint interpolation",
+    "N": 4,
+    "residual": 1.0364560085930616e-65,
+    "tolerance": 1e-45
+  },
+  {
+    "test": "RS endpoint gauge to oval 5",
+    "N": 4,
+    "residual": 3.044510624141664e-64,
+    "tolerance": 1e-45
+  },
+  {
+    "test": "CM endpoint gauge to oval 8",
+    "N": 4,
+    "residual": 3.0478948779857905e-64,
+    "tolerance": 1e-45
+  },
+  {
+    "test": "nodal CM rank-one interpolation",
+    "N": 4,
+    "residual": 1.5432050515182228e-63,
+    "tolerance": 1e-45
+  },
+  {
+    "test": "elliptic matrix derivative",
+    "N": 4,
+    "residual": 1.4389709553889596e-20,
+    "tolerance": 1e-16
+  },
+  {
+    "test": "elliptic normalized pencil",
+    "N": 4,
+    "residual": 1.1999913695928824e-19,
+    "tolerance": 1e-15
+  },
+  {
+    "test": "trigonometric matrix derivative",
+    "N": 4,
+    "residual": 1.4088203985950778e-20,
+    "tolerance": 1e-16
+  },
+  {
+    "test": "trigonometric normalized pencil",
+    "N": 4,
+    "residual": 1.3728281862286749e-19,
+    "tolerance": 1e-15
+  },
+  {
+    "test": "finite projector nome axis",
+    "N": 2,
+    "residual": 7.850191000543422e-11,
+    "tolerance": 1e-08
+  },
+  {
+    "test": "finite invariant line nome axis",
+    "N": 2,
+    "residual": 4.623613262243936e-65,
+    "tolerance": 1e-45
+  },
+  {
+    "test": "finite projector step axis",
+    "N": 2,
+    "residual": 2.5148535725039636e-11,
+    "tolerance": 1e-08
+  },
+  {
+    "test": "finite invariant line step axis",
+    "N": 2,
+    "residual": 4.145970685177283e-65,
+    "tolerance": 1e-45
+  },
+  {
+    "test": "finite projector interior",
+    "N": 2,
+    "residual": 9.922578118884155e-11,
+    "tolerance": 1e-08
+  },
+  {
+    "test": "finite invariant line interior",
+    "N": 2,
+    "residual": 1.5383561812902352e-65,
+    "tolerance": 1e-45
+  }
+]

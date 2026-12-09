@@ -1,0 +1,71 @@
+Here one can also verify spectral regularity and the relative
+normalization directly in the fixed-point formula. At finite second
+rotation write $b=q_2$, $k=qb$, and replace $v$ by $k/u$. In the
+ordinary pair of partitions $F$ let $V_F$ denote its box character
+with rotations $q,b$, and put
+\[
+ W=s_1+s_2,\qquad E_F=W-(1-q)(1-b)V_F.
+\]
+For an auxiliary partition $\lambda$ define
+$E_\lambda=1-(1-u)(1-v)V_\lambda$ in the rotations $u,v$.
+For either diagram, $E$ is the sum of addable box weights minus $k$
+times the sum of removable box weights. Write
+$T_F=WV_F^*+k V_FW^*-(1-q)(1-b)V_FV_F^*$ for the reciprocal tangent
+character, and similarly $T_\lambda$ in the auxiliary rotations.
+Let $h_\gamma(X)=T(\gamma X)/T(X)$. The joint summand in the
+unnormalized spectral section is
+\[
+ p^{|F|+|\lambda|}\,
+ \beta^{-2|F|}[T_F]_{h_\beta}(1)\,
+ \alpha^{-|\lambda|}[T_\lambda]_{h_\alpha}(1)\,
+ [E_F E_\lambda]_T(w),\qquad
+ \beta=1/u,\quad \alpha=1/b .
+\]
+For one auxiliary box the weight is
+\[
+ b\frac{T(u/b)T(v/b)}{T(u)T(v)} .
+\]
+At $b=1$ every auxiliary weight becomes one. For the stationary calculation one may take this
+limit after dividing the ordinary sum for each fixed auxiliary diagram
+by the bulk, as justified below.
+
+For an addable ordinary box $B$ the tangent increment is
+$E_F/B+kB E_F^*-(1-q)(1-b)$. Set
+\[
+ K_{i,j}(X)=\frac{T(X/i)T(X/j)}{T(X/(ij))T(X)} .
+\]
+From $h_\beta(X)h_\beta(k/X)=\beta K_{u,v}(X)$, the ratio of
+weights on adding $B$, omitting $p$, is
+\[
+ A_F[E_F/B-1]_{K_{u,v}}(1),\qquad
+ A_F=\beta^{-1}h_\beta(q)h_\beta(b).
+\]
+Here the constant addable term has been removed before pairing the
+remaining characters. The same calculation for an addable auxiliary
+box $c$ gives $A_\lambda[E_\lambda/c-1]_{K_{q,b}}(1)$, with
+$A_\lambda=\alpha^{-1}h_\alpha(u)h_\alpha(v)$.
+
+The two diagrams $(F+B,\lambda)$ and $(F,\lambda+c)$ have a possible
+common pole at $w_0=(kBc)^{-1}$. Divide both insertions by that for
+$(F,\lambda)$. With $s=w/w_0$ the resulting factors are
+$[E_\lambda/c]_{K_{q,b}}(s)$ and $[E_F/B]_{K_{u,v}}(s)$,
+respectively. On taking the residue at $s=1$ their nonsingular
+products are identical after multiplication by the two weight ratios.
+Since the logarithmic residue of $K_{i,j}$ is
+$-T(i)T(j)/(T(ij)T'(1))$, the remaining cancellation is exactly
+\[
+ A_F T(q)T(b)+A_\lambda T(u)T(v)
+ =uT(q/u)T(b/u)+bT(u/b)T(v/b)=0 .
+\]
+All poles arise this way from an addable corner paired with a
+removable corner. For generic independent $q,b,u$ modulo the
+$\omega$-period, equal pole weights require equal row-minus-column
+indices for the two ordinary corners and for the two auxiliary
+corners. Within a single diagram all addable and removable corner
+contents are distinct. Consequently each pole of a summand is simple.
+The other framing is disjoint at generic weights. The rank and
+determinant of $E_F E_\lambda$ are $2$ and $s_1s_2$, so every
+summand has the multiplier of $e(w)$. The same cancellation therefore
+holds at every elliptic translate. This proves holomorphy in each
+degree with the displayed weights. It also explains why the same
+fugacity accompanies the two ways of adding a box.

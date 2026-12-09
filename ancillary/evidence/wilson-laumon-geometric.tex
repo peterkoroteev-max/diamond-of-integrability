@@ -1,0 +1,120 @@
+\paragraph{Projection of the two-particle energy to ordinary instantons.}
+There is an intermediate insertion for which the spectral identity can be
+proved directly. Its fixed points are ordinary instanton pairs together
+with horizontal strips. All factors of the insertion can be written in
+terms of the bulk tautological character and the boxes in those strips.
+
+Use $R=\kappa^2$, $J=1-Q^{-1}$ and $\beta=Q/t$. Put $U=u_1^2$,
+$V=u_2^2$, $W=U+V$, and choose the harmless common framing scalar
+so that $U^{-1}=s_1$, $V/U=a/\kappa$, $a=s_1/s_2$.
+Thus $(U^{-1},V^{-1})=(s_1,\kappa s_2)$ tends to $(s_1,s_2)$.
+Given a pair of partitions $F$, let $S$ be its box character with
+weights $U$ and $V$ in the initial boxes, $Q$ along rows and
+$R$ down columns. The reciprocal rotations are $Q^{-1},R^{-1}$,
+the physical bulk framing is $W^*$ and the bulk tautological
+character is $S^*$. The ordinary tangent and fundamental characters
+are respectively
+\[
+ T_F=W^*S+\frac{W S^*}{QR}
+       -J(1-R^{-1})SS^*,\qquad
+ E_F=W^*-J(1-R^{-1})S^*.
+\]
+For a virtual character $T=\sum_w m_w w$ write
+$e_\beta(T)=\prod_w((1-\beta w)/(1-w))^{m_w}$ after cancellation
+in $T$. The bulk fixed-point weight is $w_F=\beta^{-2|F|}e_\beta(T_F)$.
+
+Choose an interlacing pair $G$ inside $F$, that is,
+$F^a_i\ge G^a_i\ge F^a_{i+1}$ for each row and each of the two
+framings. Then $F/G$ is a horizontal strip in each partition. If
+$S_G$ is the character of $G$, set
+\[
+ j=|F|-|G|,\quad L=R(S-S_G),\quad
+ T_{F,G}=T_F-\bigl[J(1-R)S+W/Q+JL\bigr]L^*.
+\]
+The star inverts all torus weights. Use angle brackets for the normalized
+finite-rotation average over these pairs with weights
+\[
+             p^{|F|}\beta^{-2|F|+j}e_\beta(T_{F,G}).
+\]
+The term $G=F$ is the ordinary bulk contribution. These pairs describe
+the two-node chainsaw fixed points with both framings at the second
+node. The two tautological characters are $R S_G$ and $S$.
+
+In this notation the first eRS energy at two particles satisfies
+\begin{equation}\label{eq:ers-projected-fundamental}
+ E_1(s;p)=
+ \frac{(p/Q;p)_\infty(pQ;p)_\infty}
+      {(p/\beta;p)_\infty(p\beta;p)_\infty}
+ \lim_{\kappa\to1}
+ \left\langle Q^j\bigl(E_F-J(1+\beta/Q)L^*\bigr)\right\rangle .
+\end{equation}
+This equality and the existence of the normalized limit hold
+coefficientwise at generic parameters.
+
+First take $t=Q^{r+1}$. Write $A_l(p)$ for the coefficient of $x^l$
+in the series of raw stable Laurent polynomials at $x=Q^m$ and
+finite $\kappa$. Their ratios are unchanged by position-constant
+division. After this division all coefficients specialize regularly
+at $\kappa=1$. At $Y=Q^r$, the outward shift in
+\eqref{eq:ers-integer-lame} vanishes and the two uncanceled pole
+coefficients from the Laumon wave are $A_{1-r},A_{-r}$. In passing
+from $B_r(Q^r)$ to $B_r(Q^{r-1})$ with the pole canceled, the ratio
+of the remaining theta factors is
+$\Theta_p(Q^{-1})/\Theta_p(Q^{2r})$. Thus
+\[
+ E_1=s_1\frac{\Theta_p(Q^{-1})}{\Theta_p(Q^r)}
+       \lim_{\kappa\to1}\frac{A_{1-r}(p)}{A_{-r}(p)}.
+\]
+The coefficient $A_{-r}$ in winding zero is nonzero at generic framing.
+
+To calculate these two coefficients, return to the stable characters in
+\eqref{eq:ers-laumon-pure-framing}. At winding $k=|F|$ the bounded
+part of $V_1$ is $W_f=R S_G$, $V_2=S$, and
+$V_1=U(1-Q^jx)/(1-Q)+W_f$. Subtracting the reference one-row
+character gives a finite relative character $K_0+xK_++x^{-1}K_-$.
+Direct substitution into the diagonal Ext formula gives
+\begin{align*}
+ K_0&=J\big[(R^{-1}W_f-S)S^*+(S-W_f)W_f^*\big]
+                 +W W_f^*/Q+W^*S=T_{F,G},\\
+ K_+&=UQ^{j-1} L^*,\\
+ K_-^*&=UQ^j\big[(R^{-1}-1)S^*-L^*\big]
+                -UW^*Q\frac{Q^j-1}{1-Q}.
+\end{align*}
+In particular $K_-$ has rank $j$. As $x\to0$ its factors therefore
+give the constant $\beta^j$. The linear term of the remaining
+normalized Euler product is
+$(1-\beta)K_++(1-1/\beta)K_-^*$. The one-row Laurent polynomial
+contributes its subleading-to-leading coefficient
+$(1-1/\beta)UW^* Q/(Q-1)$ to this expression. Combining the three
+terms gives
+\[
+ \frac{A_{1-r}(p)}{A_{-r}(p)}
+ =\frac{(1-1/\beta)UQ}{Q-1}
+     \left\langle Q^j\bigl(E_F-J(1+\beta/Q)L^*\bigr)\right\rangle .
+\]
+Substituting $Q^r=1/\beta$ and $s_1U=1$ in the theta quotient
+proves \eqref{eq:ers-projected-fundamental} on the integer grid.
+For fixed $p$-degree the right side before the limit is rational
+in $\kappa,\beta,Q,a$, with finite Laurent pole order at
+$\kappa=1$. Every polar coefficient vanishes at the infinitely
+many generic specializations $\beta=Q^{-r}$ where the preceding
+calculation applies. The pole is removable over the rational
+function field, and the same interpolation proves the identity
+at generic $\beta$.
+
+In particular the ordinary fundamental Wilson comparison has been
+reduced in rank two to a single identity between two sums over
+ordinary instantons. With the auxiliary factor from
+\eqref{eq:wilson-fundamental-exact-factor}, the required equality is
+\begin{equation}\label{eq:ers-strip-bulk-comparison}
+ \lim_{\kappa\to1}\left\langle
+     Q^j\bigl(E_F-J(1+\beta/Q)L^*\bigr)\right\rangle
+ =
+ \frac{(p;p)_\infty(p\beta;p)_\infty}
+      {(pQ;p)_\infty(p\beta/Q;p)_\infty}\,
+ \mathcal W_1(s;p).
+\end{equation}
+The horizontal strips are present on the left even though both
+sides now use the same bulk partitions. Dropping those strips
+inside each ordinary fixed-point contribution does not prove
+\eqref{eq:ers-strip-bulk-comparison}.

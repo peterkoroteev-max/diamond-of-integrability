@@ -1,0 +1,62 @@
+\subsubsection{A common eigenfunction at the Schur specialization}
+\label{sec:mirror-ers-schur}
+There is a specialization at which both particle equations can be
+solved in every rank. Write $Q=q_{\rm s}$ and set $t=Q$. Use $X$ for
+the ordinary eRS coordinates and $x$ for the coordinates of the dual
+pencil. The reflected systems have the same elliptic parameter,
+$\omega=p$. The calculation below also holds with the two parameters
+chosen independently. Put
+\[
+ \Delta_p(X)=\prod_{i<j}(-X_j)\Theta_p(X_i/X_j),\qquad
+ \Delta_0(X)=\Delta(X).
+\]
+On logarithmic covers, with $\log Q\ne0$, define
+\begin{equation}\label{eq:mirror-ers-schur-wave}
+ \Psi(X,x)=
+ \frac{\det_{i,j}\!\left[
+    \exp\!\left(\frac{\log X_i\log x_j}{\log Q}\right)\right]}
+      {\Delta_p(X)\Delta(x)} .
+\end{equation}
+A shift by $Q$ adds the chosen $\log Q$ on either cover. The
+quotient is symmetric in each set of variables. We work off its
+denominators and extend meromorphically.
+
+\begin{proposition}\label{prop:mirror-ers-schur}
+For $t=Q$ the wave \eqref{eq:mirror-ers-schur-wave} satisfies
+\[
+ \mathsf D^{(X)}_r\Psi=e_r(x)\Psi,\qquad
+ \mathcal D^{(x)}_{0,\omega}(v)\Psi
+       =\prod_i\Theta_\omega(vX_i)\Psi .
+\]
+In the second equation, division of each Fourier coefficient by the
+constant coefficient gives the eigenvalues of the normalized dual
+pencil wherever that constant coefficient is nonzero.
+\end{proposition}
+\begin{proof}
+In $\Delta_p(X)$, shifting both variables of a pair contributes $Q$.
+Shifting only $X_i$ contributes $\Theta_p(QX_i/X_j)/\Theta_p(X_i/X_j)$
+when $j$ is unshifted, for either order of $i,j$, by theta inversion.
+Thus \eqref{eq:quantum-ers-family} is
+$\Delta_p(X)^{-1}e_r(T_1,\ldots,T_N)\Delta_p(X)$. On the dual
+side, the factor $\Delta(Q^{n_1}x_1,\ldots,Q^{n_N}x_N)/\Delta(x)$
+in \eqref{eq:qup-alternant} gives
+$\Delta(x)^{-1}\prod_i\Theta_\omega(vT_i)\Delta(x)$.
+A shift of $X_i$ in one term of the determinant multiplies that term
+by $x_{\sigma(i)}$, and a shift of $x_j$ multiplies it by
+$X_{\sigma^{-1}(j)}$. The two symmetric functions of the shifts
+therefore act by the displayed eigenvalues on every term.
+\end{proof}
+
+For two particles the numerator has just the two terms corresponding
+to the two orderings. For arbitrary rank, setting
+$X_i=Q^{\lambda_i+N-i}$ on compatible lifts turns the numerator divided
+by $\Delta(x)$ into the Schur polynomial $s_\lambda(x)$ by the Weyl
+character formula. This fixes the dual polynomial normalization up to
+the displayed scalar $1/\Delta_p(X)$. In the opposite specialization
+$x_i=Q^{\lambda_i+N-i}$, the ordinary eRS wave is proportional to
+$s_\lambda(X)\Delta(X)/\Delta_p(X)$. The factor
+$\Delta(X)/\Delta_p(X)$ is essential at nonzero $p$.
+This construction uses the conjugation at $t=Q$ and supplies no
+continuation of the kernel to generic coupling. Taking the classical
+limit along $t=Q$ also sends $t$ to one. The result therefore does not
+identify the semiclassical graph at fixed nonzero interaction.

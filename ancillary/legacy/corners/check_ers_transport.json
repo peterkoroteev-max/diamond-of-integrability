@@ -1,0 +1,13 @@
+{
+  "N": 3,
+  "dimension": 6,
+  "tolerance": 1e-11,
+  "scaled_residuals": {
+    "commutator_01": 1.1039857046852295e-16,
+    "commutator_02": 5.655098587382648e-17,
+    "commutator_12": 4.6562927025740246e-17,
+    "scalar_level_1": 4.0636114993458963e-16,
+    "scalar_level_2": 8.465388892624552e-16,
+    "scalar_level_3": 1.3215634106822833e-15
+  }
+}

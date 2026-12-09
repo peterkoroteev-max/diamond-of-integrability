@@ -1,0 +1,41 @@
+{
+  "rank": 3,
+  "orbits": [
+    [
+      [
+        0.7294847444032173,
+        0.030601952546623342
+      ],
+      [
+        0.8884753795461738,
+        0.08042377265774989
+      ]
+    ],
+    [
+      [
+        0.19051525559678262,
+        0.7693980474533764
+      ],
+      [
+        0.3505246204538262,
+        0.7605762273422502
+      ]
+    ]
+  ],
+  "quotient_evaluation_singular_values": [
+    7.592627922509781,
+    0.9458558394808284
+  ],
+  "minor_jacobian_minimum_singular_values": [
+    1.0219174960930022,
+    4.801900050629246
+  ],
+  "residuals": {
+    "retained minors at orbit 1": 2.7755575615628914e-16,
+    "retained minors at orbit 2": 9.155848813919675e-15,
+    "uniquely interpolated Wronskian at test point 1": 6.751272530467778e-16,
+    "uniquely interpolated Wronskian at test point 2": 6.65004308098018e-16,
+    "uniquely interpolated Wronskian at test point 3": 1.08467568148651e-15
+  },
+  "tolerance": 1e-10
+}

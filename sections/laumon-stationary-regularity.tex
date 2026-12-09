@@ -1,0 +1,265 @@
+\paragraph{The coefficientwise stationary limit in every degree.}
+\begin{theorem}\label{thm:ers-laumon-stationary}
+For generic $Q,t,s$ the quotient $f_\kappa/\operatorname{CT}_X f_\kappa$
+has a coefficientwise limit at $\kappa=1$ in the cyclic chamber in
+every rank. With the same affine numerator the uninserted bulk
+denominator specified below gives the same line up to a regular
+invertible scalar in $p$.
+\end{theorem}
+This is a formal assertion about the Laumon series. No uniform convergence
+in the chamber variables is asserted.
+
+Write $\epsilon=\log\kappa$ and $\beta=Q/t$. For each framing color $a$
+and width $w\ge1$, uniquely write the multiplicity of rows of length $w$
+in $\lambda^{(a)}$ as $r_{a,w}+N n_{a,w}$ with
+$0\le r_{a,w}<N$. The remainders form a tuple of partitions $\sigma$.
+Inserting $N$ rows of width $w$ contributes $p^w$ to the cyclic
+monomial, regardless of the rows above it. The rows below it keep their
+colors. In a coefficient of fixed total cyclic degree only finitely many
+widths can enter. All polynomial degree assertions below may therefore
+be read for any finite list of pairs $(a,w)$, keeping the other
+$n_{a,w}$ zero.
+
+Let $W_\sigma(n;\epsilon)$ denote the summand with the cyclic monomial
+removed, including the factor $(t/Q)^{\sum|\lambda^{(a)}|}$.
+Write $W_\sigma(0;\epsilon)$ for the original remainder weight.
+We claim that there are nonzero rational functions $c_{a,w}$ independent
+of $\sigma$ such that
+\[
+ \frac{W_\sigma(n;\epsilon)}{W_\sigma(0;\epsilon)}
+ =
+ \prod_{a,w}\frac{(c_{a,w}/\epsilon)^{n_{a,w}}}{n_{a,w}!}
+ \exp\!\left(\sum_{j\ge1}\epsilon^j P_{j,\sigma}(n)\right),
+\]
+where $P_{j,\sigma}(0)=0$, $\deg P_{j,\sigma}\le j+1$, and
+$\deg(P_{j,\sigma}-P_{j,\varnothing})\le j$. Degrees are total
+degrees in all the multiplicities $n_{a,w}$.
+
+To prove the claim, first consider the complete tangent character
+before applying its multiplicative Euler factors. With $d_{i,l}$ as in
+\cite[Proposition~3.2]{QEllShiraishi}, set
+\[
+ A_i=\sum_{l\le i}\kappa^{l-i}s_l(1-Q^{-d_{i,l}}),
+ \qquad B_i=\sum_{l\le i}\kappa^{i-l}s_l^{-1}(1-Q^{d_{i,l}}).
+\]
+These quantities are periodic in $i$. The tangent character obtained from the denominator weights in
+\cite[Definition~1.1]{QEllShiraishi} is
+\[
+ \frac{Q}{1-Q}\sum_{i=1}^N
+ \left[-A_i(\kappa B_{i-1}-B_i)+\kappa s_i B_{i-1}-s_i^{-1}A_i\right].
+\]
+The two quadratic terms here have reversed signs relative to the
+display in \cite[Proposition~3.2]{QEllShiraishi}. For instance a
+single box of the first color in rank two has denominator weights
+$Q^{-1}$ and $s_1/(\kappa Qs_2)$. Inverting them gives the tangent
+character $Q+\kappa Qs_2/s_1$. The printed signs instead give
+$2-Q+\kappa Qs_2/s_1$.
+
+One derivation uses the diagonal Ext character\phantomsection\label{page:laumon-periodic-characters} in
+\cite[(4.20)]{QEllNegut}. With $V_i=\kappa^{-i}B_i/(1-Q)$ and
+$u_i^2=\kappa^{-i}/s_i$, its weights are the denominator monomials.
+Indeed each row drop in the first Nekrasov product expands as a
+difference of row sums $S_{L_J}-S_{L_{J+1}}$ with
+$S_l=1+Q+\cdots+Q^{l-1}$ and $S_0=0$. In the second product one
+uses $Q^{-1}(S_{L_J}^*-S_{L_{J+1}}^*)$, where the star inverts the
+characters. Reindex the subtracted terms by increasing the row and
+partner indices by one. The unpaired initial partners give
+$V_i/u_i^2$ and $u_{i+1}^2V_i^*/Q$. The remaining two sums combine
+to $(1-Q^{-1})\sum_i V_i(V_{i-1}^*-V_i^*)$, with the two strings
+covering complementary orders of the row indices. Inverting the
+result gives the displayed tangent character. The sign of the
+quadratic term has no effect on the following degree estimates.
+
+At order $\epsilon^j$ each of $A_i,B_i$ is polynomial in $n$ of degree
+at most $j+1$. Its part of degree $j+1$ is independent of both $i$
+and $\sigma$. Indeed, in color $a$ the sequence $i-l$ samples the
+zero-based row indices in one residue class modulo $N$. For width $w$
+the interval begins at
+$N\sum_{v>w}n_{a,v}+\sum_{v>w}r_{a,v}$ and has length
+$Nn_{a,w}+r_{a,w}$. The sampled $j$th powers sum along an arithmetic
+progression of step $N$, with $n_{a,w}$ or $n_{a,w}+1$ entries.
+The changes of either endpoint due to the remainders and to the residue
+class are bounded integers, independent of $n$. Faulhaber's formula
+therefore gives both degree assertions. This works separately in each
+Laurent character of $Q$ and the framing.
+
+It follows that $[\epsilon^l](\kappa B_{i-1}-B_i)$ has degree at most
+$l$. In a product with $[\epsilon^h]A_i$ its possible degree $h+l+1$
+can come only from the common highest homogeneous part of
+$[\epsilon^h]A_i$. After summing over $i$ the remaining difference is
+$(\kappa-1)\sum_i B_i$, whose degree-$l$ part at order $\epsilon^l$
+is independent of $\sigma$. This proves the degree bound $j+1$ and
+independence of its highest part for order $\epsilon^j$ of the full
+tangent character. The linear terms have the same properties. For a
+fixed finite list of widths the $Q$ and framing characters that occur
+belong to a finite set independent of $n$. The factor $1-Q$ in this
+presentation divides the numerator termwise through a factor
+$1-Q^{\pm w}$, so the bounds hold character by character.
+
+For a fixed nontrivial limiting weight $M$, the order-$j$ coefficient
+of the logarithm of the normalized Euler factor for a weight
+$M e^{h\epsilon}$ is a rational function of $M,\beta$ times $h^j$.
+The sum of these $j$th moments, with multiplicities, is $j!$ times
+the coefficient of $M\epsilon^j$ in the tangent character. At order
+zero the tangent multiplicities are affine-linear in $n$, with linear
+part independent of $\sigma$. These weights therefore give a product
+of powers of constants at leading order and the required polynomials
+at each higher order. Inverting all tangent weights to form the Euler
+factors has the same moment bounds.
+
+It remains to treat the weights specializing to one. From the
+self-pairs in \cite[Definition~1.1]{QEllShiraishi}, the corresponding
+denominators contributed by a block of $r_{a,w}+N n_{a,w}$ identical
+rows are exactly $1-\kappa^{-Nb}$ for $1\le b\le n_{a,w}$.
+Indeed the zero $Q$-exponent must come from the last row of its block
+and a row $Nb-1$ places above it. All other denominator factors have
+nontrivial limiting character at generic $Q,s$. Hence the leading
+contribution of this block is
+$((1-\beta)/(N\epsilon))^{n_{a,w}}/n_{a,w}!$.
+After dividing by these leading factors, the logarithmic coefficient
+of $\epsilon^j$ is a constant times
+$\sum_{b=1}^{n_{a,w}}b^j$, of degree $j+1$ and independent of the
+remainder. Combining these calculations with the scalar per box proves
+the claim. The remainder weight itself is regular and nonzero at
+generic parameters.
+
+For clarity, let $G_\sigma(p;\epsilon)$ be the sum over $n$ of the
+displayed quotient multiplied by $\prod_{a,w}p^{w n_{a,w}}$.
+We show directly that $G_\sigma/G_\varnothing$ is regular. Temporarily
+label the $n_{a,w}$ objects of each type $(a,w)$, giving each object
+the weight $c_{a,w}p^w/\epsilon$. The factorials above divide by
+permutations of labels within each type. Expand the polynomials in the
+basis $\prod_{a,w}\binom{n_{a,w}}{m_{a,w}}$. This monomial in the
+binomial basis counts subsets of $b=\sum m_{a,w}$ objects of prescribed
+types. In the exponent involving $P_{j,\varnothing}$ such a subset
+can occur only for $j\ge b-1$. In the difference involving
+$P_{j,\sigma}-P_{j,\varnothing}$ it can occur only for $j\ge b$.
+There are no empty subsets because the polynomials vanish at $n=0$.
+
+For each subset, expand its exponential as one plus its positive-order
+part. Regard a chosen contribution of the first kind as a hyperedge
+on its $b$ objects, and one of the second kind as a hyperedge on the
+$b$ objects together with one distinguished vertex representing
+$\sigma$. Each edge on $v$ vertices carries at least $v-1$ powers
+of $\epsilon$. A component disjoint from the distinguished vertex
+has exactly the weights appearing in $G_\varnothing$. Separating
+the component of the distinguished vertex therefore gives a factor
+$G_\varnothing$ in $G_\sigma$. Explicitly, distributing the labels
+of each type between the distinguished component and its complement
+turns $1/n_{a,w}!$ into the product of the two reciprocal factorials.
+This also accounts for isolated objects. For a connected component
+with the distinguished vertex and $b$ other vertices, the sum of
+$v-1$ over its edges is at least $b$, since each edge decreases the
+number of connected components by at most $v-1$. Its weight is regular even after
+including the $b$ object weights $\epsilon^{-1}$. This proves the
+regularity of $G_\sigma/G_\varnothing$ coefficient by coefficient.
+
+Finally $f_\kappa/G_\varnothing$ is the sum of these regular quotients
+times the remainder weights and their cyclic monomials. Each coefficient
+is a finite sum. Since $G_\varnothing$ depends only on $p$ and the
+equivariant parameters, its removal commutes with position-constant-term
+extraction. The resulting constant term has coefficient one at $p=0$,
+so division by it preserves stationary regularity. This proves the
+coefficientwise assertion for Shiraishi's normalization. The eigenvalue
+equation places conditions on the resulting finite parts which do not
+follow from this argument.
+
+One also obtains the precise pole order of the constant coefficients
+predicted in \cite[Conjecture~1.12(2)]{QEllShiraishi}. In degree $p^d$
+a pole of order $d$ requires $d$ inserted groups of rows, all of width
+one, and the empty remainder. Its leading Laurent coefficient is
+$(\sum_a c_{a,1})^d/d!$. It is generically nonzero since, as $\beta$ tends
+to one, every nontrivial Euler factor in a single group tends to one,
+and $c_{a,1}=(1-\beta)/N+O((1-\beta)^2)$. Thus the pole order is
+exactly $d$ for $d\ge1$. This assertion concerns individual
+coefficients and requires no analytic continuation of their sum.
+
+\paragraph{A recursion for the finite parts.}
+The same counting gives a formula for the stationary weights using only
+the highest homogeneous parts of the polynomials in the proof. Write
+$[P]_d$ for the homogeneous part of total degree $d$ and put
+\[
+ U(z)=\sum_{j\ge1}[P_{j,\varnothing}]_{j+1}(z),\qquad
+ V_\sigma(z)=\sum_{j\ge1}[P_{j,\sigma}-P_{j,\varnothing}]_j(z).
+\]
+Here the coordinates are indexed by the pairs $i=(a,w)$, with
+$w_i=w$. In increasing powers of $p$ one can successively solve
+\[
+ T_i=c_i p^{w_i}\exp\!\bigl((\partial_i U)(T)\bigr),\qquad
+ \left.\frac{G_\sigma}{G_\varnothing}\right|_{\kappa=1}
+   =\exp\!\bigl(V_\sigma(T)\bigr).
+\]
+For any fixed power of $p$ one may set the variables of larger width
+to zero, so only finite systems are needed. Indeed, the constant term
+in $\epsilon$ of a connected contribution with $b$ objects requires
+equality in $\sum_e(|e|-1)\ge b$. Thus the incidence graph of the
+objects, the distinguished vertex, and the chosen edges is a tree.
+Each unmarked edge on $d$ objects has weight from $[P_{d-1,\varnothing}]_d$,
+and each marked edge on $d$ additional objects has weight from
+$[P_{d,\sigma}-P_{d,\varnothing}]_d$. For a monomial $z^\alpha$
+in either polynomial, its coefficient multiplied by $\prod_i\alpha_i!$
+is the weight of a single edge on a fixed labeled subset. This follows
+from the leading term of $\prod_i\binom{n_i}{\alpha_i}$.
+Dividing by the factorials of the unordered branches leaves the ordinary
+coefficient of $z^\alpha$. At a vertex of type $i$ an unmarked edge
+already contains this vertex, which gives the derivative $\partial_i U$.
+The incident edges form an unordered set, giving the first exponential.
+At the distinguished vertex the edge already includes the mark, giving
+$V_\sigma$ and the second exponential. In particular the coefficient
+of $p$ in the quotient is $\sum_{w_i=1}c_i(\partial_i V_\sigma)(0)$.
+It also follows at once by subtracting the empty-remainder summands with
+one object from their counterparts with remainder $\sigma$.
+This recursion determines the fixed-point side independently of the
+particle difference equation.
+
+\paragraph{Comparison with the bulk denominator in every degree.}
+The same regularity holds for the affine Laumon numerator divided by
+the uninserted ADHM bulk partition function. In particular,
+$\operatorname{CT}_X f_\kappa/Z_{\rm bulk}$ has a regular invertible
+stationary limit as a formal series in $p$. Use reciprocal bulk
+rotations $Q^{-1},\kappa^{-N}$ and mass $t/Q$, with framings
+$a_i=\kappa^{N-i}s_i$. The comparison holds also with $a_i=s_i$.
+It concerns the same affine numerator throughout.
+
+For the empty remainder, write each partition as $N$ identical copies
+of every row of an ordinary partition $\nu^{(i)}$, so $n_{i,w}$ is now
+the ordinary multiplicity of that width. The total bulk degree is
+$\sum_{i,w} w n_{i,w}$. In the two products of
+\cite[Definition~1.1]{QEllShiraishi} fix an ordered pair of framing
+colors $i,j$ and put $d\equiv j-i\pmod N$, $0\le d<N$. With
+zero-based row indices, every positive drop in a repeated partition
+is at row $J=N(r+1)-1$. In the first product its partner $I$ ranges
+over $I=Nl+N-1-d$ with $0\le l\le r$. In the second it ranges over
+$I=Nl+d$ with the same bound. Thus the two powers of $\kappa$ are
+$N(r-l)+d$ and $N(l-r-1)+d$. All powers of $Q$ and all lengths of the
+shifted factorials are those for the ordinary pair
+$(\nu^{(i)},\nu^{(j)})$. In other words the ordinary Nekrasov factors
+with second parameter $\kappa^N$ acquire just the additional multiplier
+$\kappa^d$ in their framing argument $s_j/s_i$. The uncolored factors,
+with argument $a_j/a_i$, are the ordinary ADHM Euler factors
+\cite[(4.9)--(4.14)]{QEllBKK}. Indeed, writing $u=t/Q$, each of the
+$2N\sum_{i,w}wn_{i,w}$ tangent weights $y$ in the reciprocal
+convention contributes
+\[
+  \frac{y-u}{\sqrt u\,(y-1)}
+    =\sqrt u\,\frac{1-y/u}{1-y}.
+\]
+The scalar mass factor $u^{N\sum_{i,w}wn_{i,w}}$ is therefore common
+to both sums.
+
+In particular the same-color factors coincide identically. All mixed
+factors have a nontrivial framing character. For each ordered pair,
+their multiset of monomials differs from the ordinary one by a common
+power of $\kappa$ independent of every row multiplicity. Changing such
+a power changes the $j$th moment of the exponents by a linear
+combination of moments of orders less than $j$. The characterwise
+bounds above apply separately to each ordered mixed pair since its
+framing ratio determines the pair. Consequently the two weights on
+the same multiplicities have identical leading factors, including
+the factorials. At order $\epsilon^j$ the difference of their
+logarithmic corrections has degree at most $j$ in $n$. This is
+exactly the bound for the interactions incident to the
+distinguished vertex. Applying the labeled-component argument with
+the ordinary bulk weights as the unmarked weights proves regularity of
+$G_\varnothing/Z_{\rm bulk}$. Both factors have empty coefficient one.
+Together with the preceding argument this proves the comparison.

@@ -1,0 +1,239 @@
+\subsubsection{Joint particle waves from interlacing spectral parameters}
+\label{sec:oval-four-joint-wave}
+Let $h>0$, $k=g/h>0$, and let $A=(a_1,\ldots,a_r)$ be a strictly
+decreasing real row. Write $|A|=\sum_i a_i$. A row $B=(b_1,\ldots,b_{r-1})$
+interlaces $A$, written $B\prec A$, if $a_i\ge b_i\ge a_{i+1}$.
+Use the Dixon-Anderson probability kernel
+\[
+ L_k(A,dB)=\frac{\Gamma(rk)}{\Gamma(k)^r}
+ \frac{\Delta(B)}{\Delta(A)^{2k-1}}
+ \prod_{i=1}^r\prod_{j=1}^{r-1}|a_i-b_j|^{k-1}
+ \,dB,\qquad B\prec A ,
+\]
+with density zero outside the interlacing region. Successive transitions with fixed top row give the usual measure on
+interlacing arrays \cite{OvalFourCorners}. Interlacing integrals also
+occur in the trigonometric degeneration to Heckman-Opdam functions
+\cite{OvalFourSun}. Here the elliptic branching coefficients of
+Theorem~\ref{thm:dual-all-rank-pieri} supply an additional factor
+at each transition. Use the even normalization of the factor in
+Proposition~\ref{prop:dual-cm-moment-wave},
+\[
+ b(s)=\frac{e^{hs/2}\Theta_\omega(e^{-hs})}
+ {s\,\left.\frac{d}{du}\Theta_\omega(e^{-hu})\right|_{u=0}},
+ \qquad b(0)=1,
+\]
+and set
+\begin{equation}\label{eq:oval-four-branch-tilt}
+ R(A,B)=\left(
+ \frac{\prod_{i=1}^{r}\prod_{j=1}^{r-1}b(a_i-b_j)}
+ {\prod_{i<j}b(a_i-a_j)\prod_{i<j}b(b_i-b_j)}
+ \right)^{k-1}.
+\end{equation}
+Evenness follows by theta inversion. At $\omega=0$,
+$b(s)=2\sinh(hs/2)/(hs)>0$ on the real axis. On the bounded interval
+of differences in the array, $b$ therefore has a logarithm continued
+from its real value to a common disk about $\omega=0$. This is the
+branch used in \eqref{eq:oval-four-branch-tilt}.
+
+Set $F_1((a);c)=e^{-ac}$ and, for $r\ge2$, define
+\begin{align}
+ F_r(A;c_1,\ldots,c_r)
+ &=\int_{B\prec A}e^{-c_1(|A|-|B|)}R(A,B)
+      F_{r-1}(B;c_2,\ldots,c_r)\,L_k(A,dB),\nonumber\\
+ \Phi_A(c)&=\frac{F_N(A;c)}{F_N(A;0)}\qquad (r=N).
+ \label{eq:oval-four-interlacing-wave}
+\end{align}
+Only the final integral is normalized. Its denominator is positive at
+$\omega=0$ and stays nonzero on a possibly smaller disk.
+
+\begin{theorem}\label{thm:oval-four-joint-wave}
+For every $N$, $h>0$, $g/h>0$, and $a_1>\cdots>a_N$ real,
+$\Phi_A$ is symmetric and entire in $c$, holomorphic for sufficiently
+small $|\omega|$, and $\Phi_A(0)=1$. With
+\[
+ d_A(z)=\prod_{i=1}^N\Theta_\omega(ze^{-ha_i}),\qquad
+ d_{A,0}=[z^0]d_A(z)=1+O(\omega),
+\]
+it satisfies the full particle pencil
+\begin{equation}\label{eq:oval-four-branch-pencil}
+ d_{A,0}\,\mathcal C_{\omega,g,h}(z)\Phi_A
+       = d_A(z)\, C_0\Phi_A,\qquad
+ \Bigl(\prod_iU_i\Bigr)\Phi_A=e^{-h|A|}\Phi_A .
+\end{equation}
+The first identity holds coefficientwise in $\omega$ and as a convergent
+identity for small $|\omega|$, $z\in\mathbb C^\times$, at distinct $c_i$.
+For the formally left-normalized Hamiltonians $C_0^{-1}C_r$ the
+eigenvalues are the coefficients of $(-z)^r$ in $d_A(z)/d_{A,0}$.
+At fixed total translation character these eigenvalues have $N-1$
+locally independent parameters.
+\end{theorem}
+
+\begin{proof}
+\emph{The finite branching coefficient.}
+First assume $a_N\ge0$ and choose partitions $\lambda$ of length at most
+$N$ with $\epsilon\lambda\to A$, $\epsilon\downarrow0$. In the polynomial
+branching formula of Proposition~\ref{prop:dual-ers-conditional-branch}
+take $Q=e^{-\epsilon h}$, $t=Q^k$, $x_i=e^{-\epsilon c_i}$. For
+a parent $\lambda$ of length $r$ and child $\nu$, each quadruple of
+factors indexed by $1\le i\le j<r$ uses the same offset
+$\alpha=k(j-i)$. The numerator arguments are
+$\nu_i-\nu_j,\lambda_i-\lambda_{j+1}$ and the denominator arguments
+are $\lambda_i-\nu_j,\nu_i-\lambda_{j+1}$. All are nonnegative. The
+factor at argument $d$, and the corresponding Jack factor, are
+\[
+ f_{\epsilon,\alpha}(d)=\prod_{l=0}^{d-1}
+ \frac{\Theta_\omega(e^{-\epsilon h(\alpha+l+1)})}
+      {\Theta_\omega(e^{-\epsilon h(\alpha+l+k)})},
+ \qquad f_{J,\alpha}(d)=\frac{(\alpha+1)_d}{(\alpha+k)_d}.
+\]
+The initial values cancel within each quadruple. The finite formulas
+are regular for every $k>0$ on a common sufficiently small disk in
+$\omega$: after removing the simple zero at the origin in additive
+coordinates, the remaining $e^{-hs/2}b(s)$ has no zero on the bounded interval
+in use. Indeed $\alpha+l+k>0$ and the bounded values of
+$\epsilon(\alpha+l+k)$ stay in that interval. The finite, cross-multiplied
+identity at independent $Q,t$ thus specializes to $t=Q^k$ for every
+real $k>0$ by regularity.
+
+\emph{Uniform comparison up to the interlacing walls.}
+Let $L(s)=\log b(s)-hs/2$. For $0\le\epsilon d\le M$ and the finitely many
+offsets above,
+\begin{align*}
+ \log\frac{f_{\epsilon,\alpha}(d)}{f_{J,\alpha}(d)}
+ &=\sum_{l=0}^{d-1}\!
+   \bigl[L(\epsilon(\alpha+l+1))-L(\epsilon(\alpha+l+k))\bigr]\\
+ &=(1-k)L(\epsilon d)+O(\epsilon).
+\end{align*}
+Indeed $L(0)=0$ and its first two derivatives are uniformly bounded
+on a neighborhood of $[0,M]$ on a smaller closed disk in $\omega$.
+Taylor expansion leaves a Riemann sum for $(1-k)L'$ with error
+$O(d\epsilon^2+\epsilon)$. In a quadruple the two numerator
+arguments have the same sum as the denominator arguments, so replacing
+$L(s)$ by $\log b(s)=L(s)+hs/2$ leaves its contribution unchanged.
+Collecting all pairs gives exactly $R(\epsilon\lambda,\epsilon\nu)$.
+The ratio of the full elliptic array weight to its Jack weight is
+therefore the product of these factors times $1+O(\epsilon)$, uniformly
+over the array, even when successive rows meet.
+
+\emph{Limit of the underlying probability measures.}
+At Jack parameter $1/k$, the branching rule and evaluation at $1^r$
+are given in \cite[Ch.~VI, \S10]{MacdonaldBook}. If $C_J(\lambda,\nu)$
+denotes the quadruple product with $f_{J,\alpha}$, the transition
+probability is $C_J(\lambda,\nu)D_{r-1}(\nu)/D_r(\lambda)$, where
+\[
+ D_r(\lambda)=P_\lambda^{(1/k)}(1^r)=
+ \prod_{i<j}\frac{((j-i+1)k)_{\lambda_i-\lambda_j}}
+                    {((j-i)k)_{\lambda_i-\lambda_j}} .
+\]
+The evaluation factors telescope in a full array. At strictly
+interlacing limiting rows, divide the transition mass by
+$\epsilon^{r-1}$ and use $\Gamma(x+a)/\Gamma(x+b)\sim x^{a-b}$.
+The mixed differences contribute $\prod_{i,j}|a_i-b_j|^{k-1}$.
+The same-row factors and the evaluation quotient give
+$\Delta(B)/\Delta(A)^{2k-1}$. In a quadruple with $i<j$ the four
+gamma constants cancel. The $r-1$ diagonal quadruples each contribute
+$1/\Gamma(k)$, and the evaluation quotient contributes
+$\Gamma(rk)/\Gamma(k)$. This gives the displayed kernel $L_k$.
+
+For completeness its normalization follows by taking a Dirichlet vector
+$(V_1,\ldots,V_r)$ with parameters $(k,\ldots,k)$. The roots of
+\begin{equation}\label{eq:oval-four-dirichlet-root}
+ \prod_{j<r}(u-b_j)=\sum_{i=1}^r V_i\prod_{l\ne i}(u-a_l)
+\end{equation}
+interlace $A$. Evaluation at $a_i$ gives the inverse transformation
+$V_i=\prod_j(a_i-b_j)/\prod_{l\ne i}(a_i-a_l)$. Its absolute Jacobian
+in $r-1$ simplex coordinates is $\Delta(B)/\Delta(A)$, by the Cauchy
+determinant. Substitution in the Dirichlet density gives $L_k$.
+
+Spread each discrete array mass uniformly over its half-open mesh cube.
+The resulting densities converge almost everywhere to the product of
+the transition densities. The boundary of the limiting polytope has
+Lebesgue measure zero for distinct top entries. Both measures have
+mass one, so the densities converge in $L^1$ by Scheff\'e's lemma.
+This controls walls even for $0<k<1$. The exponential and all the factors
+in \eqref{eq:oval-four-branch-tilt} are continuous bounded tests on
+the common compact set of rows, uniformly for $c$ in compact sets
+and $\omega$ in a smaller closed disk. Applying the uniform comparison
+to numerator and denominator proves
+\[
+ \frac{P_\lambda(e^{-\epsilon c_1},\ldots,e^{-\epsilon c_N};Q,t,\omega)}
+      {P_\lambda(1^N;Q,t,\omega)}
+ \longrightarrow\Phi_A(c)
+\]
+locally uniformly. In this ratio both sums may first be divided by
+$D_N(\lambda)$, so the limiting denominator is $F_N(A;0)$, bounded
+away from zero on a smaller disk. In particular the limit is symmetric in $c$.
+Each difference of consecutive row sums is between $a_N$ and $a_1$.
+The integral is therefore entire of exponential type in $c$ and
+holomorphic on the indicated disk in $\omega$.
+
+\emph{The spectral pencil.}
+The finite eigenvalue product
+$\prod_i\Theta_\omega(zt^{N-i}Q^{\lambda_i})$ tends to $d_A(z)$.
+The multiplicative shifts translate $c_i$ by $+h$ exactly, and the
+multiplicative Vandermonde ratio tends to
+$\Delta(c+gn)/\Delta(c)$. At fixed order in $\omega$ there are only
+finitely many translations. Local uniformity in $\omega$ gives
+coefficientwise convergence of the waves by Cauchy's formula. The
+cross-multiplied pencil of Theorem~\ref{thm:dual-all-rank-pieri}
+therefore gives \eqref{eq:oval-four-branch-pencil}. The analytic
+current converges normally on compact sets away from position
+diagonals and $z=0,\infty$, since $\omega^{d(n)}$ has quadratic
+decay while the translated wave grows at most exponentially in
+$\sum_i|n_i|$ and the translated Vandermonde grows polynomially.
+Only the formal assertion uses $C_0^{-1}$, with $C_0=1+O(\omega)$.
+
+Row sums telescope under common translation of the positions. Adding
+$u$ to every label multiplies the wave by $e^{-u\sum_i c_i}$ and
+replaces $z$ by $ze^{-hu}$ in $d_A$, which allows arbitrary ordered
+real top rows. Finally set $s_i=e^{-ha_i}$. At $\omega=0$ the
+eigenvalues are the elementary symmetric functions of the $s_i$.
+Their Jacobian is a Vandermonde determinant, nonzero at distinct
+$s_i$. On fixing $\prod_i s_i$, the first $N-1$ eigenvalues still
+have rank $N-1$. This rank persists for sufficiently small $|\omega|$.
+\end{proof}
+
+\begin{corollary}\label{cor:oval-four-formal-gaps}
+For complex $h\ne0$ and $k=g/h$ with
+$rk\notin\{0,-1,-2,\ldots\}$ for $2\le r\le N$, the wave and pencil
+extend formally in the spectral gaps at a common label and in
+$\omega$. After removal of the common exponential, the coefficients
+at each spectral degree are polynomials in the positions, rational
+in $k$ coefficientwise in $\omega$.
+\end{corollary}
+\begin{proof}
+Subtract the common label and scale every array entry by one formal
+variable. The series $\log b(s)$ is even with zero constant term.
+At each spectral degree the exponential and the weights give a
+polynomial symmetric separately in each row of the array. To integrate
+a symmetric child polynomial, write it in the elementary symmetric
+functions of the child. Equation~\eqref{eq:oval-four-dirichlet-root}
+expresses them in the parent and the Dirichlet variables, with moments
+\[
+ \mathbb E\prod_iV_i^{m_i}
+    =\frac{\prod_i(k)_{m_i}}{(rk)_{\sum_i m_i}} .
+\]
+The result is a symmetric parent polynomial. Iteration and division
+by the normalization, whose constant spectral term is one, give the
+claimed coefficients. At each degree the Taylor coefficients from
+$b(s)$ are polynomial in $h$, since its argument enters through $hs$.
+The pencil on the positive real chamber thus extends by polynomial
+identity in the labels and $h$ and rational identity in $k$ at every
+bidegree. A common label shift restores the central exponential.
+\end{proof}
+
+At $k=1$ the additional factors are all one. Taking the Schur
+alternant limit gives Proposition~\ref{prop:oval-four-free-shifts}
+with normalization at $c=0$ and labels $k_i=-a_i$. The Dirichlet
+description also extends continuously to a repeated real parent row.
+For $(u,0,\ldots,0)$ the child has just one possibly nonzero entry
+$v=u(1-V_1)$, by \eqref{eq:oval-four-dirichlet-root}. The factor
+\eqref{eq:oval-four-branch-tilt} reduces to
+$[b(u-v)b(v)/b(u)]^{k-1}$. Starting at $(K,0,\ldots,0)$, these
+factors telescope. The successive removed fractions have distributions
+$\operatorname{Beta}(k,(r-1)k)$, so the increments divided by $K$
+form a Dirichlet vector with all parameters $k$. Normalizing cancels
+the top-row scalar and recovers Proposition~\ref{prop:dual-cm-moment-wave}.
+The theorem constructs a family of joint waves. A spectral decomposition
+would additionally require a function space, boundary conditions,
+and a completeness theorem.

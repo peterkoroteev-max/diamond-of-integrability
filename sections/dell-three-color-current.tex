@@ -1,0 +1,120 @@
+\paragraph{The cleared current on a simple-root slice.}
+Use the ordered particle coordinates of \eqref{eq:qup-dell-current}.
+Write \(b_i=t^{i-1}Q^{\ell_i}\), so that \(b_{i+1}/b_i=s_i/s_{i+1}\)
+in the geometric framing. For a relative monomial \(x^\lambda\) one
+has \(\lambda\in\mathbb Z^N\), \(\sum_i\lambda_i=0\).
+In cyclic degree \(d\) its coefficient occurs at winding \(d_N\)
+and \(\lambda_i=d_i-d_{i-1}\) with \(d_0=d_N\).
+Remove the leading character and write \(f_\lambda=[x^\lambda]f\).
+Let \(C_\delta=[x^\delta]\prod_{a<b}\Theta_p(x_a/x_b)\).
+At \(t=Q^{-r}\) the relative coefficient of the current after clearing
+the position denominators is
+\begin{equation}\label{eq:dell-many-cleared-slice-current}
+ J_\lambda(z;b)=
+ \sum_{\delta} C_\delta f_{\lambda-\delta}
+ \prod_{h=1}^N\Theta_\omega\bigl(zb_h Q^{\lambda_h-(r+1)\delta_h}\bigr).
+\end{equation}
+Indeed the position numerator has coefficient
+\(C_\delta t^{\sum_h n_h\delta_h}\), and the shift \(T^n\) contributes
+\(Q^{\sum_h n_h(\lambda_h-\delta_h)}\) on the input monomial.
+Summing the independent momentum indices gives the displayed product.
+
+For \(i<N\) let \(\alpha_i=e_i-e_{i+1}\) and let \(\sigma_i\)
+exchange positions \(i,i+1\). The denominator satisfies
+\[
+ C_{\sigma_i\delta+\alpha_i}=-C_\delta .
+\]
+This follows from \(\Theta_p(1/v)=-v^{-1}\Theta_p(v)\). In particular,
+if the geometric framing reflection is written
+\(f_\gamma(b)=A_i(b;p) f_{\sigma_i\gamma+r\alpha_i}(\sigma_i b)\),
+then
+\begin{equation}\label{eq:dell-many-cleared-slice-exchange}
+ J_\lambda(z;b)=-A_i(b;p)
+        J_{\sigma_i\lambda+(r+1)\alpha_i}(z;\sigma_i b).
+\end{equation}
+In the reflected summand the momentum exponent is
+\(\sigma_i(\lambda-(r+1)\delta)\). Both the scalar and the sign
+are independent of \(z\).
+
+\begin{lemma}\label{lem:dell-many-cleared-slice-moments}
+Assume the geometric simple-root moment equations at \(t=Q^{-r}\).
+Fix the components of \(\lambda\) outside \(i,i+1\), and let
+\(M=\lambda_i+\lambda_{i+1}\). For every spectral parameter \(z\),
+\[
+ \sum_{\lambda\ {\rm on\ this\ slice}} E(Q^{\lambda_i})J_\lambda(z;b)=0,
+ \qquad E\in V_r^+\!\left((b_{i+1}/b_i)Q^{M+r+1}\right).
+\]
+There are \(r+1\) independent test sections. In cyclic degrees, at
+fixed \(d_j\) for \(j\ne i\), the variable of evaluation is \(Q^{d_i}\)
+and its center is \((b_{i+1}/b_i)Q^{d_{i-1}+d_{i+1}+r+1}\).
+These conclusions also hold at the affine simple root after cyclic rotation.
+\end{lemma}
+\begin{proof}
+Set \(\gamma=\lambda-\delta\) in
+\eqref{eq:dell-many-cleared-slice-current}. Fix the components of
+\(\gamma\) outside \(i,i+1\) and put \(m=\gamma_i+\gamma_{i+1}\).
+The corresponding components of \(\delta\) are fixed as well.
+In the variable \(x=Q^{\gamma_i}\) the test of the input coefficients
+\(f_\gamma\), up to the spectator theta factors, is
+\[
+ \sum_{\delta} C_\delta\,
+ E(Q^{\delta_i}x)
+ \Theta_\omega(zb_i Q^{-r\delta_i}x)
+ \Theta_\omega(zb_{i+1} Q^{m-r\delta_{i+1}}/x).
+\]
+Write \(c=(b_{i+1}/b_i)Q^{m+r}\) and \(c'=(b_{i+1}/b_i)Q^{M+r+1}\).
+Under \(x\mapsto\omega x\) every summand acquires the same factor
+\(\omega^{-(r+1)}c^{r+1}x^{-2(r+1)}\), since
+\(\delta_i+\delta_{i+1}=M-m\).
+Under \(x\mapsto c/x\) pair \(\delta\) with
+\(\sigma_i\delta+\alpha_i\). The two momentum factors exchange places.
+The two arguments of \(E\) have product \(c'\), and the coefficients
+\(C_\delta\) have opposite signs. The test therefore belongs to
+\(V_{r+1}^-(c)\) coefficientwise in \(p\). The geometric moment
+equations annihilate it. At fixed winding the position denominator has
+finite Fourier support. The geometric coefficients on each input slice
+also have finite support at fixed cyclic transverse degrees by the row
+drop bound. This justifies the rearrangement.
+
+The space \(V_r^+(c')\) has dimension \(r+1\) by the even elliptic
+function calculation preceding Proposition~\ref{prop:dell-integer-mode-section}.
+Since \(\lambda_i=d_i-d_{i-1}\), passage to \(Q^{d_i}\) multiplies the
+center by \(Q^{2d_{i-1}}\), giving the cyclic formula.
+For the affine root use \(x'=(x_2,\ldots,x_N,x_1/p)\), rotating \(b\)
+in the same order. Each reversed position factor is unchanged by
+\(\Theta_p(p/v)=\Theta_p(v)\). A relative monomial has coefficient
+multiplied by \(p^{\lambda_1}\) in the new cut, both for the wave and
+for the cleared current. This is precisely the change of winding from
+\(d_N\) to \(d_1\).
+\end{proof}
+
+The geometric translations give a finite count of representative
+current coefficients. Put \(h_i=Ne_i-\sum_j e_j\). Under
+\(x_i\mapsto p x_i\) the position denominator has multiplier
+\((-1)^{N-1}p^{-(i-1)}x^{-h_i}\), so
+\[
+ C_{\delta+h_i}=(-1)^{N-1}p^{\delta_i+i-1}C_\delta .
+\]
+Write the corresponding input translation in the form
+\(f_{\gamma+rh_i}=\mu_i p^{\gamma_i+r(i-1)}f_\gamma\).
+Indeed the \(j\)th translation vector in
+\eqref{eq:dell-N-relative-translations} is \(\sum_{a=1}^j h_a\)
+in particle exponents. Dividing two successive translation laws
+gives the displayed formula, with \(\mu_i\) the ratio of their
+multipliers and the zeroth and \(N\)th multipliers equal to one.
+Translating \(\delta\) by \(h_i\) in
+\eqref{eq:dell-many-cleared-slice-current} leaves the momentum arguments
+unchanged and gives
+\[
+ J_{\lambda+(r+1)h_i}=(-1)^{N-1}
+       \mu_i p^{\lambda_i+(r+1)(i-1)}J_\lambda .
+\]
+The \(h_i\) span a sublattice of index \(N^{N-2}\) in the root
+lattice. Indeed deleting the last coordinate identifies the root
+lattice with \(\mathbb Z^{N-1}\), in which \(h_1,\ldots,h_{N-1}\)
+have matrix \((N\delta_{ij}-1)_{i,j=1}^{N-1}\) with determinant
+\(N^{N-2}\). Thus there are \(N^{N-2}(r+1)^{N-1}\) current
+classes. At \(N=3,r=1\) there are three wave classes and twelve
+current classes. In the simple-root basis \(h_1\) and \(h_1+h_2\)
+give the two translations \((2,1)\) and \((1,2)\) in
+\eqref{eq:dell-N-relative-translations}.

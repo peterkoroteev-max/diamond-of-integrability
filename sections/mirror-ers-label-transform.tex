@@ -1,0 +1,125 @@
+\subsubsection{A transform on the two-particle partition lattice}
+\label{sec:mirror-ers-label-transform}
+In two particles the change of spectral labels can be constructed in
+every degree. Take $s=(tQ^m,Q^n)$ with $m\ge n$ and put $d=m-n$.
+Write $e_1=x_1+x_2$, $e_2=x_1x_2$. Take $p=\omega$ for the mirror
+comparison. The construction also makes sense with the two elliptic
+parameters independent. We work at generic parameters, or formally
+near $p=\omega=0$, so that all denominators below are invertible.
+
+By \eqref{eq:quantum-ers-family} the coefficients of the two shifts in
+the first ordinary eRS operator, in decreasing order of the two
+coordinates, are
+\[
+ a_d=\frac{\Theta_p(t^2Q^d)}{\Theta_p(tQ^d)},\qquad
+ b_d^{\rm el}=t\,\frac{\Theta_p(Q^d)}{\Theta_p(tQ^d)} .
+\]
+The expression for the second coefficient follows by theta inversion.
+At the wall $d=0$ it is zero. The second operator is $t$ times the
+simultaneous shift $(m,n)\mapsto(m+1,n+1)$. Put
+\[
+ g_{m,n}=\frac{t^{-n}}{\prod_{j=0}^{d-1}a_j},\qquad
+ u_d=\frac{a_{d-1}b_d^{\rm el}}{t}\quad(d\ge1),\qquad u_0=0 .
+\]
+After conjugation by this diagonal gauge, the lattice operators act by
+\begin{align}
+ (g^{-1}\mathsf D_1 g)f(m,n)
+       &=f(m+1,n)+u_d f(m,n+1), \notag\\
+ (g^{-1}\mathsf D_2 g)f(m,n)
+       &=f(m+1,n+1).
+ \label{eq:ers-lattice-two-shifts}
+\end{align}
+At $d=0$ we omit the second summand in the first line. Hence their
+monic joint wave with eigenvalues $e_1,e_2$ is $e_2^n W_d$, where
+\begin{equation}\label{eq:ers-lattice-monic-recurrence}
+ W_0=1,\qquad W_1=e_1,\qquad
+ W_{d+1}=e_1 W_d-u_d e_2 W_{d-1}\quad(d\ge1).
+\end{equation}
+The wave for the original lattice operators is $g_{m,n}e_2^nW_d$.
+This determines all values from the vacuum by the central shift and
+the first equation. This is the two-variable eRS Pieri recurrence of
+Mironov, Morozov and Zenkevich. In their notation $u_d=\psi((tQ^d)^{-1})$
+by theta inversion \cite[(32), (41), (46)]{QUpMMZ}. Their Pieri rules
+for $e_1$ and $e_2$ with vacuum $1$ give precisely $e_2^n W_d$
+in two variables at $p=\omega$.
+
+\begin{proposition}\label{prop:ers-label-transform}
+On the dominant two-particle lattice there is an explicit invertible
+triangular transform from the spectral operators of
+\eqref{eq:mirror-ers-lattice-observable} and the central shift to
+the two ordinary eRS operators in the gauge
+\eqref{eq:ers-lattice-two-shifts}. For $p=\omega$ it is the identity
+at the trigonometric limit. At generic elliptic coupling it sends
+the diagonal KS eigenvalue current to a nondiagonal matrix on the
+partition labels.
+\end{proposition}
+\begin{proof}
+Use the monic $P_{(d)}$ of Proposition~\ref{prop:dual-rs-one-row}.
+In each degree define the coefficients of the transform by
+\[
+ W_d=\sum_{j=0}^{\lfloor d/2\rfloor} C_{d,j}\,e_2^j P_{(d-2j)} .
+\]
+These basis polynomials have distinct leading partitions. The
+recurrence \eqref{eq:ers-lattice-monic-recurrence} gives $C_{d,0}=1$
+and gives the following recursion in the $A_{d,j}$ of
+\eqref{eq:mirror-ers-lattice-observable}.
+\begin{equation}\label{eq:ers-partition-mixing}
+ C_{d+1,k}=\sum_{j=0}^{\min(k,\lfloor d/2\rfloor)}
+       C_{d,j}A_{d-2j,k-j}-u_d C_{d-1,k-1}.
+\end{equation}
+Start with $C_{0,0}=C_{1,0}=1$ and take entries outside their indicated
+ranges to be zero. On a function of the labels, the transform sends
+$f(m,n)$ to $\sum_j C_{d,j}f(m-j,n+j)$. Each off-diagonal term
+decreases the gap by at least two, so the inverse also has finite rows.
+Multiplication by $e_1$ on the column of KS waves gives
+\eqref{eq:mirror-ers-lattice-observable}. On the transformed column
+it gives the first line of \eqref{eq:ers-lattice-two-shifts}. Equality
+of the coefficients in the KS basis proves on all functions of the labels that
+$(g^{-1}\mathsf D_1 g)C$ is $C$ times the operator
+\eqref{eq:mirror-ers-lattice-observable}. The transform commutes with the central
+shift because its coefficients depend only on $d$. At $p=\omega=0$ the
+rank-two Macdonald Pieri rule gives the recurrence
+\eqref{eq:ers-lattice-monic-recurrence} for $P_{(d)}$, hence $W_d=P_{(d)}$.
+
+To see the action of the specified pencil, put
+$\kappa_\lambda(v)=d_\lambda(v)/[v^0]d_\lambda(v)$ and use
+$D_0^{-1}D(v)$ in the convention of \eqref{eq:dual-ers-partition-pencil}.
+The inverse exists formally on each degree because $D_0$ is the identity
+at $\omega=0$. In the transformed column the eigenvalue matrix is
+$C\,\operatorname{diag}(\kappa_\lambda(v))\,C^{-1}$.
+Already $W_2=P_{(2)}+C_{2,1}e_2$, with
+\[
+ C_{2,1}=2-u_1-\frac{\Theta_\omega(t)\Theta_\omega(Q^2)}
+                            {\Theta_\omega(Q)\Theta_\omega(tQ)} .
+\]
+At $p=\omega$ its coefficient of $\omega$ is
+$(Q-t)^2(Q-1)(t-1)(Qt+1)/(Q^2t^2)$, as follows either by expanding
+the three theta quotients or from \eqref{eq:mirror-dell-degree-two}.
+Thus
+\[
+ D_0^{-1}D(v)W_2
+ =\kappa_{(2,0)}(v)W_2+
+   C_{2,1}\bigl(\kappa_{(1,1)}(v)-\kappa_{(2,0)}(v)\bigr)e_2 .
+\]
+The two currents differ already in the trigonometric limit at generic
+$Q,t$. This proves the nondiagonality.
+\end{proof}
+
+There is an equivalent scalar statement if one changes the dual
+operator acting on the $x$ variables. On each homogeneous degree
+define the linear map $U$ by
+\[
+ U\bigl(e_2^nP_{(m-n)}\bigr)=e_2^nW_{m-n}\qquad (m\ge n\ge0).
+\]
+It is invertible by triangularity and extends by determinant twists
+to symmetric Laurent polynomials. The wave $g_{m,n}e_2^nW_{m-n}$
+then solves the two ordinary lattice eRS equations and is a scalar
+eigenvector of $U(D_0^{-1}D(v))U^{-1}$ with eigenvalue
+$\kappa_{(m,n)}(v)$. On the same waves the original KS operator acts
+by the matrix exhibited above. Thus the finite-variable dual can be specified on symmetric
+polynomials by its action on an explicit basis. This gives its spectral
+action in each degree. A formula in terms of shifts of $x_1,x_2$ on a
+common analytic domain would require more. The stable
+Schur-dual construction of \cite{QUpMMZ,QUpMM} uses the Hall pairing
+before specialization to finitely many variables. No identification
+of these linear maps is needed for the intertwining identities.

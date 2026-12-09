@@ -1,0 +1,73 @@
+\paragraph{The additional residue of the Wilson-line observable.}
+The one-instanton correction in \eqref{eq:wilson-first-difference}
+has a direct localization interpretation. We use the integral of
+Hatsuda, Sciarappa and Zakany \cite[(B.20), (B.24)--(B.30)]{WilsonHSZ}.
+In this paragraph $q_1,q_2,\mu,\alpha_i,X$ are the variables of
+that integral. In the chamber used above their values are
+\[
+ q_1=Q^{-1},\qquad q_2=e^{-\epsilon_2},\qquad
+ \mu=t/Q,\qquad \alpha_i=a_i .
+\]
+Put $k=q_1q_2$, $z=-X^{-1}$, and
+$e(z)=\prod_i(1+z\alpha_i)$ as above. The factor with no instantons in the
+line integral is $X^{N/2}e(z)/(\prod_i\alpha_i)^{1/2}$.
+Remove the common Laurent monomial $X^{N/2}/(\prod_i\alpha_i)^{1/2}$
+at every order. In particular the exterior generating polynomial at
+order zero is $e(z)$, including before central reduction.
+
+For a single integration variable $\phi$, the ordinary poles are
+$\phi=\alpha_i\sqrt{k}$. At such a pole the line insertion is
+\[
+ e(z)\frac{(1+zq_1\alpha_i)(1+zq_2\alpha_i)}
+              {(1+z\alpha_i)(1+zk\alpha_i)}
+       =\Lambda_z(\mathcal E_F)
+\]
+for the one-box fixed point of color $i$. The bulk residue has diagonal
+factor
+\[
+ \frac{k}{\mu}\frac{(1-\mu/q_1)(1-\mu/q_2)}
+                      {(1-q_1)(1-q_2)}
+\]
+and for each $j\ne i$, with $v=\alpha_j/\alpha_i$, the additional
+factor is
+\[
+ \frac{(1-v/\mu)(1-\mu v/k)}{(1-v)(1-v/k)} .
+\]
+These are precisely the bulk factors in \cite[(4.10)--(4.14)]{QEllBKK}. The reciprocal rotations and reciprocal mass in the displayed
+dictionary convert the two tangent weights $v/k$ and $1/v$ to
+the last expression. Thus the ordinary poles, followed by division
+by the uninserted bulk series, give the virtual exterior insertion.
+
+The line integrand also has the pole $\phi=X/\sqrt{k}$ in
+\cite[(B.27)]{WilsonHSZ}. After extracting $e(z)$, the contribution
+from the $N$ framing factors there is
+\[
+ \prod_i\frac{(1+z\mu\alpha_i)(1+z k\alpha_i/\mu)}
+                {(1+z\alpha_i)(1+zk\alpha_i)} .
+\]
+The residue of the remaining line factor in $d\phi/\phi$ is
+$-(1-q_1^{-1})(1-q_2^{-1})/(1-k^{-1})$. Multiplication by the
+bulk prefactor in (B.20) gives the framing-independent factor
+\[
+ \frac{(1-\mu/q_1)(1-\mu/q_2)}{(1-\mu)(1-\mu/k)} .
+\]
+The auxiliary abelian instanton series in (B.28) has exactly this
+one-instanton coefficient. Indeed its rotations and mass are
+$(q'_1,q'_2,\mu')=(\mu/k,1/\mu,1/q_2)$, and substitution in the
+diagonal bulk factor above gives the displayed ratio.
+Dividing by this abelian series therefore subtracts the same scalar
+times $e(z)$. At generic parameters its limit as $q_2\to1$ is one.
+Subtracting the bulk virtual exterior insertion from the full line observable
+at order $p$ gives the formal series
+\[
+ \frac{e(zt/Q)e(z/t)}{e(z/Q)}-e(z),
+\]
+expanded at $z=0$. In particular this calculation accounts for every
+exterior degree in \eqref{eq:wilson-first-difference} at one instanton. The rational correction by itself need not be polynomial.
+The result is an equality of the normalized line polynomial and
+$\sum_{r=0}^N z^r E_r(s;p)$ modulo $p^2$, without a wavefunction assumption.
+At higher instanton number the full integral includes further poles
+indexed by a Young diagram for the line in addition to the $N$
+ordinary diagrams \cite[\S5]{WilsonKim}. Polynomiality of this
+observable by itself does not identify its coefficients with the
+particle energies. A spectral identity is still needed.

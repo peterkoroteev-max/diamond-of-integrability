@@ -1,0 +1,66 @@
+\documentclass[11pt,reqno,oneside]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[letterpaper,textwidth=6.55in,textheight=9.05in,centering]{geometry}
+\usepackage{mathtools,amssymb,booktabs,array,longtable,tabularx}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric}
+\newcommand{\DiamondYangian}{Y_{\hbar,\epsilon}(\widehat{\mathfrak{gl}_1})}
+\newcommand{\DiamondToroidal}{U_{q,t}(\widehat{\widehat{\mathfrak{gl}_1}})}
+\usepackage[colorlinks=true,linkcolor=red,urlcolor=magenta,
+            citecolor=black,anchorcolor=blue,pdfencoding=auto]{hyperref}
+\hypersetup{pdftitle={The Diamond of Integrability},pdfauthor={Peter Koroteev}}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+% The two statements at the pencil use the numbers allocated at their proofs.
+\newtheorem{dellmainresult}{Theorem}
+\newcommand{\dellprooflabel}{}
+\renewcommand{\thedellmainresult}{\getrefnumber{\dellprooflabel}}
+\newenvironment{dellstatement}[1]
+  {\renewcommand{\dellprooflabel}{#1}\begin{dellmainresult}}
+  {\end{dellmainresult}}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\setcounter{tocdepth}{2}
+\setcounter{secnumdepth}{3}
+\setlength{\emergencystretch}{2.4em}
+\allowdisplaybreaks[2]
+\raggedbottom
+\title{The Diamond of Integrability}
+\author{Peter Koroteev}
+\date{December 9, 2026}
+\begin{document}
+\begin{abstract}
+We use oper flags to describe the nine type-$A$ families with rational, trigonometric, or elliptic dependence on positions and momenta. In arbitrary rank the Wronskians of these flags relate Bethe equations to classical Hamiltonian levels. At the double-elliptic apex the top Wronskian is a theta section on an abelian surface. For $N>2$, when the dual linear system contains a smooth irreducible curve, its coefficients identify the generic centered levels locally with Lagrangian fibers of a generalized Kummer fibration. The marked minors give separated coordinates on the regular chart. For the full double-elliptic quantum current introduced in joint work with Shakirov, we prove that the left-normalized modes commute in every rank for generic independent shift and coupling, coefficientwise in the momentum elliptic parameter. For generic framing in the full-flag cyclic chamber, the normalized stationary affine Laumon elliptic genus is their formal joint eigenfunction to all orders in both elliptic parameters. For the dual elliptic Ruijsenaars and dual elliptic Calogero-Moser systems we recover Zotov's Liouville integrability theorem by constructing coordinates conjugate to the Wronskian zeros. An elliptic Pieri rule gives a joint polynomial eigenbasis for dual elliptic Ruijsenaars and proves formal quantum commutativity for both dual systems. Its additive limit gives dual elliptic Calogero-Moser joint eigenfunctions in every rank, with independently variable relative energies for positive shift and coupling and sufficiently small momentum elliptic parameter. In the spectral labels these waves satisfy a nonstationary elliptic Calogero-Moser equation. For the Felder-Varchenko equations, a flat line varies over the Picard curve and the degree balance gives zero auxiliary weight. For ordinary elliptic Ruijsenaars and Calogero-Moser, the generic fixed-position fibers are joint spectra of permutation models, and ordered Abel divisors recover the oper flags on the nonspecial locus. For elliptic Ruijsenaars at generic shift, coupling, and spectral weights, the stationary affine Laumon series gives the normalized joint wave in the homogeneous cyclic chamber. Its energies are the coefficients of the normalized stationary full Wilson polynomial.
+\end{abstract}
+\maketitle
+\vspace*{\fill}
+\input{figures/title-diamond}
+\vfill
+\clearpage
+\tableofcontents
+\setcounter{section}{-1}
+\input{sections/introduction}
+\input{sections/diamond}
+\input{sections/oval-1-double-elliptic}
+\input{sections/oval-2-dual-elliptic-rs}
+\input{sections/oval-3-elliptic-rs}
+\input{sections/oval-4-dual-elliptic-cm}
+\input{sections/oval-5-trigonometric-rs}
+\input{sections/oval-6-elliptic-cm}
+\input{sections/oval-7-rational-rs}
+\input{sections/oval-8-trigonometric-cm}
+\input{sections/oval-9-rational-cm}
+\input{sections/mirror-bispectral}
+\appendix
+\input{sections/appendix-theta}
+\input{sections/appendix-apparency}
+\input{sections/appendix-dell-windings}
+\input{references}
+\end{document}

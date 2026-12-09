@@ -1,0 +1,176 @@
+\paragraph{The full Wilson line and the two-particle eigenvalue.}
+\begin{theorem}\label{thm:wilson-folded-two}
+For two particles at generic $Q,t,s_1,s_2$, the normalized stationary
+line polynomial, with $w=-z$, is
+\[
+ 1-E_1(s;p)w+s_1s_2w^2 .
+\]
+In particular, the all-orders relation between the first particle
+energy and the bulk universal-sheaf insertion is
+\[
+ E_1(s;p)=\mathcal L_1(s;p)=
+ \frac{(p;p)_\infty(p/Q;p)_\infty}
+      {(pt/Q;p)_\infty(p/t;p)_\infty}\,\mathcal W_1(s;p).
+\]
+The identity is coefficientwise in $p$ and does not require an
+integral coupling or a partition specialization of the spectral parameters.
+\end{theorem}
+
+\begin{proof}
+Use $q_1=Q^{-1}$, $u=t/Q$ and $v=1/t$, so that $Quv=1$.
+Take $|Q|>1$ at first. We use the function $B$ of
+\eqref{eq:wilson-stationary-columns}. For a finite virtual character
+$C=\sum_b m_b b$ in multiplicative weights, write
+$[C]_B(w)=\prod_b B(bw)^{m_b}$. For a partition $\lambda$ put
+\[
+ C_{\alpha,\beta}(\lambda)=1-(1-\alpha)(1-\beta)
+   \sum_{(i,j)\in\lambda}\alpha^{i-1}\beta^{j-1}
+ =\sum_{(i,j)\in A(\lambda)}\alpha^{i-1}\beta^{j-1}
+  -\alpha\beta\sum_{(i,j)\in R(\lambda)}\alpha^{i-1}\beta^{j-1},
+\]
+where $A$ and $R$ are the addable and removable boxes and $i$ indexes rows.
+Denote the normalized stationary line by $\chi(w)$. Its residue
+expansion above and Proposition~\ref{prop:wilson-stationary-moments}
+give
+\begin{equation}\label{eq:wilson-folded-characters}
+ \chi(w)=
+ \frac{\displaystyle\sum_{\lambda}p^{|\lambda|}
+        [(1-Q^{-1})C_{u,v}(\lambda)]_B(w)}
+      {\displaystyle\sum_{\lambda}p^{|\lambda|}} .
+\end{equation}
+Indeed, at stationarity the auxiliary weights are one, and each shifted
+copy of the ordinary insertion has value $B(w)/B(Q^{-1}w)$ at the
+corresponding argument. The finite-rotation line has degree two by
+line polynomiality \cite[\S5]{WilsonKim}. Its constant and quadratic
+coefficients are $1$ and $s_1s_2$. To see the latter normalization
+directly, the ordinary box factor tends to one at infinity and the
+leading terms in each auxiliary ratio cancel because the two auxiliary
+shifts at finite rotation are $u$ and $q_1q_2/u$. The value after removing the common framing
+determinant is thus the same ordinary and auxiliary partition sum as
+at zero. Coefficientwise specialization gives
+$\chi(w)=1-\mathcal L_1 w+s_1s_2w^2$.
+
+Introduce a second partition sum
+\[
+ \mathcal X(w)=\sum_{\mu}p^{|\mu|}[(u-1)C_{Q,v}(\mu)]_B(w).
+\]
+We claim that
+\begin{equation}\label{eq:wilson-folded-bilinear}
+ \sum_{j\in\mathbb Z}(-1)^jp^{j(j-1)/2}\,
+      \chi(wu^j)\mathcal X(wQ^{-j})=0 .
+\end{equation}
+This is a multiplicative application of the partition involution of
+Grekov and Nekrasov \cite[Appendix~A, (9.8)--(9.12)]{GN}.
+Indeed, multiply by the denominator in
+\eqref{eq:wilson-folded-characters}. For a triple $(j,\lambda,\mu)$
+the two factors have combined character
+\[
+ (1-Q^{-1})u^j C_{u,v}(\lambda)
+       +(u-1)Q^{-j}C_{Q,v}(\mu).
+\]
+Multiplying this character by $-Q$ gives exactly the invariant
+character of their involution for $l=j-1$ and
+$(q_1,q_3,q_4)=(Q,u,v)$ in their notation.
+To describe the pairing, extend partitions by zero rows.
+If $\mu_1+l\ge\lambda_1$, move the first row of $\mu$ to the
+top of $\lambda$, changing its length to $\mu_1+l$, and replace
+$l$ by $l-1$. Otherwise move the first row of $\lambda$ to the top
+of $\mu$, changing its length to $\lambda_1-l-1$, and replace $l$
+by $l+1$. The moves are inverses. For a row of length $L$ prepended to $\lambda$,
+the box sum gives
+$C_{\alpha,v}((L,\lambda))=\alpha C_{\alpha,v}(\lambda)+(1-\alpha)v^L$.
+Applying this identity to the two moved rows, with $Quv=1$, shows
+that their combined character is unchanged. The moves preserve $j(j-1)/2+|\lambda|+|\mu|$ and reverse $(-1)^j$.
+Applying $[\,\cdot\,]_B$ therefore cancels the paired terms
+even for $p$-dependent $B$. There are finitely many triples in
+each degree.
+
+We now take residues at $w_n=Q^n/s_1$, $n\in\mathbb Z$. It is
+important that higher poles disappear before this step. For
+$[p^k]\mathcal X$, only $|\mu|\le k$ contributes. With
+$c_{ij}=Q^{i-1}v^{j-1}$ its unweighted summand is
+\[
+ \prod_{(i,j)\in A(\mu)}\frac{B(uc_{ij}w)}{B(c_{ij}w)}
+ \prod_{(i,j)\in R(\mu)}\frac{B(c_{ij}w/u)}{B(c_{ij}w)} .
+\]
+Here $Qv=1/u$. At $n$ sufficiently large, every shifted $B/B_0$
+and its formal inverse are regular through degree $k$ by
+Proposition~\ref{prop:wilson-stationary-moments}. For generic
+parameters only column one contributes zeros of the bare denominators.
+There is one addable box in column one. There is also a removable box
+in that column precisely when a row has length one. In that case
+there is an addable box in column two, whose numerator contributes
+one zero since $uv=Q^{-1}$. Thus the bare product has at most a
+simple pole for all large $n$. At $n<-k$ no term has a pole. Indeed,
+the indices $n+i-1$ for column-one denominators are negative since
+$i-1\le|\mu|$. The only other shift on this orbit is the
+column-two numerator with index $n+i-2$, also negative. Neither
+$B_0$ nor the finite corrections have a zero or pole there that
+could give a pole of the summand.
+
+It remains to control the finitely many intermediate points.
+At $p=0$ we have $\mathcal X(w)=B_0(uw)/B_0(w)$ with only
+simple poles on this orbit. Induct on $k$. If $[p^k]\mathcal X$
+had a pole of order greater than one, let $d$ be the largest such
+order on the orbit and let $h_n$ be the coefficient of
+$(w/w_n-1)^{-d}$. In degree $k$ in
+\eqref{eq:wilson-folded-bilinear}, all lower coefficients of
+$\mathcal X$ have at most simple poles by induction, and every
+coefficient of $\chi$ is a polynomial. Therefore
+\[
+ \chi_0(w_n)h_n=\chi_0(uw_n)h_{n-1},\qquad
+ \chi_0(w)=(1-s_1w)(1-s_2w).
+\]
+For generic parameters $\chi_0(uw_n)\ne0$ on the entire orbit.
+Since $h_n=0$ for all sufficiently large $n$, downward induction
+contradicts the choice of $d$. This proves simplicity to all orders.
+
+Let $x_n$ be the coefficient of $(w/w_n-1)^{-1}$ in $\mathcal X(w)$.
+The lower bound just proved gives $x_n=O(p^{\max(0,-n)})$ and the
+bare product gives $x_0|_{p=0}\ne0$. Define $f_n=u^{-n}x_n/x_0$.
+The change $w\mapsto wQ^{-j}$ preserves the chosen local coordinate
+at the corresponding point $w_{n-j}$. Taking the simple pole in
+\eqref{eq:wilson-folded-bilinear} and dividing out the common
+factor therefore gives
+\[
+ \sum_{j\in\mathbb Z}(-1)^jp^{j(j-1)/2}
+ \big(s_1 Q^{j-n}t^{-j}+s_2 Q^{n-j}t^j-\mathcal L_1\big)f_{n-j}=0.
+\]
+In fact the expression in parentheses is $\chi(w_nu^j)/(w_nu^j)$.
+This is exactly \eqref{eq:ers-laumon-theta-recursion} for
+$f=\sum_n f_n y^n$ with $a=s_1/s_2$ and candidate energy
+$\mathcal L_1$. The lower bound places $f$ in the chamber
+$[[y,p/y]]$ over the meromorphic coefficient field, and its constant
+mode is identically one. The chamber recursion has a unique normalized
+wave and energy. At a nonzero relative mode $n$ its diagonal gap is
+$s_1(Q^{-n}-1)+s_2(Q^n-1)$, nonzero generically, and the zero mode
+fixes each new energy coefficient. Hence $\mathcal L_1=E_1$.
+Both sides have rational coefficients in the parameters, so the
+initial restriction $|Q|>1$ can be dropped. Equation
+\eqref{eq:wilson-fundamental-exact-factor} gives the final formula.
+\end{proof}
+
+\paragraph{The folded equations in arbitrary rank.}
+Let $\chi_N(w)=\sum_{r=0}^N(-w)^r\mathcal L_r(s;p)$.
+Polynomiality gives $\mathcal L_0=1$ and
+$\mathcal L_N=\prod_i s_i$ by the same leading-coefficient argument.
+Neither the partition involution nor the pole count involves the
+number of colors. At a point of the orbit of a single framing the
+vacuum factors for the other colors are units for generic $s$.
+Thus for each $1\le a\le N$ there is a nonzero sequence of residues
+$x^{(a)}_n$ with $x^{(a)}_0=1$, satisfying
+\[
+ \sum_{j\in\mathbb Z}(-1)^jp^{j(j-1)/2}
+  \chi_N\!\left(\frac{Q^n}{s_a}u^j\right)x^{(a)}_{n-j}=0,
+ \qquad x^{(a)}_n=O\!\left(p^{\max(0,-n)}\right).
+\]
+Indeed the downward induction only uses that
+$\chi_N(uw_n)|_{p=0}=\prod_i(1-s_iuw_n)$ does not vanish.
+For two particles there is just one relative coordinate, so this is
+the particle Fourier equation after the rescaling in the proof.
+For higher rank we compare the scalar recurrences on several framing
+orbits with a restriction of the joint particle equations.
+
+\input{sections/wilson-separated-energies}
+
+\input{sections/wilson-string-evaluation}

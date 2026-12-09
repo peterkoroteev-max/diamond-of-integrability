@@ -1,0 +1,234 @@
+The Diamond of Integrability
+Peter Koroteev
+December 9, 2026 · quantum commutativity of the full DELL current and its momentum-elliptic boundaries
+
+Compile main.tex as the main document. All typeset sections and appendices are in sections/. The editable TikZ figures for the introductory portrait plate, the two-body Hamiltonian and two-site Bethe figures, the oper and quantum eigenfunction diamonds, and the mirror duality diagram are in figures/. The bibliography is in references.tex. The nine oval sections run in degeneration order from DELL to rational Calogero-Moser. Section 0 introduces particle quantization. Sections 1 through 9 correspond to the nine ovals. Sections 1, 2, 3, 4, and 6 discuss the spectral questions for their respective elliptic systems. Section 10 compares three-dimensional mirror symmetry and bispectral duality for all nine ovals and summarizes the elliptic reflections. Each oval ends with its quantum Hamiltonians and eigenvalue problem.
+
+Sections particle-limits.tex and spin-limits.tex give the edge-by-edge calculations for Figures 1 and 2. The opening of each oval states its main results and gives the historical background. The additional historical references are in references-history.tex.
+
+The new Section 4 construction takes a simultaneous additive limit of all rows of the Oval 2 polynomial branching rule. For positive shift and positive coupling-to-shift ratio it gives an entire joint wave at ordered real spectral labels, locally in the momentum elliptic parameter. For generic complex coupling the result is a formal germ in the spectral gaps and the elliptic parameter. Section 10 proves that after a scalar gauge the same wave satisfies the quadratic eCM heat equation in its spectral labels. In the positive-coupling chamber, at nonzero sufficiently small elliptic parameter and g/h different from one, no scalar gauge in the labels makes this a stationary Schrödinger family. The proof starts with the two-particle integral and descends from any higher rank. Periodic Hilbert-space completeness and a different stationary mirror transform remain open.
+
+To reproduce the independent collision expansion and the rank-three heat kernel check, run
+  python3 -B ancillary/calculations/check_oval4_ecm_label_obstruction.py
+  python3 -B ancillary/calculations/check_oval4_ecm_heat_link.py
+The first script uses SymPy. The second uses mpmath to differentiate the integrated two-particle wave and the three-to-two particle kernel. It also compares the free elliptic shifts and label derivatives on the same alternant in ranks two through four.
+
+An independent exact three-particle calculation, including a negative coupling-to-shift ratio away from the moment poles, uses SymPy:
+  python3 -B ancillary/calculations/check_oval4_branching_spectral_jet.py
+It checks every shift mode through degree two in the elliptic parameter and degree four in the spectral labels.
+
+The paper retains representative calculations and the finite arguments used by the proofs. Expanded coefficient calculations are supplied with the source in ancillary/evidence/.
+
+  dell-rank-three-coefficient-tables.tex gives the two shift-orbit tables for the DELL commutator in Section 1.
+  oval-2-interpolation-and-shift-counts.tex records the finite-rank interpolation and shift counts for dual elliptic Ruijsenaars in Section 2.
+  ers-coefficient-verifications.tex gives the winding and Wilson coefficient calculations for ordinary elliptic Ruijsenaars in Section 3.
+  dell-winding-verifications.tex gives the expanded two-particle DELL verification appendix. Its header explains how to typeset it in place of Appendix C.
+
+The Python checks are in ancillary/calculations/. Reproduction commands and dependencies for individual calculations appear below.
+
+To reproduce the two-body and two-site checks for Figures 1 and 2 using the Python standard library, run python3 ancillary/calculations/check_figure_limits.py.
+
+The nine quantum spectrum additions are integrated into the oval sections. The open polynomial and geometric spectral questions are stated beside the relevant Hamiltonians, marked opers, and eigenlines. To reproduce the exact finite-order checks of the one-row dual elliptic Ruijsenaars pencil run python3 ancillary/calculations/verify_one_row.py. The proof in Section 2 uses theta interpolation. To verify the degree-two comparison of the two elliptic wavefunctions in Section 10, run python3 ancillary/calculations/check_dell_mirror_degree_two.py.
+
+Section 10.5 compares ovals 2 and 3. The residue formula for the electric levels is tested in ranks 2, 3, and 4 by ancillary/calculations/check_mirror_electric_levels.py (NumPy). The Schur specialization, the partition-lattice obstruction, and the two-particle spectral operator are tested by check_mirror_ers_schur.py, check_ers_mirror_pieri.py, and check_ers_lattice_observables.py in the same directory. These last three use exact rational arithmetic and require only Python's standard library.
+
+The generic-coupling comparison in Section 10.5 has two additional exact checks. In ancillary/calculations/, check_ers_partition_transform.py tests the rank-two change of basis and check_ers_mirror_chamber.py tests the second chamber coefficient and the restriction to adjacent particles in ranks 2, 3, and 4. Both use the Python standard library.
+
+Section 1 proves formal quantum commutativity of the full Koroteev-Shakirov current in every rank at generic coupling. For the left-normalized modes H_r = D_0^{-1} D_r, every coefficient of [H_r,H_s] in the momentum elliptic parameter omega vanishes as a meromorphic difference operator with the position elliptic parameter p retained. The proof uses induction on rank and on the order in omega, bounds the possible net shifts, and compares the poles and zeros of their coefficients as functions of the quantum shift. It is independent of the finite checks below. Theorem 1.25 is stated immediately after equation (1.17). Its proof begins with the four-particle example, and the spectral discussion distinguishes formal existence, identification of the Laumon series, and analytic boundary conditions. The stationary full-flag affine Laumon elliptic genus gives a formal joint eigenfunction in every rank at generic framing and coupling. The all-rank proof uses localization, adjacent framing exchanges and theta identities on slices of cyclic degrees.
+
+From the manuscript directory, the following independent checks reproduce the calculations used to explore the proof.
+
+  python3 -B ancillary/calculations/check_dell_tree_chambers.py
+  python3 -B ancillary/calculations/check_dell_subset_support.py
+  python3 -B ancillary/calculations/verify_dell_omega3_boundary.py
+  python3 -B ancillary/calculations/verify_dell_rank_three_poles.py --order 3
+  python3 -B ancillary/calculations/verify_dell_rank_three_poles.py --order 4
+  python3 -B ancillary/calculations/check_dell_omega3_curve.py --order 8
+
+The first two commands check the chamber weights on trees and the net-shift support, respectively. The next two give complementary exact certificates for the cubic coefficient in rank three. The cubic certificates use a local C++17 compiler with signed 128-bit integers. The fourth-order command checks that the four possible remaining position theta sections have negative degree, a bound that persists at higher winding. The last command checks all net shifts through order eight on a chosen marked elliptic curve over a finite field. It samples the curve and parameters.
+
+Earlier calculations include check_dell_equal_shift.py (a bivariate regression for the all-rank conjugation) and check_dell_rank_three_elliptic.py (an exact Laurent-polynomial certificate for the first momentum-elliptic coefficient in rank three). Run these in ancillary/calculations/ with Python 3. For the independent order-two certificate run python3 -B ancillary/calculations/verify_dell_rank_three_second.py from the manuscript directory. It compiles dell_theta_polynomials.cpp in a temporary directory and requires a C++17 compiler with signed 128-bit integers. The proof explains why finite position-elliptic expansions suffice at both orders for arbitrary position elliptic parameter.
+
+Run python3 -B ancillary/verify.py --core for the original cross-oval checks. The earlier rank-two and degeneration calculations are in ancillary/legacy/. The newer specialized checks use the commands and dependencies listed below.
+
+Sections 2 and 4 give quantum commutativity in every rank at generic parameters, as a formal identity in the momentum elliptic parameter. The earlier polynomial subquotient, moment, and finite-order commutator calculations provide independent checks. From the manuscript directory run python3 -B ancillary/calculations/verify_quantum_dual_boundaries.py (Python 3.10 or later, C++17 with 128-bit integers) and python3 -B ancillary/calculations/verify_dual_cm_winding.py (independent rank-three additive certificate through order four). The longer fifth-order additive check is python3 -B ancillary/calculations/verify_dual_cm_winding.py 5.
+
+The rank-three branching revision gives the all-orders commutator at both momentum-elliptic boundaries, an all-rank proof on two-column partitions, and a reduction of the induction to the higher-rank minor formula. The elliptic Pieri theorem in Section 2 proves that formula for every partition. Run python3 -B ancillary/calculations/verify_dual_three_branch.py for an independent direct test of the proved branching formula and python3 -B ancillary/calculations/verify_dual_vertical_minors.py for the finite tests of the rank-three omitted-column identities. The alternative rank-three degree-five theta certificate is detailed in ancillary/evidence/quantum-dual-connected-five.tex and reproduced by python3 -B ancillary/calculations/verify_connected_five.py.
+The optional two-column numerical regression, verify_two_column_numeric.py in ancillary/calculations, uses mpmath and the original alternants in ranks up to twelve.
+
+For the affine Laumon specialization at t equal to the shift, run python3 -B ancillary/calculations/check_dell_equal_shift_defect.py --ranks 2 3 4 from the manuscript directory. This compares the bulk-normalized colored diagram sum to the product for the chamber eigenfunction, charge by charge through total degree 12. It uses the Python standard library. The all-rank proof and the separate t=1 specialization are in Section 1.8.
+
+The first elliptic coefficient of every particle energy is compared with the Wilson insertions in Section 3.9. Run python3 -B ancillary/calculations/check_ers_wilson_spectrum.py from this directory for an independent rank-three calculation in symmetric Laurent polynomials with exact rational coefficients.
+Run python3 -B ancillary/calculations/check_ers_wilson_two_instantons.py for the exact fundamental comparison to order p squared at the two rank-three framings.
+The auxiliary partition average for the fundamental abelian factor is checked independently by python3 -B ancillary/calculations/check_wilson_fundamental_normalization.py.
+
+For the full normalized Wilson line run python3 -B ancillary/calculations/check_ers_wilson_full_line.py from the manuscript directory. At two parameter pairs and two equal-determinant framings per rank it compares every noncentral exterior coefficient with a separate theta-operator recursion through degrees 5, 4, 3 and 2 in ranks 2, 3, 4 and 5. For the separate finite coefficient comparison of Shiraishi's constant-term-normalized wave run python3 -B ancillary/calculations/check_ers_shiraishi_wave.py. The auxiliary partition check through degree 10 tests only the normalization factor.
+
+Section 3.9.4 treats the eigenfunction equation of the affine Laumon series. From the manuscript directory run python3 -B ancillary/calculations/check_ers_shiraishi_first_winding.py for the rational identities proving the two-particle equation modulo p squared (requires SymPy). Run python3 -B ancillary/calculations/check_laumon_one_winding_residue.py for termwise residue checks and python3 -B ancillary/calculations/check_ers_laumon_linearized.py for the first variation in the coupling, using the Python standard library. The position variable is unrestricted in the rank-two theorem.
+
+The two-instanton extension in Theorem 3.10 is a computer-assisted proof over a rational function field. Run python3 -B ancillary/calculations/check_ers_shiraishi_second_winding.py --wolfram /path/to/WolframKernel from the manuscript directory, replacing the last argument by the path to a local Wolfram kernel. This invokes the companion .wl file on the fourteen generated partition tails and checks the symbolic identity and all exceptional boundary degrees. The same Python command without --wolfram verifies the complete position dependence at two parameter choices with SymPy, and does not run the generic certificate.
+The independent denominator check is python3 -B ancillary/calculations/check_ers_laumon_bulk_scalar.py. It verifies symbolically that replacing Shiraishi's constant term by the ordinary ADHM bulk denominator gives a regular change of normalization through two instantons in rank two.
+
+
+The all-orders stationary-limit argument in Section 3.9.4 applies in every rank, with either the position-constant denominator or the ordinary uninserted bulk denominator for the same affine numerator. Run python3 -B ancillary/calculations/check_ers_laumon_stationary_regularity.py to check the character moments, the comparison with the bulk tangent character, and the tree formula for the finite parts. These checks support the proof and do not test the spectral equation.
+
+For two particles, check_ers_macdonald_induction.py independently constructs the particle wave in the trigonometric Macdonald basis. At two rational choices of parameters it compares exact coefficients with the Laumon sum and a direct theta expansion in the two cyclic variables, with each exponent at most six. A finite box does not test every position mode at a fixed instanton degree.
+
+
+For the generic cubic identity in Theorem 3.10, run python3 -B ancillary/calculations/check_ers_shiraishi_third_winding_flint.py with python-flint and SymPy installed. The script generates the forty partition tails, checks the finite boundary coefficients and the poles of the normalized expression, and computes the cubic residual in the field of rational functions of a, Q, Q/t and x. Its numerator is zero. The optional companion check_ers_shiraishi_third_winding.py --wolfram /path/to/WolframKernel implements the same calculation using a Wolfram kernel. The --sample flag specializes Q and t and is not a generic proof.
+
+Theorem 3.10 proves the two-particle stationary eRS eigenfunction equation at every winding and every position mode for generic shift, coupling, and framing in the formal chamber. The proof combines the Ext-trace involution, the termwise exchange of the two bounded tails, continuation through the integer-coupling boundary, and interpolation. On the integer grid the geometric wave has the same elliptic multiplier as the particle section. The extension to arbitrary rank is in the subsection following the two-particle proof. The subsequent Wilson subsection proves the full-line energy comparison in every rank.
+Independent finite-order checks of the generic wave reach degree five, and an independent computation at t=Q^2 reaches degree six.
+From the manuscript directory, with python-flint 0.9 or later and SymPy installed, run
+  python3 -B ancillary/calculations/check_ers_la_sum_fourth.py --generic-quartic --jobs 4
+  python3 -B ancillary/calculations/check_ers_la_sum_fourth.py --generic-quintic --jobs 4
+  python3 -B ancillary/calculations/check_ers_la_sum_fourth.py --integer 1 --order 6
+The first command checks a generic position variable on the interpolation fibers. The second uses the four independent positive exponents and the uniform boundary proposition. The third checks the full sextic position dependence with Q and the framing left symbolic.
+The integer-coupling comparisons are reproduced by check_ers_integer_geometry.py, check_ers_integer_bloch.py, and check_ers_integer_boundary.py in the same directory. Run check_ers_framing_reflection.py 4 with python-flint and SymPy for the separate symbolic reflection test at bounded winding. Run check_ers_framing_termwise.py to check the signed multiplicities under the exact tail exchange through winding eight. The boundary script checks the first exceptional position against the extreme Macdonald coefficient. The revised check_ers_laumon_stationary_regularity.py also tests the corrected tangent character from the two Nekrasov strings.
+
+The normalized stationary Laumon wave in arbitrary rank
+The geometric proof fixes the transverse degrees to one simple root, exchanges the two adjacent framings and derives the shifted theta evaluations from the Ext trace. The particle operator preserves the corresponding polynomial spaces. Comparing the two waves at fixed sum of all but a largest cyclic degree determines the coefficients on all walls and their intersections. Interpolation proves the formal all-orders statement at generic coupling. The eigenfunction and energy statements in this draft are formal in the elliptic parameter.
+
+Reproducible three-particle checks, from the manuscript directory with python-flint and SymPy installed:
+  python3 -B ancillary/calculations/check_ers_rank_three_laumon.py --shell 4
+  python3 -B ancillary/calculations/check_ers_rank_three_rays.py --width 2
+  python3 -B ancillary/calculations/check_ers_higher_simple_reflections.py
+  python3 -B ancillary/calculations/check_ers_higher_framing_characters.py
+The first two use the original stationary fixed-point series and both noncentral particle operators. The last two check the raw reflection with its boundary terms and the signed weights under framing exchange. The all-rank proof does not depend on these finite checks.
+
+The two-particle Wilson energy
+The normalized full stationary line has energy E_1 as its fundamental coefficient at generic coupling to every instanton order. The proof uses factorization of the bulk column insertions, the full-line polynomiality theorem and the partition involution of Grekov and Nekrasov. Pole cancellation on a framing orbit selects the chamber boundary conditions. Stationary factorization also holds in arbitrary rank. The all-rank energy argument is described below.
+
+Independent checks from the manuscript directory:
+  python3 -B ancillary/calculations/check_ers_wilson_folded_character.py --degree 10
+  python3 -B ancillary/calculations/check_ers_wilson_rank_two_generic.py --degree 7
+The first command uses the standard library. The second uses python-flint 0.9 or later and SymPy. It compares the particle and full-line coefficients over the rational function field and checks the first residue at every new framing resonance through degree seven. The separate note ancillary/evidence/wilson-laumon-geometric.tex records an alternative horizontal-strip calculation. It is not needed for the folded proof.
+
+The full Wilson polynomial and the joint eRS energies in arbitrary rank
+Theorem 3.8 proves coefficientwise equality to all orders in p for generic coupling and framing in the homogeneous chamber. Restrict the elliptic Macdonald eigenfunction to N-1 positions in geometric progression and eliminate the partial shifts. The resulting scalar equation has the same framed boundary modes as the normalized Wilson line. The zero modes on N-1 distinct orbits determine its entire energy polynomial. The proof and the explicit three-particle reconstruction appear in the full Wilson-line subsection. An independent derivation from the Noumi-Sano operators is in ancillary/evidence/wilson-noumi-sano.tex.
+
+Reproduce the independent checks from the manuscript directory:
+  python3 -B ancillary/calculations/check_ers_string_restriction.py --ranks 2 3 4 5 --degree 6
+  python3 -B ancillary/calculations/check_ers_separated_energies.py --rank 3 --degree 8 --line
+  python3 -B ancillary/calculations/check_ers_separated_energies.py --generic --degree 3
+The first checks the operator restriction before any eigenfunction assumption. The second compares both eRS energies with the full Wilson partition sum and the separated reconstruction at exact rational parameters. The third compares both particle energies with the reconstruction over the field in Q, t, s_1/s_3, and s_2/s_3. Only the third requires python-flint. No finite check is used in the all-orders proof.
+
+Two-particle DELL, the elliptic Wilson observable and the full-flag genus
+
+The apex section proves formal stationary regularity of the elliptic genus in every rank. In two particles the normalized bulk elliptic qq-character determines the formal chamber energy to all orders in both elliptic parameters. Folded residues give the normalized particle wave. In every rank the stationary full-flag elliptic genus satisfies the formal spectral pencil at generic framing and coupling to all orders in p and omega. The rank-two theorem also identifies its position-constant-normalized series with the residue wave. The fourth-winding certificate and the first variation about t=1 give independent two-particle checks.
+
+Exact checks from the manuscript directory (the generic runs use python-flint and SymPy) include
+
+  python3 -B ancillary/calculations/check_dell_elliptic_laumon_two.py --generic --box 4 --omega 3
+  python3 -B ancillary/calculations/check_dell_elliptic_laumon_first_winding.py --omega 4
+  python3 -B ancillary/calculations/check_dell_second_mixed_identity.py --degree 3
+  python3 -B ancillary/calculations/check_dell_mixed_elliptic_coefficients.py 3 2
+  python3 -B ancillary/calculations/check_dell_elliptic_wilson_two.py --p 3 --omega 2 --generic
+
+The first checks all cyclic bidegrees in the indicated box. The second, third and fourth use the position-mode character as an indeterminate and check shorter rows independently. The last computes the bulk character from ordinary and auxiliary partitions. For a direct numerical comparison of the first spectral zero and the first coupling derivative, run python3 -B ancillary/calculations/check_dell_first_wilson.py (mpmath).
+
+Second and third position windings at generic coupling in the two-particle DELL model
+
+The normalized full-flag wave and the folded-residue wave agree modulo p^4 for every position mode, identically in the momentum elliptic parameter. At winding two the modular proof clears theta denominators and applies a weight and index bound. At windings two and three the elliptic proof cancels all principal parts and checks the remaining constant over a generic Weierstrass curve. To reproduce the proofs from the manuscript directory with python-flint and SymPy installed, run
+
+  python3 -B ancillary/calculations/check_dell_second_winding_modular.py --fourier
+  python3 -B ancillary/calculations/check_dell_winding_two_residues.py --degree 2
+  python3 -B ancillary/calculations/check_dell_winding_two_residues.py --degree 3
+
+For any fixed winding the manuscript gives a finite test for passing from the preceding winding. These finite tests are independent of the uniform proof by interpolation in the coupling. Compute the bounds for winding three or independently test the first correction there using
+
+  python3 -B ancillary/calculations/check_dell_second_winding_modular.py --winding 3
+  python3 -B ancillary/calculations/check_dell_winding_jet.py 3 1 --modes stable
+
+The common one-row divisibility can also be checked directly with check_dell_winding_common_row.py.
+
+At winding four the negative boundary follows from the framing exchange. The four positive short rows agree with the stationary finite parts of the stable formula. The stable identity follows by exchanging framings, checking 17 representative principal parts over the generic Weierstrass field, and applying the reflection of the current. For the full quartic certificate run
+
+  python3 -B ancillary/calculations/check_dell_fourth_winding.py
+
+To reproduce just the positive boundary comparisons, run
+
+  python3 -B ancillary/calculations/check_dell_winding_two_residues.py --degree 4 --boundaries-only
+
+The --boundaries-only option does not assert vanishing of the stable determinant. Its fourth-winding modular bound (48) is reproduced with check_dell_second_winding_modular.py --winding 4.
+
+At t = Q^(-r) the rank-two pencil closes on r+1 position modes. The geometric wave satisfies the translation and the representative equations to all orders. To compare the reflected raw fixed-point coefficients and the odd theta moments separately on each pair of retained row lists, run
+
+  python3 -B ancillary/calculations/check_dell_integer_frozen_rows.py
+
+The defaults test r=1 through 4, through winding six at an exact rational specialization with omega=0 and through winding four at a nonzero elliptic specialization, using mpmath with 60 decimal digits. The manuscript proves the theta identities at generic parameters. For an independent check of the translation and extremal coefficients against the unrestricted particle recurrence at four integer couplings, run
+
+  python3 -B ancillary/calculations/check_dell_integer_position_wave.py
+
+This last check uses truncated momentum series over a finite field. For the exact calculation of the three relative tangent characters in the first interior coefficient at r=1, use
+
+  python3 -B ancillary/calculations/check_dell_integer_first_layer.py
+
+The argument from the character identities to the stationary coefficient is in the manuscript.
+
+Three-particle Laumon reflections and representative equations
+
+  python3 -B ancillary/calculations/check_dell_three_color_translations.py --rational-degree 5 --elliptic-degree 4
+  python3 -B ancillary/calculations/check_dell_three_color_translations.py --rank 4 --rational-degree 3 --elliptic-degree 2
+  python3 -B ancillary/calculations/check_dell_three_color_representatives.py
+  python3 -B ancillary/calculations/check_dell_three_color_pencil.py --box 4 --omega 4
+
+The first two commands compare finite-rotation fixed-point weights and evaluate the simple-root theta moments. Use --r 2 to test the next integer coupling. The third checks the three-particle representative system. The last applies both independent Hamiltonian equations to the stationary normalized partition sum, computing in a finite field at two integer couplings and one additional coupling. With --rank 4 --box 2 --omega 2 --coupling 1 it checks all three four-particle Hamiltonian equations.
+
+Rank-three omitted-column identities and four-particle quantum integrability
+
+Both interior minors in equation (2.19) are proved for every three-part partition. The proof uses the one-box evaluations at the three spectral roots, exact elliptic interpolation in six independent characters, and meromorphic continuation at the interlacing walls. The two-box identity follows by complementing the partition. This gives an independent proof of quantum commutativity through four particles at ovals 2 and 4. The elliptic Pieri theorem gives commutativity in all ranks and a polynomial eigenbasis at oval 2. The additive limit gives commutativity at oval 4.
+
+Run the uniform verification with Python 3.9 or later. It requires only the standard library. With --verbose it prints the full interpolation tree. Each evaluation is symbolic, and the number of steps is independent of the partition.
+
+  python3 -B ancillary/calculations/prove_dual_gl3_minor.py
+  python3 -B ancillary/calculations/prove_dual_gl3_minor.py --verbose
+
+The independent fixed-partition check below uses python-flint, a generic Weierstrass curve and no Fourier truncation. The original independent tests of both formulas through order two in the momentum elliptic parameter remain available.
+
+  python3 -B ancillary/calculations/check_dual_minor_elliptic_curve.py 3,1,0 3,2,0 3,3,0
+  python3 -B ancillary/calculations/verify_dual_vertical_minors.py
+
+To test the four-particle consequence directly, run the following separate calculation. It constructs the four-variable monic branching wave and applies the ordinary four-row alternant. It checks all spectral coefficients through omega^2 at two rational choices of Q,t.
+
+  python3 -B ancillary/calculations/check_dual_four_particle_branch.py
+
+The elliptic Pieri rule in every rank
+
+The omitted-column formula and interlacing recursion in Section 2 apply to every partition. For an independent test, run the following from the manuscript directory.
+
+  python3 -B ancillary/calculations/check_dual_pieri_branch.py
+
+The default tests all four interior strip sizes on the five-part partition (2,1,1,0,0). The script checks symmetry of each input wave and compares every decreasing alternating coefficient of the original determinant with the vertical-strip sum at each spectral root on a marked elliptic curve over a finite field. It uses Python's standard library and makes no truncation in the elliptic parameter. Supply a comma-separated partition to test a different input.
+
+Four-particle-tail two-box identity
+
+The direct coefficient calculation proves the full two-box identity for partitions of spread at most four and verifies specified alternating coefficients for every partition. The input is the four-particle branching wave. The checks below are exact in the momentum elliptic parameter and are independent of the all-rank proof.
+
+  python3 -B ancillary/calculations/prove_dual_four_tail_outputs.py --deficits 1,1,1
+  python3 -B ancillary/calculations/prove_dual_four_tail_outputs.py
+  python3 -B ancillary/calculations/check_dual_four_tail_two_box.py --width 4
+
+The first command uses the standard library. The last two require python-flint. The second checks all eight connected outputs with partial-sum differences in {1,2}, working with the input parts as independent characters. The third checks all outputs for 35 determinant-normalized shapes on a generic marked Weierstrass curve. A quicker finite-field run with --prime is a separate test. An additional standard-library calculation for determinant translates of columns is prove_dual_four_tail_columns.py.
+
+For the same two-box identity with one unbounded partial-sum difference, run
+
+  python3 -B ancillary/calculations/prove_dual_four_tail_ray.py
+  python3 -B ancillary/calculations/prove_dual_four_tail_middle_ray.py --ends 1 1
+  python3 -B ancillary/calculations/prove_dual_four_tail_middle_ray.py --ends 1 2
+  python3 -B ancillary/calculations/prove_dual_four_tail_middle_ray.py --ends 2 2 --root 2
+  python3 -B ancillary/calculations/prove_dual_four_tail_middle_ray.py --ends 2 2 --root 3
+
+These use the same generic curve arithmetic. The first command treats an arbitrary last difference with the first two equal to 1 or 2. Inversion of the four-particle wave gives the reflected statement. The other commands treat an arbitrary middle difference. For ends (2,2) the two indicated roots and the two shifted roots obtained by complement suffice by the degree-four evaluation argument.
+
+For arbitrary independent outer differences and a middle difference of one or two, run
+
+  python3 -B ancillary/calculations/prove_dual_four_tail_outer_deficits.py
+
+The two long transfers are independent characters in this certificate. Smaller outer transfers reduce to the preceding one-variable statements and the cut argument. Outside these direct checks the input spread is at least five, both outer differences are positive, the middle difference is at least three, and at least one outer difference is at least three. The elliptic Pieri theorem includes this whole range.
+
+To count the signed products in the four stable expressions at middle difference three, use
+
+  python3 -B ancillary/calculations/prove_dual_four_tail_outer_deficits.py --central 3 --describe
+
+For middle difference three the signed-product counts are 388,388,236,236 and the sufficient lower bound on both outer differences is four.

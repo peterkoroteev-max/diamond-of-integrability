@@ -1,0 +1,1065 @@
+% Expanded version of the printed verification appendix, for the source distribution.
+% To typeset it with the manuscript, replace the input of
+% sections/appendix-dell-windings in main.tex with
+% ancillary/evidence/dell-winding-verifications. Include only one version.
+% The formulas use the notation and cross-references of the manuscript.
+% The accompanying symbolic checks are in ancillary/calculations.
+\section{Verification of the two-particle DELL position windings}
+\label{app:dell-winding-checks}
+We check the stationary full-flag series against the two-particle
+spectral pencil of Section~\ref{sec:dell-rank-two-spectral-pencil}
+at the first four powers of the position elliptic parameter \(p\).
+The momentum elliptic parameter \(\omega\) is retained throughout.
+The zero mode also gives the next coefficient of the spectral current.
+The proof in every winding is in
+Sections~\ref{sec:dell-integer-wave-proof} and~\ref{sec:dell-integer-wave-all-r}.
+
+\subsection{The first winding and the one-instanton Wilson observable}
+\label{sec:dell-first-position-winding}
+% Original source fragment: sections/dell-laumon-first-position.tex
+\begin{proposition}\label{prop:dell-laumon-first-position}
+For two particles with generic framing and generic $Q,t$, the
+bulk-normalized stationary affine Laumon wave of
+Conjecture~\ref{conj:apex-laumon-state} exists modulo $p^2$ and
+satisfies the full spectral pencil modulo $p^2$. This holds to every
+order in the momentum elliptic parameter $\omega$ and in every
+relative position mode.
+\end{proposition}
+
+\begin{proof}
+Use \(a,\beta,u,T,F_Z\) and the recurrence
+\eqref{eq:dell-rank-two-root-recurrence} of
+Section~\ref{sec:dell-rank-two-spectral-pencil}. Put
+\(F=F_1\) and \(G(x)=\left.Z\partial_ZF_Z(x)\right|_{Z=1}\).
+Write the relative wave as
+\[
+ f(y,p)=\sum_{m\ge0}c_m y^m+p\sum_{m\ge-1} b_m y^m+O(p^2),
+ \qquad c_0=1,\quad b_0=0.
+\]
+Set $h(v)=T(\beta v)/T(v)$, $d(v)=v h'(v)/h(v)$ and
+$C=T(\beta)/T'(1)$. The single-row fixed point at $p=0$ gives
+\[
+ R(x)=\frac{F(xu)}{F(x)}=\frac{h(1/x)h(a/x)}{\beta},\qquad
+ \frac{c_m}{c_{m-1}}=R(Q^m),
+ \qquad b_{-1}=\frac{h(1/Q)h(1/(aQ))}{\beta}.
+\]
+These formulas follow from the two tangent factors per box, or from
+\cite[(4.17), version 3]{KS} and interchanging the colors for the
+single box of the other color. They give
+\eqref{eq:dell-rank-two-root-recurrence} at $Z=1$, $p=0$.
+
+For the first winding one can use the same tangent characters as in
+the four-row table in the proof of
+Theorem~\ref{thm:ers-laumon-rank-two}. With reciprocal tangent
+characters $v$, each box contributes $\beta^{-1}h(v_1)h(v_2)$
+in the elliptic genus. This follows by writing each odd theta factor
+as $v^{-1/2}T(v)$ and using $T(v^{-1})=-v^{-1}T(v)$.
+Thus the common factors of the long row cancel before the stationary
+limit exactly as in that table. For clarity, put
+\[
+ A=\frac{h(1/Q)}{\beta^2},\quad
+ B_1=h(a)h(1/(aQ)),\quad B_2=h(a/Q)h(1/a).
+\]
+At $x=Q^m$, $m\ge1$, divide the four remaining terms by
+$A c_m(\kappa)$ before subtracting the position-constant coefficient.
+The two regular terms limit to
+$h(a)h(1/(Qx))h(x/a)$ and $h(a/(Qx))h(x)h(1/a)$.
+The remaining pair and the balanced subtraction contain
+$h(\kappa^{-2})$. Its coefficient vanishes at $\kappa=1$, and
+$h(e^{-2s})=-C/(2s)+O(1)$. Differentiating the residual factors
+in the table then gives $b_m=c_m g(Q^m)$ with
+\begin{align*}
+ g(x)/A
+ &=h(a)h(1/(Qx))h(x/a)+h(a/(Qx))h(x)h(1/a)
+      -h(1/Q)h(1/a)h(a)\\
+ &\quad-C B_1\big[d(a/x)-d(a)\big]
+       -C B_2\big[d(1/x)-d(a/Q)\big].
+\end{align*}
+The bulk division gives the same eigenline to this order. Indeed
+the singular part of the position-constant defect coefficient is
+the singular part of $A h(\kappa^{-2})(B_1+B_2)$. The two
+one-box bulk tangent characters, at $\kappa=1$ in the three regular
+weights, give respectively
+$(1/Q,\kappa^{-2},a,1/(aQ))$ and
+$(1/Q,\kappa^{-2},1/a,a/Q)$. Each bulk term carries
+$\beta^{-2}$. Their residues therefore give the same singular part.
+Consequently the ratio of the two normalizing series is a
+position-independent unit modulo $p^2$ after the stationary limit.
+
+Write $Z_*=1+\sigma p+O(p^2)$. At $p y^{-1}$ the required identity
+is $F(1/Q)b_{-1}=F(\beta/Q)$, which follows by odd inversion.
+At $p y^0$ equation~\eqref{eq:dell-rank-two-root-recurrence} gives
+\[
+ \sigma=\frac{F(u)b_{-1}+F(\beta)R(Q)}{G(1)}
+        = AC(B_2-B_1).
+\]
+For the positive modes put
+\[
+ H(x)=G(x)/F(x),\qquad
+ J(x)=\frac{F(\beta x) F(Q x/\beta)}{F(x)F(Qx)}.
+\]
+Using $F(a/x)=F(x)$ and $c_m/c_{m-1}=R(Q^m)$, the coefficient
+of $p y^m$ for $m\ge2$ reduces to the following identity at $x=Q^m$:
+\begin{equation}\label{eq:dell-rank-two-first-position-elliptic}
+ g(x)-g(x/Q)= J(x)-J(a\beta/x)
+       -\sigma\big[H(x)-H(a\beta/x)\big].
+\end{equation}
+All functions are elliptic in $x$. We give the residue calculation
+since the positive modes are unbounded. Residues below refer to
+$dx/x$. The apparent poles of $g$ at $1,a$ cancel between $h$ and
+$d$. Its only poles modulo $\omega^{\mathbb Z}$, all simple, are
+\[
+\begin{array}{c|rrrr}
+ x & 1/Q & a/Q & a\beta & \beta \\ \hline
+ \operatorname{res}g &-ACB_1&-ACB_2& ACB_1& ACB_2 .
+\end{array}
+\]
+These entries follow from $h(e^s)=C/s+c+O(s)$ and
+$d(e^s)=-1/s+c/C+O(s)$. They imply
+$g(a\beta/(Qx))=g(x)$, since their difference is constant and changes
+sign under the involution. Both sides of
+\eqref{eq:dell-rank-two-first-position-elliptic} therefore change
+sign under $x\mapsto a\beta/x$. Representatives of the possible
+poles under this involution give the complete remaining check:
+\[
+\begin{array}{c|rrrr}
+ x & 1/Q & a/Q &1&a \\ \hline
+ \operatorname{res}\big(g(x)-g(x/Q)\big)&-ACB_1&-ACB_2&ACB_1&ACB_2\\
+ \operatorname{res}J&-ACB_1&-ACB_2&ACB_2&ACB_1\\
+ \operatorname{res}H&0&0&1&-1 .
+\end{array}
+\]
+Here $J(a\beta/x)$ and $H(a\beta/x)$ are regular at the displayed
+points. The residues agree by the formula for $\sigma$. The
+difference of the two sides is a constant changing sign under the
+involution, so it vanishes. At $m=1$ the removable value is $g(1)=0$,
+as follows from the same two Laurent expansions. Also
+$J(a\beta/Q)=0$ since its numerator contains $F(1)$.
+These are precisely the omissions $b_0=c_{-1}=0$ in the
+boundary equation. This proves the claim for every position mode
+and gives the normalized scalar current
+\[
+ \mathcal E_a(z)=
+ \frac{T(Z/Z_*)T(aZZ_*)}{[z^0]\,T(Z/Z_*)T(aZZ_*)}
+       \pmod{p^2},\qquad Z=zQ^{\ell_1}.
+\]
+The theta identities hold meromorphically for $0<|\omega|<1$ and
+expand at $\omega=0$ for generic parameters.
+\end{proof}
+% Original source fragment: sections/dell-elliptic-wilson.tex
+\paragraph{The elliptic Wilson observable at one instanton.}
+The displacement of the spectral zero has an independent bulk
+calculation. Use the one-box term of the elliptic
+$\widehat A_0$ $qq$-character of Kimura and Pestun
+\cite[(4.29)--(4.32)]{WilsonKPell}. In our multiplicative coordinate
+write $q=Q^{-1}$, $u=t/Q$, $v=1/t$, so that $uv=q$, and put
+\[
+ e(z)=T(zs_1)T(zs_2),\qquad L(b)=b\partial_b\log T(b).
+\]
+Divide by the uninserted bulk series. Remove the auxiliary scalar
+$1+p+O(p^2)$ as on the ordinary eRS boundary.
+For $j\ne i$ define
+\[
+ \rho_i=\frac{T(\beta)}{\beta^2 T'(1)}
+         h(q) h(s_j/s_i)h(qs_i/s_j).
+\]
+Through degree one the resulting spectral section is
+\begin{equation}\label{eq:dell-elliptic-line-one}
+ \begin{aligned}
+ \chi(z)={}&e(z)+p\left\{
+ e(z)\sum_{i=1}^2\rho_i\big[L(zs_i)-L(qzs_i)\big]
+ +\frac{e(uz)e(vz)}{e(qz)}-e(z)\right\}+O(p^2).
+ \end{aligned}
+\end{equation}
+Indeed let the reciprocal second rotation be $e^\epsilon$. At the
+ordinary box of color $i$ the reciprocal tangent characters are
+$q,e^\epsilon,s_j/s_i,qe^\epsilon s_i/s_j$.
+The stationary pole of the weight is $\rho_i/\epsilon$. The
+elliptic universal-sheaf insertion divided by its empty value equals
+\[
+ \frac{T(qzs_i)T(e^\epsilon zs_i)}
+      {T(zs_i)T(qe^\epsilon zs_i)}.
+\]
+Subtracting one before taking the limit gives the logarithmic
+derivatives in \eqref{eq:dell-elliptic-line-one}. The first reflected
+term of the $qq$-character gives $e(uz)e(vz)/e(qz)$ on the empty
+bulk diagram. Here the two shifts of the numerator have product $q$,
+and the one-box scattering factor tends to one when the second
+rotation tends to one. The auxiliary normalization subtracts $e(z)$.
+Changing this last scalar has no effect on the normalized spectral current.
+
+\begin{proposition}\label{prop:dell-first-wilson}
+For two particles the elliptic line \eqref{eq:dell-elliptic-line-one},
+divided by its constant spectral mode, is the scalar KS spectral
+current of Proposition~\ref{prop:dell-laumon-first-position}
+modulo $p^2$, identically in $\omega$.
+\end{proposition}
+\begin{proof}
+Put $b=s_j/s_i$. At $z=1/(qs_i)$ the logarithmic residue of
+$e(uz)e(vz)/(e(qz)e(z))$ is
+\[
+ \frac{T(t)T(\beta)}{T(Q)T'(1)}
+ \frac{T(tb)T(\beta b)}{T(Qb)T(b)}=\rho_i
+\]
+by theta inversion. It cancels the pole of $-\rho_i L(qzs_i)$.
+At $z=1/s_i$ the prefactor $e(z)$ already removes the poles of
+the logarithmic derivatives. These and their period translates
+exhaust the possible poles of the section. Since $uv=q$ and
+$L(\omega b)=L(b)-1$, every term has the multiplier of $e(z)$.
+
+To determine the line in this two-dimensional space, evaluate the
+first variation at $z_0=1/s_2$. The ordinary box gives
+$\rho_2\, z_0\partial_z e(z_0)$. The auxiliary term divided by
+$z_0\partial_z e(z_0)$ is
+\[
+ \frac{T(u)T(v)T(ua)T(va)}
+      {T(q)T(qa)T'(1)T(a)}=-\rho_1,\qquad a=s_1/s_2.
+\]
+Thus the displaced zero is $zs_2=1+(\rho_1-\rho_2)p+O(p^2)$.
+In the notation of the preceding proof $\rho_1=AC B_2$ and
+$\rho_2=AC B_1$. This gives exactly $Z_*$. The other zero follows
+from the multiplier, and normalization by the constant mode fixes
+the remaining scalar.
+\end{proof}
+
+\subsection{The second and third windings}
+\label{sec:dell-verify-windings-two-three}
+% Original source fragment: sections/dell-second-winding-modular.tex
+\paragraph{The complete second winding.}
+\begin{theorem}\label{thm:dell-laumon-second-winding}
+For two particles at generic coupling and framing, in the normalization
+$\operatorname{CT}_y f=1$, the stationary full-flag genus and the
+residue wave \eqref{eq:dell-folded-residue-wave} agree modulo $p^3$.
+This holds identically in $\omega$ for every position mode.
+\end{theorem}
+
+\begin{proof}
+The finite order in the momentum parameter that suffices for this
+assertion comes from modularity. Write $J_m(Z)$ for
+\eqref{eq:dell-rank-two-root-recurrence} on the normalized geometric
+wave. It is a section of degree two in $Z$. Compare it with $J_0$
+by taking the coefficient of $p^2$ in
+\[
+ J_m(1)J_0(Q)-J_m(Q)J_0(1).
+\]
+Evaluation at $1,Q$ is an isomorphism on the two-dimensional space
+at generic parameters. Indeed a section with a zero at $1$ is a
+multiple of $T(Z)T(aZ)$, whose value at $Q$ is nonzero.
+The determinant is already zero modulo $p^2$ by
+Proposition~\ref{prop:dell-laumon-first-position}. Its $p^2$
+coefficient is identically zero for $m=0$ and for $m<-2$.
+For $m\ge3$ divide it by the nonzero one-row coefficient $c_m$
+and continue $x=Q^m$ as an independent variable. At this winding
+the shifted rows are all in the stable range for $m\ge3$.
+The four modes $-2,-1,1,2$ will use their actual partitions.
+
+Use the odd theta function $\vartheta_1(z\mid\tau)/\eta(\tau)^3$,
+where $\omega=e^{2\pi i\tau}$, in additive arguments with period one.
+It has modular weight $-1$, with trivial modular multiplier, and a
+simple zero at the origin with constant first derivative. Replacing
+the short theta by this normalization removes a common nonzero
+factor from the determinant. Indeed the exponential half-characters
+in each Euler product cancel its scalar mass per box. In
+$F_Z(x)=T(Zx)T(Za/x)$ their product is $Z\sqrt a$, independent
+of $x$.
+
+We explain the pole and modular-weight count in detail. Use additive
+coordinates for $(a,Q,\beta,x,\kappa)$, with $L,B,K$ the coordinates
+of $Q,\beta,\kappa$, respectively. An odd theta factor with integral
+argument vector $v$ and exponent $n$ contributes $nvv^{\mathsf T}$ to
+the matrix of its quadratic modular exponent. At winding $d$, before
+specializing $K=0$, every fixed-point summand divided by the one-row
+weight at finite rotation has weight zero and quadratic exponent
+\[
+                      4d B(B-L-K).
+\]
+In fact it has $4d$ more reciprocal tangent weights than the one row,
+and their product relative to that row is $Q^{-2d}\kappa^{-2d}$ by
+\eqref{eq:dell-period-tangent-det}. Replacing $T(M)$ by $T(\beta M)$
+adds $B^2+2B\log(M)/(2\pi i)$ to the exponent, where a lift with the
+specified weight exponents is used. Products in the division by the
+balanced series have the same weight and exponent. Thus the
+stationary limit of their sum inherits the law at $K=0$ by
+Proposition~\ref{prop:dell-stationary-elliptic-genus}. In the stable
+expression the same regularity holds for independent $x$. Indeed the
+negative Laurent coefficients in $K$ are elliptic functions of $x$
+(the exponent above is independent of $x$) and vanish on the infinite
+orbit $x=Q^m$, $m\ge3$. A meromorphic function on a compact elliptic
+curve with infinitely many zeros vanishes identically. This calculation
+before taking the limit accounts for the transformation of rotation
+derivatives in individual summands.
+
+Here are the finite data for the stationary determinant. Write its
+summands as products of theta factors, retaining each rotation
+exponent until the pole bound is taken. If $D$ is the number of
+theta factors in a common denominator, the cleared numerator has
+weight $w=-4-D$. The column $s$ is the sum of its degrees in the
+elliptic variables in an integral coordinate basis.
+\[
+\begin{array}{c|r|r|r|r|r}
+m &\text{summands}&D&w&s&\lfloor(w+s)/12\rfloor\\ \hline
+-2&2&0&-4&6&0\\
+-1&14&8&-12&28&1\\
+1&140&24&-28&85&4\\
+2&216&30&-34&143&9\\
+m\ge3&224&42&-46&138&7
+\end{array}
+\]
+We give the rules for reproducing the table so that the finite
+certificate does not rely on sampling values of $x$ or $\omega$.
+The two Nekrasov products encode a row interval by its first and
+last exponents. Subtract the intervals of the first row alone.
+In the stable calculation their endpoints have the form $i+jm$.
+Sorting endpoints at each fixed $j$ leaves finite products of
+$T(\beta a^i Q^l x^s\kappa^h)/T(a^i Q^l x^s\kappa^h)$.
+At $d=0,1,2$ there are respectively $1,4,14$ stable diagrams outside
+the long row. At finite $m$ keep only Young diagrams of the actual
+cyclic bidegree. To form the determinant multiply the two sums for
+$J_m,J_0$ with windings adding to two, using both orders of the
+spectral evaluations. In $J_m$ a position shift $j$ leaves winding
+$d=k-j(j-1)/2$ for its wave at $m-j$ when the current has winding $k$.
+The one-row quotients $c_{m-j}/c_m$ are finite products of the ratios
+$R$ above. For negative $m$ the two colors exchange and the winding
+decreases by $|m|$.
+
+In each resulting product write each theta argument as $v\cdot z+hK$,
+where $z$ consists of the other four variables. The sum of the signed
+outer products of the $v$ is the same for all terms of the determinant.
+This follows either by adding the exponent above and those of the two
+$F$ factors and one-row quotients, or by the finite enumeration. If
+the factors with $v=0$ give a pole of order $e$ in $K$, the constant
+coefficient requires at most $e$ derivatives of the remaining factors.
+Group $v$ and $-v$ by oddness. In each group start with the total
+signed multiplicity. If there is a rotating denominator, decrease
+this number by $e$. Otherwise decrease it by the smaller of $e$ and
+the total rotating numerator multiplicity. This gives a lower bound
+on the order remaining along that theta divisor by the product rule.
+A net positive order in $K$ contributes no constant coefficient.
+Taking the maximum required denominator multiplicity for each $v$
+over all products gives $D$. Add the outer product $vv^{\mathsf T}$
+for every clearing factor. For example the resulting matrix in the
+stable case in the indicated order $(a,Q,\beta,x)$ is
+\[
+ \begin{pmatrix}
+ 29&4&5&-13\\ 4&71&3&-7\\5&3&16&-8\\-13&-7&-8&24
+ \end{pmatrix}.
+\]
+Adding the fourth basis vector to the first gives trace $138$.
+The ancillary calculation implements these rules with integer
+multiplicities and checks the regulated quadratic exponents as well.
+
+For completeness, the last column is a valence bound for the full
+modular group. A nonzero cleared numerator has a nonzero Taylor
+coefficient at the origin of total order at most $s$. To see this,
+successively take the first nonidentically zero derivative in each
+elliptic variable while the other variables are free. A nonzero
+section on an elliptic fiber has at most its degree of vanishing.
+The first such derivative along the zero slice again has the restricted
+elliptic multiplier, since the lower derivatives vanish.
+Thus the least total Taylor order $l$ satisfies $l\le s$.
+At that least order the quadratic exponential in the modular
+transformation contributes no lower Taylor coefficients. Each
+coefficient of order $l$ is an ordinary modular form of weight $w+l$.
+It is holomorphic at the cusp. Indeed on small product contours
+around the origin chosen to avoid all the finitely many trigonometric
+denominator divisors, the normalized theta products and the required
+Laurent coefficients in $K$ have expansions in nonnegative powers
+of $\omega$. Such contours can be chosen with successively smaller
+radii so the first nonzero coordinate in each linear form dominates.
+Cauchy's formula gives the same cusp bound for the Taylor
+coefficients. If the Fourier coefficients vanish up to and including
+$\lfloor(w+s)/12\rfloor$, division by the corresponding power
+$\Delta^{\lfloor(w+s)/12\rfloor+1}$ of the discriminant would give
+a holomorphic modular form of negative weight. Hence the numerator
+vanishes identically.
+
+The independent Fourier calculation in the ancillary files checks
+the normalized pencil through $\omega^9$ over
+$\mathbb Q(a,Q,t,x)$, for the indeterminate stable mode and separately
+at each boundary mode. More explicitly, after removing the value
+of each Euler ratio at $\omega=0$, its logarithmic coefficient is
+\[
+ [\omega^n]\log\frac{T(\beta M)(1-M)}{T(M)(1-\beta M)}
+ =\sum_{d\mid n}\frac{1-\beta^d}{d}
+                      (M^d-\beta^{-d}M^{-d}).
+\]
+The calculation uses this finite sum and its rotation derivatives,
+the exact stationary constant-term division, and the Fourier modes
+of the KS pencil to the same order. The coefficients of
+$D_1 f-E D_0 f$ at $p^0,p^1,p^2$ vanish through $\omega^9$, with
+$E$ fixed by the constant position mode. The central shift then
+determines the whole current, so the same coefficients of the
+displayed determinant vanish. The valence bound proves the exact
+identity in every mode. The uniqueness in
+Proposition~\ref{prop:dell-unique-chamber} and
+the construction in Proposition~\ref{prop:dell-folded-wilson} give the
+claimed agreement with the residue wave.
+\end{proof}
+% Original source fragment: sections/dell-winding-two-residues.tex
+\paragraph{The second and third position windings at generic coupling.}
+\begin{proposition}\label{prop:dell-winding-two-residues}
+For two particles at generic $Q,t,s_1/s_2$ the stationary full-flag
+genus and the residue wave of \eqref{eq:dell-folded-residue-wave},
+both normalized by $\operatorname{CT}_y f=1$, agree modulo $p^4$
+in every relative position mode. The assertion is an identity in the
+momentum elliptic parameter.
+\end{proposition}
+
+\begin{proof}
+We test \eqref{eq:dell-winding-determinant} on the geometric coefficients
+\(f_m=[y^m]f\), using \(F=F_1\) and \(d_j=j(j-1)/2\) as in
+Section~\ref{sec:dell-rank-two-spectral-pencil}.
+The formal chamber recursion in Proposition~\ref{prop:dell-unique-chamber}
+then identifies both the energy and the geometric wave with those of
+Proposition~\ref{prop:dell-folded-wilson} through the indicated order.
+
+We give the details of the exact rational certificate at $k=2$,
+then record the changes at $k=3$.
+For this proof put $H(v)=\beta^{-1/2}T(\beta v)/T(v)$, so that
+$H(v)H(1/(\beta v))=1$. All square roots cancel.
+In the long-row calculation of Theorem~\ref{thm:ers-laumon-rank-two}
+replace every rational Euler factor, including its scalar per tangent
+weight, by $H(v)$. There are fourteen tails at winding two. To
+enumerate them, write the two partitions as $((m+b,\lambda),\mu)$.
+Count all $0\le b\le k$ and all tails and second partitions with
+$|\lambda|+|\mu|=2k-b$, requiring that the even rows of the first
+partition and the odd rows of the second have total length $k$.
+For a finite shorter row one must also impose $m+b\ge\lambda_1$.
+The raw weight divided by the long-row weight is read from the same
+Nekrasov product by subtracting the two endpoint lists. Explicitly, for
+a row of length $L$, next row $L'$, and partner length $M$, the
+two products use half-open intervals $[L'-M,L-M)$ and $[M-L,M-L')$
+of powers of $Q$, with the partner congruences in
+\cite[Definition~1.1]{QEllShiraishi}. Each endpoint is affine in $m$.
+After the long-row division, intervals with the same slope cancel
+except for finitely many factors. With $x=Q^m$, these factors have
+arguments $a^i Q^h\beta^b x^s\kappa^v$.
+
+Write $B_{m,d}$ for the raw coefficient so divided at winding $d$,
+and $G_{m,d}$ for the corresponding coefficient after position-constant
+division, both at finite $\kappa$. The subtraction in degree two is
+\[
+ G_{m,2}=B_{m,2}-B_{0,2}
+                   -B_{0,1}(B_{m,1}-B_{0,1}).
+\]
+Only the stationary value is needed. Consecutive stationary one-row
+weights have ratio $H(1/x)H(a/x)$. Divide
+\eqref{eq:dell-winding-determinant} by $c_m F(x)$ for positive $m$.
+Every kernel ratio in the result is again a Laurent monomial in $H$.
+In fact, with $[H(v)]_n=\prod_{i=0}^{n-1} H(\beta^i v)$ and the
+reciprocal-product convention for negative $n$, one has
+\[
+ \frac{\Delta(x\beta^{-j},\beta^{-l})}{F(x)}
+    =[H(x)]_{l-j}\,[H(a/x)]_{j+l}.
+\]
+The stationary values of the consecutive one-row ratios can be used
+before taking the rest of the limit, since each normalized $G_{m,d}$
+is regular. Combine equal monomials using the inversion identity.
+The stable determinant has 114 terms before extraction of the
+stationary coefficient. Each has zero total exponent of $x$ and of
+$a$ in its $H$ arguments, counted with multiplicities. Thus both
+variables are elliptic. The possible poles in either variable follow
+from the arguments equal to $1$ or $\beta^{-1}$ modulo the period.
+The variable $x$ enters with slope $0,1$ or $-1$. After setting
+$x$ equal to a pole, the same slope bound holds for $a$.
+
+For clarity we give the principal-part reduction and the field of
+the calculation. At a proposed pole $x_0$ set
+$x=x_0 e^\delta$, $\kappa=e^{c\delta}$. For each Laurent monomial,
+expand in $\delta$ with coefficients rational in $c$, and take the
+constant term at $c=0$ in each coefficient. This gives the Laurent
+coefficients in $\delta$ of the stationary finite part: under the
+substitution a term $(\log\kappa)^i\delta^j$ has bidegree
+$(i,i+j)$ in $(c,\delta)$. Equivalently this is the expansion in
+the region $|\log\kappa|\ll|\delta|$. A factor through the simple
+pole of $H$ contributes its leading factor
+$\bigl((s+vc)\delta\bigr)^{-1}$ times a Taylor series. Units are
+expanded by the ordinary binomial formula, keeping all terms capable
+of contributing to the requested exponent. The coefficients in this
+calculation are Taylor coefficients of $H$ in the logarithmic
+coordinate at the remaining
+monomials. There are 21 candidate $x$-poles. All double poles cancel.
+Only the simple coefficients at the following six points require
+identities among the theta values:
+\[
+ \begin{array}{c|ccc}
+ x_0 & Q^{-1} & \beta & Q\beta \\ \hline
+ \text{number of terms} & 12 & 18 & 8
+ \end{array}
+ \qquad
+ \begin{array}{c|ccc}
+ x_0 & a/Q & a\beta & aQ\beta \\ \hline
+ \text{number of terms} & 12 & 18 & 8 .
+ \end{array}
+\]
+For each remaining coefficient take its principal parts in $a$ and
+its constant Laurent coefficient at $a=1$. Repeat for the constant
+Laurent coefficient of the original expression at $x=Q$. These tests
+suffice by ellipticity, including when the chosen point for a
+constant coefficient is initially a candidate pole. Each test now
+involves only $Q$ and $\beta$ as elliptic points.
+
+These last tests take place over a rational function field. Write
+$B=\log\beta$, work in the additive coordinate $z=\log v$,
+put $C=\operatorname{Res}_{z=0}H(e^z)\,dz$ and
+$K(z)=H(e^z)/C$. Use $X(z)=\wp(z)-\wp(B)$, $Y(z)=\wp'(z)$.
+In these coordinates the curve and its two marked points are
+\[
+ \begin{gathered}
+ Y^2=4X^3+D X^2+E X+Y_B^2,\qquad
+ E=(Y_Q^2-Y_B^2-4d^3-Dd^2)/d,\\
+ B=(0,Y_B),\qquad \log Q=(d,Y_Q).
+ \end{gathered}
+\]
+This is a translated Weierstrass cubic, with its invariant differential
+$dX/Y$. At generic $d\ne0$ the two marked points determine $E$ as
+shown. Conversely any smooth cubic in this form determines the original
+short coordinates by $\wp=X+D/12$. Thus the four free parameters
+$d,Y_B,Y_Q,D$ cover the generic data, including the choice of
+differential. Write $s(z,w)=(Y(z)-Y(w))/(2(X(z)-X(w)))$ with the
+tangent value at coincident points. The identities used for
+evaluation are
+\begin{align*}
+ \frac{K(z)K(w)}{K(z+w)}
+      &=-s(z,w)-s(z+w,B), &
+ \partial_z\log K(z)&=\lambda+s(z,B),\\
+ K(z)K(-z)&=\wp(B)-\wp(z), &
+ K(B)&=-C^2Y_B .
+\end{align*}
+Here $\lambda$ is the constant term of $K(z)$ at zero. For the
+first equality the left side is elliptic in $z$, with poles at zero
+and $-w-B$. Comparison of residues and the zero at $z=-B$ gives
+$\zeta(z)+\zeta(w)+\zeta(B)-\zeta(z+w+B)$.
+The addition law for $\zeta$ gives the displayed slopes. The same
+comparison for the logarithmic derivative and for $K(z)K(-z)$
+gives the next two identities. Letting $z\to B$ in the latter and
+using $H(e^v)H(e^{-B-v})=1$ yields the last identity. Higher jets
+follow by differentiation using $X'=Y$, $Y'=6X^2+DX+E/2$.
+For a multiple $i\log Q+jB$, its value of $H$ has the common
+monomial factor $K(\log Q)^i C^{1+2j}$ times a rational function
+of the four curve parameters. The normalized jets add only
+$\lambda$. At a trivial argument one uses the jets of $zK(z)$
+instead. Each sum is homogeneous in the two common scalar factors,
+as checked before setting them to one.
+
+The ancillary calculation combines the resulting fractions in
+$\mathbb Q(d,Y_B,Y_Q,D,\lambda)$. Every remaining principal part
+and each required constant term have zero numerator. For $m=1,2$
+the actual diagrams give respectively 83 and 102 determinant terms
+before stationary extraction. There is a short independent check of
+these boundary contributions. Compute the stationary coefficient with
+the actual diagrams at fixed $m$. Compare it with the constant Laurent
+coefficient of the stationary long-row expression at $x=Q^m$.
+After combining identical jets, the two lists agree term by term,
+with 96 and 134 terms, respectively. Since the long-row expression
+vanishes identically in $x$, both boundary values vanish.
+
+At $k=3$ the stationary coefficient now uses the subtraction
+\[
+ G_{m,3}=B_{m,3}-B_{0,3}-B_{0,1}G_{m,2}-B_{0,2}G_{m,1}.
+\]
+The same enumeration gives 40 tails, 758 determinant terms and 27
+candidate $x$-poles. All principal parts vanish, as does the constant
+term at $x=Q$, by the same rational function calculation. For
+$m=1,2,3$ the actual determinants have respectively 497, 658 and 752
+terms before stationary extraction. The comparison with the constant
+Laurent coefficient at $x=Q^m$ again gives identical lists of jets, of
+lengths 859, 1268 and 1486. This boundary comparison uses the finite
+diagrams independently and does not interchange the two limits.
+
+At winding $k$ the mode $m\ge k+1$ is already in the long-row range
+for every shifted term. Indeed the winding available for mode $m-j$
+is at most $k-d_j$, and $j-d_j\le1$. The mode $m=0$ gives the
+determinant of a column with itself.
+
+For the negative modes, rotation of the two colors in the geometric
+sum gives $f(p/y;a)=f(y;a^{-1})$ before and after position-constant
+division. Write $J_m(Z;a)$ for the cleared current. The exchange of
+framings has the exact form
+\[
+                   J_{-n}(Z;a)=p^n J_n(aZ;a^{-1}).
+\]
+Indeed in \eqref{eq:dell-rank-two-root-recurrence} change $j$ to $-j$,
+use $d_j+j=d_{-j}$, and observe that
+$F_Z(X;a)=F_{aZ}(1/X;a^{-1})$. The mode-zero current transforms
+with the same spectral rescaling and no power of $p$. Thus at winding two, $m=-1,-2$ reduce respectively
+to first winding and to the vacuum in the exchanged frame. At winding
+three, $m=-1,-2,-3$ reduce to winding two, winding one and the vacuum.
+The ancillary calculation also checks each of these negative modes
+directly with the actual diagrams. For $m<-k$ the coefficient
+vanishes by the chamber support. No expansion in $\omega$ enters the
+certificate.
+\end{proof}
+
+For a winding induction this gives a finite calculation once the
+lower coefficients are known. One must cancel the principal parts and
+one constant of the new long-row determinant, and identify the $k$
+positive boundary values. The color exchange takes care of the negative
+boundary. These finite calculations independently check the uniform
+result of Theorem~\ref{thm:dell-rank-two-laumon}.
+
+\subsection{The fourth winding and the next spectral coefficient}
+\label{sec:dell-verify-winding-four}
+% Original source fragment: sections/dell-winding-induction.tex
+\paragraph{Induction on the position winding.}
+\begin{proposition}\label{prop:dell-winding-jacobi-test}
+Suppose that the two normalized waves agree modulo $p^k$, with $k\ge1$.
+Agreement modulo $p^{k+1}$ is equivalent to finitely many rational-function
+identities at generic $a,Q,t$. The number of position modes to consider
+is at most $k+1$, counting the stable formula in the independent variable
+$x$ once and using exchange of framings for the negative modes. A bound on the required order in $\omega$ for each test can be
+computed from the fixed-point weights at windings at most $k$.
+\end{proposition}
+\begin{proof}
+With $J_m$ as in Theorem~\ref{thm:dell-laumon-second-winding}, the condition
+at the next winding is
+\begin{equation}\label{eq:dell-winding-evaluation}
+ [p^k]\bigl(J_m(1)J_0(Q)-J_m(Q)J_0(1)\bigr)=0 .
+\end{equation}
+Indeed $J_0(Q)$ has nonzero vacuum value. The induction hypothesis
+and evaluation at $1,Q$ show that these equalities put every current
+coefficient on the line spanned by $J_0$ modulo $p^{k+1}$. This gives the
+pencil equation. Its normalized chamber solution and energy are unique
+to that order by Proposition~\ref{prop:dell-unique-chamber}.
+The reverse implication follows by applying the current to the residue wave.
+
+Write $T_j=j(j-1)/2$. A contribution from $J_m$ uses a wave
+coefficient $[p^d y^{m-j}]f$ with $d+T_j\le k$. Since
+$[p^d y^n]f=0$ for $n<-d$ and $T_j+j\ge0$, the determinant is zero
+for $m<-k$. The zero mode vanishes by antisymmetry. For
+$m\ge k+1$ one has $m-j\ge d$, since $j-T_j\le1$. Thus the
+positive-mode partitions all have the stable list of tails. To see why
+the length of the row can be eliminated, the bidegree of a raw diagram
+at mode $n=m-j$ and winding $d$ is $(n+d,d)$. The first row of the first
+partition has length at least $n$ and all the remaining rows across the two partitions together
+contain at most $2d$ boxes, by pairing each later row of the first color
+with its preceding row of the second color in the cyclic count.
+More explicitly, the first self-pair and the equal-row terms
+of the ordered framing pair supply
+\[
+ \prod_{i=1}^{n-d} h(Q^{-i})\,h(aQ^{-i}/\kappa).
+\]
+For the second string the row intervals are
+$[\mu_r-\lambda_r,\mu_r-\lambda_{r+1})$ for the two partitions
+$\lambda,\mu$. Their successive starts are at most the preceding
+right endpoints, the first start is at most $-(n-d)$, and the last
+right endpoint is nonnegative. The factor at length $n-d$ therefore
+divides the raw one-row strings at finite rotation.
+Its length differs from $m$ by $j+d$, bounded in terms of $k$.
+What remains has endpoints of the form $h$ or $m+h$, with $h$
+in a finite set depending on $k$. Ratios of one-row factors at
+$m-j$ and $m$ are finite products by the formula for $R$ in
+Section~\ref{sec:dell-first-position-winding}. Thus, after division by
+$c_m$, the stable determinant is a finite meromorphic theta expression
+in $x=Q^m$. The other modes, $-k,\ldots,-1,1,\ldots,k$, use their
+actual diagrams if tested directly. For $m=-n<0$ the exchange
+formula in Proposition~\ref{prop:dell-winding-two-residues}
+reduces the determinant to winding $k-n$ in the exchanged frame.
+The induction hypothesis already puts all its current coefficients on
+the same line, including at the two rescaled spectral arguments.
+Thus only the $k$ positive short rows and the stable expression
+require new identities.
+
+We record why the modular argument has the same hypotheses at every
+step. Let $A,L,B$ be additive coordinates for $a,Q,\beta$. For a wave
+coefficient of mode $n$ and winding $d$, put $S=n+2d$. Its stationary
+quadratic modular exponent is
+\[
+  2S B^2+2B\bigl(nA-(S+n^2)L\bigr).
+\]
+This follows from \eqref{eq:dell-period-tangent-det} and the $2S$ Euler
+ratios. Before the stationary limit there is the additional term
+$-2SBK$, with $K$ the additive coordinate of $\kappa$. This law
+respects division by the balanced series because its mode is zero.
+The stationary sum is regular by
+Proposition~\ref{prop:dell-stationary-elliptic-genus}. Upon removal of the
+one-row weight, regularity for independent $x$ follows by the orbit
+argument of Theorem~\ref{thm:dell-laumon-second-winding}.
+
+Let $z$ be the additive coordinate of the spectral argument $Z$ in
+$F_Z$. A term of $[p^h]J_m(Z)$ adds
+\[
+ (z+mL-jB)^2+(z+A-mL+jB)^2
+\]
+to the wave exponent evaluated at $n=m-j$ and $d=h-T_j$.
+Substitution cancels every occurrence of $j$. The result is linear
+in $h$ with coefficient $4B(B-L)$, and its $z$-dependent part is
+$2z^2+2zA$, independent of $m$. Consequently both products in
+\eqref{eq:dell-winding-evaluation} have the same index and weight.
+This computation also applies to the stable expression after division
+by $c_m$: for every integral $m$ in the stable range it gives the
+same index for each summand, and the endpoint exponent vectors
+specialize by the integral substitution $\log(x)=m\log(Q)$. Equality
+for infinitely many $m$ gives equality of the quadratic exponents
+with $x$ independent. The signs of the elliptic multipliers agree
+as well, since $v_i^2\equiv v_i\bmod 2$ for each integral argument vector.
+
+There are now only finitely many theta denominators and finitely many
+rotation derivatives in each test. Clear them by the divisor rule in
+Theorem~\ref{thm:dell-laumon-second-winding}. If $D$ is the number of
+clearing factors and $s$ the sum of the fiber degrees in an integral
+basis, the cleared form has weight $-4-D$. The Taylor and valence
+argument shows that checking through
+$\lfloor(s-4-D)/12\rfloor$ in $\omega$ suffices. A negative bound
+forces vanishing without a coefficient check. Each required coefficient
+is rational in the multiplicative variables, as follows from the
+theta product at $\omega=0$. This proves the finite criterion.
+\end{proof}
+
+For example, at $k=3$ the bounds given by this procedure, in the order
+$m=-3,-2,-1,1,2,3$ and the stable range $m\ge4$, are
+\[
+                   0,\quad 2,\quad 4,\quad 12,\quad 20,\quad 32,\quad 21 .
+\]
+Proposition~\ref{prop:dell-winding-two-residues} verifies this winding
+by principal parts on the elliptic curve, without computing that
+Fourier series. 
+At $k=4$ one can already eliminate every short row. For $m=1,2,3,4$
+the stationary determinant from the actual diagrams agrees, as a sum
+of formal theta derivatives, with the constant Laurent coefficient of
+the stable determinant at $x=Q^m$. The respective numbers of distinct
+monomials after combining equal terms are
+\[
+                    6722,\qquad 10553,\qquad 12855,\qquad 13357 .
+\]
+These comparisons use the two independent endpoint enumerations of
+Proposition~\ref{prop:dell-winding-two-residues} and are reproduced in
+the ancillary files. The negative rows follow from the framing exchange.
+Consequently the fourth winding is equivalent to the vanishing of
+one meromorphic expression in the independent variable $x$. Before
+stationary extraction it has $4290$ terms and $38$ candidate
+$x$-poles in the elliptic proof. Alternatively the modular criterion
+for this stable expression requires coefficients only through
+$\omega^{48}$. The framing exchange and the reflection of the current below prove its
+vanishing in \eqref{eq:dell-fourth-winding-agreement}.
+The induction hypothesis
+fixes the lower-winding terms of \eqref{eq:dell-winding-evaluation}.
+The normalized full-flag sum still contributes new partitions at
+winding $k$. Theorem~\ref{thm:dell-rank-two-laumon} supplies the uniform input
+through the fixed-row identities at integer coupling and interpolation.
+The present criterion also gives a separate calculation at any one winding.
+
+One can see exactly where the lower-winding information stops. Add
+$p^k y$ to the normalized wave while keeping its lower coefficients.
+At winding $k$ the resulting change in $J_1(Z)$ is $F_Z(Q)$,
+whereas $J_0(Z)$ is unchanged to this order. The change in
+\eqref{eq:dell-winding-evaluation} at $m=1$ is therefore
+\[
+               F_1(Q)F_Q(1)-F_Q(Q)F_1(1)=F_1(Q)F_Q(1)\ne0
+\]
+at generic parameters. Here $[p^0]J_0(Z)=F_Z(1)$ and $T(1)=0$.
+Thus constancy of the spectral line through the preceding winding
+cannot force its extension. The new input has to come from the
+fixed-point weights.
+% Original source fragment: sections/dell-winding-framing-symmetry.tex
+\paragraph{Exchanging the framings in the stable determinant.}
+Keep $Q,a,\beta$ generic. At each winding continue the long row using
+$x=Q^m$, as in \eqref{eq:dell-winding-determinant}. Write
+$H(x;a,\kappa)$ for the raw series divided by the raw one-row
+coefficient $c_m(\kappa)$. Denote its position-constant normalization
+by $g(x;a,\kappa)=H(x;a,\kappa)/B_0(a,\kappa)$, where
+$B_0(a,\kappa)$ is the raw series at mode zero. All three series have
+constant coefficient one in $p$. The exchange of the two partitions
+below and beside the long row gives
+\begin{equation}\label{eq:dell-winding-raw-framing}
+ H(x;a,\kappa)=H(\kappa x/a;\kappa^2/a,\kappa).
+\end{equation}
+Indeed, the character calculation for
+\eqref{eq:ers-laumon-pure-framing} identifies the two relative
+tangent characters before applying any Euler class. In its notation
+the exchange interchanges the short partitions and the framing
+characters $U,V$, fixes $S$, and adds $(V-U)/(1-Q)$ to both $W$
+and its one-row reference. Subtracting the reference tangent character
+removes the common change. Applying
+$M\mapsto\Theta_\omega(\beta M)/\Theta_\omega(M)$ multiplicatively
+to the resulting finite virtual character proves
+\eqref{eq:dell-winding-raw-framing}. The relative box scalar at
+winding $d$ is $\beta^{-2d}$ on both sides.
+
+Let $g(x;a)$ denote the stationary value and put
+\[
+ b(a,p)=\lim_{\kappa\to1}
+              \frac{B_0(\kappa^2/a,\kappa)}{B_0(a,\kappa)} .
+\]
+This quotient has a coefficientwise limit. By
+\eqref{eq:dell-winding-raw-framing} it is the ratio of
+$g(x;a,\kappa)$ to $g(\kappa x/a;\kappa^2/a,\kappa)$. At generic
+independent $x,a$ both are regular in $\log\kappa$ by the long-row
+regularity argument in Theorem~\ref{thm:dell-laumon-second-winding}
+and Proposition~\ref{prop:dell-winding-jacobi-test}. Substitution of
+the shifted $x,a$ preserves regularity there. In particular
+$b(a,0)=1$, and
+\begin{equation}\label{eq:dell-winding-stationary-framing}
+              g(x;a)=b(a,p)g(x/a;a^{-1}).
+\end{equation}
+
+Write $\mathcal R(x;a,p)$ for the stable series on the left of
+\eqref{eq:dell-winding-determinant}, before extracting $[p^k]$
+and after dividing by $c_m F(x)$. Then
+\begin{equation}\label{eq:dell-winding-residual-framing}
+             \mathcal R(x;a,p)=b(a,p)\mathcal R(x/a;a^{-1},p).
+\end{equation}
+To see this, the successive one-row ratios in $c_{m-j}/c_m$ are
+unchanged by $(x,a)\mapsto(x/a,a^{-1})$, since this interchanges the
+two factors $h(1/x)$ and $h(a/x)$. Use
+\eqref{eq:dell-winding-stationary-framing} at each $Q^{-j}x$.
+For clarity, put the framing in the subscript of the determinant
+kernel and of $F$. Theta inversion gives
+\[
+ \Delta_{a^{-1}}(X/a,1/Y)=a^{-1}\Delta_a(X,Y),\qquad
+ F_{a^{-1}}(x/a)=a^{-1}F_a(x).
+\]
+In the mode-zero factor exchange $l$ with $-l$. The extra power
+$p^l$ from $d_{-l}=d_l+l$ cancels against
+$f_l(a^{-1})=p^{-l}f_{-l}(a)$. These identities give
+\eqref{eq:dell-winding-residual-framing} coefficientwise.
+
+If the determinant vanishes through winding $k-1$, its coefficient
+at winding $k$ is therefore invariant under
+$(x,a)\mapsto(x/a,a^{-1})$. A possible pole at $x=c$ pairs with
+one at $x=ac$ for the exchanged framing. At winding four the
+candidate list in the ancillary files contains 18 points $c=Q^h\beta^b$
+and 20 points $ac$. The latter list has two entries with no partner,
+$a\beta/Q^2$ and $a\beta/Q$, so they are regular. The other 36
+points give at most 18 principal parts to check.
+
+\paragraph{Why vanishing of the principal parts suffices.}
+Suppose that the stable determinant vanishes through winding $k-1$.
+At winding $k$ its principal parts determine it uniquely. To see this,
+let $Z_*$ be the zero near $1$ of the geometric section $J_0(Z)$.
+It exists formally since the vacuum section $F_Z(1)$ has a simple
+zero there. The two linear functionals on the space of spectral
+sections given by taking the determinant with $J_0$ and by evaluation
+at $Z_*$ have the same one-dimensional kernel. Their ratio is a
+position-independent unit, as can already be seen at $p=0$ from
+$\Delta_a(X,1)=F_a(X)$. Thus one can use the evaluated stable
+current in place of $\mathcal R$,
+\begin{equation}\label{eq:dell-winding-evaluated-stable}
+ L[g](x)=\sum_{j\in\mathbb Z}(-1)^j p^{d_j}
+   \frac{F_{Z_*}(x\beta^{-j})}{F(x)}
+   \frac{c_{m-j}}{c_m}\,g(x/Q^j;a),\qquad x=Q^m .
+\end{equation}
+The consecutive one-row ratios give the indicated quotient as a
+meromorphic expression at independent $x$. The coefficients of $g$
+are meromorphic elliptic functions of $x$ by the multiplier
+calculation for the relative tangent character. The same holds in
+\eqref{eq:dell-winding-evaluated-stable}: the multiplier of the theta
+quotient is canceled by that of the one-row quotient.
+
+Put $\iota x=a\beta/x$ and $\sigma x=a\beta/(Qx)$. Replacing $j$
+by $1-j$ leaves $d_j$ unchanged, reverses the sign and exchanges
+the two factors in $F_{Z_*}$. In detail, writing
+$r(x)=F(x/\beta)/F(x)$ and $s_j(x)=c_{m-j}/c_m$, we have
+$r(\iota x)=1/r(x)$ and $s_{j+1}(x)=s_j(x)/r(x/Q^j)$. They imply
+\[
+ \frac{s_{1-j}(\iota x)}{F(\iota x)}=\frac{s_j(x)}{F(x)}.
+\]
+For $j=0$ this is $F(\iota x)=F(x/\beta)$, and the recursion gives
+it in both directions. Since $Q^{j-1}\iota x=\sigma(x/Q^j)$,
+\begin{equation}\label{eq:dell-winding-current-reflection}
+ L[g](\iota x)=-L[g\circ\sigma](x),\qquad
+ L\big|_{p=0}[h](x)=h(x)-h(x/Q).
+\end{equation}
+Here the same $Z_*$ is used on both sides.
+
+Write $h_d(x)=[p^d](g(x;a)-g(\sigma x;a))$. The constant term is
+$h_0=0$. Inductively, at each $d<k$ the vanishing of $[p^d]L[g]$
+and \eqref{eq:dell-winding-current-reflection} give
+$h_d(x)-h_d(x/Q)=0$. Translation by the generic point $Q$ of the
+momentum elliptic curve has infinite order. Its invariant meromorphic
+functions are constant, and $h_d(\sigma x)=-h_d(x)$ forces $h_d=0$.
+Now suppose the principal parts vanish at winding $k$. Then
+$[p^k]L[g](x)$ is a constant $C$ on that elliptic curve and
+\eqref{eq:dell-winding-current-reflection} gives
+\[
+                      2C=h_k(x)-h_k(x/Q).
+\]
+The pole set of a meromorphic function with constant translation
+difference is invariant under translation. Its finiteness forces it
+to be empty here. Thus $h_k$ is constant and $C=0$. This removes
+the constant-value check at every winding, including the fourth.
+
+More generally, put $r_k(x)=[p^k]L[g](x)$. The same proof gives
+\begin{equation}\label{eq:dell-winding-orbit-difference}
+ r_k(x)+r_k(a\beta/x)=h_k(x)-h_k(x/Q).
+\end{equation}
+On any orbit of translation by $Q$, the right side either has no
+poles or has poles at two or more distinct points. Indeed, the
+finite set of poles of $h_k$ on a nonempty orbit has a first and a
+last translate relative to a chosen base point. At the first
+translate only $h_k(x)$ has a pole, and one step beyond the last
+only $h_k(x/Q)$ has a pole. This argument applies to every pole order.
+
+\paragraph{The fourth winding at generic coupling.}
+For two particles the stationary Laumon wave and the residue wave
+satisfy
+\begin{equation}\label{eq:dell-fourth-winding-agreement}
+ f_{\rm Laumon}(y,p)=f_{\rm residue}(y,p)\pmod {p^5},
+ \qquad \operatorname{CT}_y f_{\rm Laumon}
+       =\operatorname{CT}_y f_{\rm residue}=1 .
+\end{equation}
+The identity holds in every position mode, to all orders in $\omega$,
+at generic framing and coupling.
+
+Here is the principal-part calculation. The lower windings agree by
+Proposition~\ref{prop:dell-winding-two-residues}. The 18 unshifted
+candidates $x=Q^h\beta^b$ at winding four are given by
+\[
+ \begin{array}{c|c}
+ b & h \\ \hline
+ 0 & -4,-3,\ldots,4\\
+ 1 & 0,1,2,3,4\\
+ -2,-1,2,3 & 0 .
+ \end{array}
+\]
+At the 17 entries other than $(b,h)=(1,0)$ the principal parts vanish
+by the rational calculation of Proposition~\ref{prop:dell-winding-two-residues},
+applied at winding four in the ancillary files. Specifically, at each
+listed point retain all negative Laurent coefficients in the additive
+position coordinate after stationary extraction. At eleven points the
+jets cancel on collecting identical terms. The remaining six points
+$Q^{-3},Q^{-2},Q^{-1},Q\beta,Q^2\beta,Q^3\beta$ have only simple
+coefficients, with $14,136,875,890,123,10$ terms, respectively.
+Test each coefficient by its principal parts in the framing and its
+constant Laurent coefficient at $a=1$, using the generic
+Weierstrass cubic of that proposition. Each resulting
+numerator vanishes in the rational function field. By
+\eqref{eq:dell-winding-residual-framing} the possible poles of $r_4$
+are now confined to $\beta,a\beta$. The left side of
+\eqref{eq:dell-winding-orbit-difference} can then have poles only at
+$\beta,a\beta,a,1$. These four points lie on distinct
+$Q$-orbits for generic parameters. The orbit argument rules out
+all four. In particular $r_4(a\beta/x)$ is regular at
+$x=\beta,a\beta$, so $r_4(x)$ is regular there as well. The
+constant-value argument now gives $r_4=0$. The four positive short
+rows agree with the stable finite parts by the comparison following
+Proposition~\ref{prop:dell-winding-jacobi-test}. The negative rows
+follow from exchange of colors, and the mode-zero determinant
+vanishes identically. Chamber uniqueness gives
+\eqref{eq:dell-fourth-winding-agreement}.
+
+\paragraph{The spectral coefficient one winding further.}
+For either position-constant-normalized wave, pairing $j=n$ with
+$j=-n$ in the zero mode of \eqref{eq:dell-rank-two-root-recurrence}
+gives the exact section
+\begin{equation}\label{eq:dell-winding-paired-zero}
+ J_0(Z;a)=F_Z(1)+\sum_{n\ge1}(-1)^n p^{n(n+1)/2}
+  \bigl(F_Z(\beta^n)f_n(a)+F_Z(\beta^{-n})f_n(a^{-1})\bigr).
+\end{equation}
+Here $f_n(a)=[y^n]f(y,p;a)$. For the Laumon wave the exchange
+$f_{-n}(a)=p^n f_n(a^{-1})$ rotates the two colors. For the
+particle wave the same substitution $y\mapsto p/y$ exchanges the two
+framings in the cleared current with $Z\mapsto aZ$. It preserves
+the chamber and the normalization, so uniqueness in
+Proposition~\ref{prop:dell-unique-chamber} gives the exchange.
+Thus $[p^k]J_0$ for $k\ge1$ uses the waves in both frames only
+through $p^{k-1}$. By \eqref{eq:dell-fourth-winding-agreement}
+the two zero-mode sections agree modulo $p^6$, identically in
+$\omega$. Their quotients by their own constant spectral coefficients
+agree to the same order since $[z^0]F_Z(1)$ is a unit at
+$\omega=0$. This identifies the scalar candidate extracted from the
+Laumon series through the fifth winding. Theorem~\ref{thm:dell-rank-two-laumon} identifies the full waves in
+every mode and winding by a separate argument.
+
+\subsection{The first coefficient above the integer-coupling support boundary}
+\label{sec:dell-verify-support-boundary}
+% Original source fragment: sections/dell-integer-first-layer.tex
+\paragraph{The first coefficient above the support boundary at \(t=Q^{-1}\).}
+\begin{proposition}\label{prop:dell-integer-first-layer}
+At \(t=Q^{-1}\), put \(T_m=m(m-1)/2\) and write \(\mu(p)\) for the
+multiplier in the particle wave \(f^{\rm part}_m=p^{T_m}\mu(p)^m\).
+For every \(m\in\mathbb Z\), the position-constant-normalized stationary
+Laumon coefficient satisfies
+\[
+ f_m=p^{T_m}\mu(0)^m
+ \left(1+m\frac{[p]\mu(p)}{\mu(0)}p+O(p^2)\right).
+\]
+The equality holds identically in \(\omega\) at generic \(a,Q\).
+\end{proposition}
+\begin{proof}
+Take \(m\ge1\). At the minimum winding \(T_m\) the columns of the first
+partition have heights \(1,3,\ldots,2m-1\), and the second partition
+is empty. At winding \(T_m+1\) there are exactly three possibilities.
+One can raise the tallest column by two, or insert one column of height
+two in either partition. Indeed the odd-column occupations at the minimum
+fill the consecutive levels \(j<m\) relative to the vacuum at \(j<0\).
+The unique change of these occupations of cost one at fixed charge moves
+the last occupied level up by one. An even column of cost one has height two.
+
+Set \(R=\kappa^2\), \(V=a/\kappa\), \(A=VR^{1-m}\), and
+\[
+ H(v)=Q^{-1}\frac{\Theta_\omega(Q^2v)}{\Theta_\omega(v)}.
+\]
+Thus \(H(v)H(Q^{-2}/v)=1\) and \(H(Q^{-1})=-1\).
+In the order just given, the ratios of the three raw weights to the
+weight at \(T_m\), at finite rotation, are
+\begin{equation}\label{eq:dell-first-layer-ratios}
+ \frac{H(R/Q)H(A/(QR))H(1/R)}{H(A/Q^2)},\qquad
+ -H(Q/R),\qquad
+ -\frac{H(A)H(1/R)}{H(A/Q)}.
+\end{equation}
+To check the products, put \(U=1\) in the diagonal Ext character
+of \cite[(4.20)]{QEllNegut}. With \(W,S\) the two tautological
+characters and star denoting inversion of characters, it reads
+\[
+ T=(1-Q^{-1})(WS^*/R-WW^*+SW^*-SS^*)
+        +(V/Q)W^*+W+S^*/(RQ)+S/V.
+\]
+For the minimizing shape, summing the rows gives
+\[
+ W=\frac{1-Q^m}{1-Q}+RS
+   =\frac{1-R^m}{1-R}+QS .
+\]
+Denote by \(C\) the signed character in the last column of the table.
+For each addition the two expressions for \(W\) give
+\(\Delta T-Q^{-2}(\Delta T)^*=C-Q^{-2}C^*\) upon substituting the
+following entries in \(T\).
+\[
+\begin{array}{c|c|l}
+ \Delta W&\Delta S&C\\ \hline
+ R^m&R^{m-1}&R/Q+A/(QR)+1/R-A/Q^2\\
+ Q^m&Q^{m-1}&Q/R\\
+ RV&V&A+1/R-A/Q
+\end{array}
+\]
+Thus the weights in \(\Delta T-C\) pair under \(v\mapsto Q^{-2}/v\)
+except at its fixed monomial \(Q^{-1}\). Its multiplicity has the parity
+of \(4-\dim C\), since each addition has two boxes and increases
+\(\dim T\) by four. This proves all three signs and products
+in \eqref{eq:dell-first-layer-ratios}.
+
+Let \(M(A,\kappa)\) be the sum of the three ratios and \(B_{0,1}(\kappa)\)
+the raw position-constant coefficient at winding one. Normalization before
+the stationary limit gives
+\[
+ \frac{[p^{T_m+1}]f_m}{\mu(0)^m}
+   =\lim_{\kappa\to1}
+       \bigl(M(a\kappa^{1-2m},\kappa)-B_{0,1}(\kappa)\bigr).
+\]
+Here the raw boundary weight tends to \(\mu(0)^m\ne0\). The limit
+exists by stationary regularity. With \(A\) independent and generic,
+only \(H(1/R)\) can have a pole, and that pole is simple. In the
+coordinate \(\epsilon=\log\kappa\), write
+\(M=b_{-1}(A)/\epsilon+b_0(A)+O(\epsilon)\). Its constant term on the
+indicated path is
+\[
+ b_0(a)+(1-2m)a\,\partial_a b_{-1}(a).
+\]
+The subtracted position-constant coefficient is independent of \(m\).
+The relative coefficient is therefore affine in \(m\) for \(m\ge1\).
+At \(m=1,2\) the windings in question are respectively one and two,
+where Proposition~\ref{prop:dell-winding-two-residues} gives the particle
+values. That proposition specializes here since the unscaled fixed-point
+denominators are independent of \(t\) and the chamber gaps are units
+at generic framing. The particle value is \(m[p]\mu(p)/\mu(0)\),
+so these two evaluations determine it for all positive \(m\).
+Evaluating the residue in \eqref{eq:dell-first-layer-ratios} gives
+\[
+ \frac{[p]\mu(p)}{\mu(0)}
+ =-\operatorname*{Res}_{z=0}\bigl(H(e^z)\,dz\bigr)\,
+   a\,\partial_a\left(\frac{H(a/Q)}{H(a/Q^2)}
+                        +\frac{H(a)}{H(a/Q)}\right).
+\]
+For negative modes apply color exchange to both waves, using
+\(T_{-m}=T_m+m\). The coefficient at \(m=0\) follows from normalization.
+\end{proof}

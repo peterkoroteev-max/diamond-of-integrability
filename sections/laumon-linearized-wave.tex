@@ -1,0 +1,150 @@
+\paragraph{The affine Laumon eigenfunction to first order at $t=1$.}
+\begin{proposition}\label{prop:ers-laumon-linearized}
+Work modulo $(t-1)^2$
+at finite $\kappa$, keep the spectral weights $s_i$ fixed, and divide
+by the constant term in the position ratios as in
+\cite[Definition~1.13]{QEllShiraishi}. Then the coefficientwise limit
+$\kappa\to1$ exists. After restoring the character with shift weights
+$t^{i-N}s_i$, the resulting wave solves all the equations
+\eqref{eq:quantum-ers-family} modulo $(t-1)^2$, with
+$E_r=e_r(s)$ in this quotient. We assume generic $Q,s$ throughout.
+\end{proposition}
+The assertion does not require a stationary limit at generic $t$.
+
+To write the wave, use $y_i=X_{i+1}/X_i$ for $i<N$,
+$y_N=pX_1/X_N$, and extend the indices of $y_i$ and $s_i$ cyclically.
+With the leading character removed, the answer in this quotient is
+\[
+ 1+(t-1)\!
+ \sum_{a=1}^{N}\ \sum_{\substack{L\ge1\\N\nmid L}}
+ \ \sum_{M\ge1}
+ \frac{s_{a+L}-s_a}
+ {(Q^M-1)(s_{a+L}-Q^{-M}s_a)}
+ \left(\prod_{j=0}^{L-1} y_{a+j}\right)^M .
+\]
+This is a formal series in $y_1,\ldots,y_N$, whose product is $p$.
+In particular, the assertion includes arbitrarily many turns around
+the cycle.
+
+\begin{proof}
+In the homogeneous form of Shiraishi's fixed-point formula the last
+interaction argument is $Q/t$, and the factor per box outside the
+Nekrasov products is $t/Q$ times its cyclic variable
+\cite[Definitions~1.1--1.2, Conjecture~1.14]{QEllShiraishi}.
+For a positive difference $M$ between two successive row lengths of
+one partition, its self factor at equal row indices contains
+\[
+ \prod_{j=0}^{M-1}\frac{1-Q^{1-M+j}/t}{1-Q^{-M+j}} .
+\]
+Thus every positive drop in every nonempty partition gives a zero at
+$t=1$. The denominators are independent of $t$ and are regular at
+generic finite $\kappa$. Modulo $(t-1)^2$ the only surviving
+nonempty tuples consist of one rectangular partition of height $L$
+and width $M$ at a single color $a$. Its degree monomial is
+$(y_a\cdots y_{a+L-1})^M$.
+
+Here is its coefficient. For a block with initial character $C$, the
+ratio of the two length-$M$ Pochhammer products at $t=1$ telescopes
+to $R(C)=(1-Q^M C)/(1-C)$. The two lists of initial characters in
+Definition~1.1 for the rectangle are
+\[
+ \begin{aligned}
+ A_d&=\frac{s_{a+d}}{s_a}\kappa^d
+        Q^{-M\delta_{d\bmod N,0}},&&0\le d<L,\\
+ B_d&=\frac{s_a}{s_{a+d}}\kappa^{-d}
+        Q^{-M(1-\delta_{d\bmod N,0})},&&1\le d\le L .
+ \end{aligned}
+\]
+Indeed only the last row of the rectangle gives a positive drop.
+In the first product its distance to the other row is $d$.
+In the second product the congruence uses that distance plus one.
+The other partition has row length $M$ precisely when its color is
+again $a$. These are the two powers of $Q$ in the display.
+The $d=0$ block in the first list contributes
+$(t-1)/(1-Q^{-M})$ modulo $(t-1)^2$, as follows from the self factor
+above. For $1\le d<L$ one has $A_d B_d=Q^{-M}$ and
+$R(A_d)R(B_d)=Q^M$. Including $(t/Q)^{ML}$, the coefficient of the
+rectangular monomial is therefore
+\[
+ (t-1)\frac{R(B_L)}{Q^M-1}.
+\]
+When $N\mid L$ the monomial is $p^{ML/N}$. The position-constant
+term removes exactly these rectangles to the order under
+consideration, before any specialization of $\kappa$. When
+$N\nmid L$ the colors $a$ and $b=a+L\pmod N$ are distinct.
+Here $B_L\to Q^{-M}s_a/s_b$ is regular in $R$, giving exactly the
+coefficient displayed for the wave. The cyclic exponent vector
+determines the unbalanced rectangle uniquely. Its jump is $M$, its
+higher entries form the interval starting at $a$, and its minimum
+counts the complete turns times $M$.
+
+It remains to apply the particle operators. After conjugation by
+the leading character the constant chamber term in the summand for
+$I$ is $\prod_{i\in I}s_i$. The powers of $t$ from the shift
+characters, the reversed theta arguments, and $t^{\binom r2}$
+cancel. At $t=1$ these summands are free shifts. For the monomial
+of a rectangle from $a$ to $b$ the relative shift characters are
+$Q^{-M}$ at $a$, $Q^M$ at $b$, and one elsewhere. The free
+eigenvalue on this monomial minus $e_r(s)$ is
+\[
+ (Q^M-1)(s_b-Q^{-M}s_a)\,
+ e_{r-1}\bigl((s_j)_{j\ne a,b}\bigr).
+\]
+The coefficient of the same monomial in the first variation of the
+conjugated operator acting on $1$ is
+$(s_a-s_b)e_{r-1}((s_j)_{j\ne a,b})$.
+Indeed the theta product contributes, for the positive cyclic interval
+$Y=y_a\cdots y_{a+L-1}$, the factor $(1-t^{-1}Y)/(1-Y)$ when
+$a\in I$, $b\notin I$, and $(1-tY)/(1-Y)$ when
+$b\in I$, $a\notin I$. Their first variations are
+$\sum_{M\ge1}Y^M$ and $-\sum_{M\ge1}Y^M$, respectively.
+All positive intervals with distinct endpoints occur as the theta
+product runs through its elliptic translates. Multiplying the free
+eigenvalue difference by the coefficient of the rectangle cancels
+this first variation. No balanced term occurs. This proves the
+joint eigenfunction assertion, including the central equation.
+\end{proof}
+
+\paragraph{Replacing the constant term by the uninserted bulk sum.}
+To the same order in $t-1$, the preceding affine Laumon numerator can
+also be divided by the ordinary ADHM partition function before the
+stationary limit. Use the reciprocal rotations $q_1=Q^{-1}$,
+$q_2=\kappa^{-N}$ and the mass $u=t/Q$ of the line integral.
+For a tangent weight $y$ the normalized bulk weight factor is
+$(y-u)/(\sqrt{u}(y-1))$. This inverts both the tangent weights and
+the mass $Q_m=Q/t$ of Section~\ref{sec:ers-wilson-bulk-insertion}.
+The sign per weight cancels in the even bulk tangent dimension.
+The ratio of Shiraishi's constant term
+to this bulk sum has a regular coefficientwise limit modulo $(t-1)^2$.
+Its constant coefficient at $p=0$ is one. Since this ratio depends
+only on $p$ and equivariant parameters, the eigenvalue equations
+survive the change of normalization.
+
+Indeed, at $u=q_1$ each removable corner of a bulk diagram gives
+a zero, so here again one need only consider one rectangle of width
+$M$ and height $k$ at one color. Its bulk degree is $kM$. Put
+$\delta=q_2-1$. For a box of arm $A$ and leg $B$ in this rectangle
+the same-color tangent weights are
+\[
+ q_1^{A+1}q_2^{-B},\qquad q_1^{-A}q_2^{B+1}.
+\]
+These are the arm and leg factors of the ordinary ADHM tangent
+character in the reciprocal rotations. A mixed-color pair has weights
+$y,q_1q_2/y$, where $y$ is regular and $y(1)\ne1,q_1$ at a generic
+framing. At $u=q_1$ its two normalized factors have product tending
+to one as $q_2\to1$. The same holds for a same-color box with $A>0$.
+For $A=0$ and $B>0$ the corresponding product tends to $B/(B+1)$.
+At $A=B=0$ the weights are $q_1,q_2$. The coefficient of $t-1$ in
+their product is $1/\delta+O(1)$, while their constant term vanishes
+at finite $q_2$. The entries with $A=0$ have legs $0,1,\ldots,k-1$.
+Consequently the linear coefficient of the bulk weight of this
+rectangle is $1/(k\delta)+O(1)$. The balanced rectangle of the
+affine Laumon sum at the same color has width $M$ and height $Nk$.
+Its coefficient of $(t-1)p^{kM}$ is
+\[
+ \frac{R(q_2^k)}{Q^M-1}=\frac1{k\delta}+O(1).
+\]
+Thus the poles cancel rectangle by rectangle in the ratio of the
+two normalizations. The comparison uses the affine Laumon numerator
+in both quotients. It does not require a termwise equality between
+the two denominators.

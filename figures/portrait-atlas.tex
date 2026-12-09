@@ -1,0 +1,179 @@
+% Unnumbered portrait plate. The surrounding section supplies the page breaks.
+\begingroup
+\definecolor{atlasInk}{HTML}{27333A}
+\definecolor{atlasGrey}{HTML}{67767D}
+\definecolor{atlasPhase}{HTML}{17549B}
+\definecolor{atlasOrd}{HTML}{785B12}
+\definecolor{atlasAff}{HTML}{15645C}
+\definecolor{atlasOrdWash}{HTML}{FCF8E7}
+\definecolor{atlasAffWash}{HTML}{F0F7F5}
+\definecolor{atlasPaper}{HTML}{FBFAF8}
+% Plain TeX construction of h-bar keeps algebra subscripts in the text math font.
+\def\atlasHbar{{\mathchar'26\mkern-9muh}}
+% Measure the title and legend in their final fonts before sizing the diamond.
+\newsavebox{\atlasTitleBox}
+\newsavebox{\atlasLegendBox}
+\sbox{\atlasTitleBox}{\begin{minipage}{\linewidth}\centering
+  {\scshape\Large The diamond of integrability\par}
+  \vspace{3pt}
+  {\small Phase spaces, magnetic spin systems and algebras in type $A$\par}
+\end{minipage}}
+\sbox{\atlasLegendBox}{\begin{minipage}{.985\linewidth}
+\footnotesize
+\textit{Reading an oval.}
+The blue product gives the momentum factor followed by the position factor
+for one particle. Reflection exchanges the two. Next come the oper
+($G=\mathrm{SL}(N)$) and the magnetic model with its Wronskian relation.
+Each entry above the rule links to its construction, and each arrow between ovals to its limit.
+Below the rule the two rows give the finite- and large-rank algebras, in that
+order. A question mark means that the algebra in that row is unknown. At DELL
+both identifications are open.
+\par\smallskip
+\textit{Algebra and geometry.}
+DAHA is a double affine Hecke algebra, tCA and rCA are trigonometric and
+rational Cherednik algebras, DIM is Ding-Iohara-Miki, and DDCA is a
+deformed double current algebra. In the algebra subscripts $p$ is the elliptic parameter.
+At oval~2 the elliptic algebra identifications are proposed and $!$ denotes the mirror polarization.
+At oval~4 the proposed dual algebra has elliptic momentum (Section~\ref{sec:quantum-4}).
+At oval~7, \emph{dual} denotes the rational difference realization of the affine Yangian
+(Section~\ref{sec:oval7-yangian}).
+The Laumon diagonals compare eigenfunctions for the indicated spectral problems.
+\par\smallskip
+\textit{Spectral scope.}
+At 1 the cyclic theta model gives the Bethe equations \eqref{eq:theta-orbit-bethe}
+through the surface $QQ$ relation \eqref{eq:theta-orbit-qq}. Its microscopic
+spin-chain realization is open. At 3 the Felder permutation model acts on color assignments
+at fixed sites. Its normalized small-step limit gives the Kronecker permutation
+model at 6, equation~\eqref{eq:ecm-color-exchange}. For the corresponding
+Wronskians, shifted Baker-Akhiezer (BA) evaluations give \eqref{eq:ers-ba-qq}
+and their jets give the differential $qq$ relation \eqref{eq:ecm-ba-qq} at fixed sites.
+Section~\ref{sec:oval6} also treats the one-point oper. In rank two the zeros
+of a Lam\'e Bloch solution give its Hermite-Bethe roots.
+For the diagram conventions see \cite{Diamond}.
+\end{minipage}}
+\newdimen\atlasYUnit
+% Four row intervals of 109 plus the two outer half-ovals of 46.
+% The two 7pt gaps and the remaining 2pt allow for the border and rounding.
+\atlasYUnit=\dimexpr\textheight-\ht\atlasTitleBox-\dp\atlasTitleBox
+  -\ht\atlasLegendBox-\dp\atlasLegendBox-16pt\relax
+\divide\atlasYUnit by 528
+\par\nointerlineskip
+\vbox{\offinterlineskip
+\hbox to \linewidth{\hfil\usebox{\atlasTitleBox}\hfil}
+\vskip7pt
+\hbox to \linewidth{\hfil
+\begin{tikzpicture}[x=1pt,y=\atlasYUnit,
+  every node/.style={inner sep=0pt,outer sep=0pt},
+  incidence/.style={->,>=stealth,draw=atlasGrey,line width=.6pt},
+  heading/.style={text=atlasInk,font=\bfseries\small},
+  data/.style={text=atlasInk,font=\footnotesize},
+  guide/.style={text=atlasInk,font=\footnotesize,align=center}]
+% The two step sizes define the diamond lattice. Edges end on the capsule rims.
+\newcommand{\atlasEdge}[4]{%
+  \begin{scope}[shift={(#1,#2)},xscale=#3]
+    \draw[incidence] (33.2,-46.5)--(44.8,-62.5);
+    % Cover the shaft and tip in the gap between capsules.
+    \node[overlay] at (39,-54.5)
+      {\hyperref[#4]{\phantom{\rule{12pt}{13pt}}}};
+  \end{scope}}
+\atlasEdge{0}{436}{-1}{sec:boundary-1-2}\atlasEdge{0}{436}{1}{sec:boundary-1-3}
+\atlasEdge{-78}{327}{-1}{sec:limit-2-4}\atlasEdge{-78}{327}{1}{sec:limit-2-5}
+\atlasEdge{78}{327}{-1}{sec:limit-3-5}\atlasEdge{78}{327}{1}{sec:diamond-transport-limit}
+\atlasEdge{-156}{218}{1}{sec:dualface}\atlasEdge{0}{218}{-1}{sec:limit-5-7}
+\atlasEdge{0}{218}{1}{sec:limit-5-8}\atlasEdge{156}{218}{-1}{sec:limit-6-8}
+\atlasEdge{-78}{109}{1}{sec:limit-7-9}\atlasEdge{78}{109}{-1}{sec:limit-8-9}
+% The blue product follows the handout's momentum-times-position convention.
+\def\atlasLocation#1#2#3#4{%
+  \begin{scope}[shift={(#1,#2)}]
+  \def\atlasStroke{#3}\def\atlasFill{#4}}
+\def\atlasEnd{\end{scope}}
+% Retain the printed colors of the labels while making each item a destination link.
+\newcommand{\atlasLink}[2]{\hyperref[#1]{\textcolor{atlasInk}{#2}}}
+\newcommand{\atlasPhaseLink}[2]{\hyperref[#1]{\textcolor{atlasPhase}{$#2$}}}
+\newcommand{\atlasCard}[7]{%
+  \draw[draw=\atlasStroke,fill=\atlasFill,line width=.65pt,
+        rounded corners=20pt] (-74,-46) rectangle (74,46);
+  \node[heading] at (0,33) {\hyperref[sec:oval#1]{#1.\enspace\textcolor{atlasInk}{#2}}\enspace #3};
+  \node[data] at (0,17) {#4};
+  \node[data,align=center] at (0,1) {#5};
+  \draw[draw=\atlasStroke,line width=.32pt,opacity=.55] (-51,-10)--(51,-10);
+  \node[data] at (0,-18) {#6};
+  \node[data] at (0,-34) {#7};}
+\atlasLocation{0}{436}{atlasAff}{atlasAffWash}
+\atlasCard{1}{DELL}
+  {\atlasPhaseLink{sec:dell-classical-current}{\mathcal{E}_p\times\mathcal{E}_x}}
+  {\atlasLink{sec:diamond-dell}{Marked surface oper}}
+  {\atlasLink{eq:theta-orbit-bethe}{Cyclic theta model} $\cdot$ \atlasLink{eq:theta-orbit-qq}{surface $QQ$}}
+  {?}{?}
+\atlasEnd
+\atlasLocation{-78}{327}{atlasOrd}{atlasOrdWash}
+\atlasCard{2}{dual eRS}
+  {\atlasPhaseLink{sec:dual-ers-classical-level}{\mathcal{E}_p\times\mathbb C_x^\times}}
+  {\atlasLink{sec:diamond-elliptic-difference}{Elliptic $(G,q)$-oper}}
+  {\atlasLink{sec:dual-ers-periodic-xyz}{XYZ chain} $\cdot$ \atlasLink{eq:mon-dual-triangle}{$Q\mathfrak{Q}$}}
+  {$\mathrm{el.trig.DAHA}_{\atlasHbar,c,p}$}{$\mathrm{eDIM}^{!}_{\atlasHbar,q,p}$}
+\atlasEnd
+\atlasLocation{78}{327}{atlasAff}{atlasAffWash}
+\atlasCard{3}{eRS}
+  {\atlasPhaseLink{sec:ers-spectral-coefficients}{\mathbb C_p^\times\times\mathcal{E}_x}}
+  {\atlasLink{sec:ers-geometric-oper}{Shifted BA flag}}
+  {\scriptsize \atlasLink{eq:felder-permutation-observables}{Felder permutation model} $\cdot$ \atlasLink{eq:ers-ba-qq}{shift $QQ$}}
+  {$\mathrm{trig.el.DAHA}_{\atlasHbar,c,p}$}{$\mathrm{eDIM}_{\atlasHbar,q,p}$}
+\atlasEnd
+\atlasLocation{-156}{218}{atlasGrey}{atlasPaper}
+\atlasCard{4}{dual eCM}
+  {\atlasPhaseLink{eq:dual4-classical-quartic}{\mathcal{E}_p\times\mathbb C_x}}
+  {\atlasLink{sec:diamond-differential}{Elliptic differential oper}}
+  {\atlasLink{amsframe:gaudin-floquet}{Elliptic Gaudin} $\cdot$ \atlasLink{eq:dual-ecm-wronskian-qq}{differential $qq$}}
+  {dual $\mathrm{rat.el.DAHA}_{\atlasHbar,c,p}$}{?}
+\atlasEnd
+\atlasLocation{0}{218}{atlasOrd}{atlasOrdWash}
+\atlasCard{5}{tRS}
+  {\atlasPhaseLink{prop:oval-five-particle}{\mathbb C^\times\times\mathbb C^\times}}
+  {\atlasLink{def:oval-five-oper}{$(G,q)$-oper}}
+  {\atlasLink{eq:lower-root}{XXZ chain} $\cdot$ \atlasLink{eq:lower-QQ}{$QQ$}}
+  {$\mathrm{DAHA}_{\atlasHbar,q}(X,Y)$}{$\DiamondToroidal$}
+\atlasEnd
+\atlasLocation{156}{218}{atlasAff}{atlasAffWash}
+\atlasCard{6}{eCM}
+  {\atlasPhaseLink{sec:ecm-fixed-ba-oper}{\mathbb C_p\times\mathcal{E}_x}}
+  {\atlasLink{def:ecm-fixed-ba-oper}{BA jet flag at fixed sites}}
+  {\scriptsize \atlasLink{eq:ecm-color-exchange}{Kronecker permutation model} $\cdot$ \atlasLink{eq:ecm-ba-qq}{$qq$}}
+  {$\mathrm{rat.el.DAHA}_{\atlasHbar,c,p}$}{?}
+\atlasEnd
+\atlasLocation{-78}{109}{atlasGrey}{atlasPaper}
+\atlasCard{7}{rRS}
+  {\atlasPhaseLink{sec:rrs-particle-matrix}{\mathbb C_p^\times\times\mathbb C_x}}
+  {\atlasLink{sec:lower-seven}{Trig.\ twisted $G$-oper}}
+  {\atlasLink{eq:lower-trigroot}{Trig.\ Gaudin} $\cdot$ \atlasLink{eq:lower-diffQQ}{$qq^t$}}
+  {$\mathrm{tCA}_{\atlasHbar,c}(x,Y)$}{dual $\DiamondYangian$}
+\atlasEnd
+\atlasLocation{78}{109}{atlasOrd}{atlasOrdWash}
+\atlasCard{8}{tCM}
+  {\atlasPhaseLink{eq:lower-eight}{\mathbb C_p\times\mathbb C_x^\times}}
+  {\atlasLink{sec:lower-eight}{$(G,\epsilon)$-oper}}
+  {\atlasLink{sec:tcm-xxx-spectrum}{XXX chain} $\cdot$ \atlasLink{prop:tcm-additive-qq}{$Qq$}}
+  {$\mathrm{tCA}_{\atlasHbar,c}(X,y)$}{$\DiamondYangian$}
+\atlasEnd
+\atlasLocation{0}{0}{atlasGrey}{atlasPaper}
+\atlasCard{9}{rCM}
+  {\atlasPhaseLink{sec:rcm-spectral-level}{\mathbb C_p\times\mathbb C_x}}
+  {\atlasLink{sec:lower-nine}{Rationally twisted $G$-oper}}
+  {\atlasLink{sec:rcm-gaudin-equations}{Rational Gaudin} $\cdot$ \atlasLink{prop:rcm-differential-qq}{$qq$}}
+  {$\mathrm{rCA}_{\atlasHbar,c}(x,y)$}{DDCA}
+\atlasEnd
+% Set the reading instructions into the unused corners of the diamond.
+\node[guide] at (-153,433) {\atlasLink{atlas:position-limits}{\textsc{Down and left}}\\[3pt]
+  \atlasLink{atlas:position-limits}{Position degenerates}\\
+  \atlasLink{atlas:position-limits}{$\mathcal{E}_x\longrightarrow\mathbb C_x^\times\longrightarrow\mathbb C_x$}};
+\node[guide] at (153,433) {\atlasLink{atlas:momentum-limits}{\textsc{Down and right}}\\[3pt]
+  \atlasLink{atlas:momentum-limits}{Momentum degenerates}\\
+  \atlasLink{atlas:momentum-limits}{$\mathcal{E}_p\longrightarrow\mathbb C_p^\times\longrightarrow\mathbb C_p$}};
+\node[guide] at (-155,0) {\hyperref[sec:quantum-8]{\textcolor{atlasOrd}{\textsc{Ordinary Laumon}}}\\[3pt]
+  \atlasLink{sec:dual-ers-elliptic-genera}{$2$}$\longrightarrow$\atlasLink{sec:quantum-5}{$5$}$\longrightarrow$\atlasLink{sec:quantum-8}{$8$}};
+\node[guide] at (155,0) {\hyperref[sec:ers-laumon-K]{\textcolor{atlasAff}{\textsc{Affine Laumon}}}\\[3pt]
+  \atlasLink{sec:quantum-1}{$1$}$\longrightarrow$\atlasLink{sec:ers-laumon-K}{$3$}$\longrightarrow$\atlasLink{sec:quantum-6}{$6$}};
+\end{tikzpicture}\hfil}
+\vskip7pt
+\hbox to \linewidth{\hfil\usebox{\atlasLegendBox}\hfil}}
+\endgroup

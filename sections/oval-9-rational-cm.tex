@@ -1,0 +1,592 @@
+\section[Rational Calogero-Moser]{Rational differential opers and rational Calogero-Moser}
+\label{sec:oval9}
+\subsection{Inverse-square particles, bispectrality and Gaudin eigenlines}
+In 1971 Calogero solved the quantum many-body problem on the line with
+inverse-square and quadratic interactions \cite{HistCal}. For the
+unconfined classical system Moser used an isospectral matrix flow to
+construct integrals and analyze scattering \cite{HistMoser}. These
+two methods led to different extensions. Dunkl constructed commuting
+differential-reflection operators for finite reflection groups,
+from which the type-$A$ quantum particle integrals can be recovered
+\cite{QLowDunkl}. Wilson's description of the completed classical
+Calogero-Moser spaces by the adelic Grassmannian made the bispectral
+involution visible even across particle collisions \cite{HistWilson}.
+
+In 1976 Gaudin's commuting spin Hamiltonians supplied an inhomogeneous
+quantum magnet with rational kernels \cite{HistGaudin}. Feigin,
+Frenkel and Reshetikhin obtained its Bethe vectors from the
+representation theory of an affine algebra at critical level
+\cite{HistFFR}. The resulting relation to opers on the projective
+line expresses apparent-singularity conditions as equations on a
+flag \cite{IntroFrenkel}. In the canonical rational chart of the
+Zoo, the same flag determines both a Gaudin eigenline on the regular
+Bethe locus and a point on a classical Calogero-Moser level
+\cite{Zoo}.
+
+\par\smallskip\noindent\textbf{Summary of the results.}
+For the rational differential oper of \cite{Zoo}, cancellation of
+apparent poles gives the rational Gaudin Bethe equations
+(Proposition~\ref{prop:rcm-differential-qq}), and the top Wronskian
+gives the Calogero-Moser characteristic polynomial for distinct twist
+nodes (Proposition~\ref{prop:rcm-top-particle}).
+Section~\ref{sec:lower-square-new} identifies the two paths from
+oval~5 to this level in every rank. In the two-parameter chart all
+normalized canonical mixed minors and the entire particle matrix
+have the same limit through ovals~7 and~8. At a point where the
+Jacobian of the level equations in the momenta is invertible, the
+two paths give the same local branch of the fixed level. For the
+quantized particles, the symmetrized Dunkl kernel gives a normalized
+joint eigenfunction at regular multiplicity
+(Theorem~\ref{thm:rcm-dunkl-kernel}).
+
+\subsection{The cyclic jets and the rational particle space}
+\label{sec:lower-nine}
+Take $\mathbb A^1$ with coordinate $z$ and fix a regular semisimple
+$G=\operatorname{diag}(g_1,\ldots,g_N)$, $N\ge2$.
+
+\begin{definition}
+A \emph{differential oper} in this rational chart consists of a rank-$N$
+bundle $E$ on $\mathbb P^1$, a meromorphic connection $\nabla$ and a
+full flag $0=E_0\subset E_1\subset\cdots\subset E_N=E$. On the finite
+regular locus $\nabla E_i\subset E_{i+1}\otimes\Omega^1$.
+For $G_i=E_i/E_{i-1}$ the resulting $\mathcal O$-linear second
+fundamental forms $G_i\to G_{i+1}\otimes\Omega^1$ are generically
+invertible. Finite regular singularities of color $i$ and multiplicities
+$\operatorname{ord}_a\Lambda_i$ mean that these maps extend across
+the sites in the regular frame and have precisely the zero divisor
+of the monic polynomial $\Lambda_i$. Isomorphisms carry the connection
+and flag to one another.
+\end{definition}
+
+\begin{definition}
+A \emph{Miura oper} carries a second full flag preserved by $\nabla$.
+It is \emph{rationally $G$-twisted} if a meromorphic gauge brings the
+connection to $d+G\,dz$. In the split frame we order the coordinate
+lines to fix its Miura flag. For determinant one we take
+$\sum_a g_a=0$ and the induced determinant connection to be trivial.
+\end{definition}
+
+In the coordinate $w=1/z$ the split connection has form $-G\,dw/w^2$.
+Its eigenvalue differences specify the irregular type on the adjoint
+bundle. On the affine plane its horizontal sections are
+$e^{-g_a z}e_a$ in the coordinate basis. Let $s=(s_a)$ generate the
+cyclic line, with no common finite zero of its components, and set $D_G=\partial_z+G$. The oper subbundle $E_i$
+is the saturation of the span of $s,D_Gs,\ldots,D_G^{i-1}s$.
+The order of a zero of the second fundamental form of color $j$
+contributes $i-j$ times to the common divisor of the $i$-fold wedge.
+Accordingly the $i$-row minors on this regular polynomial chart have
+common site factor $F_i=\prod_{j<i}\Lambda_j^{i-j}$.
+
+\subsection{Wronskians and the rational Gaudin equations}
+\label{sec:rcm-gaudin-equations}
+For a row set $I$ of size $i$, divide the determinant on those rows
+of $s,D_Gs,\ldots,D_G^{i-1}s$ by $F_i$ and the Vandermonde
+$\Delta_I=\prod_{a<b,\,a,b\in I}(g_b-g_a)$. Denote the results for
+$I=\{1,\ldots,i\}$ and $\{1,\ldots,i-1,i+1\}$ by $Q_i$ and $U_i$,
+respectively. Use monic site polynomials and fix the leading terms so
+that $Q_0=Q_N=1$. Set $\delta_i=g_{i+1}-g_i$ and
+$R_i=\Lambda_iQ_{i-1}Q_{i+1}$.
+
+\begin{proposition}\label{prop:rcm-differential-qq}
+The normalized differential Wronskians satisfy
+\[
+ Q_i U_i'-Q_i'U_i+\delta_i Q_iU_i=\delta_i R_i .
+\]
+Suppose each $Q_i$ has simple roots and $R_i$ is nonzero on these roots.
+For fixed $Q_i,R_i$ the polynomial $U_i$ exists precisely when the
+rational Gaudin equations hold at all roots of color $i$, and is then unique.
+Writing $u_{ib}$ for the zeros of $Q_i$, $a_{ic}$ for the zeros of
+$\Lambda_i$ with multiplicity, and $C_{ij}$ for the type-$A_{N-1}$
+Cartan matrix, the equation at $u=u_{ib}$ reads
+\[
+ \delta_i+\sum_c\frac1{u-a_{ic}}
+        -\sum_{(j,d)\ne(i,b)}\frac{C_{ij}}{u-u_{jd}}=0 .
+\]
+\end{proposition}
+\begin{proof}
+Use ordinary Wronskians of the quasi-polynomials $e^{g_a z}s_a(z)$.
+Differentiating an initial string of columns differentiates only the
+last one in its determinant, since each earlier term repeats a column.
+The adjacent-minor identity gives the displayed formula after removing
+the exponential factors and Vandermondes. The two remaining exponentials differ in exponent by $\delta_i$, and the
+Vandermonde quotient on the right is $\delta_i$. The site factors give $F_{i+1}F_{i-1}/F_i^2=\Lambda_i$.
+It follows that
+\[
+ \partial_z(e^{\delta_i z}U_i/Q_i)
+    =\delta_i e^{\delta_i z}R_i/Q_i^2 .
+\]
+At a simple zero $u$ of $Q_i$ the residue vanishes precisely when
+$\delta_i+R_i'(u)/R_i(u)-Q_i''(u)/Q_i'(u)=0$.
+Expanding the logarithmic derivatives gives the stated Bethe equation.
+Conversely choose the principal part of $U_i/Q_i$ at each $u$ to
+match the double pole on the right. The residue condition matches
+the accompanying simple pole. The resulting polynomial remainder is
+inverted uniquely by $\partial_z+\delta_i$, which is triangular with
+nonzero diagonal on each space of polynomials of bounded degree.
+\end{proof}
+On the nondegenerate locus with prescribed degrees and behavior at
+infinity, the resulting polynomial system reconstructs the twisted
+Miura oper \cite[Theorems 3.14--3.16]{Zoo}.
+
+\subsection{The rational Calogero-Moser spectral level}
+\label{sec:rcm-spectral-level}
+\begin{proposition}\label{prop:rcm-top-particle}
+For the canonical cyclic column $s_a=z-p_a$ and distinct twist nodes
+$g_a$, the normalized top Wronskian is $\det(zI-L_9)$, where
+$L_9=P-D(g)$, $P=\operatorname{diag}(p_i)$, and $D(g)$ differentiates
+polynomials of degree less than $N$ on their values at the nodes.
+Thus fixing the monic site polynomial $\Lambda(z)=\prod_{j=1}^N(z-a_j)$
+fixes the entire rational Calogero-Moser spectral level.
+\end{proposition}
+\begin{proof}
+For linear components $s_a=z-p_a$ one has
+$(\partial_z+g_a)^j s_a=g_a^j(z-p_a)+jg_a^{j-1}$, including
+the value at $g_a=0$ by polynomial continuation. Thus
+\[
+ M(z)=zV(g)-PV(g)+V'(g),\qquad
+ L_9=P-D(g),\qquad D(g)=V'(g)V(g)^{-1},
+\]
+where $P=\operatorname{diag}(p_i)$, $V(g)_{aj}=g_a^j$ for
+$0\le j<N$, and $V'(g)_{aj}=j g_a^{j-1}$ is the rowwise derivative.
+Right multiplication by $V(g)^{-1}$ gives $M(z)V(g)^{-1}=zI-L_9$.
+Taking determinants yields the characteristic-level presentation of
+\cite[Theorem 3.20]{Zoo}.
+\end{proof}
+In ovals $5,7,8,9$, $P$ records the roots of the affine row
+components. In the CM corners the diagonal entries of the Lax matrix
+incorporate the displayed position-dependent momentum shift.
+For $X=\operatorname{diag}(g_i)$ and $w_i=\prod_{k\ne i}(g_i-g_k)$,
+$[X,L_9]_{ij}=-w_i/w_j$ off the diagonal, and its diagonal vanishes.
+Thus $I-[X,L_9]$ has rank one in this coupling convention. This
+recovers the rational CM rank condition in addition to the
+characteristic polynomial. An affine change of coupling or a
+conjugation changes the customary matrix representative.
+
+\par\smallskip\noindent\textbf{Two particles and the discriminant.}
+For $\delta=g_2-g_1$ one finds
+\[
+ \Lambda(z)=(z-p_1)(z-p_2)+(p_2-p_1)/\delta .
+\]
+Hence $\Lambda'(p_1)/\Lambda(p_1)=-\delta$ on the admissible locus.
+If the sites are $a_1,a_2$ and $A=a_1+a_2$, $B=a_1a_2$, then
+$p_2=A-p_1$ and
+\[
+ p_1^2-(A-2/\delta)p_1+B-A/\delta=0 .
+\]
+The discriminant is $(a_1-a_2)^2+4/\delta^2$. This is a regular
+two-sheeted fixed-position fiber away from its branch locus, with the
+usual exclusions at inadmissible roots. Its branch and the ordered
+Miura marking illustrate why a scheme-level degeneration needs more
+than an equality of characteristic polynomials.
+\subsection{Recovering the other polarization}
+\label{amsframe:lower-mirror}
+The four polynomial Wronskians admit a common interpretation of their
+spectral parameters. Fixing the twists amounts to diagonalizing the
+position matrix $X$. Fixing the zeros of the top Wronskian gives the
+eigenvalues of $L$. If both spectra are simple, diagonalizing $L$
+instead gives a second ordered flag and a second set of particle
+coordinates. The rank-one equations determine the matrix in this
+second frame, including the sign or inversion of a parameter under
+exchange. This is the matrix description of the bispectral
+correspondence in \cite[\S4]{Zoo}.
+
+For tRS take the relation $XL-qLX=uv^{\mathsf T}$. The pair
+$(X',L')=(L,X)$ satisfies the same equation with $q'=q^{-1}$,
+since $LX-q^{-1}XL=-q^{-1}uv^{\mathsf T}$. In a basis where
+$X'=\operatorname{diag}(a_i)$ one has
+\[
+ L'_{ij}=\frac{u'_iv'_j}{a_i-q^{-1}a_j}.
+\]
+Assume that these denominators and the components of the rank-one
+factors are nonzero. Residual diagonal conjugation fixes the relative
+column factors, yielding the interpolation matrix of the tRS section
+at twist $a$ and shift $q^{-1}$. In particular its affine-row momenta
+are $p'_i=L'_{ii}/\ell_i^a(qa_i)$, where $\ell_i^a$ is the cardinal
+polynomial at node $a_i$. Its prescribed site polynomial is now
+$\det(zI-X)$. The exchange thus has a meaning for both sets of
+coordinates of the oper.
+
+The same argument relates two different models on the mixed edge.
+In the rRS frame write $G$ for the additive position matrix and $M$
+for the invertible Ruijsenaars matrix at coupling $h$. Its rank-one
+condition is $[G,M]-hM=uv^{\mathsf T}$. The pair $(X',L')=(M,-G)$
+satisfies
+\[
+ hX'-[X',L']=-uv^{\mathsf T},
+\]
+the tCM condition with additive step $h$ in the conventions of this
+paper. If $a_i$ are the distinct eigenvalues of $M$ and $\Pi_i$ its
+spectral projectors, the diagonal entries of $L'$ in the $M$-eigenbasis
+are $-\operatorname{tr}(\Pi_i G)$. Recover the affine-row momenta by
+adding $h a_i\sum_{j\ne i}(a_i-a_j)^{-1}$ to these entries.
+The off-diagonal entries follow from the rank-one equation after
+diagonal conjugation. Consequently the tCM site polynomial has
+roots equal to the negatives of the original rRS position
+eigenvalues. Keeping $L'=G$ instead reverses the sign of the step.
+
+At the rational oval the relation $I-[G,L]=uv^{\mathsf T}$ is
+invariant under $(G,L)\mapsto(L,-G)$. Its matrix symplectic form
+$\operatorname{tr}(dL\wedge dG)$ is invariant as well. For ordered
+eigenvalues $a_i$ of $L$, the spectral projectors and the dual
+affine-row momenta have the explicit expressions
+\[
+ \Pi_i=\prod_{j\ne i}\frac{L-a_jI}{a_i-a_j},\qquad
+ p'_i=-\operatorname{tr}(\Pi_iG)
+                   +\sum_{j\ne i}\frac1{a_i-a_j}.
+\]
+Indeed the diagonal of the transformed Lax matrix is the first term,
+and the second term undoes its interpolation shift. The diagonal
+entries of the transformed rank-one matrix are all one. Its
+off-diagonal entries therefore fix the remaining Lax entries uniquely
+up to a diagonal change of basis. This reconstructs both the dual
+linear components $z-p'_i$ and their Wronskians.
+
+For two centered particles choose a diagonal gauge with
+\[
+ G=\begin{pmatrix}g&0\\0&-g\end{pmatrix},\qquad
+ L=\begin{pmatrix}b&-1/(2g)\\1/(2g)&-b\end{pmatrix},\qquad
+ a^2=b^2-\frac1{4g^2}.
+\]
+Here $b$ is the diagonal entry in the Lax gauge. For $ga\ne0$,
+$\Pi_+=(I+L/a)/2$ and the first diagonal entry of the dual matrix
+is $b'=-gb/a$. Its squared eigenvalue is
+$(b')^2-1/(4a^2)=g^2$, as required by the exchange. The full
+transformation remembers the ordered eigenline and hence the sign of
+$a$ on a local sheet. The equation in $a^2$ alone forgets that
+ordering.
+
+Before taking the quotient by permutations, a second application of
+the rational exchange gives $(-G,-L)$. This is the simultaneous
+sign in the additive positions and momenta. It explains the reflected
+site polynomial in the mixed calculation and fixes the orientation of
+the rational endpoint when the two routes through the lower face are
+compared. At a repeated eigenvalue the projector formula has a pole.
+There the conjugacy class and its invariant subspaces supply data which
+are invisible in a list of characteristic roots.
+\subsection{The incoming limits from ovals 7 and 8}
+\label{sec:lower-square-new}
+This calculation controls all canonical mixed minors and all the
+coefficients of the classical characteristic, in general rank.
+Take distinct $c_i$, affine momenta $P_i$, coupling $h\ne0$, transformed
+spectral coordinate $u$, and two deformation parameters $a,b$. Put
+\[
+ \xi_i=1+bc_i,\qquad p_i=1+a P_i,\qquad z=1+au,\qquad q=1+abh .
+\]
+The fixed sites in this chart are $1+a A_j$. A common scalar rescales
+the twist into $\mathrm{SL}(N)$ if desired. The scalar cancels from all the
+normalized minors. The following identities extend to the axes, where
+the original Vandermonde or site coordinates may coalesce.
+
+\subsubsection{All mixed minors}
+Under the indicated change of variables the shift is
+$u\mapsto u+bh(1+au)$. On the affine row space in $u$, the operator
+$(\xi_i T-1)/b$ acts exactly by
+\[
+ \mathcal D_i=c_i+h(1+bc_i)(1+au)\partial_u .
+\]
+There is no Taylor remainder for an affine component, and iteration
+stays in the affine space. Replace consecutive columns
+$(\xi_i T)^j$ by $(\xi_i T-1)^j$, $j=0,\ldots,k-1$. This triangular
+column change has determinant one. Dividing by the Vandermonde
+normalization therefore gives, for \emph{every} $k$-element row set $I$,
+\begin{equation}
+ \frac{\det M_I(1+au)}{a^k\Delta_I(q\xi)}
+  =q^{-\binom{k}{2}}
+    \frac{\det[(\mathcal D_i)^j(u-P_i)]_{i\in I,\,0\le j<k}}
+         {\Delta_I(c)} .
+ \label{eq:lower-whole-square}
+\end{equation}
+The right side is holomorphic near $(a,b)=(0,0)$. On $b=0$ the jets
+are $c_i+h(1+au)\partial_u$; in $z=1+au$ these are
+$c_i+ah z\partial_z$, the oval-7 jets. On $a=0$ the entries are
+binomial differences of the oval-8 additive shift of size $bh$
+with twist $1+bc_i$. At the origin the jets are $c_i+h\partial_u$
+at oval 9. The same minor is reached on both paths, including its
+normalization, for proper and top minors. On a chart where the
+limiting proper minors keep their rank this also transports the
+associated flag subspaces in the transformed spectral coordinate.
+If the residual roots stay simple, away from the indicated poles
+and adjacent diagonals, the scalar Bethe relations specialize as
+identities and the roots continue locally whenever their coefficient
+family does. Continuation of individual solutions of a fixed level
+uses the additional Jacobian condition below.
+
+\subsubsection{Every coefficient of the classical level}
+The Lagrange polynomials at the nodes $c_i$ give a single family of
+normalized Lax matrices,
+\begin{equation}
+ \mathcal L_{ij}(a,b)=
+ \frac{(1+aP_i)\ell_j^c\bigl((c_i-ah)/(1+abh)\bigr)-\delta_{ij}}{a}.
+ \label{eq:lower-classical-square}
+\end{equation}
+Indeed $1+b(c_i-ah)/(1+abh)=\xi_i/q$. Affine covariance of
+interpolation identifies $I+a\mathcal L$ with $L_5$. Its apparent
+pole at $a=0$ is removable since $\ell_j^c(c_i)=\delta_{ij}$. The
+limits along the two axes are
+\begin{align*}
+ I+a\mathcal L(a,0)&=
+ [\,(1+aP_i)\ell_j^c(c_i-ah)\,]_{ij},\\
+ \mathcal L(0,b)_{ij}&=P_i\delta_{ij}
+            -h(1+bc_i)(\ell_j^c)'(c_i),\\
+ \mathcal L(0,0)_{ij}&=P_i\delta_{ij}-h(\ell_j^c)'(c_i).
+\end{align*}
+The first is the rational RS matrix at additive coupling $ah$. The
+second is the trigonometric CM matrix in the nodes $\xi_i=1+bc_i$
+at step $bh$, since $(\ell_j^c)'(c_i)=b(\ell_j^\xi)'(\xi_i)$.
+The third is rational CM at coupling $h$. This proves the four
+canonical arrows on the full normalized Lax pencil and the equality
+of both composed paths. Taking determinants commutes with all these
+specializations, hence every coefficient and every regular spectral
+projector at a simple isolated eigenvalue has the same limit. Together
+with \eqref{eq:lower-whole-square} it also identifies the chosen mixed
+minors on each path.
+
+Lastly fix $A_j$ and impose $\det(uI-\mathcal L)=\prod_j(u-A_j)$.
+If the Jacobian of these $N$ coefficient equations in $(P_i)$ is
+invertible at a common corner point, the implicit function theorem gives
+a unique holomorphic branch of momenta on a bidisk and therefore actual
+commuting limits on that local branch. Such points occur, for example
+by perturbing distinct momenta at $h=0$, where the Jacobian is a
+Vandermonde. The result concerns these regular canonical data. It does
+not give a simultaneous compactification of all singular fibers or
+transport an arbitrary folded boundary, a Hilbert-space norm or an
+independently chosen Baxter operator.
+\subsection{The quadratic Hamiltonian in particle coordinates}
+
+On the regular type-$A$ loci of the Zoo the four lower ovals carry,
+respectively, multiplicative difference opers (5), trigonometrically twisted
+differential opers (7), additive difference opers (8), and rationally twisted
+differential opers (9). Their magnetic quantum partners are XXZ,
+trigonometric Gaudin, XXX, and rational Gaudin. On the canonical charts
+with fixed twist and simple site polynomial $\Lambda(z)=\prod_a(z-a)$,
+the classical presentation prescribes
+$\det(z-L)=\Lambda(z)$ for the appropriate Lax matrix. The Wronskian
+provides the characteristic polynomial, while the roots of its partial
+minors give the Bethe presentation of the same localized algebra.
+The classical presentations for these four ovals are given in
+\cite[Theorems~2.12, 3.24, 2.17 and 3.20, respectively]{Zoo}.
+The admissible Miura and Bethe charts require the separate nondegeneracy
+conditions in that paper.
+
+A single interpolation matrix exhibits the two difference ovals.
+Write $V_{ij}=\xi_i^j$ with $0\le j<N$ and distinct twists $\xi_i$.
+At oval~8 take $s_i(z)=z-p_i$ and form
+$M_{ij}(z)=\xi_i^j(z+j\epsilon-p_i)$. Then $M(z)=zV+M(0)$, so
+\[
+ \frac{\det M(z)}{\det V}=\det(zI-L_8),\qquad
+ L_8=-M(0)V^{-1}.
+\]
+This is the interpolation gauge of the tCM Lax matrix.
+At oval~5 replace $z+j\epsilon$ by $q^jz$. Now the leading
+matrix is $V_q=V\operatorname{diag}(q^j)$ and
+$L_5=\operatorname{diag}(p_i)V V_q^{-1}$.
+In both cases the top minor prescribes $\prod_a(z-a)$, with the
+product taken over the sites $a$. The smaller adjacent minors encode
+the polynomial $QQ$ equations. Evaluation at a simple root and its
+inverse translate eliminates the complementary minor, giving XXZ for
+the multiplicative shift and XXX for the additive shift. This explains
+at the level of a matrix pencil why the site polynomial becomes the
+classical characteristic polynomial.
+
+At the two differential ovals let $C_{ij}$ be the type-$A$ Cartan
+matrix, let $s_{ib}$ denote simple-root Bethe coordinates of color $i$,
+and let $a_{ic}$ be the roots of the site polynomial at that color.
+In the twist convention of \cite[Theorems 3.15 and 3.23]{Zoo}, their
+equations differ by the twist term,
+\[
+ T_i(s_{ib})-\sum_{(j,d)\ne(i,b)}
+        \frac{C_{ij}}{s_{ib}-s_{jd}}
+    +\sum_c\frac{1}{s_{ib}-a_{ic}}=0,\qquad
+ T_i(s)=
+ \begin{cases}
+ (\gamma_{i+1}-\gamma_i)/s & (7),\\
+ \gamma_{i+1}-\gamma_i & (9).
+ \end{cases}
+\]
+Thus the passage between these two presentations involves the marked
+singularity at zero as well as the scaling of the twist.
+
+In the difference cases,
+taking successive minors of translates of an oper generator produces
+discrete Wronskians. In a differential limit the corresponding columns
+become successive derivatives. More explicitly, for an analytic column
+$f(z)$ of $k$ components and a local additive shift $h$, elementary
+column operations give
+\[
+ h^{-k(k-1)/2}\det(f(z),f(z+h),\ldots,f(z+(k-1)h))
+ \longrightarrow\det(f,f',\ldots,f^{(k-1)}).
+\]
+Indeed one can replace column $j+1$ by the $j$th forward difference
+without changing the determinant, and divide that column by $h^j$.
+At a multiplicative shift $z\mapsto e^hz$ the derivative is $z\partial_z$.
+For a twisted shift the same argument uses the covariant derivative in
+a frame whose parallel transport has a first-order limit. This calculation
+fixes the leading Wronskian normalization on a regular chart. It does not
+control a family whose flag degenerates or whose normalized determinant
+vanishes identically at the limit.
+
+There is an equally explicit two-parameter check on the classical side.
+For distinct complex $X_i$ set $X_{ij}=X_i-X_j$ and take the square-root
+branch equal to one at $s=0$. In the symmetric gauge the first
+trigonometric RS Hamiltonian, with rescaled coupling, reads
+\[
+ H(s,b)=\sum_i e^{s P_i}
+ \prod_{j\ne i}\left(1-
+ \frac{\sinh^2(bsg)}{\sinh^2(b X_{ij})}\right)^{1/2}.
+\]
+For $b$ away from the poles the coefficient of $s^2$ is
+\[
+ [s^2]H(s,b)=\tfrac12\sum_i P_i^2
+       -g^2\sum_{i<j}\frac{b^2}{\sinh^2(b X_{ij})}.
+\]
+Each quotient in the product extends holomorphically to $b=0$ near
+$s=0$, with value $(sg/X_{ij})^2$. Consequently
+\[
+ \lim_{b\to0}[s^2]H(s,b)
+   =[s^2]H(s,0)
+   =\tfrac12\sum_i P_i^2-g^2\sum_{i<j}X_{ij}^{-2}.
+\]
+This gives the quadratic Hamiltonian on both paths in the same complex coupling convention.
+
+
+\subsection{Quantum rational Calogero-Moser and the Dunkl kernel}
+\label{sec:quantum-9}
+Both paths to oval~9 give the same differential operator on symmetric
+functions. First put $c=kd$ in the rational Ruijsenaars Hamiltonian
+of \eqref{eq:qlow-rrs}. Its first integral takes the constant value
+$N$ on $1$. Indeed the coefficient sum is $N$ by the residues of
+$\prod_j(z-x_j+c)/(z-x_j)$ at the simple poles and at infinity.
+For smooth analytic functions away from collisions,
+\begin{equation}
+ \lim_{d\to0}\frac{2}{d^2}\left(R_1-N-d\sum_i\partial_{x_i}\right)
+ =B_k:=\sum_i\partial_{x_i}^2+
+ 2k\sum_{i<j}\frac{\partial_{x_i}-\partial_{x_j}}{x_i-x_j}.
+ \label{eq:qlow-bessel}
+\end{equation}
+Equivalently put $X_i=e^{b x_i}$ in \eqref{eq:qlow-sutherland}.
+Then $E_i=b^{-1}\partial_{x_i}$ and
+$b\coth(b(x_i-x_j)/2)\to 2/(x_i-x_j)$, whence
+$b^2 S_k\to B_k$. The two routes thus agree including the first-order
+term in radial gauge. On a chamber let
+$\Delta(x)=\prod_{i<j}(x_i-x_j)$ and choose a branch of its $k$th power.
+The Schr\"odinger operator in the kinetic normalization $-1/2$ is
+\[
+ -\tfrac12\Delta^k B_k\Delta^{-k}
+ =-\tfrac12\sum_i\partial_{x_i}^2+
+    k(k-1)\sum_{i<j}\frac1{(x_i-x_j)^2}.
+\]
+This gives the unconfined rational Hamiltonian.
+
+To obtain the other $N-1$ integrals, let $s_{ij}$ exchange two
+arguments and introduce the commuting rational Dunkl operators
+\[
+ \mathcal D_i f(x)=\partial_{x_i}f(x)
+      +k\sum_{j\ne i}\frac{f(x)-f(s_{ij}x)}{x_i-x_j}.
+\]
+For any symmetric polynomial $p$, $p(\mathcal D_1,\ldots,\mathcal D_N)$
+preserves symmetric functions. For $p=\sum_i z_i^2$ the restriction
+is $B_k$: even when $f$ is invariant the derivative
+$\partial_{x_i}f$ in the second application of $\mathcal D_i$ is
+permuted into $\partial_{x_j}f$.
+
+Call a complex multiplicity $k$ regular if the only polynomials
+annihilated by every $\mathcal D_i$ are constants. All nonnegative
+real multiplicities are regular.
+
+\begin{theorem}\label{thm:rcm-dunkl-kernel}
+For regular $k$ and $\xi\in\mathbb C^N$ there is a unique normalized
+analytic Dunkl kernel satisfying
+$\mathcal D_i E_k(x,\xi)=\xi_i E_k(x,\xi)$, $E_k(0,\xi)=1$.
+Its Weyl symmetrization is a joint eigenfunction
+\[
+ J_k(x,\xi)=\frac1{N!}\sum_{w\in S_N}E_k(x,w\xi),\qquad
+ p(\mathcal D)J_k=p(\xi)J_k\quad (p\in\mathbb C[z_1,\ldots,z_N]^{S_N}).
+\]
+\end{theorem}
+The degree-preserving intertwiner $V_k$ is characterized by $V_k1=1$
+and $\mathcal D_i V_k=V_k\partial_{x_i}$. Applying it to the exponential
+gives the homogeneous expansion
+\[
+ E_k(x,\xi)=\sum_{m\ge0}\frac{1}{m!}\,
+               V_k\big(\langle x,\xi\rangle^m\big).
+\]
+Existence of the intertwiner and analyticity of the kernel at regular
+multiplicity are given in \cite[Theorems~2.23 and 2.32]{RoslerSurvey}.
+For the nonnegative real case see also \cite{QLowDunkl,QLowRosler}.
+Weyl covariance and $p(w\xi)=p(\xi)$ prove the joint equation after
+averaging. In particular the coefficients of
+$\prod_i(v-\mathcal D_i)$ have joint spectral polynomial
+$\prod_i(v-\xi_i)$. In radial gauge the quadratic eigenvalue is
+$\sum_i\xi_i^2$. In the chosen chamber the Schr\"odinger wave
+$\Delta(x)^kJ_k(x,\xi)$ has energy $-\frac12\sum_i\xi_i^2$.
+Purely imaginary $\xi$ gives the oscillatory real-chamber convention.
+
+\subsubsection{The symmetric kernel and its rational limit}
+Write $C_\nu$ for the Jack polynomial of index $1/k$ normalized by
+$\sum_{|\nu|=m}C_\nu(x)=(\sum_i x_i)^m$ in $N$ variables.
+The type-$A$ Bessel formula \cite[(2.5)]{RoslerBessel} reads
+\[
+ J_k(x,\xi)=\sum_{m\ge0}\frac1{m!}
+     \sum_{\substack{|\nu|=m\\\ell(\nu)\le N}}
+       \frac{C_\nu(x)C_\nu(\xi)}{C_\nu(1^N)} .
+\]
+Each homogeneous part continues meromorphically in $k$ by rational
+dependence of $V_k$ and of the Jack coefficients. At removable
+singularities of the displayed normalizations one first sums the entire
+degree and then takes the limit. The constant term is one and the
+linear term is $(\sum_i x_i)(\sum_i\xi_i)/N$. The symmetry
+$J_k(x,\xi)=J_k(\xi,x)$ holds term by term at generic $k$ and extends
+to regular $k$.
+
+Convergence of the normalized wave under rational degeneration has
+a separate analytic justification. For real $k\ge0$, put
+$\mathcal F_k(u,y)=\Phi(du,y)$ in the normalization of
+Section~\ref{sec:quantum-7}. Then
+\[
+ \lim_{b\downarrow0}\mathcal F_k(\xi/b,bx)=J_k(x,\xi)
+\]
+locally uniformly in $(x,\xi)\in\mathbb C^N\times\mathbb C^N$.
+On the trace-zero Cartan this follows by Weyl averaging
+\cite[Proposition~2.2 and (2.19)]{RoslerVoitLimit}. The scalar center
+factor is exactly $\exp((\sum_i x_i)(\sum_i\xi_i)/N)$ at every $b$.
+This proves a limit of wave functions in addition to the two
+operator limits in \eqref{eq:qlow-bessel}.
+
+Each $\mathcal D_i$ lowers polynomial degree. Thus every homogeneous
+symmetric integral of positive degree has eigenvalue zero on a
+polynomial joint eigenstate. Applying this to the elementary
+generators gives $\prod_i(v-\xi_i)=v^N$, hence $\xi=0$.
+The normalized kernel at that character is $J_k(x,0)=1$.
+The partitions $\nu$ above index homogeneous summands of one wave.
+In the unconfined system they do not index polynomial eigenstates at
+nonzero character.
+
+For $N=2$, set $s=(x_1+x_2)/2$, $v=x_1-x_2$. The normalized regular
+symmetric solution is
+\[
+ J_k(x,\xi)=e^{(\xi_1+\xi_2)s}
+ {}_0F_1\!\left(;k+\tfrac12;
+    \frac{(\xi_1-\xi_2)^2v^2}{16}\right).
+\]
+In fact the relative equation is
+$f''+2kv^{-1}f'=(\xi_1-\xi_2)^2f/4$.
+The series at $v=0$ has $f(0)=1$ and only even powers. This is also
+the direct confluence of the two-particle equation in
+Section~\ref{sec:quantum-7}: substitute $c=kd$ and
+$y_1-y_2=d(\xi_1-\xi_2)$, subtract $2f(v)$ and divide
+by $d^2$. The $d^2$ coefficient already detects the multiplicity
+parameter at the collision divisor.
+
+
+At integral couplings the quasi-invariant realization also admits
+Baker-Akhiezer waves \cite[\S1]{FeiginJohnston}. In the radial
+differential gauge $k=-m$, $m\in\mathbb Z_{\ge0}$, these have the form
+$\mathcal P(x,\xi)e^{\langle x,\xi\rangle}$ with polynomial
+$\mathcal P$. For example, with $N=2$, $k=-1$ and
+$a=(\xi_1-\xi_2)/2$, the relative wave $f(v)=(1-av)e^{av}$ obeys
+\[
+ f''(v)-\frac2v f'(v)=a^2 f(v).
+\]
+For generic $a$ this wave is not even in $v$. It solves the radial
+differential expression in the quasi-invariant sector and retains its
+exponential at nonzero spectral character.

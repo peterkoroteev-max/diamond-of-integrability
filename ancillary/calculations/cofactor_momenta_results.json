@@ -1,0 +1,50 @@
+{
+  "N=2, configuration 1": {
+    "cofactor_residue_error": 2.887337732289426e-15,
+    "upper_momentum_error": 1.2458693258205944e-15,
+    "lower_momentum_error": 1.4265591672316512e-15,
+    "left_kernel_error": 8.995507229703335e-17,
+    "residue_normalizer_error": 2.983724378680108e-16,
+    "abel_error": 1.0103182026100663e-16
+  },
+  "N=2, configuration 2": {
+    "cofactor_residue_error": 2.1576160596117756e-15,
+    "upper_momentum_error": 2.6280417727397992e-15,
+    "lower_momentum_error": 1.629333218528551e-15,
+    "left_kernel_error": 2.0014830212433607e-16,
+    "residue_normalizer_error": 6.335327934766281e-16,
+    "abel_error": 7.076311083754595e-17
+  },
+  "N=3, configuration 1": {
+    "cofactor_residue_error": 3.1544756716870645e-14,
+    "upper_momentum_error": 2.941252587332717e-14,
+    "lower_momentum_error": 2.7909171533590504e-14,
+    "left_kernel_error": 2.391610605061456e-15,
+    "residue_normalizer_error": 2.1868857395626284e-14,
+    "abel_error": 1.3009639638081844e-15
+  },
+  "N=3, configuration 2": {
+    "cofactor_residue_error": 2.0733355778526066e-14,
+    "upper_momentum_error": 4.04491129966313e-14,
+    "lower_momentum_error": 3.1673109168470127e-14,
+    "left_kernel_error": 3.8831084885385836e-16,
+    "residue_normalizer_error": 2.8887141192996264e-15,
+    "abel_error": 2.633125101432526e-16
+  },
+  "N=4, configuration 1": {
+    "cofactor_residue_error": 6.079402653404713e-13,
+    "upper_momentum_error": 5.706038147578786e-13,
+    "lower_momentum_error": 4.7651593505475e-13,
+    "left_kernel_error": 2.0414975874719956e-15,
+    "residue_normalizer_error": 3.338045056340403e-14,
+    "abel_error": 1.5004064489311687e-15
+  },
+  "N=4, configuration 2": {
+    "cofactor_residue_error": 1.2027373938042822e-12,
+    "upper_momentum_error": 1.30987135079512e-12,
+    "lower_momentum_error": 2.1483033302447434e-13,
+    "left_kernel_error": 8.463050758791692e-16,
+    "residue_normalizer_error": 1.55314647357697e-14,
+    "abel_error": 9.364165225365838e-16
+  }
+}

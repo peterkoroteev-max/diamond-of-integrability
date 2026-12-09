@@ -1,0 +1,185 @@
+\subsubsection{Pieri branching in arbitrary rank}
+\label{sec:dual-all-rank-pieri}
+
+The two-box calculation suggests expanding a minor along a particle.
+One can do this for all omitted columns at once. After branching, each
+tail coefficient is the expansion of a square theta determinant whose
+first column vanishes. Keeping the ordinary column alongside the
+omitted ones also determines the normalization of the Pieri operators.
+
+\begin{theorem}\label{thm:dual-all-rank-pieri}
+For every $n\geq 1$ and generic $Q,t$, the interlacing formula of
+Proposition~\ref{prop:dual-ers-conditional-branch} gives a monic
+symmetric polynomial $P_\mu$ for each partition of length at most $n$.
+It satisfies \eqref{eq:dual-ers-omitted-pieri} for every omitted
+column, identically in $\omega$. In particular, the left-normalized
+quantum Hamiltonians $D_0^{-1}D_r$ of oval~2 commute as difference
+operators to every order in $\omega$. In each homogeneous degree the
+$P_\mu$ form a joint basis. The normalized current has eigenvalue
+\[
+ \frac{d_\mu(z)}{[z^0]d_\mu(z)},\qquad
+ d_\mu(z)=\prod_{i=1}^n\Theta(zV_i),\qquad V_i=t^{n-i}Q^{\mu_i}.
+\]
+\end{theorem}
+
+\begin{proof}
+In one particle $P_{(m)}=G_{(m)}=x_1^m$. The two columns act on it
+with scalar factors $\Theta(zQ^m)$ and $\Theta(ztQ^m)$, with outputs
+$x_1^m$ and $x_1^{m+1}$, respectively. Suppose the Pieri rule holds
+in $n-1$ particles. Proposition~\ref{prop:dual-ers-conditional-branch}
+constructs the symmetric monic branching waves in $n$ particles and
+gives the ordinary identity
+$A_n^{\widehat n}(z)P_\mu=d_\mu(z)G_\mu$. We now recover all its
+omitted-column partners in these same $n$ particles.
+
+\emph{A relation in a single row.}
+For $I\subset\{1,\ldots,n\}$ write $W_I(V)$ for the product of the
+$\psi$ factors in \eqref{eq:dual-ers-omitted-pieri}. Define on the
+monic basis
+\begin{align*}
+ b_I(\mu;z)&=W_I(V)\prod_{i\in I}
+             \frac{\Theta(ztV_i)}{\Theta(zQV_i)},\\
+ B_r(z)P_\mu&=\sum_{\substack{|I|=r\\\mu+e_I\text{ a partition}}}
+                    b_I(\mu;z)P_{\mu+e_I},\qquad B_0(z)=1 .
+\end{align*}
+The spectral denominator is the factor at the raised weight.
+For each row $a$ the following identity holds in the particle
+variables and is meromorphic in $z$.
+\begin{equation}\label{eq:dual-pieri-row}
+ \sum_{r=0}^n(-1)^r x_a^{n-r}\Theta(zt^{n-r}T_a)\,
+                  B_r(z)P_\mu=0 .
+\end{equation}
+Symmetry of all the input waves reduces the proof to $a=1$.
+Branch $P_{\mu+e_I}$ in $x_1$ and fix a tail partition $\nu$.
+The common monomial in $x_1$ is $x_1^{|\mu|-|\nu|+n}$, and the
+shift on the branched wave supplies the factor
+$\Theta(zt^n Q^{|\mu|-|\nu|}s^{-r})$, where $s=t/Q$.
+It suffices to show that its signed sum with the branching weights
+vanishes for each $\nu$.
+
+Write $U_b=t^{n-1-b}Q^{\nu_b}$ for $1\le b<n$. Before specializing
+these characters, regard the product for the branching coefficient
+as a meromorphic function $C(V,U)$ of the two lists, with $n$ top
+and $n-1$ bottom entries. Raising $I$ in the top list multiplies
+exactly those $V_i$ by $Q$. The recurrence for $f$ gives
+\begin{equation}\label{eq:dual-pieri-top-ratio}
+ W_I(V)\frac{C(Q^{e_I}V,U)}{C(V,U)}
+ =s^{-\binom r2}
+  \prod_{\substack{i\in I\\ j\notin I}}
+   \frac{\Theta(V_i/(sV_j))}{\Theta(V_i/V_j)}
+  \prod_{\substack{i\in I\\1\le b<n}}
+   \frac{\Theta(V_i/U_b)}{\Theta(V_i/(sU_b))}.
+\end{equation}
+Indeed, for an ordered top pair $i<j$, only raising $i$ gives
+$\Theta(V_i/(sV_j))/\Theta(V_i/V_j)$. Only raising $j$ also
+inserts $\psi(V_i/V_j)$ and gives the same ratio with $i,j$
+interchanged, times $s$. Raising both or neither contributes one.
+For a raised $i$ the mixed ratio has an additional $s^{-1}$ for
+each $b<i$ by theta inversion. The total exponent is
+$\#\{(j,i):j<i,\ j\notin I,\ i\in I\}-\sum_{i\in I}(i-1)
+=-\binom r2$.
+
+\emph{The vanishing theta determinant.}
+Append $U_n=(zt)^{-1}$ and put
+\[
+ H(v)=\prod_{b=1}^n\Theta(v/U_b),\qquad
+ L=\frac{\prod_{i=1}^nV_i}{\prod_{b=1}^nU_b}.
+\]
+The last factor in $H(V_i)/H(V_i/s)$ is precisely
+$\Theta(ztV_i)/\Theta(zQV_i)$, and on partition characters
+$L=zt^nQ^{|\mu|-|\nu|}$. Choose a basis $\phi_1=H,\phi_2,\ldots,\phi_n$
+of the degree-$n$ theta space containing $H$. Taking the indicated
+row differences makes the first column zero.
+\[
+ \det_{1\le i,j\le n}\!
+ \left[\phi_j(V_i)-\frac{H(V_i)}{H(V_i/s)}\phi_j(V_i/s)\right]=0 .
+\]
+Expand in the rows and use the elliptic alternant formula of
+Lemma~\ref{lem:dual-rs-subset-interpolation}. Divide out the common
+theta Vandermonde $\prod_{i<j}V_j\Theta(V_i/V_j)$ and its nonzero
+basis constant. Shifting the rows in $I$ replaces the first theta
+factor by $\Theta(Ls^{-r})$. Each pair of shifted rows contributes
+$s^{-1}$ and each mixed pair gives the first product in
+\eqref{eq:dual-pieri-top-ratio}. Consequently
+\[
+ 0=\sum_{I\subset\{1,\ldots,n\}}(-1)^r\Theta(Ls^{-r})s^{-\binom r2}
+   \prod_{\substack{i\in I\\j\notin I}}
+     \frac{\Theta(V_i/(sV_j))}{\Theta(V_i/V_j)}
+   \prod_{i\in I}\frac{H(V_i)}{H(V_i/s)},\qquad r=|I|.
+\]
+By \eqref{eq:dual-pieri-top-ratio}, multiplying this identity by
+the original $C(V,U)$ (using only $U_1,\ldots,U_{n-1}$ in $C$)
+restores exactly the undivided branch coefficients.
+
+\emph{Interlacing at equal parts.}
+This last multiplication must precede evaluation on partitions because
+$\nu$ can interlace a raised weight without interlacing $\mu$.
+To justify specialization, use
+$f(v)=\Gamma(Qv;Q,\omega)/\Gamma(tv;Q,\omega)$ first for
+$|Q|,|\omega|<1$. At generic parameters $f(Q^k)$ has a simple
+pole for $k<0$ and is finite and nonzero for $k\geq0$.
+The values $f(t^jQ^k)$ for $j>0$ are regular and nonzero.
+For a partition $\mu'=\mu+e_I$ the only mixed reciprocal factors
+that can vanish are, for $1\le a<n$,
+\[
+ \frac{1}{f(Q^{\mu'_a-\nu_a})},\qquad
+ \frac{1}{f(Q^{\nu_a-\mu'_{a+1}})} .
+\]
+They impose exactly $\mu'_a\ge\nu_a\ge\mu'_{a+1}$. If the raised
+weight fails to be a partition, it has an adjacent inversion
+$\mu_a=\mu_{a+1}$ with $a\notin I$ and $a+1\in I$. The top
+numerator $f(V_a/(tQV_{a+1}))$ has a simple pole there, canceled
+on that divisor by $\Theta(V_a/(tV_{a+1}))$ in its $\psi$ factor.
+These are all possible top poles, separately canceled for every such
+pair. At an inverted pair the two mixed inequalities are incompatible,
+so at least one reciprocal still vanishes after the pole is removed.
+Thus precisely the allowed branching terms can survive. The determinant
+identity proves \eqref{eq:dual-pieri-row} on the walls as well.
+On each allowed lattice term the branching coefficients are finite
+products of theta ratios. The identity therefore continues
+meromorphically and holds coefficientwise at $\omega=0$.
+
+\emph{Recovering the minors.}
+Fix an omitted power $h<n$. Multiply the row identity for $a$ on the
+left by $(-1)^{a+1}$ times the minor in the other rows with decreasing
+powers $\{0,\ldots,n-1\}\setminus\{h\}$, and sum over $a$.
+Entries in different rows commute. Each repeated column therefore
+has zero alternant, with the operator $B_r$ still on the right.
+Only the column of power $n$ and the column of power $h$ remain.
+Moving the latter into decreasing order has sign $(-1)^{n-1-h}$,
+which combines with $(-1)^{n-h}$ from the row relation to give
+\begin{equation}\label{eq:dual-pieri-cofactor}
+ A_n^{\widehat h}(z)P_\mu
+   =A_n^{\widehat n}(z) B_{n-h}(z)P_\mu .
+\end{equation}
+On each raised wave the ordinary alternant supplies
+$d_{\mu+e_I}(z)G_{\mu+e_I}$. Its factors $\Theta(zQV_i)$ for $i\in I$
+cancel the denominators in $b_I$, giving exactly
+\eqref{eq:dual-ers-omitted-pieri}. This completes the induction.
+Taking the zero mode of the ordinary identity gives the stated
+eigenvalues. At each order in $\omega$ the commutator is a finite sum
+of shifts. At a generic point symmetric polynomials separate the
+distinct shifted unordered configurations, as in
+Theorem~\ref{thm:dual-ers-rank-three-branch}. Diagonalization on the
+polynomial basis thus proves the identity of difference operators.
+\end{proof}
+
+The three-particle minor singled out by the four-particle two-box
+calculation admits a short formula. Use \eqref{eq:dual-pieri-row}
+at $tz$ and multiply its $a$th row by $x_a$. This increases every
+column power by one and restores the argument $z$. Taking the cofactors
+of powers $(1,0)$ gives, on the branching basis,
+\begin{align*}
+ A_{410}(z)
+   &= A_{310}(z)B_1(tz)-A_{210}(z)B_2(tz)\\
+   &= A_{210}(z)\bigl(B_1(z)B_1(tz)-B_2(tz)\bigr).
+\end{align*}
+Thus the coefficient of $G_\sigma$ in $A_{410}(z)P_\mu$ is
+$d_\sigma(z)$ times the sum of
+$b_{\{i\}}(\mu;tz)b_{\{j\}}(\mu+e_i;z)$ over admissible paths
+$\mu\to\mu+e_i\to\sigma=\mu+e_i+e_j$, less
+$b_I(\mu;tz)$ if $\sigma=\mu+e_I$ for a two-element set $I$.
+In particular, two boxes in one row are allowed. At $t=Q$ the formula
+reduces to $e_1^2-e_2=h_2$ on Schur polynomials. Independent calculations
+in the ancillary files compare the original omitted-column alternants at
+their spectral zeros with the strip sums in five and six particles.

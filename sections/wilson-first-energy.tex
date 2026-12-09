@@ -1,0 +1,75 @@
+\paragraph{The first elliptic coefficient of the particle energies.}
+Write $Q=q_s$ and $e_r(s)=e_r(s_1,\ldots,s_N)$, where $s_i$ are the
+spectral characters for which $E_r(s;0)=e_r(s)$. For a dominant weight
+$\lambda$ these are $s_i=t^{N-i}Q^{\lambda_i}$. The following calculation
+uses the ordinary eRS operators \eqref{eq:quantum-ers-family} alone. Put
+\begin{align*}
+ R_i^+(s)&=\prod_{j\ne i}
+   \frac{(t s_i-s_j)(Q s_i/t-s_j)}{(s_i-s_j)(Q s_i-s_j)},\\
+ R_i^-(s)&=\prod_{j\ne i}
+   \frac{(s_i/t-s_j)(t s_i-Q s_j)}{(s_i-s_j)(s_i-Q s_j)} .
+\end{align*}
+For generic parameters in the stationary chamber,
+\begin{equation}
+ [p]E_r(s;p)=\frac{(1-t)(1-Q/t)}{1-Q}
+      \sum_{i=1}^N s_i\, e_{r-1}(s_1,\ldots,\widehat{s_i},\ldots,s_N)
+                      \bigl(R_i^+(s)-R_i^-(s)\bigr).
+ \label{eq:wilson-first-pieri}
+\end{equation}
+Here $[p]$ extracts the coefficient of $p$. The formula holds for all
+$r$, including $r=N$, when the left side vanishes.
+
+To prove this, first take a dominant integral weight and let $U$ and $V$
+denote multiplication by $\sum_j X_j$ and $\sum_jX_j^{-1}$, respectively.
+Expanding a theta ratio at the origin gives the first relative correction
+$(1-t)v+(1-1/t)v^{-1}$ for $v=X_i/X_j$. In a summand with shifted
+subset $I$, the commutator with $U$ inserts
+$(Q-1)\sum_{i\in I}X_i$, and the commutator with $V$ inserts
+$(Q^{-1}-1)\sum_{i\in I}X_i^{-1}$. Subtracting the internal
+pairs in $I\times I$ by a double commutator gives the operator identity
+\begin{align*}
+ \frac{\mathsf D_{r,1}}{1-t}
+ &=\frac{V[\mathsf D_{r,0},U]}{Q-1}
+ -\frac{t^{-1} U[\mathsf D_{r,0},V]}{Q^{-1}-1}
+ -\frac{(1-t^{-1})[[\mathsf D_{r,0},U],V]}
+        {(Q-1)(Q^{-1}-1)} .
+\end{align*}
+In the diagonal Macdonald matrix element there are only two-step paths
+returning to $\lambda$. The upward and downward Pieri coefficients
+for the basis normalized by its value at $(t^{N-1},\ldots,1)$ are,
+respectively,
+\[
+ \prod_{j\ne i}\frac{t s_i-s_j}{s_i-s_j},
+ \qquad
+ \prod_{j\ne i}\frac{s_i/t-s_j}{s_i-s_j}.
+\]
+Indeed, evaluation symmetry identifies multiplication by $\sum X_i$
+and $\sum X_i^{-1}=e_{N-1}(X)/e_N(X)$ with the first Macdonald
+operator and the $(N-1)$st divided by the $N$th in the spectral
+variables \cite[Ch.~VI, \S6]{MacdonaldBook}. The products of coefficients
+along $\lambda\to\lambda+e_i\to\lambda$ and
+$\lambda\to\lambda-e_i\to\lambda$ thus give $R_i^+$ and $R_i^-$.
+A factor vanishes if the intermediate weight fails to be dominant.
+In the $i$th step the energy changes by
+$(Q^{\pm1}-1)s_i e_{r-1}(s_1,\ldots,\widehat{s_i},\ldots,s_N)$.
+Substitution in the commutators and projection onto $P_\lambda$
+give \eqref{eq:wilson-first-pieri}.
+
+For completeness, one can pass from partitions to generic spectral
+characters at this order. Expand the chamber wave after removing its
+leading character in $X_{i+1}/X_i$ and $p X_1/X_N$. Their product is
+$p$. To extract its first energy coefficient the eigenvalue recursion
+uses only the divisors of this monomial. Before the full product each
+nonconstant monomial among those divisors has a nonzero relative weight.
+The first trigonometric eigenvalue separates it from the leading weight
+at generic $s$, so each recursion coefficient is rational in $s$.
+At the full product the unknown wave coefficient cancels and determines
+the energy coefficient. For dominant weights the Laurent support
+bound $\lambda+j\phi$ at order $p^j$ given above ensures that
+the symmetric eigenfunction has the same chamber expansion after its
+leading monomial is removed. Thus its first energy coefficient is the
+specialization of this rational function. The points
+$s_i=t^{N-i}Q^{\lambda_i}$ are Zariski dense as the nonnegative
+differences $\lambda_i-\lambda_{i+1}$ and $\lambda_N$ vary independently
+for generic $Q$. This proves the rational identity in the generic
+chamber as well.

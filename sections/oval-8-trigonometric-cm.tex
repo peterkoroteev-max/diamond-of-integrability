@@ -1,0 +1,380 @@
+\section[Trigonometric Calogero-Moser]{Additive difference opers and trigonometric Calogero-Moser}
+\label{sec:oval8}
+\subsection{Sutherland's circle model and the XXX spectrum}
+\label{sec:tcm-xxx-spectrum}
+In the early 1970s Sutherland solved the quantum problem of particles on a circle with
+inverse sine-square interaction \cite{HistSuth}. Factoring out the
+ground state leaves an operator on symmetric polynomials in the
+exponentiated positions. Its polynomial eigenbasis is given by Jack
+functions \cite{QLowJack}. Moser's isospectral description of
+the classical trigonometric model placed it alongside the rational
+inverse-square system \cite{HistMoser}. Much later, Negu\c{t}
+realized the quantum Calogero-Sutherland eigenvalue problem in the
+equivariant geometry of Laumon spaces \cite{QLowNegut}.
+
+Bethe's 1931 calculation for the isotropic Heisenberg chain gave
+the original coordinate Bethe ansatz \cite{HistBethe}. The
+inhomogeneous XXX chain used here has an additive spectral parameter
+and individual site parameters. Its bispectral relation to
+trigonometric Gaudin is realized by spaces of quasi-polynomials and
+quasi-exponentials \cite{MirrorMTV}. For the canonical oper in the
+Zoo, taking an additive translate of each cyclic component gives the
+XXX root equation, while the top Wronskian gives the trigonometric
+Calogero-Moser level \cite{Zoo}.
+
+\par\smallskip\noindent\textbf{Summary of the results.}
+The additive difference oper of \cite{Zoo} gives the XXX Bethe
+equations through its adjacent Wronskians
+(Proposition~\ref{prop:tcm-additive-qq}). Its top Wronskian is the
+characteristic polynomial of the trigonometric Calogero-Moser matrix
+at distinct nonzero multiplicative twist coordinates
+(Proposition~\ref{prop:tcm-top-particle}). We follow the coalescence
+of these coordinates to the rational oper jets and particle matrix in
+Section~\ref{sec:limit-8-9}. For the quantized particle problem,
+Theorem~\ref{thm:tcm-laumon-chamber} recalls how equivariant integrals
+on ordinary Laumon spaces produce the Schr\"odinger chamber wave at
+generic spectral weight \cite{QLowNegut}.
+
+\subsection{Translation on the affine line}
+\label{sec:lower-eight}
+Fix an integer $N\ge2$ and $T(z)=z+\epsilon$ on $\mathbb P^1$, with
+$\epsilon\in\mathbb C^\times$. We use inverse transport, so that a
+translated vector can be compared to a vector at $z$.
+
+\begin{definition}
+An \emph{additive difference oper} of rank $N$ consists of a vector
+bundle $E$ on $\mathbb P^1$, a meromorphic isomorphism $A:T^*E\to E$,
+and a full flag of subbundles $0=E_0\subset E_1\subset\cdots\subset E_N=E$.
+On the regular locus $A(T^*E_i)\subset E_{i+1}$. If $G_i=E_i/E_{i-1}$,
+the induced maps $T^*G_i\to G_{i+1}$ are generically isomorphisms.
+In a fixed regular frame on $\mathbb A^1$, prescribed finite regular
+singularities of color $i$ mean that the $i$th map is holomorphic and
+its zero divisor is that of the monic site polynomial $\Lambda_i$.
+We fix the polynomial degrees and the leading terms at infinity, the
+unique fixed point of $T$. Isomorphisms preserve the transport and flag.
+\end{definition}
+
+\begin{definition}
+A \emph{Miura structure} is a second full flag preserved by $A$.
+A \emph{$Z$-twist} is a meromorphic gauge in which $A$ has the constant
+matrix $Z=\operatorname{diag}(\xi_1,\ldots,\xi_N)$. We use distinct,
+nonzero $\xi_i$ and the ordered coordinate flag in this frame. The
+determinant-one case imposes $\prod_i\xi_i=1$.
+\end{definition}
+
+Let $s=(s_1,\ldots,s_N)^{\mathsf T}$ generate the cyclic line in the
+polynomial frame. Its flag $E_i$ is the saturation of the span of the
+first $i$ columns of $M_{aj}(z)=\xi_a^j s_a(z+j\epsilon)$, $0\le j<N$.
+Choose a primitive generator, so its entries have no common finite zero.
+Saturation extends the generically defined span across a site where its
+unnormalized wedge vanishes. For $|I|=i$, let $C_I$ be the minor on
+rows $I$ and columns $0,\ldots,i-1$, and order their indices increasingly. Put
+$\Delta_I=\prod_{a<b,\,a,b\in I}(\xi_b-\xi_a)$.
+The common monic site factor is
+\[
+ F_i(z)=\prod_{j<i}\prod_{r=0}^{i-j-1}\Lambda_j(z+r\epsilon).
+\]
+A zero in the map $T^*G_j\to G_{j+1}$ occurs in the $i$-fold wedge
+at each of the shifts $0,\ldots,i-j-1$. On the regular polynomial
+chart these prescribed factors exhaust its common divisor.
+Write $Q_i$ and $U_i$ for $C_I/(F_i\Delta_I)$ with row sets
+$I=\{1,\ldots,i\}$ and $I=\{1,\ldots,i-1,i+1\}$, respectively.
+Normalize $Q_0=Q_N=1$ and put
+$R_i(z)=\Lambda_i(z)Q_{i-1}(z+\epsilon)Q_{i+1}(z)$.
+
+\begin{proposition}\label{prop:tcm-additive-qq}
+For $1\le i<N$ the normalized minors satisfy
+\[
+ \xi_{i+1}Q_i(z)U_i(z+\epsilon)-\xi_i Q_i(z+\epsilon)U_i(z)
+       =(\xi_{i+1}-\xi_i)R_i(z).
+\]
+Suppose the $Q_i$ have simple roots, and at every root $u$ of $Q_i$
+the values $Q_i(u\pm\epsilon)$, $R_i(u)$ and $R_i(u-\epsilon)$ are
+nonzero. Then a polynomial $U_i$ solving this identity exists if
+and only if the XXX equations hold at all these roots, namely
+\[
+ \frac{R_i(u)}{R_i(u-\epsilon)}
+   =-\frac{\xi_i}{\xi_{i+1}}\frac{Q_i(u+\epsilon)}{Q_i(u-\epsilon)} .
+\]
+For fixed $Q_i,R_i$ this polynomial is unique.
+\end{proposition}
+\begin{proof}
+Apply the adjacent-minor determinant identity to the first $i+1$ rows
+and columns. Removing the first column translates the remaining entries
+by $\epsilon$ and contributes a factor $\xi_a$ on each retained row.
+Dividing by the two Vandermondes leaves the coefficient
+$\xi_{i+1}-\xi_i$. The ratio of the common site factors is
+$F_{i+1}(z)F_{i-1}(z+\epsilon)/(F_i(z)F_i(z+\epsilon))=\Lambda_i(z)$
+with $F_0=1$. Evaluation at $u,u-\epsilon$ gives the root equation.
+
+Conversely, divide the identity by $Q_i(z)Q_i(z+\epsilon)$ and put
+$V=U_i/Q_i$. Its left side becomes $\xi_{i+1}V(z+\epsilon)-\xi_iV(z)$.
+A pole of $V$ at $u$ contributes residues in ratio $-\xi_i/\xi_{i+1}$
+at $u,u-\epsilon$. The root equation gives exactly this ratio on the
+right. Subtract the corresponding simple fractions from $V$. The
+remaining equation has polynomial right side, and the difference
+operator on polynomials is triangular with nonzero diagonal
+$\xi_{i+1}-\xi_i$. This constructs $V$ and hence $U_i$ uniquely.
+\end{proof}
+
+With fixed degrees, the prescribed behavior at infinity and the
+nondegeneracy conditions of \cite[Theorems 2.14--2.16]{Zoo}, the
+simultaneous polynomial relations recover the twisted Miura oper.
+The adjacent-minor identity above uses the first $i$ rows for the
+principal minor, which fixes the twist ratio in the root equation.
+
+\subsection{The top Wronskian and trigonometric particles}
+In the canonical chart $s_a(z)=z-p_a$ and the site polynomial
+$\Lambda(z)=\prod_{j=1}^N(z-a_j)$ is prescribed at the top.
+Write $V_{aj}=\xi_a^j$, $0\le j<N$, $\Delta(\xi)=\det V$,
+$P=\operatorname{diag}(p_a)$ and $X=\operatorname{diag}(\xi_a)$.
+For distinct nodes $x_i$ let $\ell_j^x(v)=
+\prod_{k\ne j}(v-x_k)/(x_j-x_k)$ and set $D(x)_{ij}=(\ell_j^x)'(x_i)$.
+This matrix differentiates a polynomial of degree $<N$ on its nodal
+values.
+
+\begin{proposition}\label{prop:tcm-top-particle}
+On the locus of distinct nonzero position coordinates $\xi_i$, the top
+Wronskian is the characteristic polynomial of the trigonometric
+Calogero-Moser matrix in the interpolation frame:
+\begin{equation}
+ L_8=P-\epsilon\operatorname{diag}(\xi_i)D(\xi),\qquad
+ \det M(z)/\Delta(\xi)=\det(zI-L_8).
+ \label{eq:lower-eight}
+\end{equation}
+Thus $\det M=\Delta(\xi)\Lambda$ prescribes every coefficient of the
+classical spectral level.
+\end{proposition}
+\begin{proof}
+The $j$th column of $M$ has components $\xi_a^j(z-p_a+j\epsilon)$.
+Since $x\partial_x x^j=jx^j$, the matrix of these columns is
+$(zI-P+\epsilon X D(\xi))V$. Taking determinants gives the assertion.
+This is the canonical presentation of \cite[Theorem 2.17]{Zoo}.
+\end{proof}
+
+Explicitly let $w_i=\prod_{k\ne i}(x_i-x_k)$. Then
+$D_{ii}=\sum_{k\ne i}(x_i-x_k)^{-1}$ and
+$D_{ij}=w_i/[(x_i-x_j)w_j]$ for $i\ne j$.
+The sign of the derivative term follows directly from a positive
+shift in $s_a(z+j\epsilon)$ and from the choice $\det(zI-L)$.
+Transposed, conjugated and opposite-shift Lax gauges can be compared
+through the pencil. For example, (2.39) of \cite{Zoo} prints a plus sign
+in the off-diagonal interpolation term, whereas (2.40)--(2.44) give
+the minus derivative in \eqref{eq:lower-eight} for this convention.
+Changing that sign only in the off-diagonal entries does not preserve
+the displayed Wronskian matrix identity. The trace is
+$\sum_i p_i-\epsilon\binom N2$, since the Euler derivation on
+polynomials has eigenvalues $0,\dots,N-1$.
+There is a corresponding rank-one relation
+\[
+ (\epsilon X-[X,L_8])_{ij}=\epsilon x_i w_i/w_j,\qquad x_i=\xi_i .
+\]
+In logarithmic positions the diagonal correction is a closed momentum
+shift with one-form
+$-\epsilon\sum_i x_iD_{ii}\,d\log x_i=-\epsilon\,d\log\Delta(x)$.
+The off-diagonal factors $w_i/w_j$ disappear after conjugation by the
+diagonal matrix with entries $w_i$.
+
+\par\smallskip\noindent\textbf{Two particles.}
+Put $\Delta=\xi_2-\xi_1$. Then
+\[
+ \Lambda(z)=(z-p_1)(z-p_2)+
+ \epsilon\frac{\xi_2(z-p_1)-\xi_1(z-p_2)}{\Delta}.
+\]
+At $p_1$ one finds
+$\Lambda(p_1)/\Lambda(p_1-\epsilon)=\xi_1/\xi_2$, provided both values
+are nonzero. In the two-particle sector this equation is both the
+XXX root condition in the present orientation and the condition that
+the missing affine row completes the prescribed quadratic. The leading
+part of $\Lambda$ determines $p_2$ from the trace once $p_1$ is given.
+The corresponding classical model has multiplicative positions
+$\xi_i$ and additive momenta $p_i$.
+
+
+\subsection{The rational differential limit to oval 9}
+\label{sec:limit-8-9}
+Take $\xi_i=1+bc_i$ and $\epsilon=bh$ with $c_i$ distinct and
+$h,z,p_i$ fixed. In each row the first divided difference is
+\[
+ \frac{(1+bc_i)f(z+bh)-f(z)}{b}\longrightarrow
+ (c_i+h\partial_z)f(z).
+\]
+The $j$th divided difference gives the $j$th jet of the same
+operator on the affine generator $z-p_i$. On distinct nodes write
+$\ell_j^c(v)=\prod_{k\ne j}(v-c_k)/(c_j-c_k)$. The identity
+$\ell_j^\xi(1+bv)=\ell_j^c(v)$ gives
+$bD(\xi)_{ij}=(\ell_j^c)'(c_i)$. Consequently
+\[
+ (L_8)_{ij}=p_i\delta_{ij}-h(1+bc_i)(\ell_j^c)'(c_i)
+ \longrightarrow p_i\delta_{ij}-h(\ell_j^c)'(c_i).
+\]
+This is the rational CM matrix at oval~9. Its finite site polynomial
+and its normalized proper Wronskians follow by taking determinants
+in these same scaled coordinates.
+
+\subsection{Quantum trigonometric Calogero-Moser and Laumon spaces}
+\label{sec:quantum-8}
+Set $E_i=X_i\partial_{X_i}$, $q_{\rm s}=e^\delta$ and
+$t=e^{k\delta}$ in the monic Macdonald operator
+\eqref{eq:qlow-macdonald}. In this scaling the coupling transformation
+$t\mapsto q_{\rm s}/t$ of Lemma~\ref{lem:macdonald-coupling-reflection}
+is $k\mapsto 1-k$. Hold the multiplicative particle positions
+$X_i$ fixed. Since $T_i=e^{\delta E_i}$, the momentum translations become differential operators.
+Let $[N]_t=1+t+\cdots+t^{N-1}=D_1(1)$. Subtracting the scalar and
+the translation of the center of mass leaves the Sutherland operator
+\begin{align}
+ S_k&=\lim_{\delta\to0}
+ \frac{2}{\delta^2}\left(D_1-[N]_t-\delta\sum_i E_i\right)
+       -k(N-1)\sum_i E_i \notag\\
+ &=\sum_i E_i^2+
+ k\sum_{i<j}\frac{X_i+X_j}{X_i-X_j}(E_i-E_j).
+ \label{eq:qlow-sutherland}
+\end{align}
+Indeed the linear term of the coefficient of $T_i$ is
+$k\sum_{j\ne i}X_i/(X_i-X_j)$. Multiplying by the linear derivative
+from the shift and pairing $(i,j)$ with $(j,i)$ gives the displayed
+first-order interaction. The scalar subtraction removes the entire
+contribution in which no shift is differentiated.
+
+For generic complex $k$, the monic Jack polynomials $P^{(1/k)}_\lambda$
+form a joint eigenbasis for the commuting differential operators on
+symmetric polynomials. In this normalization,
+\[
+ S_k P^{(1/k)}_\lambda=
+ \sum_{i=1}^N\left(\lambda_i^2+k(N+1-2i)\lambda_i\right)
+ P^{(1/k)}_\lambda .
+\]
+This follows by expanding the Macdonald eigenvalue
+$\sum_i e^{\delta(\lambda_i+k(N-i))}$ and taking the limit of the
+normalized eigenpolynomial \cite{QLowMac,QLowJack}. Write
+$\rho_i=k(N+1-2i)/2$. With a positive spectral parameter $v$ the
+Sekiguchi-Debiard generating operator has eigenvalue
+\[
+ \prod_{i=1}^N\big(v+\lambda_i+k(N-i)\big)
+\]
+on $P^{(1/k)}_\lambda$ \cite{NazarovSklyanin}. For the Jack
+normalization see \cite[Ch.~VI, \S10]{MacdonaldBook}.
+All coefficients are joint eigenvalues. The shift from $\lambda_i+\rho_i$
+to $\lambda_i+k(N-i)$ is the same constant $k(N-1)/2$ in each factor.
+At exceptional Jack parameters one must check regularity separately
+for each partition.
+
+For continuous spectral data take $X_i=e^{y_i}$ and positive roots
+$\alpha=e_i-e_j$ for $i<j$. Use the complex bilinear form
+$\langle u,v\rangle=\sum_i u_iv_i$. The Harish-Chandra normalization
+of the commuting algebra assigns eigenvalue $p(u)$ to a symmetric
+polynomial $p$. The quadratic operator in \eqref{eq:qlow-sutherland}
+has eigenvalue $\langle u,u\rangle-\langle\rho,\rho\rangle$ on the
+hypergeometric function of Section~\ref{sec:quantum-7}.
+At $u=\lambda+\rho$ this recovers the displayed Jack eigenvalue.
+
+In the chamber $\operatorname{Re}y_1>\cdots>\operatorname{Re}y_N$, let
+$Q_+=\sum_{i=1}^{N-1}\mathbb Z_{\ge0}(e_i-e_{i+1})$. A branch with
+leading exponent $u-\rho$ has the expansion
+$e^{\langle u-\rho,y\rangle}\sum_{\gamma\in Q_+} A_\gamma
+e^{-\langle\gamma,y\rangle}$. Set $A_0=1$ and $A_\gamma=0$ outside
+$Q_+$. Expanding $\coth(v/2)=1+2\sum_{j\ge1}e^{-jv}$ in
+\eqref{eq:qlow-sutherland} gives
+\[
+ \big(2\langle u,\gamma\rangle-\langle\gamma,\gamma\rangle\big) A_\gamma
+ =2k\sum_{\alpha>0}\sum_{j\ge1}
+   \langle u-\rho-\gamma+j\alpha,\alpha\rangle A_{\gamma-j\alpha}.
+\]
+There are finitely many terms at each root degree. The recursion fixes
+the branch when the left coefficient is nonzero for each
+$\gamma\in Q_+\setminus\{0\}$.
+
+The Weyl-invariant combination of the chamber waves satisfies the rational Ruijsenaars difference equations
+in $u$. This exchange of position and spectral variable accounts for
+the labels $\DiamondYangian$ at oval~8 and \emph{dual} $\DiamondYangian$
+at oval~7. Section~\ref{sec:oval7-yangian} describes the finite-rank
+quotient of the affine Yangian that realizes the difference operators.
+Analytic continuation from $y_i$ to angles gives the trigonometric
+interaction. For example, with two particles and $v=y_1-y_2$,
+the radial part at zero total momentum is
+$2\partial_v^2+2k\coth(v/2)\partial_v$.
+Conjugating by $(2\sinh(v/2))^k$ gives the relative Schr\"odinger
+operator $2\partial_v^2-k(k-1)/(2\sinh^2(v/2))-k^2/2$.
+The coefficient $k(k-1)$ keeps the ordering correction visible.
+
+The chamber eigenfunction also has a construction in equivariant cohomology.
+Let $\mathcal L_{d}$ be the ordinary Laumon space of based
+quasiflags of subsheaves of $\mathcal O_{\mathbb P^1}^{\oplus N}$,
+with successive ranks $1,\ldots,N-1$ and degrees
+$-d_1,\ldots,-d_{N-1}$. In localized equivariant cohomology form the
+series
+\[
+ Z(m;\mathbf z)=\sum_{d\ge0}\mathbf z^{d}
+   \int_{\mathcal L_{d}} e_T(T\mathcal L_{d}
+       \otimes\mathbb C_{m\varepsilon}).
+\]
+Here $\varepsilon$ is the source rotation weight. Each tangent Chern
+root is shifted by $m\varepsilon$, and localization divides its fixed-point
+contribution by the unshifted Euler class. Let $a$ denote the vector
+of additive framing weights and put $\nu=a/\varepsilon$. Choose the
+positive roots so that $e^{-\alpha_i(y)}=z_i$ for simple roots.
+On the trace-zero Cartan subalgebra, normalize the inner product by
+$(\alpha,\alpha)=2$ and let $\Delta_{\mathfrak h}$ be its Laplacian.
+In these coordinates the Schr\"odinger operator is
+\[
+ L(m)=\Delta_{\mathfrak h}
+      -2m(m+1)\sum_{\alpha>0}
+       \frac{1}{(e^{\alpha(y)/2}-e^{-\alpha(y)/2})^2}.
+\]
+
+\begin{theorem}\label{thm:tcm-laumon-chamber}
+For generic $\nu$ the series of equivariant integrals determines the
+Schr\"odinger chamber wave function with leading term
+$e^{\langle\nu,y\rangle}$ and energy $(\nu,\nu)$ via
+\[
+ Y_{\nu,m}(y)=e^{\langle\nu,y\rangle}
+  \prod_{\alpha>0}(1-e^{-\alpha(y)})^{m+1}\, Z(m;\mathbf z),
+ \qquad L(m)Y_{\nu,m}=(\nu,\nu)Y_{\nu,m}.
+\]
+\end{theorem}
+This is \cite[Theorem 7.5 and Remark 7.7]{QLowNegut}. The identity
+first holds for positive integral $m$ and extends coefficientwise by
+rationality in the equivariant parameters and $m$. The potential has
+multiplicity $m(m+1)=k(k-1)$ for $k=m+1$. To compare chambers put $Z_i=X_i/X_{i+1}$ as in the flag vertex and
+let $w_0$ reverse the $N$ coordinates. The positive simple roots in
+the Harish-Chandra expansion give $e^{-\alpha_i(y)}=Z_i^{-1}$.
+Evaluate that expansion at $y'=w_0y$, in the chamber $|Z_i|<1$.
+Then $z_i=e^{-\alpha_i(y')}=Z_{N-i}$ and the order of the simple-root
+degrees is reversed. With $u'=w_0u$ its leading exponential becomes
+\[
+  e^{\langle u'-\rho,y'\rangle}=e^{\langle u-w_0\rho,y\rangle}.
+\]
+For the Schr\"odinger wave the same reversal sends
+$(\nu,y)$ to $(w_0\nu,w_0y)$ and preserves $e^{\langle\nu,y\rangle}$.
+Replacing multiplicative Euler factors by additive ones explains why
+the cohomological series occurs in the differential problem. The
+stationary equation here uses ordinary Laumon spaces. The affine Laumon
+construction at oval~6 has its own modulus and differential equation.
+
+
+\subsubsection{The complete-flag polynomial at integral cotangent weight}
+The framing specialization in the Macdonald problem of oval~5 has
+a different geometric counterpart when the cotangent weight varies.
+Let $V_N(Z;\kappa)$ be the cohomological complete-flag vertex at the
+identity fixed point, with unit insertion and source rotation equal
+to one. Set the additive framing weights to zero \emph{after} summing
+the localization terms of each multidegree. Here $\kappa$ denotes the
+cotangent weight of this vertex. Put
+\[
+ \delta=(N-1,N-2,\ldots,0),\qquad
+ G_N(X)=\prod_{i=1}^N X_i^{\,i-1}.
+\]
+For $m\ge1$ integral, Theorem~1.1 of \cite{CompleteFlagDwork} gives
+\[
+ V_N(Z;-m)\in\mathbb Z[Z_1,\ldots,Z_{N-1}],\qquad
+ G_N(X)^m V_N(Z;-m)=P_{m\delta}^{(-1/m)}(X).
+\]
+This staircase Jack has a regular specialization even though the
+parameter $-1/m$ is singular for the general Jack family. In the
+vertex gauge the renormalized commuting operators annihilate $V_N$.
+For $N=2$, writing $\theta=Z_1\partial_{Z_1}$, one obtains
+\[
+ V_2(Z_1;-m)=\sum_{j=0}^m\binom mj^{\!2}Z_1^j,\qquad
+ \big[\theta^2-Z_1(\theta-m)^2\big]V_2=0 .
+\]
+Indeed successive coefficients have ratio $(m-j+1)^2/j^2$.

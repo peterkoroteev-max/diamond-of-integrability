@@ -1,0 +1,45 @@
+\paragraph{The separated-framing limit.}
+A boundary calculation in rank two fixes the normalization independently.
+At generic $Q,t$, take $s_2/s_1\to0$ coefficientwise in $p$. Then
+\[
+ \frac{E_1(s;p)}{s_1}\longrightarrow 1,\qquad
+ \frac{\mathcal L_1(s;p)}{s_1}\longrightarrow 1,\qquad
+ \frac{\mathcal W_1(s;p)}{s_1}\longrightarrow
+ \frac{(pt/Q;p)_\infty(p/t;p)_\infty}
+      {(p;p)_\infty(p/Q;p)_\infty}.
+\]
+For the particle computation, divide the eigenvalue equation by $s_1$.
+The chamber recursion has nonzero diagonal gap $Q^{-n}-1$ at
+nonzero relative exponent $n$ on this boundary, so its coefficients
+are regular there. The surviving term of the equation is
+\[
+ \frac{\Theta_p(y/t)}{\Theta_p(y)}f(y/Q,p)
+       =\left.\frac{E_1}{s_1}\right|_{s_2/s_1=0}f(y,p).
+\]
+Take the formal logarithm and the constant mode in $y$. The shift
+preserves this mode, and the Jacobi product shows that the logarithm
+of the theta ratio has zero constant mode. Indeed the factors that
+depend only on $p$ cancel in the ratio, and every remaining logarithm
+contains only strictly positive or only strictly negative powers of $y$.
+This proves the first limit.
+
+For the line computation keep the second rotation finite initially.
+For fixed ordinary partitions, the tangent weights between two
+different colors occur in symplectic pairs $b,Qq_2/b$. On separating
+the framing weights one member tends to zero and the other to infinity.
+Their two normalized hyperbolic Euler factors have product tending to
+one, as follows from the factor $(Q_m-b)/(\sqrt{Q_m}(b-1))$ above.
+The ordinary weight therefore splits into the two abelian weights.
+In the universal-sheaf insertion the second color has all weights
+proportional to $s_2$, so its exterior determinant tends to one.
+The normalized line reduces to the rank-one full line at $s_1$.
+Its degree is one by \cite[\S5]{WilsonKim}, and the constant and
+top coefficients give $1+s_1z$ even at finite rotation. For either
+order of the two limits, there is no additional mixed pole. At fixed
+degree, denominators involving both colors, after clearing the
+framing monomial, have factors $1-(s_2/s_1)Q^i q_2^j$ and are
+units at $(s_2/s_1,q_2-1)=(0,0)$. Denominators from a single
+color are independent of $s_2/s_1$. Stationary regularity therefore
+cancels any remaining factor $q_2-1$ before specialization to this
+boundary. This proves the second limit. The third follows from
+\eqref{eq:wilson-fundamental-exact-factor}.

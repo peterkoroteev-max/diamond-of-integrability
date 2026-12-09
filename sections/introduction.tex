@@ -1,0 +1,309 @@
+\section{Introduction}
+\label{sec:introduction}
+
+In geometric Langlands, a flat bundle for the dual group $G^\vee$ on a curve plays the role of an eigenvalue for Hecke operators on the moduli stack of $G$-bundles. Beilinson and Drinfeld constructed such eigensheaves from the quantized Hitchin Hamiltonians when the flat bundle carries an oper structure \cite[\S0.2]{IntroBDHitchin}. On the marked projective line this spectral point of view leads to the problem of describing the joint eigenvalues of the Gaudin algebra. Place finite-dimensional irreducible representations of a simple Lie algebra $\mathfrak g$ at distinct points of $\mathbb P^1$, and fix a highest weight in their tensor product. On the corresponding space of singular vectors, a joint eigenvalue of the Gaudin Hamiltonians specifies an oper for the Langlands dual group. This is a flat connection with a flag satisfying a transversality condition. Its regular singularities lie at the marked points and at infinity, its residues are prescribed by the weights, and its monodromy is trivial. Conversely, such an oper determines the joint eigenvalue. An additional horizontal flag, called a Miura structure, makes it possible to write the oper in terms of the roots of the Bethe ansatz on the nondegenerate locus \cite{HistFFR,IntroFrenkel,IntroRybnikov}.
+
+In \cite[\S\S1.2, 2--3]{Zoo}, Zeitlin and the author asked how this spectral description changes when parallel transport is taken over a finite step. On the affine line the step may be an additive translation or a dilation. The corresponding difference opers describe the XXX and XXZ Bethe equations, respectively. In the canonical type-$A$ examples a second set of coordinates on the same oper space has a classical many-body interpretation. This brings a question about the spectrum of a commutative algebra into contact with the following intersection problem.
+
+Consider a system of $N$ interacting particles on a line. Suppose that its positions are known at one instant and that one has measured a complete set of conserved quantities. Which momenta are compatible with these measurements? On the regular part of a complex integrable system the conserved quantities pick out a Lagrangian submanifold of the phase space. The specified positions pick out a second one. The allowed momenta are the points of their intersection. For the Calogero-Moser and Ruijsenaars-Schneider systems, there are choices of these two submanifolds for which their intersection also describes the spectrum of a quantum spin system. One can then find the eigenvalues of commuting quantum operators by solving a classical inverse problem. A direct instance for the inhomogeneous XXX chain and the rational Ruijsenaars system was obtained in \cite{IntroGZZ}.
+
+The geometric question is why the two problems have the same solutions. The answer in the rational and trigonometric examples involves a third object, a differential or difference equation equipped with two flags. One flag records how a cyclic section and its successive derivatives or translates generate a vector bundle. The other flag consists of invariant subspaces of the connection. Their relative position gives the Bethe roots. The Wronskian of the cyclic section gives the classical Hamiltonian equations.\footnote{By a slight abuse of terminology, we use ``Wronskian'' throughout for determinants formed either from successive covariant derivatives or from successive translates transported to the same fiber.} In this description both sides of quantum/classical duality are exact at a fixed coupling. Taking a semiclassical limit of a quantum many-body operator is a different operation, with a separate role in the diamond.
+
+The classification in \cite{IntroReview} arranges the Calogero-Ruijsenaars family into nine ovals according to the dependence of its Hamiltonians on positions and momenta. Why are there three possibilities for each variable? The particle interactions use differences of positions, so the curve carrying a position must admit translation and subtraction. Over $\mathbb C$ a smooth connected one-dimensional algebraic group is the additive line $\mathbb G_a$, the multiplicative line $\mathbb G_m$, or an elliptic curve $E$. A rational function on $\mathbb G_a$ gives rational dependence on the additive coordinate. On $\mathbb G_m$ a rational function pulls back under the exponential to a trigonometric function, and on $E$ a meromorphic function lifts to a doubly periodic one. The same choice can be made for the momentum dependence. For example, elliptic Calogero-Moser has elliptic interactions and a quadratic kinetic energy. Elliptic Ruijsenaars uses multiplicative momenta, and in the double-elliptic system both dependences are elliptic \cite[Fig.~1]{KS}.
+
+One can see the same three curves by applying three equivariant cohomology functors to a point. For $T=\mathbb C^\times$, ordinary cohomology gives $H_T^*(\mathrm{pt};\mathbb C)=\mathbb C[u]$, where $u$ is the first Chern class of the weight-one line. Equivariant $K$-theory gives $K_T(\mathrm{pt})\otimes\mathbb C=\mathbb C[X^{\pm1}]$, where $X$ is its character. With an elliptic curve $E$ fixed, equivariant elliptic cohomology gives the structure sheaf on $E$. In a localization formula the Euler factor of this same line is respectively $u$, $1-X^{-1}$, or a theta section with a simple zero at the identity of $E$. Thus the choice of functor changes both the parameter space and the geometric meaning of the factors in the equations. In the elliptic case the line bundles of the theta sections must agree before two products can be equated \cite[\S\S1.1, 2]{IntroAO}.
+
+What takes the place of the polynomial flag when one or both of the particle variables acquire two periods? The four rational and trigonometric ovals admit a common construction from opers \cite{Zoo}. This paper follows that construction into the elliptic part of the diagram. The results hold in type $A$ for arbitrary rank, with different choices of spectral data on the elliptic curves and at the double-elliptic surface. At the apex, the coefficients of the top Wronskian cut out the generic centered Lagrangian fibers under the hypotheses of Corollary~\ref{cor:dell-centered-integrability}. A marked minor scheme gives separated coordinates on its regular chart (Theorem~\ref{thm:dell-retained-darboux}). On the quantum side, Theorems~\ref{thm:dell-full-quantum} and~\ref{thm:dell-all-rank-laumon} prove commutativity of the double-elliptic Hamiltonians for generic independent shift and coupling. For generic framing they identify the normalized formal joint wave in the full-flag cyclic chamber with the stationary elliptic genus. For ordinary elliptic Ruijsenaars at generic shift, coupling, and spectral weights, the affine Laumon series and the normalized stationary full Wilson polynomial determine the joint wave and its energies in the homogeneous cyclic chamber (Theorems~\ref{thm:ers-laumon-all-ranks} and~\ref{thm:ers-wilson-all-ranks}). For dual elliptic Ruijsenaars the elliptic Pieri rule instead gives a joint polynomial basis (Theorem~\ref{thm:dual-all-rank-pieri}). Scaling its interlacing partitions to real spectral labels gives the joint wave of dual elliptic Calogero-Moser and its $N-1$ independent relative energies (Theorem~\ref{thm:oval-four-joint-wave}).
+
+The \href{https://github.com/peterkoroteev-max/diamond-of-integrability}{companion repository} contains the Python verification scripts, their data, and the \LaTeX{} source of this paper.
+
+\subsection{Bethe roots and apparent poles}
+The simplest calculation already explains why two flags are useful. Take distinct points $a_1,\ldots,a_s$ on the affine line, with nonnegative integral weights $m_j$, and an ordered set of distinct roots $t_1,\ldots,t_d$ away from them. Let $c$ be a constant and set
+\[
+ b(u)=c+\sum_{i=1}^d\frac{1}{u-t_i}
+          -\frac12\sum_{j=1}^s\frac{m_j}{u-a_j},\qquad
+ \mathcal D=(\partial_u+b)(\partial_u-b).
+\]
+The right factor singles out a solution line of the second-order equation $\mathcal D\psi=0$. At $t_i$ write $b(u)=(u-t_i)^{-1}+b_0+O(u-t_i)$. Then $b'+b^2=2b_0/(u-t_i)+O(1)$. Requiring the coefficients of the scalar equation to be holomorphic there gives
+\[
+ \sum_{j=1}^s\frac{m_j}{t_i-a_j}
+ -2\sum_{\ell\ne i}\frac{1}{t_i-t_\ell}=2c,
+ \qquad 1\le i\le d.
+\]
+These are the rational $\mathfrak{sl}_2$ Gaudin Bethe equations. In the determinant-one frame with ordered exponents $(g_1,g_2)=(c,-c)$, the difference $g_2-g_1$ in Section~\ref{sec:oval9} is $-2c$. The points $a_j$ remain singularities of the oper. The points $t_i$ record the zeros of the chosen horizontal solution after its prescribed powers at the $a_j$ have been removed. Thus a point visible in a first-order factor can disappear from the differential equation obtained by multiplying the factors. This is the local calculation behind the relation between Gaudin eigenvalues, opers and the choice of a Miura flag \cite{IntroBD,IntroFrenkel}.
+
+In higher rank, one follows the first $i$ horizontal solutions through their Wronskians. A simple zero of a partial Wronskian appears in two neighboring first-order factors of the scalar oper. Cancellation couples roots of neighboring colors, with the Cartan matrix of type $A$ supplying their multiplicities. For a difference equation, elimination at a root and at its translate takes the place of the residue calculation. The resulting bilinear relation between a principal minor, an adjacent minor, and the principal minors of the two neighboring sizes is the $QQ$-system. The relation follows from a determinant identity. Its converse, the reconstruction of a single cyclic section producing all the minors, is a geometric assertion about the allowed sections of a bundle. For polynomial $q$-opers it is a starting point of the $q$-Langlands description of the Bethe ansatz \cite{IntroKSZ,IntroFKSZ}.
+
+One can see the other use of the determinant on the multiplicative line. Choose a diagonal twist with distinct eigenvalues $x_i$, a step $q$, and affine components $s_i(u)=u-p_i$ of the cyclic section. The entries of the full matrix, in row $i$ and column $j$ with $0\le j<N$, are
+\[
+ x_i^{\,j}s_i(q^j u)=(q x_i)^j u-p_i x_i^j .
+\]
+Let $V(y)_{ij}=y_i^j$, $P=\operatorname{diag}(p_i)$, and let $a_j$ now denote the simple sites of this canonical $N$-site problem. Prescribing the top wedge amounts to
+\[
+ \frac{\det\!\left(uV(qx)-P V(x)\right)}{\det V(qx)}
+  =\det(uI-L)=\prod_{j=1}^N(u-a_j),
+ \qquad L=P V(x)V(qx)^{-1}.
+\]
+The matrix $L$ is the trigonometric Ruijsenaars matrix in interpolation coordinates \cite[\S 2.3]{Zoo}. With $x_i$ fixed, this polynomial identity specifies the unknown $p_i$ by all its coefficients. In the very same matrix, the zeros of the proper minors solve the nested XXZ equations. It is useful to keep the two kinds of zeros distinct even when their degrees agree. A zero of $s_i$ determines one coordinate of a particle, whereas a zero of a proper determinant measures the incidence of two subspaces.
+
+\subsection{The origin of the two sets of parameters}
+A geometric source of the correspondence at the middle oval is the cotangent bundle $X=T^*\operatorname{Fl}(\mathbb C^N)$ of the variety of complete flags. Scaling the coordinate lines in $\mathbb C^N$ gives equivariant parameters $a_1,\ldots,a_N$. The flag variety also has $N-1$ elementary curve classes, and their degrees in curve counts are weighted by $N-1$ K\"ahler parameters. Up to choices of central scalar and orientation, these can be written as successive ratios of the twist eigenvalues $x_i$. A further torus scales the cotangent fibers and supplies the anisotropy parameter. Already at the level of dimensions this gives the two independent sets of data required for a particle level and a fixed-position slice.
+
+Quantum multiplication deforms the ordinary product of classes by counting curves or quasimaps of positive degree. For Nakajima varieties, the equivariant cohomology carries a Yangian action, and the quantum divisor operators are expressed in terms of its commuting operators \cite{IntroMO}. In the type-$A$ quantum $K$-theoretic example the eigenvalues of quantum tautological classes are symmetric functions of Bethe roots. For $T^*\operatorname{Fl}(\mathbb C^N)$ the resulting algebra also has a presentation by the trigonometric Ruijsenaars level equations \cite{IntroKPSZ}. Localization at generic parameters permits one to read this algebra as functions on the corresponding finite intersection. This accounts for a feature of the flag determinant above. The sites and the ratios of the twists have different geometric origins even though a reflection in the diamond can interchange their spectral roles.
+
+Quasimap vertex functions provide actual functions of the K\"ahler variables. In suitable flag examples their difference equations realize the relation between the quantum Knizhnik-Zamolodchikov equations and the quantized trigonometric Ruijsenaars Hamiltonians \cite{IntroQKZ}. The quantization of the classical phase space also brings in the spherical double affine Hecke algebra. For type $A$ its commutative specialization admits a description by a multiplicative Calogero-Moser space \cite{IntroOblomkov}. These results explain why the same diagram occurs in enumerative geometry and representation theory. The finite-rank oper fixes the classical particle level. Quantizing the momenta gives equations on wavefunctions, and the flag examples let us identify their eigenvalues in terms of equivariant weights. The choice of wave matters when following those equations along the diamond. For example, the polynomial chamber at dual elliptic Ruijsenaars gives an explicit elliptic deformation for a single row in every rank. For ordinary elliptic Ruijsenaars we identify the stationary affine Laumon wave with the formal chamber eigenfunction in every rank. The proof compares the two waves along each simple root and determines their common coefficients even where several chamber boundaries meet. We explain these two spectral problems in Sections~\ref{sec:quantum-2} and~\ref{sec:quantum-3}.
+
+\subsection{Gauge theory and the exchange of sites and twists}
+In the Bethe/gauge correspondence, the critical-point equations of the effective twisted superpotential describe supersymmetric vacua and take the form of Bethe equations. The choice of logarithmic branches records the integral ambiguity in writing these equations in additive form \cite{IntroGauge}. In the flag example the two sets of parameters have a physical interpretation as masses and Fayet-Iliopoulos parameters. How does the gauge theory exchange the sites of the spin chain with its twists?
+Consider $N$ coincident D3-branes in type IIB string theory. Their
+low-energy worldvolume theory is four-dimensional $\mathcal N=4$
+$\mathrm{U}(N)$ Yang-Mills theory. A fundamental string ending on the stack
+supplies an electric probe, whose worldline inserts a Wilson line.
+A D-string ending on the same stack supplies the magnetic probe for
+an 't~Hooft line. Type IIB $S$-duality preserves the D3-branes and
+exchanges the two strings. On the worldvolume it acts on the
+complexified gauge coupling and the abelian electric and magnetic
+charges by
+\[
+ \tau_{\rm YM}=\frac{\theta_{\rm YM}}{2\pi}
+                   +\frac{4\pi i}{g_{\rm YM}^2}
+ \ \longmapsto\ -\frac{1}{\tau_{\rm YM}},\qquad
+ (n_{\rm e},n_{\rm m})\ \longmapsto\ (n_{\rm m},-n_{\rm e})
+\]
+in one choice of orientation. Thus at zero theta angle a weakly
+coupled electric theory has a strongly coupled magnetic description.
+For a nonabelian group $G$ the electric weights and magnetic coweights
+are interchanged, so the dual gauge group is the Langlands dual
+$G^\vee$. In type $A$, $\mathrm{SU}(N)$ is paired with $\mathrm{PSU}(N)$, while $\mathrm{U}(N)$
+is self-dual \cite{IntroHW,IntroGW}.
+
+Gaiotto and Witten made this exchange local by studying the theory on
+a half-space. For example, let $N>1$ D3-branes end on a single
+NS5-brane. The gauge field obeys Neumann boundary conditions. Its
+$S$-dual has the same D3-branes ending on a single D5-brane. If $y$
+is the distance to the boundary, three adjoint scalars have a Nahm
+pole $X_i(y)\sim\rho(t_i)/y$. Here $t_i$ generate $\mathfrak{su}(2)$
+and $\rho$ is its irreducible $N$-dimensional representation.
+The residue remembers how many D3-branes end together
+\cite[(4.8)--(4.10)]{IntroGWBoundary}. A different
+example is the dual of ordinary Dirichlet boundary conditions. In
+this case the dual bulk gauge field couples to a three-dimensional
+boundary theory \cite[\S\S3.3.1, 4.1.1]{IntroGW}.
+
+To put the change of frame at an interface, Gaiotto and Witten let
+the coupling vary across space, from weak on the left to strong on
+the right. Applying $S$ on the right gives two weakly coupled bulk
+theories joined by a three-dimensional wall $W$ that preserves eight
+supercharges \cite[Fig.~45]{IntroGW}. For $\mathrm{U}(1)$ the wall action
+contains $(2\pi)^{-1}\int_W A_R\wedge dA_L$, where $A_L,A_R$ are
+the gauge fields on the two sides. Variation with respect to either
+field gives the magnetic flux of the other as the corresponding
+electric current \cite[(4.5)]{IntroGW}. For $\mathrm{U}(N)$ the wall theory is
+$T[\mathrm{U}(N)]$. Its interacting sector has the linear quiver with gauge
+nodes $\mathrm{U}(1),\ldots,\mathrm{U}(N-1)$ and $N$ fundamental flavors at the last
+node. One bulk gauge field couples to the Higgs-branch symmetry and
+the other to the Coulomb-branch symmetry. In the brane construction,
+the D5 positions give flavor masses and relative NS5 positions give
+Fayet-Iliopoulos parameters. Exchanging the fivebranes therefore
+exchanges the two parameter sets. This is three-dimensional mirror
+symmetry on the wall \cite{IntroHW,IntroGW,IntroGK}.
+
+The wall continues to organize the spectral problem after giving the
+adjoint hypermultiplet a mass $m$, the deformation of the bulk theory
+known as $\mathcal N=2^*$. In a chosen complex structure, compactification
+on a circle of radius $R$ gives the moduli space of flat $\mathrm{GL}(N)$ connections
+on a once-punctured torus with prescribed puncture monodromy. With
+$\eta=e^{\pi Rm}$, let $M$ and $T$ denote the holonomies of two oriented
+cycles meeting once. For generic $m$ the commutator $MTM^{-1}T^{-1}$ is
+semisimple. Its eigenvalues are $\eta^{-2}$ with multiplicity $N-1$
+and $\eta^{2N-2}$ with multiplicity one. Consequently the flatness
+condition takes the form
+\[
+                 \operatorname{rank}(\eta MT-\eta^{-1}TM)=1 .
+\]
+Diagonalizing $M$ makes $T$ the trigonometric Ruijsenaars Lax matrix.
+Diagonalizing the other holonomy gives the second particle description.
+Choose oriented cycles $A,B$ with intersection number $+1$. The
+mapping class $S:(A,B)\mapsto(B,-A)$ of the once-punctured torus acts by
+\begin{equation*}
+ (M,T)\longmapsto(T,M^{-1}),\qquad
+ [T,M^{-1}]=M^{-1}[M,T]M .
+ \tag{$S$}\label{eq:punctured-torus-S}
+\end{equation*}
+Thus $S$ preserves the puncture conjugacy class, and the Wilson
+character $\operatorname{tr}_{\wedge^r}M$ becomes
+$\operatorname{tr}_{\wedge^r}T$, the $r$th spectral coefficient of
+the Lax matrix in the $M$-diagonal frame. In the mirror convention for the quiver,
+one also reflects the interval and exchanges the two sets of scalar
+fields. The resulting map interchanges $M$ and $T$ and inverts
+$\eta^2$. A half-BPS boundary
+condition gives a Lagrangian in this moduli space. Putting the theory
+on an interval with two such ends gives the intersection of Lagrangians
+with which we opened the paper \cite[\S\S2--3]{IntroGK}.
+
+For the complete flag, write $a_i$ for the exponentiated flavor masses
+and $\xi_i/\xi_{i+1}$ for the exponentiated Fayet-Iliopoulos parameters.
+We keep the common central character when using $\mathrm{GL}(N)$ coordinates.
+In the XXZ equations the $a_i$ are sites and the $\xi_i$ give the
+diagonal twist. The corresponding two descriptions of the same vacuum
+in the interpolation convention of Section~\ref{amsframe:lower-mirror} are
+\[
+\begin{aligned}
+ \text{magnetic frame}\quad &x_i=\xi_i, &
+         \det(uI-L_{\rm mag})&=\prod_i(u-a_i),\\
+ \text{electric frame}\quad &x_i^\vee=a_i, &
+         \det(uI-L_{\rm el})&=\prod_i(u-\xi_i).
+\end{aligned}
+\]
+Thus a parameter fixing a position in one frame fixes an eigenvalue in
+the other. At the central oval this gives both the self-duality of tRS
+and the bispectral exchange of sites and twists for the full-flag XXZ
+problem \cite{IntroGK,IntroKZMirror,IntroReview}.
+
+The wall also gives a wavefunction. Let $Z(a,\xi;\eta)$ be the
+partition function of the mass-deformed wall theory on the squashed
+three-sphere. Here $\eta$ is the equivariant mass parameter and $q_{\rm s}$
+is the multiplicative quantum shift. In the
+normalization of Bullimore, Kim and the author, the two families of
+trigonometric Ruijsenaars operators obey the bispectral equations
+\[
+\begin{aligned}
+ \mathsf T_r^{(\xi)}(\eta)\,Z
+       &= e_r(a_1,\ldots,a_N)\,Z,\\
+ \mathsf T_r^{(a)}(q_{\rm s}^{1/2}/\eta)\,Z
+       &= e_r(\xi_1,\ldots,\xi_N)\,Z,\qquad 1\le r\le N .
+\end{aligned}
+\]
+The superscript specifies the variables shifted. The eigenvalue is the
+Wilson character in $\bigwedge^r\mathbb C^N$ on the opposite side of
+the wall. The quantum factor $q_{\rm s}^{1/2}$ in the reflected mass
+parameter tends to one in the classical limit
+\cite[\S3.4, especially (3.23)--(3.30)]{QEllBKK}. Coupling a surface
+defect to the five-dimensional bulk leads to elliptic Ruijsenaars
+operators. The two-particle $S$ transformation computed in
+\cite[\S\S4.5--4.7]{QEllBKK} is an elliptic example of the same question.
+
+\smallskip\noindent\textbf{The ITEP table.}
+The Seiberg-Witten integrable system of a gauge theory with an
+adjoint hypermultiplet remembers how many directions have been
+compactified. In four dimensions the particle momenta are additive.
+A circle compactification of the five-dimensional theory makes the
+momenta multiplicative, and a two-torus in six dimensions makes their
+dependence elliptic. At finite gauge coupling the positions can
+already be elliptic in four dimensions. These two periodicities are the
+axes of the \emph{ITEP table}, named for the Institute for Theoretical
+and Experimental Physics and discussed in Mironov's lectures
+\cite{IntroITEP,DualCMBMMM}. The diamond is this table drawn with its
+doubly elliptic cell at the top. In the gauge-theory form of
+\cite[Fig.~1]{KS}, the entries and our oval numbers are as follows.
+\begin{center}\small
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}l|c|c|c@{}}
+\hline
+ & \multicolumn{3}{c@{}}{Position dependence}\\
+\cline{2-4}
+Momentum dependence & Rational & Trigonometric & Elliptic\\
+\hline
+Rational
+ & \shortstack{9.\ rCM\\$2$d $(2,2)$ quiver}
+ & \shortstack{8.\ tCM\\$2$d $(2,2)^*$ quiver}
+ & \shortstack{6.\ eCM\\$4$d $\mathcal N=2^*$, $2$d defect}\\[5pt]
+Trigonometric
+ & \shortstack{7.\ rRS\\dual of~8}
+ & \shortstack{5.\ tRS\\$3$d $\mathcal N=2^*$ quiver}
+ & \shortstack{3.\ eRS\\$5$d $\mathcal N=1^*$, $3$d defect}\\[5pt]
+Elliptic
+ & \shortstack{4.\ dual eCM\\dual frame of~6}
+ & \shortstack{2.\ dual eRS\\dual frame of~3}
+ & \shortstack{1.\ DELL\\$6$d $(1,0)^*$, $4$d defect}\\
+\hline
+\end{tabular}
+\end{center}
+In the last column the two dimensions refer to the bulk and a
+codimension-two defect. At~1 the bulk is the mass-deformed
+six-dimensional theory on $\mathbb R^4\times T^2$ and the defect
+wraps $\mathbb R^2\times T^2$. Its K\"ahler parameters are particle
+coordinates $x_i$, and the bulk Coulomb parameters label eigenvalues.
+In the conventions of \cite[\S4]{KS}, $w$ is the elliptic parameter of the
+compactification torus, $p$ counts bulk instantons, and $t$ records
+the adjoint mass. Theorem~\ref{thm:dell-all-rank-laumon} proves that the
+normalized defect instanton partition function in the Nekrasov-Shatashvili
+limit gives a formal DELL joint eigenfunction in every rank at generic
+framing and coupling, as proposed in \cite[Conj.~1.2]{KS}. For two particles the bulk elliptic
+$qq$-character determines the chamber energy to all orders. Its folded
+residues reproduce the position-constant-normalized full-flag elliptic
+genus in every position mode, to all orders in both elliptic parameters
+at generic coupling (Theorem~\ref{thm:dell-rank-two-laumon}). Sending $w$ to zero gives the elliptic
+Ruijsenaars system of the five-dimensional theory on
+$\mathbb R^4\times S^1$ with a three-dimensional defect. Shrinking
+the remaining circle at fixed additive mass gives elliptic
+Calogero-Moser and a surface defect in four dimensions
+\cite{QEllBKK,QUpInoz}.
+
+Sending $p$ to zero instead removes positive bulk instanton sectors.
+For~3 this exposes the three-dimensional mass-deformed flag quiver
+at~5. Its circle reduction gives the two-dimensional
+$\mathcal N=(2,2)^*$ quiver at~8. Taking the additive position limit
+gives the rational $\mathcal N=(2,2)$ quiver entry at~9.
+From~1 the same weak-coupling limit gives~2, which retains elliptic
+momentum dependence. Making its positions additive gives~4 and then
+sending $w$ to zero gives~7. The reflected cells ask for the
+description in which spectral variables become particle coordinates.
+Braden, Marshakov, Mironov and Morozov constructed this duality
+explicitly for two particles \cite{DualCMBMMM}. Mironov, Morozov and
+Zenkevich also related elliptic Ruijsenaars and XYZ spectral curves
+through the dual toric presentations of compactified gauge theories
+\cite{IntroMMZSpectral}. Figure~\ref{fig:mirror-diamond} records
+which of these exchanges can be followed at the level of marked
+opers. In particular the full comparison of the two elliptic
+Calogero-Moser markings is still open.
+
+\subsection{Divisors and flat lines on an elliptic curve}
+A polynomial is determined by its leading coefficient and its zeros. On $\mathcal{E}_\tau=\mathbb C/(\mathbb Z+\tau\mathbb Z)$ the analogous object is a nonzero holomorphic section of a line bundle. Its zero divisor has the degree of the bundle. At fixed degree the sum of its zeros in the group law of $\mathcal E_\tau$ determines the isomorphism class of the bundle. On the universal cover a section is represented by a function whose transformation under each period is given by a multiplier, its factor of automorphy. In a difference equation the shifted and unshifted products must have the same factors. In a differential equation differentiating the theta multiplier creates a lower-row term in a Wronskian. Both features survive in the equations for the roots.
+
+In rank two the two flags are simply two line subbundles of a bundle $V$ with trivial determinant. Fix a translation $T$ by a point of infinite order and an isomorphism $A:T^*V\to V$ transporting the fiber over $T(z)$ to the fiber over $z$. The \emph{cyclic oper line} $S$ is a line whose fiber $S_z$, together with $A_z(S_{T(z)})$, spans $V_z$ at a generic point. The \emph{Miura line} $F$ is preserved by transport, $A(T^*F)=F$. Assume $S$ and $F$ are generically distinct. Two divisors now have a direct interpretation. Wedging $S$ with its transported translate gives a map $S\otimes T^*S\to\det V$ whose zeros are the oper sites, with total multiplicity $K=-2\deg S$. The Bethe roots are the zeros of the projection $S\to V/F$, where $S_z=F_z$. Since $V/F\simeq F^{-1}$, their total multiplicity is $d=-\deg S-\deg F$.
+
+Thus $K-2d=2\deg F$. Translation changes the Abel sum of a degree-$n$ line by $n$ times the translation point, up to sign. Since $T^*F\simeq F$ and this point has infinite order, $\deg F=0$. Each Bethe root lowers the $\mathfrak{sl}_2$ weight by two, so the equality $K=2d$ is the zero-weight condition in the rank-two dynamical model. The independent variable $\lambda$ of Felder and Varchenko ranges over $\operatorname{Pic}^0(\mathcal E_\tau)$, the torus of degree-zero lines. Multiplying the highest-weight vector by a product of translated theta sections with prescribed quasiperiodicity cancels the $\lambda$-dependent theta factors in the scalar Bethe equation. The twist survives this cancellation, and the eigenfunction still depends on $\lambda$. The divisor calculation and the comparison with this dressing are given in \cite{KZell,KZrank,FVB}.
+
+Can one recover the oper flag from its Bethe roots? In the split rank-two problem, fix the transport and its ordered invariant summands. In these coordinates let $(Q,P)$ generate the cyclic line. The roots, the line bundle of $Q$ and a normalization specify $Q$. One also prescribes the top Wronskian, including its normalization. The unknown is the second component $P$ for which the wedge of $(Q,P)$ with its transported translate equals that Wronskian. At a simple zero of $Q$, the Bethe equation makes the prescribed polar part of $P/Q$ compatible with its translate. If the degree-zero line carrying $P/Q$ is nontrivial, its $H^1$ vanishes, so the prescribed polar parts lift to a global meromorphic section. Its $H^0$ vanishes as well, giving uniqueness and forcing the remaining holomorphic error in the difference equation to vanish. For the trivial line there is a residue condition on the polar parts and a holomorphic constant to determine.
+
+At higher rank the inputs are the normalized principal minors, including the top Wronskian, and the ordered transport and line-bundle data. Proposition~\ref{prop:mon-dual-inverse} applies the same lifting argument successively to the mixed minors. It reconstructs all components of the cyclic vector when they have common degree, the lower minors have simple admissible roots, and the relative degree-zero lines are nontrivial. Its successive transported spans recover the flag. Differential flags have a corresponding construction by meromorphic primitives with assigned multipliers. At common degree one the site kernels of the full matrix give another difference equation. Its matrix is an ordinary elliptic Ruijsenaars matrix, and its diagonal residues express the electric momenta in terms of adjacent principal determinants. This recursion gives a local symplectic identity at arbitrary rank,
+\[
+ \sum_{i=1}^N dz_i\wedge d\log Y_i
+       =\sum_{a=1}^N dt_a\wedge d\log x_a .
+\]
+Here $t_a$ are the lifted zeros of the degree-one components, $x_a$ are their twists, $z_i$ are the zeros of the full determinant, and $Y_i$ are the electric momenta. The elliptic modulus and the translation are fixed in this formula. Identifying the particle Hamiltonians exchanged by this change of coordinates requires a comparison of their spectral invariants.
+
+What are the Hamiltonians on the magnetic side of this change of variables? At oval~2 the top minor is the determinant of the translates of $N$ degree-one theta sections. Letting the step tend to zero and replacing the rows by divided differences gives the determinant of their covariant derivatives at oval~4. In the odd theta frame let $D(v)$ denote either determinant. Zotov proved that for fixed spectral arguments $u,v$ one has
+\[
+ \left\{\frac{D(u)}{D(0)},\frac{D(v)}{D(0)}\right\}=0 ,
+\]
+and that $N$ such evaluations are generically independent on the $2N$-dimensional particle phase space \cite[Theorems~1--2 and \S7.1]{ZotovKS2026}. Thus prescribing the top section up to scale, including its Abel characteristic, selects a common level of a complete family of Hamiltonians. The proper minors also give a proof of involution. Their adjacent relations express the difference of the canonical one-forms at ranks $k$ and $k-1$ as the contribution of the $k$th particle and a closed form. Summing in $k$ gives coordinates conjugate to the top zeros (Propositions~\ref{prop:oval2-wronskian-integrability} and~\ref{prop:oval4-wronskian-integrability}).
+
+In the algebro-geometric integration of soliton equations, a \emph{Baker-Akhiezer function} is a wavefunction on a marked spectral curve. Away from the marked points its poles are bounded by a fixed divisor. At the marked points one prescribes its asymptotic behavior, typically an exponential in the hierarchy times, and a normalization. In the usual one-point construction, a nonspecial pole divisor of degree equal to the genus and the prescribed leading coefficient determine the wavefunction uniquely for generic values of the times. Its dependence on the spatial and time variables solves the auxiliary linear equations of the hierarchy. Krichever used this construction for elliptic Calogero-Moser, and Krichever and Zabrodin gave its difference analogue for Ruijsenaars systems \cite{IntroKrichever,KricheverZabrodinRS}.
+
+Here the characteristic equation of the particle matrix defines the spectral cover of $\mathcal{E}_\tau$, and a simple eigenvalue gives an eigenline over a regular point of the cover \cite{IntroKrichever,IntroNekrasov}. We use the corresponding normalized spectral section with the hierarchy times fixed. In the Ruijsenaars construction of Section~\ref{sec:ers-geometric-oper}, varying the argument $x$ twists the spectral line by the pullback of a degree-zero line from $\mathcal E_\tau$. On the regular locus a section with an allowed simple pole at the distinguished point is unique once its leading coefficient is fixed. Evaluating this family at ordered points of the spectral cover gives a vector of functions of $x$. Its transported translates give the rows of the difference oper. In the Calogero-Moser construction one uses its successive differential jets.
+
+Holding particle positions fixed and prescribing all classical Hamiltonians gives a finite problem. At the ordinary elliptic Ruijsenaars and Calogero-Moser ovals its generic solutions are the joint eigenvalue tuples of commuting operators on the $N!$ assignments of $N$ distinct colors to $N$ sites. We call the system of transports built from Felder's elliptic face matrix the \emph{Felder permutation model}. Its small-step limit is the \emph{Kronecker permutation model}, in which the elliptic Kronecker function gives the amplitude for exchanging two colors \cite{Ch,ArchiveECM}. Each eigenline selects a particle solution. Its spectral line determines an unordered divisor on the nonspecial chart. Ordering that divisor gives a marked oper and its Wronskians at oval~3 or~6.
+
+For XXX and XXZ the algebraic Bethe ansatz also constructs a joint eigenvector from the roots for fixed sites, representation and twist. An analogous representation-theoretic construction for the elliptic permutation models is a question for future work (Sections~\ref{sec:oval3} and~\ref{sec:oval6}). In the oper correspondence the shift factors and differential exponents of the Wronskians are read from the marked spectral points.
+
+\subsection{Two periods and two limits}
+At the double-elliptic oval, the position and momentum directions each have an elliptic parameter. Earlier algebraic descriptions of double-elliptic dynamics and the quantum Hamiltonian current point to a determinant with two spectral parameters \cite{IntroBGOR,KS,GZ}. The construction here uses an abelian surface with a cyclic translation. An orbit of a single section supplies the rows, and their determinant descends as a theta section of polarization type $(1,N)$. Keeping $N-1$ marked columns has a geometric consequence visible only on the surface. On the finite rank-drop chart their maximal minors cut out a subscheme of length $N-1$. With the flat characteristic of the remaining column fixed and the relative characters nonresonant, the top section extends to a full marked matrix precisely when it vanishes on this subscheme. The condition keeps multiplicity information when points meet. The characteristic determinant gives the classical double-elliptic current and specializes to an ordinary Ruijsenaars pencil at one boundary. We call this geometric Bethe model the \emph{cyclic theta model}. Its surface $QQ$-system comes from adjacent minors on the cyclic orbit. Its Bethe equations impose compatibility on their zero divisors and incidence of the top section with the marked scheme. A microscopic spin chain producing these equations remains to be identified.
+
+The divisor of the top Wronskian at the apex is a curve on the spectral surface.
+Zotov's translated theta matrix identifies this curve with the locus of
+flat twists for which a theta section vanishes at all $N$ particle points
+\cite[\S7.2]{ZotovKS2026}. For centered particles this is the support map
+in Gulbrandsen's rational Lagrangian fibration. On its regular locus
+the $N-1$ relative KS Hamiltonians are affine coordinates of the curve
+in its linear system (Section~\ref{sec:dell-support-fibration}).
+This description uses the classical particle form at fixed elliptic
+parameters and coupling \cite[Theorem~1.3]{GulbrandsenKummer}.
+There is a second description in the original particle variables.
+Dropping one column, the common zeros of the remaining maximal minors
+give $N-1$ points $(z_i,\lambda_i)$ on the spectral surface. On the
+regular finite chart the particle form is
+$\sum_i dz_i\wedge d\log(\lambda_i^{-1})$. The curve equation at
+these points is a linear system for the relative Hamiltonians
+(Section~\ref{sec:dell-minor-separation}).

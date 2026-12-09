@@ -1,0 +1,2260 @@
+\section[The double-elliptic system]{Surface opers and the double-elliptic system}
+\label{sec:oval1}
+The top Wronskian of the surface oper describes the centered DELL
+levels as Lagrangian fibers on the regular chart. The marked minors
+give their separated coordinates. We first establish this geometric
+description and then turn to the quantized current and its formal joint
+eigenfunction in the full-flag chamber.
+
+\subsection{Double-elliptic duality and the characteristic current}
+In the two-body problem one can choose a dual coordinate $Q$ so that
+the original Hamiltonian becomes the free energy $h_0(Q)$. Expressing
+the free energy of the original position in the new canonical pair
+then gives the dual Hamiltonian. In 1999 Braden, Marshakov, Mironov
+and Morozov used this construction to obtain a
+family with elliptic dependence on both the relative position and its
+conjugate momentum \cite{DualCMBMMM}. The self-duality in this construction
+concerns one relative degree of freedom \cite{QUpMM}. The momentum modulus varies with
+the position and the coupling. Braden, Gorsky, Odesskii and Rubtsov
+gave an algebraic realization of the two-body dynamics
+\cite{IntroBGOR}. An abelian surface entered the many-particle problem
+through a different construction. Braden and Hollowood placed the
+Seiberg-Witten curve of a torus-compactified six-dimensional gauge
+theory inside such a surface \cite{HistBH}. Aminov, Braden, Mironov,
+Morozov and Zotov studied theta Hamiltonians on the Jacobian of the
+Seiberg-Witten curve. Poisson commutativity imposes identities on the
+theta constants of its period matrix. They derived these conditions for
+$N$ particles and proved the theta identities for three particles
+\cite{DELLSWTheta}.
+
+In 2019 Shakirov and the author proposed quantum many-particle Hamiltonians
+as normalized modes of a current, which we call the KS current \cite{KS}. One elliptic parameter enters the
+theta functions of the particle positions. The other weights the momentum shifts.
+The two independent limits exhibited in that paper consequently reach
+different Ruijsenaars problems. Grekov and Zotov expressed the quantum
+generating function as a ratio of normally ordered determinants. Its
+classical limit gives the characteristic determinant used below \cite{GZ}.
+Mironov, Morozov and Zenkevich compared the eigenfunctions of the
+dual elliptic Ruijsenaars system with those of the degenerate
+KS operators. The two families of symmetric functions
+are dual for the Schur scalar product \cite{QUpMMZ}. Mironov and Morozov
+constructed examples of the dual Ruijsenaars Hamiltonians and explained
+why extending position-momentum self-duality to the full many-particle
+system remains a separate problem \cite{QUpMM}. Zenkevich recovered the
+ordinary elliptic Ruijsenaars operators and the trigonometric limit of
+the KS operators from two specializations of quantum
+toroidal intertwiners \cite{DELLSpiral}.
+
+The wavefunctions have a geometric counterpart in the affine Laumon
+spaces. Shiraishi related his non-stationary Ruijsenaars series to their
+equivariant Euler characteristics \cite{QEllShiraishi}. Awata, Kanno,
+Mironov and Morozov introduced a second elliptic parameter into this
+series and computed the generating function of the equivariant elliptic
+genera. They proposed the elliptic lift as a wavefunction for a
+non-stationary double-elliptic equation \cite{LaumonELS}. Mironov,
+Morozov, Popolitov and Zakirova studied two specializations of this same
+series. Specializing the spectral parameters at a partition gives
+symmetric polynomial coefficients, while specializing the coupling gives
+coefficients of Baker-Akhiezer type \cite{DELLTriads}.
+
+At the level of equivariant $K$-theory, Awata, Hasegawa, Kanno, Ohkawa,
+Shakirov, Shiraishi and Yamada proved that the rank-two affine Laumon
+partition function solves Shakirov's non-stationary difference
+equation. At suitable masses the equation reduces to the quantum
+Knizhnik-Zamolodchikov equation, and they identify the partition
+function with a Jackson integral solution \cite{QEllAH2}. In higher rank the authors
+constructed the difference operator and identified its mass
+specializations with $R$-matrices on symmetric tensor representations.
+They conjecture the affine Laumon partition function as its solution
+\cite{QEllAH3}. The stationary eigenvalue problem for the current
+with both elliptic parameters is stated in Section~\ref{sec:quantum-1}.
+
+\par\smallskip\noindent\textbf{Summary of the results.}
+For $N>2$, if the dual polarization admits a smooth irreducible
+member, Corollary~\ref{cor:dell-centered-integrability} proves
+classical Liouville integrability on the centered particle chart.
+The $N-1$ ratios $O_r/O_0$ are functionally independent and Poisson
+commute on a dense open set. Their generic common levels are locally
+the Lagrangian fibers of the support map on a generalized Kummer
+variety. Proposition~\ref{prop:dell-theta-support} identifies the top
+Wronskian of the cyclic flag with the evaluation determinant on the
+dual abelian surface. Its coefficients give the classical DELL
+current of \cite{GZ,KS}. For $N=2$ one sees the geometry directly.
+The point $(2q_2+\eta,P_2^{-1})$ determines a member of the theta
+pencil away from its base locus, and the regular level of the single
+ratio $O_1/O_0$ is a Lagrangian curve.
+
+The proper Wronskians depend on the ordered columns and the initial
+row. Their divisorial orders give the regular-singularity data of
+the marked flag (Theorem~\ref{thm:dell-divisorial-formula}).
+On the finite chart with distinct flat characteristics, the maximal
+minors of columns $2,\ldots,N$ cut out a scheme of length $N-1$.
+Vanishing there is necessary and sufficient to complete the determinant
+by a column in its prescribed line (Proposition~\ref{prop:surface-finite-completion}).
+For every $N\ge2$, Theorem~\ref{thm:dell-retained-darboux} identifies
+the particle symplectic form in the coordinates of this scheme.
+On the reduced regular chart its ordered points give the separated
+canonical pairs $(z_i,\lambda_i^{-1})$. Requiring the support curve
+to contain them determines the Hamiltonian ratios where $O_0\ne0$.
+Corollary~\ref{cor:dell-minor-separation} thereby also proves that
+the ratios are generically independent and in involution on this chart. A microscopic lattice
+model for these Bethe equations remains to be constructed.
+
+Theorem~\ref{thm:dell-full-quantum} proves that the left-normalized
+quantum Hamiltonians commute in every rank at generic independent
+shift $Q$ and coupling $t$, coefficientwise in $\omega$ and
+meromorphically in $p$ for $0<|p|<1$, with a regular-position limit
+at $p=0$. For generic framing the normalized stationary affine Laumon
+elliptic genus is their unique joint wave in the full-flag cyclic
+chamber with the prescribed leading character and relative
+position-constant term one, to all orders in both elliptic parameters
+(Theorem~\ref{thm:dell-all-rank-laumon}). At $t=Q$ conjugation to
+commuting translations gives the wave explicitly
+(Theorem~\ref{thm:dell-quantum-equal-shift} and
+Proposition~\ref{prop:dell-equal-shift-laumon}).
+
+\subsection{Cyclic difference opers on the abelian surface}
+\label{sec:diamond-dell}
+Fix the rank $N\ge2$, ordered additive particle positions $q_a\in\mathbb C$
+and multiplicative momenta $P_a\in\mathbb C^\times$, $1\le a\le N$.
+Take $\sum_a q_a=0$ and $\prod_aP_a=1$. The elliptic moduli are
+$\tau,\tau_\omega$ and the coupling is $\eta$. Write
+$p=e^{2\pi i\tau}$, $\omega=e^{2\pi i\tau_\omega}$ and
+$t=e^{2\pi i\eta}$. The half-period parameter $x=e^{\pi i\tau}$ used
+in the degeneration below is denoted by $p$ in Figure~\ref{amsframe:diamond}.
+The parameter $p$ of this section is its square. With additive coordinates $u=(z,y)$ on
+$\mathbb C^2$, define
+\[
+ \Omega=\begin{pmatrix}N\tau&-N\eta\\-N\eta&\tau_\omega\end{pmatrix},
+ \qquad A=\mathbb C^2/(\mathbb Z^2+\Omega\mathbb Z^2),\qquad
+ \sigma(z,y)=(z-\tau,y+\eta).
+\]
+The symmetry of $\Omega$ and the condition $\operatorname{Im}\Omega>0$
+give $A$ its principal polarization. In the lattice basis
+$e_1,e_2,\Omega e_1,\Omega e_2$, its integral alternating form pairs
+$e_i$ with $\Omega e_j$ by $\delta_{ij}$. The real-period and
+$\Omega$-period sublattices are each isotropic. A principal theta line $\mathcal M_A$ has
+one section up to scale. The period $\Omega e_1=(N\tau,-N\eta)$
+translates both spectral coordinates. Taking one $N$th of this
+period with the opposite sign gives the oper step $\sigma$.
+Its exact order is $N$, since $k\Omega e_1/N$ belongs to the period
+lattice precisely when $N$ divides $k$. Thus one spectral orbit
+supplies the $N$ rows of the Wronskian.
+
+\par\smallskip\noindent\textbf{The spectral surface and its polarization.}
+Passing to $X=A/\langle\sigma\rangle$ adjoins $(\tau,-\eta)$ to the
+period lattice. In coordinates $(z,y)$ the four generators of $X$ are
+\begin{equation}\label{eq:dell-spectral-lattice}
+ (1,0),\qquad (0,1),\qquad (\tau,-\eta),\qquad (-N\eta,\tau_\omega).
+\end{equation}
+At $\eta=0$ this gives
+$X=\mathcal E_\tau\times\mathcal E_{\tau_\omega}$, where
+$\mathcal E_\alpha=\mathbb C/(\mathbb Z+\alpha\mathbb Z)$.
+The corresponding oper cover is
+$A=\mathcal E_{N\tau}\times\mathcal E_{\tau_\omega}$. At nonzero
+coupling, going around the $\tau$-period changes $y$ by $-\eta$,
+and going around the $\tau_\omega$-period changes $z$ by $-N\eta$.
+The holomorphic form $dz\wedge dy$ descends through all four
+translations.
+
+Write $\pi:A\to X$ for this degree-$N$ isogeny. The orbit rows take
+values in the translates of $\mathcal M_A$. Hence the top Wronskian
+in the centered frame takes values in $L=\det(\pi_*\mathcal M_A)$.
+Indeed $\pi^*\pi_*\mathcal M_A$ is the direct sum of the $N$
+translates, giving $\pi^*c_1(L)=N c_1(\mathcal M_A)$. For this class
+the pairing of $e_1$ with $\Omega e_1/N$ is $1$, and that of $e_2$
+with $\Omega e_2$ is $N$. These are the elementary divisors of $L$
+on the lattice \eqref{eq:dell-spectral-lattice}. Thus $c_1(L)^2=2N$, and Riemann-Roch gives
+$h^0(X,L)=N$. The top Wronskian specifies a curve in
+$|L|\simeq\mathbb P^{N-1}$. Since $K_X$ is trivial, adjunction gives
+$2g(C)-2=2N$ for a smooth connected member $C$. For $N=2$ the two
+theta sections therefore give a pencil of genus-three curves.
+
+\par\smallskip\noindent\textbf{The Braden-Hollowood surface.}
+In the compactified six-dimensional gauge theory, Braden and Hollowood
+place the Seiberg-Witten curve on a $(1,N)$-polarized abelian surface
+$Q$. A circuit of one torus shifts the coordinate on the other by
+the adjoint mass $m$. To compare their conventions with
+\eqref{eq:dell-spectral-lattice}, use
+$(z_1,z_2)=(z,Ny)$. The period matrix of $X$ in these coordinates is
+\[
+  \left(\begin{array}{cc|cc}
+       1&0&\tau&-N\eta\\
+       0&N&-N\eta&N\tau_\omega
+  \end{array}\right).
+\]
+Writing $x_{\rm BH}$ for their physical coordinate, their normalization
+is $z_2=N\beta x_{\rm BH}/(2\pi i)$. Thus $y=\beta x_{\rm BH}/(2\pi i)$,
+$\rho=\tau_\omega$, and the signed mass
+parameter in our convention is $\beta m/(2\pi i)=-\eta$
+\cite[\S2, (2.12)--(2.19)]{HistBH}. This identifies the period lattice
+in the Braden-Hollowood presentation. With the quantum momentum
+parameter fixed at $w=\omega=e^{2\pi i\tau_\omega}$, the auxiliary
+classical theta matrix in \cite[(2.3)--(2.4), \S4.1, version 3]{KS}
+uses $e^{2\pi i\tau_2}=w^2$. The comparison of current coefficients
+below does not require identifying these two period matrices.
+Braden and Hollowood present the curve as the
+zero of a linear combination of $N$ surface theta functions. Aminov,
+Braden, Mironov, Morozov and Zotov express its coefficients using
+theta functions of the $N-1$ relative Jacobian variables
+\cite[\S2, (2.4)--(2.5)]{DELLSWTheta}. In our particle coordinates
+the Fourier expansion of the top Wronskian gives those projective
+curve coordinates in the basis $F_k$ as $[O_0:\cdots:O_{N-1}]$
+by \eqref{eq:dell-support-fourier}.
+
+The same period data also specify the surface carrying an individual
+particle. Put $D=\operatorname{diag}(N,1)$. The inclusions of period
+lattices give two degree-$N$ isogenies
+\[
+ S=\mathbb C^2/(D\mathbb Z^2+\Omega\mathbb Z^2)
+       \longrightarrow A \xrightarrow{\ \pi\ } X .
+\]
+A particle gives the point $(-Nq_a,(2\pi i)^{-1}\log P_a)$ of $S$.
+The composite identifies $X$ with $\widehat S=\operatorname{Pic}^0(S)$
+via the polarization of $S$. Section~\ref{sec:dell-support-fibration}
+uses this identification to evaluate a theta basis at translated
+particle points. On the intermediate surface $A$, the cyclic
+translation gives the finite-orbit version of the flag and transversality conditions
+of \cite[Definitions 2.1--2.4]{Zoo}.
+
+\begin{definition}\label{def:dell-surface-oper}
+A \emph{cyclic surface difference oper} on $(A,\sigma)$ consists of a rank-$N$ holomorphic bundle $E$ on $A$, an
+isomorphism $\Phi:E\to\sigma^*E$, and a complete flag of subbundles
+$0=\mathcal L_0\subset\mathcal L_1\subset\cdots\subset\mathcal L_N=E$
+on a dense $\sigma$-invariant open set. The fiber map of $\Phi$ is
+$\Phi_u:E_u\to E_{\sigma u}$. Its iterates are
+$\Phi^{[j]}_u=\Phi_{\sigma^{j-1}u}\cdots\Phi_u$ for $j\ge1$, with
+$\Phi^{[0]}=1$. We require $\Phi^{[N]}=1$. Put
+$G_i=\mathcal L_i/\mathcal L_{i-1}$ with $\operatorname{rk}\mathcal L_i=i$.
+For $1\le i<N$ the oper conditions are
+\[
+ \Phi(\mathcal L_i)\subset\sigma^*\mathcal L_{i+1},
+ \qquad \beta_i:G_i\xrightarrow{\ \sim\ }\sigma^*G_{i+1},
+\]
+where $\beta_i$ is induced by $\Phi$. An isomorphism of opers is a
+bundle isomorphism intertwining $\Phi$ and carrying one oper flag to
+the other on the common regular locus. In determinant one we also
+fix a $\Phi$-invariant trivialization of $\det E$.
+\end{definition}
+
+\begin{definition}\label{def:dell-miura}
+A \emph{Miura cyclic surface oper} carries a second complete flag
+$F^{\rm M}_\bullet$ with
+$\Phi(F^{\rm M}_i)=\sigma^*F^{\rm M}_i$. A \emph{split twist} fixes
+an ordered family of flat lines $F_a$ on $A$, each with a lift
+$\phi_a:F_a\to\sigma^*F_a$ whose $N$th iterate is the identity.
+In the split twisted Miura structure we identify
+$(E,\Phi)$ with $\bigoplus_a(F_a,\phi_a)$ and take
+$F^{\rm M}_i=\bigoplus_{a=N-i+1}^N F_a$. The isomorphisms preserve
+the ordered summands and their lifts. In a changed frame the lift
+matrix is $g(\sigma u)\Phi_u g(u)^{-1}$.
+\end{definition}
+
+For the DELL twist, the multiplier of $F_a$ along $\Omega m$,
+$m=(m_1,m_2)\in\mathbb Z^2$, is $e^{-2\pi i N m_1q_a}P_a^{m_2}$.
+Its multipliers along $\mathbb Z^2$ are one. In these frames the
+lift is the constant $\xi_a=e^{2\pi i q_a}$. Indeed $\xi_a^N$
+equals the multiplier along $-\Omega e_1$, the displacement of
+a full orbit on the universal cover. The two center conditions
+trivialize $\det E$ with its lift.
+
+\begin{definition}\label{def:dell-theta-marking}
+Let $\mathcal M_A$ be the principal theta line on $A$ with the
+characteristic specified below. A \emph{theta marking} of the split
+bundle is a covector $s:E\to\mathcal M_A$ whose $N$ orbit rows are
+generically independent, with the initial row and column order fixed.
+The $a$th component is a section of $\mathcal M_A\otimes F_a^{-1}$.
+Set
+\begin{equation}\label{eq:surface-graded-flag}
+ s^{(j)}(u)=s(\sigma^j u)\circ\Phi^{[j]}_u:
+ E_u\longrightarrow(\mathcal M_A)_{\sigma^j u},\qquad
+ \mathcal L_{N-k}=\bigcap_{j=0}^{k-1}\ker s^{(j)},\quad 1\le k\le N .
+\end{equation}
+We call $s^{(0)}\wedge\cdots\wedge s^{(N-1)}$ the \emph{top Wronskian}.
+In local frames it is the determinant of the orbit matrix.
+\end{definition}
+
+\begin{proposition}\label{prop:dell-orbit-flag}
+On the nonvanishing locus of the top Wronskian the kernels
+in \eqref{eq:surface-graded-flag} and the ordered flat summands define
+a split twisted Miura cyclic surface oper.
+\end{proposition}
+\begin{proof}
+Pulling a covector at $\sigma u$ back by $\Phi_u$ sends the $j$th
+row there to the $(j+1)$st at $u$. After $N$ steps the initial row
+returns. Thus translating the initial point permutes the full orbit
+cyclically, and linear independence holds on a $\sigma$-invariant
+open set. The first $k$ rows there have a kernel of rank $N-k$.
+If $v$ is in that kernel, $\Phi_uv$ is killed by the first $k-1$
+rows at $\sigma u$. It is also killed by the next row precisely
+when $s^{(k)}(u)v=0$. Hence the map on the two successive line
+quotients is injective, and so is an isomorphism on each fiber.
+The split lift preserves the second flag. Rescaling a local theta
+frame by a unit rescales each row by its translated unit and
+preserves the kernels.
+\end{proof}
+
+The entries of these covectors have an explicit theta realization.
+Write $\lambda=e^{2\pi i y}$ for the multiplicative surface coordinate.
+Our convention for a theta function with characteristic is
+\[
+ \vartheta\!\left[\begin{matrix}\alpha\\ \beta\end{matrix}\right](v\mid T)
+ =\sum_{m\in\mathbb Z+\alpha} e^{\pi i T m^2+2\pi i m(v+\beta)} .
+\]
+Write $\theta(v)$ for the odd theta function of modulus $\tau$;
+its scalar normalization cancels from all the ratios below.
+In the classical symbol of the
+Grekov-Zotov determinant the shift of the $a$th coordinate is
+replaced by $P_a$. Theorem~2.3 and formula~(B.12) of \cite{GZ}
+give the entries
+\[
+ \begin{aligned}
+ \Xi_{ja}(z;q)&=\vartheta\!\left[\begin{matrix}
+ \frac12-\frac{j+1}{N}\\ N/2\end{matrix}\right]
+ (z-Nq_a\mid N\tau),\\
+ W_{ja}&=\sum_{n\in\mathbb Z}(-\lambda P_a)^n\omega^{n(n-1)/2}
+               \Xi_{ja}(z;q+n\eta),\qquad 0\le j<N .
+ \end{aligned}
+\]
+Here $a=1,\ldots,N$ and only $q_a$ is shifted in the indicated entry.
+The series $W_{0a}$ at $q_a=0,\ P_a=1$ fixes the characteristic and
+flat translate of the principal theta line $\mathcal M_A$.
+For general $q_a,P_a$, the first row shifts its two arguments by
+$-Nq_a$ and $(2\pi i)^{-1}\log P_a$ on a chosen lift. Its multiplier
+is consequently that of $\mathcal M_A\otimes F_a^{-1}$. Put
+$s_a=W_{0a}$.
+Completing the square in the characteristic theta series gives
+\[
+ W_{ja}(z,y)=e^{\pi i j^2\tau/N-2\pi i j(z+N/2)/N}
+             \xi_a^j s_a(\sigma^j(z,y)).
+\]
+The exponential in front is common to the row. Thus $\mathbf W=(W_{ja})$ represents
+the orbit evaluation map in the indicated frames. The momentum $P_a$
+enters the initial section, while the position $q_a$ also specifies
+its deck lift.
+
+\subsection{The classical Hamiltonian current}
+\label{sec:dell-classical-current}
+Off the zeros of
+$\det\Xi(z)$, expanding by columns gives
+\begin{align*}
+ \frac{\det\mathbf W}{\det\Xi}
+ &=\sum_{\boldsymbol n\in\mathbb Z^N}
+ \frac{\theta(z-\eta\sum_a n_a)}{\theta(z)}
+ \prod_{a<b}\frac{\theta(q_a-q_b+\eta(n_a-n_b))}
+                     {\theta(q_a-q_b)}
+ \prod_a(-\lambda P_a)^{n_a}\omega^{n_a(n_a-1)/2}.
+\end{align*}
+Indeed the unshifted intertwiner determinant is proportional to
+$\theta(z)\prod_{a<b}\theta(q_a-q_b)$. Shifting each column by
+$n_a\eta$ changes the center of mass and produces the first theta
+quotient. Write $O_k$ for the coefficient of $(-\lambda)^k$ after removal
+of the common factor $\theta(z-k\eta)/\theta(z)$.
+The normalized Fourier coefficients $O_k/O_0$ of the resulting
+current are the classical KS Hamiltonians in this frame.
+The two elliptic degenerations of this current and its marked columns
+are computed in Section~\ref{sec:apexnew-edges}.
+\subsubsection{The normalized characteristic matrix}
+In terms of the intertwiner $\Xi=(\Xi_{ja})$ above, the orbit matrix
+and its normalization are
+\[
+ \mathbf W(z,\lambda)=\sum_{n\in\mathbb Z}(-\lambda)^n\omega^{n(n-1)/2}
+                \Xi(z-Nn\eta)\operatorname{diag}(P_a^n),\qquad
+ \mathcal L(z,\lambda)=\Xi(z)^{-1}\mathbf W(z,\lambda)
+\]
+on $\det\Xi(z)\ne0$. Descent of the determinant extends the construction
+across this choice of trivialization. The physical Hamiltonian current is
+$\det\mathbf W/\det\Xi$ with its prescribed scalar theta factors.
+The columns in this formula are the cyclic flag evaluations in the
+Grekov-Zotov row frames. In particular each Fourier summand of
+$\mathcal L$ is the factorized eRS matrix with coupling $n\eta$ and
+momenta $P_a^n$. Their common diagonal conjugation gives the usual eRS
+gauge. On $\det\mathcal L(z,1)\ne0$ one can instead normalize to
+$L(z,\lambda)=\mathcal L(z,1)^{-1}\mathcal L(z,\lambda)$.
+This divides the determinant by its evaluation at $\lambda=1$.
+\cite[Theorem 2.3, equations (5.8)--(5.13) and (6.8)]{GZ} gives
+the characteristic current and the Manakov representation
+$\dot L=[L,A]+BL$, $\operatorname{tr}B=0$. In this representation
+the determinant supplies the classical invariants. The eigenvalues
+of $L(z,\lambda)$ at general parameters do not form the ordinary
+commuting spectrum of a finite isospectral Lax matrix. The emergence
+of an ordinary matrix pencil when $\omega=0$ will be explicit below.
+Zotov also writes the normalized current as a ratio of determinants of
+translated genus-two theta functions. His shift of the second argument
+by $(1-\widetilde\tau)/2$, with $\omega=e^{2\pi i\widetilde\tau}$, gives
+the factor $(-\lambda)^n\omega^{n(n-1)/2}$ in the $n$th summand above
+\cite[(7.23)--(7.25)]{ZotovKS2026}. His interpolation proof of Poisson
+commutativity applies at ovals~2 and~4. Extending that proof to the
+surface determinant with both elliptic parameters present is open.
+
+\subsection{Divisorial singularities and the marked completion scheme}
+\label{sec:surface-completion}
+Each linearized line $F_a$ descends through $\pi$ to a line $\bar F_a$
+on $X$. Write $\bar E=\bigoplus_a\bar F_a$ and $V=\pi_*\mathcal M_A$.
+By adjunction, a component of $s$ is a map $\bar F_a\to V$.
+Collecting the columns gives $\bar E\to V$. Its pullback to $A$ is
+the orbit evaluation map of \eqref{eq:surface-graded-flag}, since
+$\pi^*V\simeq\bigoplus_{j=0}^{N-1}(\sigma^j)^*\mathcal M_A$.
+Its determinant downstairs is a section of
+$\det V\otimes(\det\bar E)^{-1}$.
+
+\begin{definition}\label{def:dell-oper-singularities}
+Let $D$ be a prime divisor of $A$, with local ring $R_D$ at its
+generic point and uniformizer $\varpi_D$. Take the saturated
+extensions of the oper flag in $E$ there and at $\sigma D$.
+When the maps $\beta_i$ extend as regular maps of these graded
+lines, define the \emph{multiplicity of the oper singularity} of
+color $i$ along $D$ by
+\[
+ m_i(D)=\operatorname{length}_{R_D}\!
+      \left((\sigma^*G_{i+1})_D/\beta_i(G_{i,D})\right).
+\]
+Equivalently $\beta_i$ is a unit times $\varpi_D^{\,m_i(D)}$ in
+primitive local frames. Prescribing the divisorial singularities
+means prescribing the effective divisors $\sum_D m_i(D)D$,
+$1\le i<N$.
+\end{definition}
+
+The multiplicities can be computed from the orbit rows without
+choosing generators of the individual $G_i$. Let $B_k$ denote the
+divisorial common factor of the $k$-row minors of the first $k$ rows. Its coefficient at $D$ is the minimum of their orders at $D$.
+In particular $B_0=0$, $B_1$ records common factors of the initial
+covector and $B_N$ is the divisor of the top Wronskian on $A$.
+
+\begin{theorem}\label{thm:dell-divisorial-formula}
+For a theta marking the maps in Definition~\ref{def:dell-oper-singularities}
+extend at every prime divisor of $A$. Their divisors are
+\[
+ \operatorname{div}(\beta_{N-k})=
+ B_{k+1}-B_k-\sigma^*B_k+\sigma^*B_{k-1},\qquad 1\le k<N .
+\]
+\end{theorem}
+\begin{proof}
+The quotient of $E$ by the kernel of the first $k$ rows embeds in the
+direct sum of their target lines. It is torsion-free and therefore
+free over the discrete valuation ring $R_D$. Thus the kernels extend
+as subbundles at the generic point of $D$. Transport preserves the
+incidence inclusion there by the row identity in
+Proposition~\ref{prop:dell-orbit-flag}. The induced line map is regular
+and generically invertible, so its multiplicity is finite.
+
+For its order, take the dual flag $K_k$ obtained by saturating the
+span of the first $k$ covectors in $E^\vee$. Trivialize their theta
+lines near the points of the orbit of the generic point. The wedge
+of those rows has order $B_k$ in the primitive determinant line
+$\det K_k$, by the maximal-minor criterion over a discrete valuation
+ring. Consequently the class of the last row has order $B_k-B_{k-1}$
+in $K_k/K_{k-1}$. The dual map to $\beta_{N-k}$ sends the translated
+class of this row to the class of the next row in $K_{k+1}/K_k$.
+Subtracting the order of the source generator from that of its image
+gives the displayed divisor. Changing local trivializations multiplies
+the rows by units.
+\end{proof}
+
+For $N=2$ the formula becomes
+\[
+ \operatorname{div}(\beta_1)
+ =\operatorname{div}(s^{(0)}\wedge s^{(1)})-B_1-\sigma^*B_1 .
+\]
+Thus only the determinant of the two primitive rows measures the
+graded map. In a local basis one can see this by applying the primitive
+second covector to a generator of the kernel of the primitive first one.
+
+At isolated points the saturated kernels may fail to be subbundles.
+The closure of the graph of the regular flag and its translates in
+the product of flag bundles carries their tautological extensions.
+The rank-two calculation below determines an exceptional order when
+the initial row has a transverse base point. A second scheme, on
+$X$, records the failure of the retained columns of $\bar E\to V$
+to span a bundle of rank $N-1$. Its role is to prescribe which top
+Wronskians complete those columns.
+
+For the last $i$ columns and first $i$ rows write $Q_i^+$ for the
+minor. Write $Q_i^-$ for the minor obtained by replacing the first
+column of that block by its predecessor. With $a=N-i+1$, $Q_0^+=1$
+and the raw determinant at the top, Desnanot-Jacobi gives
+\begin{equation}\label{eq:theta-orbit-qq}
+ \xi_a Q_i^+(\sigma u)Q_i^-(u)
+ -\xi_{a-1}Q_i^+(u)Q_i^-(\sigma u)
+ =Q_{i+1}^+(u)Q_{i-1}^+(\sigma u),\qquad 1\le i<N .
+\end{equation}
+The two twists come from the columns exchanged in the adjacent minors.
+We call the geometric Bethe model defined by this marked flag the
+\emph{cyclic theta model}. Its lattice coordinate $j\in\mathbb Z/N\mathbb Z$
+indexes successive evaluations of the theta section at $\sigma^j u$.
+The theta sections and their flat multipliers specify transport around
+this orbit. The local spin representation that would produce these Bethe equations remains open.
+
+Here are the Bethe equations in these frames. Put
+$Q_i=Q_i^+$ and $R_i(u)=Q_{i+1}(u)Q_{i-1}(\sigma u)$.
+At a point $u$ of $Q_i=0$, evaluation of \eqref{eq:theta-orbit-qq}
+at $u$ and at $\sigma^{-1}u$ eliminates $Q_i^-(u)$ and gives
+\begin{equation}\label{eq:theta-orbit-bethe}
+ \xi_{a-1}Q_i(\sigma^{-1}u)R_i(u)
+       +\xi_a Q_i(\sigma u)R_i(\sigma^{-1}u)=0 .
+\end{equation}
+On the separated locus one can divide by the nonzero factors to obtain the
+usual ratio form of the Bethe equations. On a surface these identities hold
+along zero divisors. At a common zero both terms can vanish separately.
+For a prescribed top section, the finite incidence condition on $X$ below
+retains the multiplicities where several minors vanish together.
+
+The polarization of $\det V$ computed from
+\eqref{eq:dell-spectral-lattice} gives $N$ independent theta sections on $X$.
+The centered mode coefficients obey
+$O_{k+N}=\omega^k O_k$ by shifting every integer in the determinant
+expansion up by one, using $\prod_aP_a=1$ and removing the common spectral
+theta quotient at each index. Thus the $N$ independent mode coordinates
+on the ambient theta space give $N-1$ level ratios on $O_0\ne0$.
+
+The following converse prescribes the retained
+columns themselves, including their descended line bundles.
+
+\begin{proposition}
+\label{prop:surface-finite-completion}
+Fix columns $s_2,\ldots,s_N$ of generic rank $N-1$ and the flat
+characteristic $\bar F_1$ of the missing column. Assume
+$\bar F_a\bar F_1^{-1}$ is nontrivial for $a\ge2$ and the ideal of
+maximal minors of the retained columns defines a finite scheme $B$
+on $X$. Put $L=\det V\otimes(\det\bar E)^{-1}$. Then $B$ has length
+$N-1$, and a prescribed section $W\in H^0(X,L)$ is the determinant
+with a unique missing column if and only if $W|_B=0$ as a section
+on the scheme. For a nonzero projective Wronskian the missing column
+is determined up to the same scalar.
+\end{proposition}
+\begin{proof}
+Wedge a variable first column with $s_2,\ldots,s_N$. In local frames
+the resulting linear map has the signed maximal minors as coefficients.
+Its image is $I_BL$. Off $B$, its kernel is exactly the span of the
+retained columns. The coefficients expressing a section of the kernel
+in this basis extend across the finite locus by Hartogs on the smooth
+surface $X$. Hence there is an exact sequence
+\[
+ 0\longrightarrow\bigoplus_{a=2}^N \bar F_a\otimes\bar F_1^{-1}
+ \longrightarrow V\otimes\bar F_1^{-1}
+ \xrightarrow{\ \wedge\ } I_B\otimes L\longrightarrow0 .
+\]
+Nontrivial degree-zero lines on an abelian variety have vanishing
+cohomology. By the finite projection formula the middle term has the
+cohomology of $\mathcal M_A\otimes\pi^*\bar F_1^{-1}$, an ample
+principal theta line up to flat twist. Its only cohomology is
+one-dimensional in degree zero. The wedge is thus an isomorphism on
+global sections, and $H^1(I_BL)=0$. Since $L$ has polarization
+$(1,N)$, $h^0(L)=N$. Restriction to $B$ is surjective with one-dimensional
+kernel. This gives $h^0(B,L|_B)=N-1$, hence the asserted length.
+\end{proof}
+
+There is a geometric sufficient condition for finiteness. Write
+$H=c_1(V)$ and suppose $\operatorname{NS}(X)=\mathbb ZH$.
+The bundle $\pi^*V=\bigoplus_{j=0}^{N-1}(\sigma^j)^*\mathcal M_A$
+is polystable for the pulled-back polarization, so $V$ is semistable.
+If the retained columns lost rank along a divisor, their saturation
+would have first Chern class represented by a nonzero effective
+divisor. Its slope would be at least $H^2/(N-1)$, exceeding
+$\mu_H(V)=H^2/N$. This contradicts semistability. Equivalently the
+length calculation gives $\int_X c_2(V)=N-1$, since
+$H^2=2N$ and $\chi(V)=\chi(\mathcal M_A)=1$ on an abelian surface.
+
+Thus the $N-1$ conditions on $W$ are independent even when some
+points of $B$ coalesce. For $N=3$ two distinct points of $B$ give two independent
+evaluations on the three-dimensional space $H^0(X,L)$.
+If they coalesce, the local algebra at the double point is
+$\mathbb C[\varepsilon]/(\varepsilon^2)$. In a local trivialization
+of $L$, restriction then records the value of $W$ and its derivative
+along the tangent direction of $B$.
+For $N=2$ the single point of the completion scheme $B\subset X$ is represented upstairs by
+$(z,\lambda)=(2q_2+\eta,P_2^{-1})$.
+At that pair the terms indexed by $n$ and $1-n$ in each of the
+two rows of the retained column have opposite signs and equal
+theta factors. Both entries vanish. Length one then proves that
+this orbit is the entire scheme. The equation
+$W(2q_2+\eta,P_2^{-1})=0$ is the rank-two geometric Bethe equation.
+Thus on the marked chart of Proposition~\ref{prop:surface-finite-completion}
+this completes the geometric Zoo correspondence at oval~1. The oper gives
+a cyclic matrix whose proper Wronskians satisfy \eqref{eq:theta-orbit-bethe}
+on their zero divisors. Its top Wronskian gives the DELL Hamiltonian level.
+In the reverse direction the condition $W|_B=0$ reconstructs the
+missing column for any $N$. The exceptional loci of initial-row flags live on
+$A$. Independent nested minor data must also satisfy global orbit,
+period and pole conditions before the proposition applies.
+
+\par\smallskip\noindent\textbf{An exceptional order at a simple rank-two base point.}
+The base locus in this calculation is the zero of the initial row on $A$. The completion scheme $B$ instead tests the retained column along an orbit on $X$. Suppose the two
+entries of $s^{(0)}$ vanish transversely at a point upstairs and the
+next row is nonzero there. In local frames take $s^{(0)}=(x,y)$
+as parameters and write $s^{(1)}=(a,b)$. The graph closure of the
+first kernel line is the blowup of $(x,y)$, since away from the
+origin this line is spanned by $(-y,x)$. On the chart $y=xv$ the two
+rows and their determinant give
+\[
+ s^{(0)}=x(1,v),\qquad W=x\bigl(b(x,xv)-v a(x,xv)\bigr).
+\]
+Thus the first row has exceptional vanishing order one. The determinant
+also has order one because $(a(0),b(0))\ne(0,0)$. Its strict transform
+meets the exceptional line in the unique direction
+$[x:y]=[a(0):b(0)]$, using the other blowup chart if necessary.
+At points whose translates have disjoint flag base loci the same
+calculation applies on the common modification. Higher-rank
+degeneracies and coincident or nontransverse loci require their own
+exceptional order calculation.
+
+The finite orbit changes the inverse problem for the adjacent minors.
+After fixing local frames and the cyclic identification, a
+first-order equation along an orbit has the form
+$f_j-a_j f_{j+1}=r_j$, $f_N=f_0$. Substitution gives
+\[
+ \left(1-\prod_{j=0}^{N-1}a_j\right)f_0
+ =\sum_{j=0}^{N-1}\left(\prod_{k<j}a_k\right)r_j .
+\]
+When the cyclic multiplier is one, the weighted orbit sum must vanish,
+with a homogeneous solution still to be fixed. On a surface the zero
+sets of the minors are curves. Pole cancellation at their intersections
+and extension of the saturated flag are additional conditions.
+At the last retained stage the common zero scheme gives a separation
+map (Theorem~\ref{thm:dell-retained-darboux}). The earlier nested
+relations are identities along their respective zero divisors.
+
+The determinant gives the spectral curve. Along its smooth corank-one
+locus the matrix also gives a cokernel line. The Fourier-Mukai
+construction proposed in \cite{Full} asks how to recover the particle
+columns from spectral data. Section~\ref{sec:dell-support-fibration} makes this
+construction explicit for the unordered centered particle configuration
+on a dense open set. Recovering the ordered oper, its retained columns
+and their limiting flags over a singular curve requires additional
+markings and extension data.
+
+The corresponding quantum problem is to construct local state spaces,
+boundary conditions and a transfer matrix whose nested eigenfunctions
+recover the ideal $I_B$ of the retained columns on $X$. For three
+particles the eigenfunctions must determine both evaluations at distinct
+points of $B$, or the value and the tangent derivative at a double point.
+They must also satisfy the finite-orbit compatibility above. These
+requirements retain the marking of the cyclic theta oper and prescribe
+what a spin-chain realization must recover in the two Ruijsenaars limits
+of Section~\ref{sec:apexnew-edges}.
+
+\subsection{The centered particle system and the support curve}
+\label{sec:dell-support-fibration}
+On an elliptic curve the top Wronskian specifies an effective divisor of
+points. At the double-elliptic oval it specifies a curve. To test whether
+the corresponding particle levels are Lagrangian, we use all $N$ particle
+columns. They give a length-$N$ configuration on the abelian surface on
+which Zotov writes his evaluation determinant \cite[\S7.2]{ZotovKS2026}.
+On the dual surface, retaining $N-1$ columns gives the scheme $B$ of
+Proposition~\ref{prop:surface-finite-completion}, which reconstructs
+the missing column.
+Braden and Hollowood described the reduced integrable system of a
+compactified gauge theory in terms of curves on a polarized abelian
+surface and their Jacobians \cite[\S3]{HistBH}. For the particle
+variables of the KS current, one can identify the map to the curve explicitly.
+
+Put $D=\operatorname{diag}(N,1)$ and
+\[
+ S=\mathbb C^2/(D\mathbb Z^2+\Omega\mathbb Z^2),\qquad
+ \nu_a=(2\pi i)^{-1}\log P_a,\qquad \delta_a=(-Nq_a,\nu_a)\in S .
+\]
+Choose lifts with $\sum_aq_a=\sum_a\nu_a=0$. Denote by $M$ the theta
+line on $S$ from \cite[(7.16)--(7.23)]{ZotovKS2026}. Its Riemann
+form has elementary divisors $1,N$, so $c_1(M)^2=2N$ in the intersection
+pairing and $h^0(S,M)=N$. To see which sections enter the Wronskian,
+write $\theta_j(Z)=\Xi_{ja}(Z;0)$ for the $j$th theta function in the
+unshifted intertwiner, and put
+\[
+ \psi_j(Z,Y)=\sum_{n\in\mathbb Z}e^{\pi i\tau_\omega n^2+2\pi i nY}
+                  \theta_j(Z-Nn\eta),\qquad 0\le j<N .
+\]
+The sections have the common multipliers of $M$. Translation by
+$(1,0)$ acts in this frame by the distinct scalars
+$e^{2\pi i(1/2-(j+1)/N)}$, so they form a basis. At
+$a=(z,y+(1-\tau_\omega)/2)$ the factor from the translation of $Y$
+is exactly the one giving $(-\lambda)^n\omega^{n(n-1)/2}$. Thus
+\begin{equation}\label{eq:dell-surface-evaluation}
+       W_{jb}(z,y)=\psi_j(a+\delta_b).
+\end{equation}
+This is Zotov's evaluation formula in the oper row frame.
+
+For $\alpha\in\widehat S=\operatorname{Pic}^0(S)$ let $\mathcal P_\alpha$
+be its flat line. The polarization isogeny
+$\phi_M(a)=t_a^*M\otimes M^{-1}$ has kernel generated by
+$e_1=(1,0)$ and $\Omega e_1/N$ modulo the lattice of $S$.
+Indeed these give the dual lattice for the Riemann pairing on the
+first pair of periods. Each generator has order $N$, and the second
+pair of periods has elementary divisor one. In particular
+\[
+ S/\ker\phi_M=\mathbb C^2/
+       (\mathbb Z^2+\Omega D^{-1}\mathbb Z^2)=X\simeq\widehat S .
+\]
+This identifies the spectral surface of the descended Wronskian,
+including the fixed translation of its origin in \eqref{eq:dell-surface-evaluation}.
+
+\begin{proposition}\label{prop:dell-theta-support}
+On the centered chart with distinct $\delta_a$, put
+$Z=\{\delta_1,\ldots,\delta_N\}\subset S$. The descended top Wronskian
+cuts out the determinant of the evaluation map
+\[
+ H^0(S,M\otimes\mathcal P_\alpha)
+   \longrightarrow H^0(Z,(M\otimes\mathcal P_\alpha)|_Z),
+ \qquad \alpha\in\widehat S .
+\]
+In particular its support is the curve
+$\{\alpha:H^0(S,I_Z\otimes M\otimes\mathcal P_\alpha)\ne0\}$
+whenever the determinant is a nonzero section.
+\end{proposition}
+\begin{proof}
+Both spaces in the evaluation map have dimension $N$. As $\alpha$
+varies they are the fibers of vector bundles: the ample twists have
+vanishing higher cohomology, and $Z$ has finite length. Pull back by
+$\phi_M$. The translated sections $t_a^*\psi_j$ give a basis of the
+source, and evaluation at $\delta_b$ gives the transpose of
+\eqref{eq:dell-surface-evaluation}. Changes of local frames multiply
+the determinant by a unit. This proves agreement as divisors, including
+multiplicities. Equivalently its ideal is the zeroth Fitting ideal
+of the evaluation cokernel. The determinant of the target bundle has
+flat part represented by $\sum_b\delta_b=0$, since the factors are the
+Poincar\'e lines at the individual points. Thus as $Z$ varies the
+determinants belong to one fixed linear system on $\widehat S$.
+\end{proof}
+
+We apply Gulbrandsen's theorem to this particular support map.
+Write $\widehat M$ for the dual polarization line, with the fixed
+flat translate selected by the determinant convention. Its linear
+system has dimension $N-1$.
+
+\begin{corollary}\label{cor:dell-centered-integrability}
+Let $N>2$ and assume $|\widehat M|$ contains a smooth irreducible curve.
+On a dense open subset of the centered classical particle phase space,
+the $N-1$ functions $O_r/O_0$, $1\le r<N$, are independent and
+Poisson commute. Their generic common level is locally the fiber of
+the support map to $|\widehat M|$ and is Lagrangian.
+\end{corollary}
+\begin{proof}
+The distinct unordered configurations $Z$ with sum zero form an open
+set in the fiber over zero of $S^{[N]}\to S$, the generalized Kummer
+variety of dimension $2N-2$. The ordered particle chart maps locally
+isomorphically onto this open set. On the ordered cover the natural
+holomorphic symplectic form restricts to
+\[
+ \sum_b d\delta_{b,1}\wedge d\delta_{b,2}
+     =-\frac{N}{2\pi i}\sum_b dq_b\wedge d\log P_b .
+\]
+Both sides are restricted to the two center constraints. Gulbrandsen
+identifies the map $Z\mapsto\{\alpha:H^0(S,I_Z\otimes M\otimes\mathcal P_\alpha)
+\ne0\}$ with a rational Lagrangian fibration of this Kummer variety
+onto the dual linear system
+\cite[Theorem~1.3 and \S3, (11)--(13)]{GulbrandsenKummer}.
+Consequently the pullbacks of affine coordinates on its base are
+independent and in involution on the regular locus.
+
+To identify those coordinates in the particle normalization, expand
+the determinant before dividing by its value at a spectral point.
+The intertwiner determinant contributes one common particle factor
+$C(q)$ proportional to $\prod_{a<b}\theta(q_a-q_b)$. The factor
+$\theta(z)$ in $\det\Xi(z)$ cancels the denominator in the current
+of Section~\ref{sec:dell-classical-current}. Hence
+\begin{align}
+ \det\mathbf W(z,y)&=C(q)\sum_{r=0}^{N-1}O_r F_r(z,y),\nonumber\\
+ F_r(z,y)&=\sum_{l\in\mathbb Z}(-\lambda)^{r+lN}
+ \omega^{lr+Nl(l-1)/2}\theta\bigl(z-(r+lN)\eta\bigr).
+ \label{eq:dell-support-fourier}
+\end{align}
+Here we grouped modes using $O_{k+N}=\omega^kO_k$. The $F_r$ have
+disjoint Fourier indices modulo $N$ and are linearly independent.
+The support map is dominant and pullback of sections by the isogeny
+is injective. Its projective linear system therefore spans an
+$N$-dimensional vector space in this frame. Formula
+\eqref{eq:dell-support-fourier} identifies that space with the span of
+the $F_r$. The coordinates of the support curve are
+$[O_0:\cdots:O_{N-1}]$, and division by $O_0$ gives the asserted
+Hamiltonians.
+\end{proof}
+
+For $N=2$ there is a direct verification in the marking already used
+in this section. The point $b=(2q_2+\eta,-\nu_2)$ on $X$ determines
+the member of the theta pencil through $b$ away from its base locus.
+It varies locally with both particle coordinates and
+\[
+ db_1\wedge db_2
+    =-\frac{1}{2\pi i}\sum_{a=1}^{2}dq_a\wedge d\log P_a
+\]
+on the centered slice. The pencil is nonconstant since its two
+sections are independent. Its single ratio $O_1/O_0$ therefore has
+nonzero differential at a generic point, and a regular level is a
+Lagrangian curve.
+
+One can restore the central pair on logarithmic lifts. Set
+$\bar q=N^{-1}\sum_a q_a$, $\bar\nu=N^{-1}\sum_a\nu_a$ and write the
+relative data as $\widetilde q_a=q_a-\bar q$ and
+$\widetilde P_a=P_a e^{-2\pi i\bar\nu}$. Each term of $O_r$ depends
+only on position differences and is homogeneous of degree $r$ in the
+$P_a$. Thus
+\[
+ \frac{O_r(q,P)}{O_0(q,P)}
+   = e^{2\pi ir\bar\nu}
+       \frac{O_r(\widetilde q,\widetilde P)}
+            {O_0(\widetilde q,\widetilde P)},\qquad
+ \frac{O_N(q,P)}{O_0(q,P)}=\prod_aP_a .
+\]
+The symplectic form splits into its relative part and
+$2\pi i N\,d\bar q\wedge d\bar\nu$. The central character supplies
+the $N$th independent commuting integral on the full local chart.
+
+The smooth-member hypothesis holds, for example, on an indecomposable
+abelian surface \cite[Remark~1.4]{GulbrandsenKummer}. The argument
+uses the dense open set on which the rational fibration is defined.
+It identifies the classical levels without specifying a full marked
+oper over a singular support curve.
+
+\subsection{Separated coordinates from the retained Wronskian minors}
+\label{sec:dell-minor-separation}
+Braden and Hollowood describe separation for a family of curves on an
+abelian surface by requiring a curve to pass through $N-1$ points
+\cite[\S3, (3.5)--(3.13)]{HistBH}. Ganguli, Ganor and Gill
+compute commuting theta-minor ratios from such points
+\cite[\S5]{GGGSeparated}. The Hilbert-scheme description of
+separation for Hitchin and Mukai systems is developed in
+\cite{GNRHilbert}. In the oper construction the
+points can be found from the particles. Delete the first column of
+$\mathbf W$ and take the common zeros of the maximal minors on $X$.
+We compute the symplectic form of this map with the elliptic
+parameters and the coupling held fixed.
+
+Write $r=N-1$, $\phi=\phi_M:S\to X$, and $\kappa_X=dz\wedge dy$.
+Use the origin of \eqref{eq:dell-surface-evaluation}, so that
+$\kappa_S=\phi^*\kappa_X$ has the same expression on the cover.
+Let $T=S^r$ have coordinates $\delta_2,\ldots,\delta_N$ and set
+$\delta_1=-\sum_{j=2}^N\delta_j$. Thus the first column is distinguished,
+and the last $r$ particle points are independent. Let $U\subset T$
+be the open set where the retained matrix has generic rank $r$, its
+maximal minors have finite common zero scheme, and the characters
+satisfy Proposition~\ref{prop:surface-finite-completion}.
+On its finite flat locus the scheme $B$ defines a map
+$\beta:U\to X^{[r]}$ to the Hilbert scheme of $r$ points.
+Here and below we shrink $U$ to that locus. Write $\kappa_X^{[r]}$
+for the holomorphic two-form that equals the sum of the surface
+forms at distinct points \cite[Proposition~5]{BeauvilleHilbert}.
+
+\begin{theorem}\label{thm:dell-retained-darboux}
+Suppose $U$ is nonempty. For every $N\ge2$, with
+$\Sigma=\sum_{j=2}^N\delta_j:T\to S$, the two-form of the map to the
+retained scheme is
+\begin{equation}\label{eq:dell-minor-pullback}
+ \beta^*\kappa_X^{[r]}
+ =\frac1N\left(\sum_{j=2}^N\delta_j^*\kappa_S+
+                       \Sigma^*\kappa_S\right)
+ =-\frac{1}{2\pi i}\sum_{a=1}^N dq_a\wedge d\log P_a .
+\end{equation}
+In particular $\beta$ is locally invertible on $U$. Generically $B$
+consists of $r$ distinct points. Ordering them locally and writing
+$b_i=(z_i,y_i)$ and $\lambda_i=e^{2\pi i y_i}$ gives separated pairs
+$(z_i,\lambda_i^{-1})$. In the particle convention their form is
+\begin{equation}\label{eq:dell-separated-canonical}
+ \sum_{a=1}^N dq_a\wedge d\log P_a
+       =\sum_{i=1}^{r}dz_i\wedge d\log(\lambda_i^{-1}).
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Pull the incidence scheme back from $X\times U$ to $S\times U$.
+By \eqref{eq:dell-surface-evaluation}, its transpose matrix is the
+evaluation morphism
+\[
+ H^0(S,M)\otimes\mathcal O\longrightarrow
+       \bigoplus_{j=2}^N m_j^*M,\qquad
+ m_j(a,\delta)=a+\delta_j .
+\]
+A fixed translation of $a$ has no effect on the calculation. Write
+$h_j=m_j^*c_1(M)$. The ranks are $r+1$ and $r$. Failure of surjectivity
+has codimension two here because the incidence is finite and flat over
+$U$. Apply the Thom-Porteous formula to the dual morphism
+\cite[Theorem~14.4]{FultonIntersection}. Its degree-two Chern class is
+\begin{equation}\label{eq:dell-retained-porteous}
+ \left[\prod_{j=2}^N(1-h_j)^{-1}\right]_2
+     =\sum_{j=2}^N h_j^2+\sum_{2\le i<j\le N}h_i h_j .
+\end{equation}
+The squares $h_j^2$ occur because the Chern class of the source of
+the dual morphism enters through its inverse.
+
+Let $\operatorname{pr}:S\times T\to T$, and put
+$\kappa_a=\operatorname{pr}_S^*\kappa_S$. The universal length-$r$
+incidence correspondence sends $[\kappa_X]$ to $[\kappa_X^{[r]}]$:
+on the distinct-point locus it is the sum over the $r$ graphs, and
+the correspondence extends the holomorphic form over the Hilbert
+scheme. Its universal family is flat, so the class of its pullback
+over $U$ is the class of the incidence just computed downstairs.
+Upstairs every spectral point is counted $\deg\phi=N^2$ times.
+It follows that the restriction to $U$ of
+\[
+ \frac1{N^2}\operatorname{pr}_*
+    \left(\kappa_a\smile
+       \left[\sum_j h_j^2+\sum_{i<j}h_i h_j\right]\right)
+\]
+is the cohomology class of $\beta^*\kappa_X^{[r]}$.
+
+Here the integration can be performed with invariant forms. Choose
+a translation-invariant $(1,1)$ representative of $c_1(M)$ and
+use $\int_S c_1(M)^2=2N$. On logarithmic lifts write
+$\delta_j=(Z_j,Y_j)$ and let
+$K_{ij}=dZ_i\wedge dY_j+dZ_j\wedge dY_i$. Then
+\[
+ \operatorname{pr}_*(\kappa_a h_j^2)=2N\,dZ_j\wedge dY_j,\qquad
+ \operatorname{pr}_*(\kappa_a h_i h_j)=N K_{ij}\quad(i\ne j).
+\]
+Indeed $\kappa_a$ supplies both holomorphic differentials along the
+fiber. Each $h_j$ must supply one antiholomorphic fiber differential
+and one holomorphic differential of $\delta_j$. In the square this
+gives $\int_S c_1(M)^2$ times $dZ_j\wedge dY_j$. Polarizing that
+quadratic expression gives the mixed formula. Summing the terms of
+\eqref{eq:dell-retained-porteous} gives the first expression in
+\eqref{eq:dell-minor-pullback}.
+
+This calculation determines the forms themselves. The map from
+the smooth projective $T$ to the projective Hilbert scheme is
+rational. Its pulled-back holomorphic form extends across the
+indeterminacy set, which has codimension at least two. For a
+smooth projective variety the kernel of $H^2(T,\mathbb C)\to
+H^2(U,\mathbb C)$ is spanned by classes of boundary divisors, of
+type $(1,1)$, by the cohomology sequence with supports. Thus two
+global holomorphic two-forms whose classes agree on $U$ coincide.
+In particular components of a determinantal locus above excluded
+particle configurations do not change this identity.
+
+Finally $\Sigma=-\delta_1$, and inversion preserves $\kappa_S$.
+Substitution of $\delta_a=(-Nq_a,(2\pi i)^{-1}\log P_a)$ gives the
+second equality in \eqref{eq:dell-minor-pullback}. On the $r$
+independent particle points the coefficient matrix of the first
+form is $(I_r+J_r)/N$, where $J_r$ is the $r\times r$ matrix
+with every entry equal to one. It is nonsingular. Since
+$\dim T=\dim X^{[r]}=2r$, the differential of $\beta$ is invertible
+and its image is dense. It therefore meets the open set of distinct
+points, where the Hilbert form gives \eqref{eq:dell-separated-canonical}.
+\end{proof}
+
+There are two scalar theta equations for each separated pair.
+At a reduced point the retained $(r+1)$-by-$r$ matrix has rank
+$r-1$: at smaller rank all its maximal minors would have zero
+differential there. Permute rows and columns to put an invertible
+$(r-1)$-by-$(r-1)$ block $D$ in the upper left. In the resulting
+local frames the equations are
+\[
+ \mathbf W_{\mathrm{ret}}(z,y)=\begin{pmatrix}D&u\\ V_0&w\end{pmatrix},
+ \qquad w(z_i,y_i)-V_0(z_i,y_i)D(z_i,y_i)^{-1}u(z_i,y_i)=0 .
+\]
+Here $w$ has two entries. Their corrected values generate the ideal
+of the point, by row elimination. The theta series
+\eqref{eq:dell-surface-evaluation} give all entries. For $r=1$
+the two equations are the entries of the retained column itself.
+
+For instance the nonempty-chart hypothesis holds when
+$\operatorname{NS}(X)=\mathbb Z c_1(V)$. At a fixed $a$ one can
+choose $r$ independent point evaluations of $H^0(S,M)$ successively:
+a nonzero remaining section has a point at which it does not vanish.
+The finite-locus argument following
+Proposition~\ref{prop:surface-finite-completion} then applies.
+Distinct characters are generic, and generic flatness gives the required
+open subset. There are also genuine exceptional parameters. At
+$\eta=0$ the $j$th retained particle column has the scalar factor
+$\sum_n(-\lambda P_j)^n\omega^{n(n-1)/2}$ in all its entries.
+Its zero gives an entire elliptic curve of rank drop.
+
+\begin{corollary}\label{cor:dell-minor-separation}
+On the regular centered chart with $O_0\ne0$, the $r$ relative
+Hamiltonians $H_k=O_k/O_0$ are recovered from the separated points by
+\begin{equation}\label{eq:dell-minor-interpolation}
+ F_0(b_i)+\sum_{k=1}^r F_k(b_i)H_k=0,\qquad 1\le i\le r ,
+\end{equation}
+where the $F_k$ are the theta series of
+\eqref{eq:dell-support-fourier}, evaluated in a local frame. These
+Hamiltonians are generically independent and Poisson commute.
+\end{corollary}
+\begin{proof}
+Proposition~\ref{prop:surface-finite-completion} makes the restriction
+of the theta space to $B$ surjective with a one-dimensional kernel.
+On the reduced locus the rows $(F_0(b_i),\ldots,F_r(b_i))$ give its
+evaluation matrix. Indeed all $F_k$ have the same multipliers. The
+unit periods in $z$ and $y$ act by $-1$ and $1$. Under
+$(z,y)\mapsto(z+\tau,y-\eta)$ the odd theta multiplier combines
+with the shift of $\lambda$ to give $-e^{-\pi i\tau-2\pi iz}$.
+Under $(z,y)\mapsto(z-N\eta,y+\tau_\omega)$, reindexing the series
+by $N$ gives $(-\lambda)^{-N}$. The $N$ modes have disjoint Fourier
+residues modulo $N$, so they form a basis of this theta space. Hence
+when $O_0\ne0$ the square matrix $A_{ik}=F_k(b_i)$, $1\le i,k\le r$,
+is invertible and $H=-A^{-1}(F_0(b_i))_i$. Choosing another frame
+scales an entire row and leaves this solution unchanged.
+
+At fixed projective coefficients each $b_i$ varies on the same
+spectral curve $C_H=\{F_0+\sum_k H_kF_k=0\}$. On the ordered open set
+the level is an open subset of $C_H^r$. It has dimension $r$ there,
+and each summand $dz_i\wedge dy_i$ restricts to zero along its smooth
+curve factor. Since the separated chart has dimension $2r$, the map
+to the $r$ coefficients is dominant with generic differential rank
+$r$. Its regular fibers are Lagrangian. Involution can also be read off
+one separated pair at a time. Write $f=F_0+\sum_k H_kF_k$. Differentiating
+the interpolation equations, with $d_b f$ denoting the differential
+in the surface argument at fixed $H$, gives
+\[
+ dH_k=-\sum_{i=1}^{r}(A^{-1})_{ki}\,d_b f(b_i).
+\]
+In the $i$th symplectic plane the differentials of any two Hamiltonians
+are multiples of the same covector. Their contribution to the Poisson
+bracket therefore vanishes for every $i$ separately.
+Restoring the central pair as above gives $N$ independent commuting
+integrals on the full local classical phase space.
+\end{proof}
+
+For $N=2$, the sole point is $(z_1,\lambda_1)=(2q_2+\eta,P_2^{-1})$.
+Thus $dz_1\wedge d\log(\lambda_1^{-1})=2\,dq_2\wedge d\log P_2$,
+the centered two-particle form, and
+$H_1=-F_0(b_1)/F_1(b_1)$. For $N=3$ the two distinct points give
+a $2$-by-$2$ system \eqref{eq:dell-minor-interpolation}. In retained
+particle coordinates the numerator of the first form in
+\eqref{eq:dell-minor-pullback} is
+$2\,dZ_2\wedge dY_2+2\,dZ_3\wedge dY_3+K_{23}$.
+Here $K_{23}=dZ_2\wedge dY_3+dZ_3\wedge dY_2$. The mixed term records the variation of the omitted particle as the
+two retained particles move. At a collision the Hilbert-scheme
+identity still applies wherever $\beta$ is regular, while the two
+individual points cease to be coordinates.
+
+The separated coordinates have a finite ambiguity in the marked
+particle space. It can be computed without inverting the theta
+functions.
+
+\begin{proposition}\label{prop:dell-retained-degree}
+Suppose that the open set $U$ of Theorem~\ref{thm:dell-retained-darboux}
+is nonempty. For the particle torus $T=S^r$, the rational map
+$\beta:T\dashrightarrow X^{[r]}$ has generic degree $N^2r!$.
+With the omitted particle distinguished, its general fiber is one
+orbit under permutations of the retained particles and their
+simultaneous translations by $\ker\phi$. The induced map from the
+quotient is birational.
+\end{proposition}
+\begin{proof}
+Write $\kappa_T=\sum_{j=2}^N\delta_j^*\kappa_S$. The determinant of
+$(I_r+J_r)/N$ is $N^{1-r}$, so
+$(\beta^*\kappa_X^{[r]})^r=N^{1-r}\kappa_T^r$.
+Integrate the top holomorphic form times its complex conjugate. For
+a dominant generically finite rational map the ratio of the pullback
+integral to the target integral is its degree, by change of variables
+on a resolution of its graph. The product integral for $\kappa_T^r$
+is $N^{2r}$ times the corresponding integral on $X^r$, since
+$\phi^r$ has that degree. The latter integral is $r!$ times the
+integral on $X^{[r]}$, by ordering distinct points. The resulting
+degree is $N^{2-2r}N^{2r}r!=N^2r!$.
+
+Permuting columns preserves their maximal-minor ideal. Translating
+all retained particles by $c$ translates the rank-drop scheme by
+$-\phi(c)$, by the evaluation formula. For $c\in\ker\phi$ this fixes
+$B$, and the omitted particle translates by $-rc=c$ because $Nc=0$.
+These symmetries act freely at a general ordered configuration. Their
+order equals the degree just computed.
+\end{proof}
+
+\subsection{Degenerations to the two Ruijsenaars systems}
+\label{sec:apexnew-edges}
+The two elliptic parameters of the surface can degenerate separately.
+On the regular charts one can follow all the transported rows and the
+finite scheme defined by the retained columns. We give this calculation
+for each $N\ge2$. Throughout this section a column is marked by its
+position in an ordered splitting. Forgetting that marking loses the
+hyperplane section of the spectral line appearing in the second limit.
+
+\subsubsection{First-order splitting of the two eRS momentum branches}
+In rank two put $d=q_1-q_2$, $A_\pm=\theta(d\pm\eta)/\theta(d)$
+and $D_\pm=\theta(d\pm2\eta)/\theta(d)$. Extract the coefficient
+of $(-\lambda)^k$ and strip its common factor
+$\theta(z-k\eta)/\theta(z)$, calling the result $O_k$. The Fourier
+sum above gives
+\[
+ O_1=A_+P_1+A_-P_2+O(\omega^2),\qquad
+ O_0=1+\omega\bigl(D_+r+D_-/r\bigr)+O(\omega^2),
+ \qquad r=P_1/P_2 .
+\]
+Indeed the first correction at total Fourier degree zero comes from
+$(1,-1)$ and $(-1,1)$, while the next two terms at total degree one
+have order two in $\omega$. Fix $P_1P_2$ and the common leading
+value of $O_1$ at a regular eRS level. The two momenta exchange
+$A_+P_1$ and $A_-P_2$, hence exchange $r$ with
+$r'=(A_-/A_+)^2/r$. Their first denominator corrections differ by
+\[
+ \left(D_+-D_- A_+^2/A_-^2\right)(r-r').
+\]
+This is generically nonzero. The first factor is already nonzero
+at $d=-2\eta$ for generic $\eta$, and the second vanishes only at
+a branch collision. For common $O_1|_{\omega=0}\ne0$, the normalized
+Hamiltonian $O_1/O_0$ consequently separates the two old momenta to
+first order. A lift of the Bethe assignment at oval~3 must deform
+the momentum branches or their spectral data with $\omega$.
+
+\subsubsection{Specialization of the marked point in rank two}
+\label{sec:night-boundary}
+Take $N=2$, $q_1+q_2=0$, $P_1P_2=1$ and
+$\xi_a=e^{2\pi i q_a}$. Write $t=e^{2\pi i\eta}$, and denote
+the spectral coordinate on the second factor of the surface by
+$\lambda_s$. In the rank-two completion problem the retained column
+is the second. Its two rows vanish at the orbit of
+\[
+ z_*=2q_2+\eta,\qquad \lambda_s=r=P_2^{-1}.
+\]
+The length-one condition reads $W(z_*,r)=0$. Its limits
+give two rather different kinds of spectral data.
+
+\par\smallskip\noindent\textbf{The boundary at oval~2.}
+Keep $\omega,t$ fixed and let $\operatorname{Im}\tau\to\infty$.
+Put $S_a(v)=\theta_\omega(P_a v)$ in the Jacobi triple-product
+normalization $\theta_\omega(\omega v)=-v^{-1}\theta_\omega(v)$.
+In the chart $z=\tau/2+z_0$ the two leading rows, after a common
+factor is removed from the second row, give
+\[
+ W_2(v)=\xi_2S_1(v)S_2(tv)-\xi_1 S_1(tv)S_2(v).
+\]
+In the fixed-$z$ chart both leading terms of the second theta
+characteristic contribute. Expanding $\vartheta_2(a\mid 2\tau)$
+as $e^{\pi i\tau/2}(e^{\pi ia}+e^{-\pi ia})$ to leading order
+and using $\vartheta_3(a\mid 2\tau)\to1$ gives the rescaled determinant
+\[
+ e^{\pi iz}W_2(v/t)-e^{-\pi iz}W_2(v).
+\]
+In this frame the sign of the second row agrees with that of the
+Grekov-Zotov intertwiner. Substituting the marked point, on the
+locus where the denominators are nonzero, gives
+\begin{equation}
+ \frac{W_2(r)}{W_2(r/t)}
+   =e^{2\pi i z_*}=t\frac{\xi_2}{\xi_1}
+   =-\frac{\xi_2}{\xi_1}\frac{S_2(tr)}{S_2(r/t)} .
+ \label{eq:night-root-limit}
+\end{equation}
+The last equality uses $P_2r=1$ and
+$\theta_\omega(t)=-t\theta_\omega(t^{-1})$.
+
+This calculation fixes the comparison with the elliptic oper of
+\cite{KZell,KZrank}. In its coordinate $x=v^{-1}$ the shift is
+$q_{\rm op}=t^{-1}$. The lower and upper components are
+$S_2(x^{-1})$ and $S_1(x^{-1})$, and the wedge coefficients are
+$\xi_2,-\xi_1$. Thus the squared twist in the determinant-one
+convention is $\zeta^2=\xi_1/\xi_2$.
+The automorphy $W_2(\omega v)=(tP_1P_2v^2)^{-1}W_2(v)$
+retains the Abel constant $tP_1P_2$ in the inverse coordinate.
+In comparing the centered odd-theta current with the
+determinant at oval~2, one also chooses $t^{1/2}$.
+For a Fourier index $(n_1,n_2)$ the multiplicative Vandermonde
+ratio carries $t^{n_2}$, whereas the centered nodal odd-theta
+ratio carries $t^{-(n_1-n_2)/2}$ multiplying the same rational
+factor. Their quotient $t^{(n_1+n_2)/2}$ is the rescaling of the
+spectral argument in the centered current. Equation~\eqref{eq:night-root-limit}
+reaches the one-root, degree-two-wedge chart. Its auxiliary weight is
+$K-2d=2-2=0$. The independent Felder-Varchenko variable still
+parametrizes the universal flat coefficient line. On this edge $v$
+is a spectral coordinate and $r$ the position of a root. The degree
+argument for $K=2d$ on the limiting elliptic curve uses a non-torsion
+step. On the original surface the lift has finite order. The additional
+flat summands there are part of the construction. The length of $B$
+counts linear conditions on a determinant section, and cannot be
+substituted for the weight of a putative DELL quantum vector.
+
+\par\smallskip\noindent\textbf{The boundary at oval~3.}
+Keep $\tau,\eta$ fixed and take $\omega\to0$. Only the indices
+$0,1$ survive in each column. In arbitrary rank the matrix becomes
+$\Xi(z)-v\Xi(z-N\eta)\operatorname{diag}(P_a)$.
+For $N=2$ write $d=q_1-q_2$ and $\theta=\vartheta_1(\cdot\mid\tau)$.
+Dividing its determinant by $\det\Xi(z)$ gives
+\[
+ 1-v\frac{\theta(z-\eta)}{\theta(z)}H_1
+ +v^2 P_1P_2\frac{\theta(z-2\eta)}{\theta(z)} .
+\]
+The spectral parameter $v$ is the reciprocal Lax eigenvalue.
+The marked point gives
+\[
+ H_1=
+ \frac{P_1\theta(d+\eta)+P_2\theta(d-\eta)}{\theta(d)} .
+\]
+Indeed $z_*-\eta=-d$ and $r=P_2^{-1}$. On the smooth,
+nonspecial split chart, write $\mathcal M$ for the limiting
+cokernel spectral line, $\mathcal M_0$ for the fixed auxiliary
+line and $P_+$ for the pole branch. Given the regular spectral-line
+extension, Abel inversion gives the evaluation divisor $D$ from
+$\mathcal O(D)=\mathcal M_0(2P_+)\otimes\mathcal M^{-1}$.
+The Baker-Akhiezer evaluations at $D$ reconstruct the flag at oval~3. Its translation is $x\mapsto x-\eta$ on the particle
+construction. The order-two surface translation supplied the original
+marking. The arbitrary-rank specialization on the separated chart is proved below. Its extension to collisions requires the limiting spectral sheaf.
+
+\subsubsection{The multiplicative-coordinate boundary $1\to2$}
+\label{sec:boundary-1-2}
+Write $\beta=N/2$ and $\alpha_j=1/2-(j+1)/N$ for the two characteristics of
+row $j$ of $\Xi$. Let the position parameter $p=e^{2\pi i\tau}$
+tend to zero while $\omega$,
+$t$, $P_a$ and the $\xi_a$ are held fixed. Write
+\[
+ h=1-N/2,\qquad v=t^h\lambda,\qquad
+ R_j(v)_a=\xi_a^j\theta_\omega(P_a t^j v),\qquad
+ \theta_\omega(x)=\sum_{n\in\mathbb Z}(-x)^n\omega^{n(n-1)/2}.
+\]
+Powers with a half-integral exponent use the chosen additive lifts.
+Define the row determinant
+\[ D(v)=\det(R_0(v),\ldots,R_{N-1}(v)).\] We use the single column frame $\xi_a^{-h}$ for all rows.
+
+\begin{proposition}\label{prop:apexnew-rows}
+Let $z=c\tau+z_0$ with $z_0$ bounded. Divide row $j$ by
+\[
+ \exp\!\big(\pi i\tau(N\alpha_j^2+2c\alpha_j)
+                  +2\pi i\alpha_j(z_0+\beta)\big).
+\]
+For $c=1/2$ the resulting rows tend to $R_j(v)$ for every $j$.
+For $c=0$ they tend to $R_j(v)$ for $j<N-1$, and the final row tends to
+\[
+ R_{N-1}(v)+(-1)^N Z R_{-1}(v),\qquad Z=e^{2\pi i z_0}.
+\]
+In these frames the full determinants tend, respectively, to
+$D(v)$ and $D(v)-Z D(v/t)$. Every proper initial-row minor tends
+in both charts to the corresponding minor of the cyclic matrix at oval~2.
+\end{proposition}
+\begin{proof}
+Interchange the two theta sums and first sum the momentum index.
+The $m$th term in row $j$ is a scalar times
+$\xi_a^{-Nm}\theta_\omega(P_a t^{-Nm}\lambda)$.
+After division by the displayed row factor, the term $m=\alpha_j+k$
+carries the power
+\[
+ (e^{\pi i\tau})^{Nk^2+2(N\alpha_j+c)k}.
+\]
+For $c=1/2$, the exponent vanishes only at $k=0$. For $c=0$ the
+only additional zero occurs at $j=N-1$, $k=1$. The remaining terms
+tend locally uniformly to zero on compact sets of the finite chart.
+Indeed the growth of the momentum theta sum in $k$ is bounded by
+$\exp(C_1k^2+C_2|k|+C_3)$ there, while the coordinate Gaussian
+decays as $\exp(-\pi N\operatorname{Im}\tau\,k^2+O(|k|\operatorname{Im}\tau))$.
+Extracting the surviving terms and using $-N\alpha_j=h+j$ gives
+the two row formulas. The additional last-row term has scalar
+$e^{2\pi i(z_0+N/2)}$. Cyclically moving $R_{-1}$ to the front of
+the determinant contributes $(-1)^{N-1}$ and
+$R_{j-1}(v)=R_j(v/t)\operatorname{diag}(\xi_a^{-1})$.
+This proves the determinant formula since $\prod_a\xi_a=1$.
+\end{proof}
+
+Thus the half-period chart yields the full split degree-one flag where
+its row ranks have the expected values. The limiting Wronskian
+has multiplier
+\[
+ D(\omega v)=
+ \frac{(-1)^N D(v)}{v^N t^{N(N-1)/2}\prod_aP_a}.
+\]
+In the inverse spectral coordinate the step is $t^{-1}$. This records
+the Abel constant required for the comparison with the elliptic
+degree-one chart. The two charts serve different purposes. The fixed
+coordinate retains the extra scalar $Z$ which separates the points of
+the surface completion scheme.
+
+\subsubsection{The graph of the retained-column scheme}
+\label{sec:apexnew-graph}
+Restrict the rows to the columns $C=\{2,\ldots,N\}$, and denote
+this restriction by a superscript $C$. Put
+$A(v)=\det(R_0^C,\ldots,R_{N-2}^C)$.
+When nonzero, $A(v)$ is a section of degree $N-1$ on
+$\mathcal{E}_{\tau_\omega}=\mathbb C^*/\omega^{\mathbb Z}$,
+where $\omega=e^{2\pi i\tau_\omega}$.
+In the fixed-coordinate chart put
+\[
+ U(v)=\det(R_0^C,\ldots,R_{N-3}^C,R_{-1}^C),\quad
+ V(v)=\det(R_0^C,\ldots,R_{N-3}^C,R_{N-1}^C).
+\]
+For $N=2$ these determinants have just the specified last row.
+
+\begin{proposition}
+\label{prop:apexnew-graph}
+Suppose $A$ has simple zeros $v_b$ modulo $\omega$ and
+$A(tv_b)A(v_b/t)\ne0$ at each zero. The retained-column scheme in
+the fixed-coordinate limit consists of $N-1$ reduced points. In local
+lifts their coordinates are
+\[
+              v=v_b,\qquad Z=(-1)^{N+1}V(v_b)/U(v_b).
+\]
+Each of these points lifts uniquely in a neighborhood to the
+maximal-minor scheme with both elliptic parameters present. When the nearby fibers are in the
+finite-completion chart, the resulting sections exhaust those fibers.
+\end{proposition}
+\begin{proof}
+The minor $U(v)$ is $(-1)^{N-2}\prod_{a\in C}\xi_a^{-1}$ times
+$A(v/t)$. At a zero of $A$, the rows $R_0^C,\ldots,R_{N-3}^C$
+are therefore independent, and their span contains $R_{N-2}^C$.
+If $V$ were zero there too, $R_{N-1}^C$ would belong to that span.
+This would force $\det(R_1^C,\ldots,R_{N-1}^C)=0$, contrary to
+$A(tv_b)\ne0$. The maximal-minor ideal is locally generated by
+$A(v)$ and $V(v)+(-1)^N ZU(v)$. To see this, invert one nonzero
+minor of the first $N-2$ rows and eliminate their pivot columns.
+The remaining two entries generate the ideal. The derivatives in
+the two coordinates have nonzero Jacobian determinant at the stated
+point, so it is reduced. The same local elimination works for the
+normalized analytic family. The expansions used in
+Proposition~\ref{prop:apexnew-rows} are holomorphic in $e^{\pi i\tau}$
+after choosing these frames, and the implicit function theorem lifts
+the point. Distinct $v_b$ modulo $\omega$ give distinct local sections
+on the quotient for sufficiently small $e^{\pi i\tau}$. There are as many sections
+as the length $N-1$ of a finite fiber with both elliptic parameters present.
+\end{proof}
+
+The separated assumptions are nonvacuous. For instance take distinct
+$\xi_a$, and choose distinct simple zeros of the $N-1$ separate theta
+columns at $t=1$. Then $A(v)$ is their product times a nonzero
+Vandermonde. Simple zeros persist for $t$ close to one, and for
+sufficiently small nonzero step the translates are distinct and avoid
+the other zeros. In using the root equation below one also excludes
+zeros of its displayed lower and upper denominators.
+
+Let $B(v)$ be the minor of rows $0,\ldots,N-3$ on columns
+$3,\ldots,N$, with $B=1$ at $N=2$. In the adjacent-minor identity
+of the split flag eliminate the complementary $(N-1)$st minor at
+$v_b$ and $v_b/t$. At a regular zero this gives
+\[
+ Z=\frac{D(v_b)}{D(v_b/t)}
+ =-\frac{\xi_2}{\xi_1}\,
+   \frac{A(tv_b)}{A(v_b/t)}\frac{B(v_b)}{B(tv_b)}.
+\]
+The first equality is the vanishing of the fixed-chart top determinant
+at the graph point. Conversely a prescribed top section $D_*$ with the
+same characteristic vanishes in the surface limit exactly when
+$D_*(v_b)=Z_bD_*(v_b/t)$ at every graph point. These are the terminal
+nested Bethe conditions for the already retained lower flag. All its
+other adjacent relations descend in the half-period chart. At $N=2$
+one finds $v_b=P_2^{-1}$, $Z_b=t\xi_2/\xi_1$ and $B=1$.
+The variable $v$ is a spectral coordinate. The independent universal
+flat line of the FV construction continues to have its own parameter.
+This argument does not give a simultaneous inverse from arbitrary
+independently prescribed nested zeros, nor does it treat a collision
+with a translated divisor or a loss of rank in the pivot block.
+
+\subsubsection{The momentum degeneration $1\to3$}
+\label{sec:boundary-1-3}
+Now fix the coordinate curve and send $\omega\to0$. On compact
+subsets with $0<|\lambda|<\infty$ the only surviving terms in
+each entry of $\mathbf W$ have $n=0,1$. The remaining series is $O(\omega)$
+locally uniformly, including the first derivatives in the coordinates.
+Consequently
+\[
+ \mathbf W_0(z,\lambda)=\Xi(z)-\lambda\Xi(z-N\eta)\operatorname{diag}(P_a),
+ \qquad L_{\rm RS}(z)=\Xi(z)^{-1}\Xi(z-N\eta)\operatorname{diag}(P_a).
+\]
+Every retained minor converges in these frames. Away from zeros of
+$\det\Xi$, the spectral curve has equation
+\[
+ \frac{\det\mathbf W_0}{\det\Xi}
+ =\det(I-\lambda L_{\rm RS}(z))
+ =\sum_{I\subseteq\{1,\ldots,N\}}(-\lambda)^{|I|}
+ \frac{\theta(z-|I|\eta)}{\theta(z)}
+ \prod_{a\in I,\,b\notin I}\frac{\theta(q_a-q_b+\eta)}
+                                     {\theta(q_a-q_b)}
+ \prod_{a\in I}P_a .
+\]
+This follows by choosing the shifted columns indexed by $I$ in the
+theta determinant. The interaction factors internal to $I$ cancel.
+The leading and final terms fix both the reciprocal-eigenvalue
+convention and the center. For two particles the linear coefficient
+after removing the common theta quotient is
+$P_1\theta(q_1-q_2+\eta)/\theta(q_1-q_2)
+ +P_2\theta(q_1-q_2-\eta)/\theta(q_1-q_2)$.
+
+The marked scheme carries more than this equation. In the
+$\det\Xi\ne0$ chart a rank drop of the retained columns means that
+there is a nonzero vector $u$ with
+\[
+ u_1=0,\qquad L_{\rm RS}(z)u=\lambda^{-1}u.
+\]
+At a simple point this is the zero of a coordinate projection of the
+right eigenline. The determinantal ideal retains its multiplicity.
+Since left multiplication by an invertible matrix preserves maximal
+minor ideals, the use of $\Xi^{-1}$ gives the same scheme there.
+The following argument verifies simple specialization at every rank
+in an open region of small interaction.
+
+\begin{proposition}\label{prop:apexnew-ersinc}
+Assume the $P_a$ are pairwise distinct and nonzero, and that the
+$q_a$ are pairwise distinct modulo the coordinate period lattice.
+For each $a=2,\ldots,N$ and sufficiently small nonzero $\eta$ there
+is a transverse point of the retained-column incidence scheme near
+\[
+                  z=q_a-q_1,\qquad \lambda=P_a^{-1}.
+\]
+These points lift locally to the family at small $\omega$. If the
+nearby fibers with both elliptic parameters present have the finite length $N-1$, these lifts
+account for every point in those fibers.
+\end{proposition}
+\begin{proof}
+Fix $a$. At $z_a=q_a-q_1$ the factor $\det\Xi(z_a)$ is nonzero.
+Set $S(z)=\Xi(z)^{-1}\partial_z\Xi(z)$ and
+$D_P=\operatorname{diag}(P_b)$. The normalized pencil is
+\[
+ I-\lambda D_P+N\eta\lambda S(z)D_P+O(\eta^2).
+\]
+Normalize $u_a=1$ and impose $u_1=0$. In the rows indexed by
+$b\ne1,a$, the coefficients of the other $u_b$ form an invertible
+block at $\eta=0$, $\lambda=P_a^{-1}$. Eliminate these unknowns.
+The $a$th row then solves for $\lambda=P_a^{-1}+O(\eta)$ by the
+implicit function theorem. After these substitutions the remaining
+first-row equation is $N\eta S_{1a}(z)+O(\eta^2)=0$.
+
+To find its zeros, replace the first column of $\Xi(z)$ by
+$\Xi_{\cdot a}(z+\delta)$ and differentiate the determinant at
+$\delta=0$. In the general theta determinant the center factor
+is $\theta(z-\sum q_b)$ and each pair contributes its theta
+difference. The replacement changes $q_1$ to $q_a-\delta/N$.
+The duplicated pair supplies a simple zero in $\delta$, all the
+other pair factors are nonzero, and the center factor at zero is
+$\theta(z-q_a+q_1)$. Cramer's rule gives
+\[
+       S_{1a}(z)=c_{1a}\,\frac{\theta(z-q_a+q_1)}
+                                     {\theta(z)},\qquad c_{1a}\ne0 .
+\]
+Divide the first-row equation by $N\eta$. Its continued value at
+zero has a simple zero at $z_a$. Applying the implicit function
+theorem again constructs the asserted point. For $\eta\ne0$ its
+two local incidence equations have full-rank Jacobian and generate
+the maximal-minor ideal by the same pivot elimination. Holomorphy of
+the entries of $\mathbf W$ in $\omega$ therefore lifts each point for small
+$\omega$. The $P_a$ separate the points already at zero step, and
+the finite-fiber length gives the last assertion.
+\end{proof}
+
+There is a useful check for points escaping the regular $\det\Xi$
+frame in the special pencil. In the natural ruled compactification of
+the $\lambda$-chart over the coordinate elliptic curve the two boundary
+points of each $\mathbb P^1$ fiber have retained matrices
+$\Xi(z)^C$ and $\Xi(z-N\eta)^CD_P^C$ in homogeneous frames. For
+each $z$ the $N-1$ columns of either matrix have full rank. Indeed one
+may adjoin a fresh theta column with freely chosen position. There
+are only finitely many forbidden positions modulo the period lattice,
+since one must avoid the retained positions and the additional zero
+of the center factor. This observation also explains why a pole of
+$\Xi^{-1}$ alone cannot represent an extra retained-column zero.
+
+At finite $\lambda$, the same trick gives local frames even at $z=0$.
+Replace the unused first column of $\Xi(z)$ by a fresh theta column
+so that the resulting reference matrix is invertible near a chosen
+$z$. At $\eta=0$ the retained pencil columns in this frame are
+$(1-\lambda P_b)e_b$, $b\ge2$. Therefore a retained rank drop has
+$\lambda=P_a^{-1}$ for a unique retained color. The first derivative in
+the missing direction is again proportional to $\theta(z-q_a+q_1)$.
+Its denominator is now the nonvanishing reference determinant.
+The numerator uses the retained configuration before adjoining the fresh
+column. Thus the local divided equation can vanish at zero coupling
+only at $z=q_a-q_1$. Compactness of the ruled surface and the preceding
+local analysis exclude further retained points in this compactified
+pencil for sufficiently small nonzero coupling. In this compactification,
+$z\mapsto z+\tau$ acts by $\lambda\mapsto t^{-1}\lambda$, as follows
+by shifting the row characteristic of $\Xi$. The chosen boundary
+normalizations are $\lambda=0$ and $\lambda=\infty$.
+
+The eigenline interpretation can be transported locally beyond the
+small-coupling calculation wherever the incidence Jacobian stays
+invertible and the pivot frame is nonsingular. To recover the flag at
+oval~3 one needs a second piece of geometry. At a smooth point
+of the limiting characteristic curve where $\mathbf W_0$ has corank one, choose
+a nonzero $(N-1)$-minor. Row and column elimination gives an invertible
+block and a single scalar equation for the family. Its cokernel on this
+relative spectral curve is a line near the chosen point, including
+$\omega=0$. On the whole normalized cover let $\mathcal M$ denote a
+regularly extended spectral line, $\mathcal M_0$ the fixed auxiliary
+line and $P_+$ the marked pole branch. On the nonspecial Abel chart the
+degree-$N$ evaluation divisor $D_{\rm BA}$ is the unique effective
+divisor with
+\[
+  \mathcal O(D_{\rm BA})=
+      \mathcal M_0(NP_+)\otimes\mathcal M^{-1}.
+\]
+Its Baker-Akhiezer evaluations yield the target cyclic flag with step
+$x\mapsto x-\eta$. The $N-1$ retained incidences cut a coordinate
+hyperplane on the eigenline and have a different degree. A bare
+projective characteristic polynomial cannot specify $D_{\rm BA}$.
+A construction accommodating singular spectral curves, collisions,
+nonregular pushforwards or choices of extension around the boundary
+requires a compactified spectral sheaf and control of all its markings.
+
+\subsubsection{Commutation of the position and momentum degenerations on marked matrix charts}
+\label{sec:apexnew-square}
+Keep the ordered positions, momenta and coupling fixed, including their
+additive lifts. Set $x=e^{\pi i\tau}$ and write $c=0$ or $1/2$ for the
+fixed or half-period frame of Proposition~\ref{prop:apexnew-rows}.
+The square in question is $1\to\{2,3\}\to5$.
+
+\begin{proposition}\label{prop:apexnew-square}
+In each of the two normalized frames the full matrix, all its minors, and
+their derivatives on finite coordinate charts extend holomorphically
+to a bidisc with coordinates $(x,\omega)$ centered at $(0,0)$. In the
+half-period chart the value there is the tRS pencil
+\[
+ \mathbf W^{\rm neck}_{00}(v)=V-vTV D_P,\qquad V_{ja}=\xi_a^j,\quad
+ T_{jj}=t^j,\quad D_P=\operatorname{diag}(P_a),\quad 0\le j<N.
+\]
+For distinct $\xi_a$, its ordinary Lax matrix in this gauge has entries
+\[
+ L=V^{-1}TV D_P,\qquad
+ L_{ab}=P_b\prod_{d\ne a}\frac{t\xi_b-\xi_d}{\xi_a-\xi_d}.
+\]
+Write $D_0(v)=\det(V-vTV D_P)$. The fixed-chart value has the same
+first $N-1$ rows and has determinant $D_0(v)-Z D_0(v/t)$.
+In particular either order of the two limits gives the same ordered
+ambient flag evaluations wherever their limiting ranks are the expected
+ones.
+\end{proposition}
+\begin{proof}
+After the common row and column normalizations, an individual
+$(k,n)$ term carries the factor
+\[
+ x^{d_j(k)}\omega^{e(n)},\qquad
+ d_j(k)=Nk^2+(N-2j-2+2c)k,\qquad e(n)=n(n-1)/2.
+\]
+Both exponents are nonnegative integers, including when $N$ is odd.
+On compact subsets of $0<|Z|,|v|,|P_a|,|\xi_a|,|t|<\infty$, with
+chosen lifts, the remaining factor is bounded in modulus by
+$\exp(C|kn|+C'(|k|+|n|+1))$. Choose radii $r,s<1$ so small
+that $N|\log r|k^2+\tfrac12|\log s|n^2-C|kn|$ is positive
+definite. The resulting Gaussian bound, with at most a linear
+term in $|k|+|n|$, gives normal convergence on the closed bidisc
+of radii $r,s$. Derivatives in the finite coordinates insert polynomial
+factors and satisfy the same convergence test. Row scalars removed
+before this calculation use fractional powers if expressed in the
+original parameter. Choosing lifts, or making the corresponding finite
+base change, fixes their values. The normalized series itself has
+integral powers of $x,\omega$.
+
+At the origin one retains $n=0,1$ and only the minimizing $k$
+enumerated in Proposition~\ref{prop:apexnew-rows}. Since
+$\theta_0(u)=1-u$, the neck rows become
+$\xi_a^j(1-vt^jP_a)$. The fixed chart adds
+$(-1)^N Z\xi_a^{-1}(1-vt^{-1}P_a)$ to its last row.
+Evaluation of the Lagrange interpolation polynomials at $t\xi_b$
+gives the claimed entries of $V^{-1}TV$. The fixed-chart formula now
+follows by the same cyclic row permutation as in the single limit.
+\end{proof}
+
+For example, in rank two the neck matrix and its determinant are
+\[
+ \begin{pmatrix}
+  1-vP_1 & 1-vP_2\\
+  \xi_1(1-tvP_1) & \xi_2(1-tvP_2)
+ \end{pmatrix},\qquad
+ \frac{D_0(v)}{\xi_2-\xi_1}
+ =1-v\!\left(
+ P_1\frac{t\xi_1-\xi_2}{\xi_1-\xi_2}
+ +P_2\frac{t\xi_2-\xi_1}{\xi_2-\xi_1}\right)+tP_1P_2 v^2.
+\]
+At all ranks, expanding this determinant in shifted columns gives
+\[
+ \frac{D_0(v)}{\det V}=\sum_{I}(-v)^k t^{k(k-1)/2}
+ \prod_{i\in I}P_i\prod_{i\in I,\,b\notin I}
+ \frac{t\xi_i-\xi_b}{\xi_i-\xi_b},\qquad k=|I|.
+\]
+The common factor $t^{k(k-1)/2}$ counts pairs inside $I$.
+In the fixed chart divide $D_0(v)-Z D_0(v/t)$ by
+$(1-Z)\det V$ to obtain the limit of $\det\mathbf W/\det\Xi$ for $Z\ne1$.
+Each $k$th coefficient acquires $(1-Zt^{-k})/(1-Z)$. Indeed, on the
+eRS route the theta quotient in the spectral variable tends to
+$t^{k/2}(1-Zt^{-k})/(1-Z)$, and the $k(N-k)$ interaction ratios
+contribute $t^{-k(N-k)/2}$ times their multiplicative forms. Using
+$v=t^{1-N/2}\lambda$ gives precisely the coefficient above, including
+the center power. The rank-two formulas thus also fix the common spectral
+and momentum conventions.
+
+One can specialize the incidence equations over the same bidisc.
+Define $A_0,U_0,V_0$ by substituting $\theta_0(u)=1-u$ into the
+three retained determinants of Section~\ref{sec:apexnew-graph}.
+Suppose $A_0$ has degree $N-1$ with $N-1$ distinct nonzero roots
+$v_b$, and $A_0(tv_b)A_0(v_b/t)\ne0$. The first $N-2$ retained
+rows have an invertible pivot minor at each root. The fixed-chart
+corner points and their equations are
+\[
+ (v_b,Z_b),\qquad Z_b=(-1)^{N+1}V_0(v_b)/U_0(v_b),\qquad
+ A_0(v_b)=0,\quad D_0(v_b)=Z_bD_0(v_b/t).
+\]
+The Jacobian of the two pivot equations in $(v,Z)$ is invertible
+because $A_0'(v_b)U_0(v_b)\ne0$. The two-parameter implicit
+function theorem extends each point to one holomorphic local section
+of the full minor ideal over a common bidisc. Hence either order
+of specialization gives the same marked points, including their
+reduced local scheme structures. For example $v_b=P_2^{-1}$ and
+$Z_b=t\xi_2^2$ in rank two on the centered slice. The hypotheses
+hold for distinct generic momenta and positions and $t$ sufficiently
+close to, but different from, one. Where the nearby fiber has length $N-1$, these disjoint sections account
+for its full length.
+No assertion about the flatness of an arbitrary compactified family
+at its boundary is needed for this conclusion.
+
+There is also local sheaf compatibility on the fixed chart. Suppose
+that the full matrix at a point of its corner determinant curve has
+rank $N-1$ and that this curve is smooth there. Invert an
+$(N-1)$-minor to reduce the joint matrix to an identity block and
+one scalar defining the relative determinant curve up to a unit.
+On that relative curve its cokernel is locally free of rank one.
+Specializing this line and the matrix in either order gives the same
+local cokernel. Where $D_0(v/t)\ne0$ the limiting curve is the graph
+$Z=D_0(v)/D_0(v/t)$.
+
+\subsubsection{Gluing the eigenline at the coordinate node}
+Assume additionally that the roots $b_1,\ldots,b_N$ of $D_0(v)$
+are simple, nonzero and disjoint from their $t$-translates. The
+graph compactifies to a copy of $\mathbb P^1_v$, with $Z=0$
+at $b_i$ and $Z=\infty$ at $tb_i$. In the ruled compactification
+with the momentum coordinate glued as $v\mapsto v/t$, the nodal
+spectral curve thus identifies $tb_i$ with $b_i$. This gives a
+rational normalization and arithmetic genus $N$.
+
+Write $F(Z,v)$ for the normalized fixed-chart matrix before taking
+either limit. Write $S(Z)=\operatorname{diag}(1,\ldots,1,Z^{-1})$.
+Define the signed cyclic shift
+\[
+ J(r_0,\ldots,r_{N-1})=(r_1,\ldots,r_{N-1},(-1)^N r_0),
+ \qquad D_\xi=\operatorname{diag}(\xi_a).
+\]
+With the same additive lifts, the exact coordinate transition is
+\begin{equation}
+ F(x^2 Z,v/t)=J^{-1}S(Z)F(Z,v)D_\xi.
+ \label{eq:apexnew-node}
+\end{equation}
+Indeed, increasing $z$ by $\tau$ completes a square in the
+characteristic theta row with $m\mapsto m+1/N$. This sends $j$
+to $j-1$ cyclically and introduces
+$e^{-\pi i\tau/N-2\pi i(z+\beta)/N}\xi_a t^n$
+in the $n$th Fourier term. The $t^n$ cancels against the change
+of $v$. Dividing by the two row scalars of
+Proposition~\ref{prop:apexnew-rows} cancels the common exponential
+for $j=1,\ldots,N-1$. At $j=0$ the integer difference between
+$\alpha_{N-1}$ and $\alpha_0+1/N$ leaves $(-1)^N Z^{-1}$.
+
+Let $F_0(v)$ and $F_\infty(v)$ be the corner matrix evaluated,
+respectively, at $Z=0$ and, in the $S(Z)$ frame, at $Z=\infty$.
+Then $F_\infty(tv)=JF_0(v)D_\xi^{-1}$ directly from the rows.
+Consequently the right kernel over $tb_i$ is glued to the right
+kernel over $b_i$ by $D_\xi^{-1}$. The cokernel fibers in the indicated
+target frames are glued by the map induced by $J^{-1}$. This
+computes the nodal maps in the ambient characteristic presentation.
+It also distinguishes right kernel from cokernel when identifying
+a spectral line with a Baker-Akhiezer sheaf.
+
+There is an intrinsic check using the right eigenline $\mathcal K$.
+Extend the linear pencil homogeneously in $v$ with its input frame
+constant in $v$. Let $E_1$ be the input first-coordinate line on
+the nodal coordinate curve, with transition $\xi_1^{-1}$ from
+$Z=\infty$ to $Z=0$, and let $\pi$ denote the coordinate projection.
+Suppose the retained points avoid both branches of every node.
+The first projection gives a section of
+$\operatorname{Hom}(\mathcal K,\pi^*E_1)$.
+Its zeros on the finite chart are exactly the simple retained points.
+At $v=0$ the first $N-1$ retained rows form a Vandermonde, and at
+$v=\infty$ their leading coefficients form a nonsingular scaled
+Vandermonde. Thus the projection has no additional zero there.
+The graph is smooth before identifying nodes, and the simple spectral
+branches at the endpoints have corank one. These statements also follow
+from the nonzero first derivative of the local determinant, since a
+matrix of corank at least two has zero adjugate. Therefore on the
+described nodal curve
+\[
+       \mathcal K\simeq\pi^*E_1(-D_{\rm mark}),\qquad
+       D_{\rm mark}=\sum_{b=1}^{N-1} (v_b,Z_b).
+\]
+This computes a degree $1-N$ right eigenline, including the inherited
+central scalar in the chosen frame.
+
+\subsubsection{The pushforward spectral line and inversion of the nodal Abel map}
+The right eigenline now determines the spectral module for the ordinary
+Lax matrix. Let $B$ be the nodal coordinate curve, $C$ the just-described
+nodal spectral cover, and $E=\bigoplus_a E_a$ the degree-zero input
+bundle. Work with an integral curve and a finite flat Gorenstein
+map $\pi:C\to B$ of degree $N$, unramified on each branch at the
+paired nodes. Use the right kernel as a line subbundle of $\pi^*E$,
+as ensured by the corank-one charts above. At a general coordinate
+point require an invertible unshifted coefficient in the pencil and
+distinct eigenvalues. Then the spectral line for the pushforward
+convention is
+\begin{equation}
+  \mathcal M=\mathcal K\otimes\omega_{C/B},\qquad
+  \pi_*\mathcal M\simeq E.
+  \label{eq:apexnew-push}
+\end{equation}
+Indeed the dual eigenline inclusion induces
+$E^\vee\to\pi_*\mathcal K^\vee$ by evaluation. Over a general point
+the distinct right eigenvectors form a basis, hence this map is an
+isomorphism there. The target is locally free by finite flatness.
+Its Euler characteristic is $\deg\mathcal K^\vee+1-p_a(C)=0$,
+so it has degree zero on $B$, whose arithmetic genus is one. The
+nonzero determinant of the map is a section of a degree-zero line.
+Its zero scheme would be an effective Cartier divisor of positive
+degree, so the determinant is a unit everywhere. The isomorphism
+intertwines the transpose Lax field with multiplication on the
+spectral cover on a dense open, hence as meromorphic fields.
+Dualizing and using finite duality for $\pi$ gives
+\eqref{eq:apexnew-push} with eigenvalue $\lambda^{-1}=t^{1-N/2}/v$.
+The same argument applies on a smooth genus-$N$ eRS cover of the
+elliptic base where the eigenline extends as a subbundle and its
+projection has precisely the $N-1$ simple marks. At a nonordinary
+crossing the chosen saturated extension and its degree would first
+need to be determined. The degree of $\mathcal M$ here is $N-1$.
+
+On the nodal model both this line and the Abel inversion have finite
+formulas. In the standard affine trivializations of the pullbacks
+$\mathcal O_{\mathbb P^1}(d)$, denote by $g_i$ a line's scalar
+transition, so that a polynomial section satisfies
+$f(b_i)=g_i f(tb_i)$. Set
+\[
+ m(v)=\prod_{j=1}^{N-1}(v-v_j),\qquad
+ h(v)=\prod_{i=1}^N(v-b_i)(v-tb_i).
+\]
+The projection to $E_1$ is multiplication by $m$ in these frames.
+Hence $g_i^{\mathcal K}=\xi_1^{-1}m(tb_i)/m(b_i)$.
+The dualizing generator on the base is $dZ/Z$. On the normalization
+of $C$, differentials regular in the dualizing sheaf can be written
+$f(v)\,dv/h(v)$, with opposite residues on the branches of each node.
+Consequently
+\[
+ g_i^{\omega_{C/B}}=-h'(b_i)/h'(tb_i),\qquad
+ g_i^{\mathcal M}=-\xi_1^{-1}
+       \frac{m(tb_i)h'(b_i)}{m(b_i)h'(tb_i)} .
+\]
+This specifies the nodal spectral line on the chosen affine frames.
+Let the auxiliary line have specified transitions $g_i^{\mathcal M_0}$
+in the same frames and degree $N-1$. For the pole of the ordinary
+eigenvalue take $P_+$ over $v=0,Z=1$. The gluing for $\mathcal O(P_+)$
+has scalar $b_i/(tb_i)=t^{-1}$, as follows by writing a section locally
+as $f(v)/v$. The normalized Abel section
+$p(v)=\sum_{j=0}^N c_j v^j$ of
+$\mathcal M_0(NP_+)\otimes\mathcal M^{-1}$ therefore solves
+\begin{equation}
+ \sum_{j=0}^N \big[b_i^j-\gamma_i(tb_i)^j\big]c_j=0,
+ \quad
+ \gamma_i=t^{-N}g_i^{\mathcal M_0}/g_i^{\mathcal M},
+ \qquad 1\le i\le N .
+ \label{eq:apexnew-abelnodal}
+\end{equation}
+On the rank-$N$ chart this system has one projective solution.
+If its degree is $N$, with simple roots away from nodes and the
+pole, those $N$ roots are the required evaluation points of
+$D_{\rm BA}$. The finite equations also identify loss of uniqueness
+or collision at the boundary of this chart. The marked polynomial
+$m$ has degree $N-1$. Its role is to determine the eigenline
+transitions entering the linear system; its zeros do not supply
+the $N$ independent evaluation columns.
+
+The source Baker-Akhiezer section itself has a nodal interpolation
+formula. Put ${\mathsf x}=e^{2\pi i x_{\rm BA}}$ for its additive argument,
+and keep the letter $v$ for the coordinate on the spectral curve.
+On the nodal coordinate base the flat line
+$\mathcal O([{\mathsf x}]-[1])$ has gluing ${\mathsf x}$ in the rational frame
+$(Z-1)/(Z-{\mathsf x})$. Thus the degree-$N$ numerator $p_{\mathsf x}(v)$ of the
+source section of
+$\mathcal M_0(P_+)\otimes\pi^*\mathcal O([{\mathsf x}]-[1])$ satisfies
+\[
+ p_{\mathsf x}(b_i)={\mathsf x}t^{-1}g_i^{\mathcal M_0}p_{\mathsf x}(tb_i),\qquad
+ p_{\mathsf x}(0)=1
+\]
+in pole frames with unit leading coefficient, whenever both this
+linear system and the normalization are regular. Up to the nonzero
+scalar and period factors fixed by those frames, the rows are
+$v^{-j}p_{{\mathsf x}/t^j}(v)$. Their node multipliers agree, since
+$v^{-j}$ has multiplier $t^j$. They have successively increasing
+pole order at $v=0$ when regarded as sections in the common
+meromorphic frame. Evaluation at the $N$ roots of
+\eqref{eq:apexnew-abelnodal} now gives explicit entries of the
+nodal Wronskian. For instance for $N=2$ one solves a $2\times2$
+system twice, for ${\mathsf x}$ and ${\mathsf x}/t$, after fixing the constant term.
+Writing the two Abel roots $u_1,u_2$, the determinant in these
+frames is proportional to
+\[
+ p_{\mathsf x}(u_1)u_2^{-1}p_{{\mathsf x}/t}(u_2)
+ -p_{\mathsf x}(u_2)u_1^{-1}p_{{\mathsf x}/t}(u_1).
+\]
+The remaining identification must match the two polarizations and
+their auxiliary data. The Baker-Akhiezer rows vary with ${\mathsf x}$ and
+have column characters proportional to $u_a^{-1}$, while the
+cyclic rows of Proposition~\ref{prop:apexnew-square} vary with $v$
+and have characters $\xi_a$. An identification of flags at oval~5
+has to intertwine these markings and every proper minor, with the
+same boundary characters. The pushforward and the two linear systems
+fix the inputs to that comparison. The classical characteristic
+coefficients already agree by Proposition~\ref{prop:apexnew-square}.
+\subsubsection{The common trigonometric Ruijsenaars current}\label{sec:dell-common-current}
+The two independent elliptic degenerations can be computed on a single object.
+Set $x_i=e^{2\pi i q_i}$, $w=\omega$, and let $y_i$ be the commuting
+classical shift symbols in the multiplicative frame. Keep $p=e^{2\pi i\tau}$
+and $t=e^{2\pi i\eta}$ as above.
+With $\theta_p(u)=\sum_{n\in\mathbb Z}(-u)^n p^{n(n-1)/2}$, so
+$\theta_0(u)=1-u$, divide the classical
+KS current \cite{KS} by its coordinate Vandermonde and write
+\[
+ J_{p,w}(z)=\sum_{n\in\mathbb Z^N}(-z)^{\sum_i n_i}
+ w^{\sum_i n_i(n_i-1)/2}\,
+ \prod_{i<j}
+ \frac{\theta_p(t^{n_i-n_j}x_i/x_j)}{\theta_p(x_i/x_j)}
+ \prod_i y_i^{n_i}.
+\]
+This normalization suffices for the following coefficient calculation.
+For each fixed power of $w$ only finitely many $n$ occur, since
+$n(n-1)/2$ is nonnegative for $n\in\mathbb Z$ and increases
+quadratically at either end. On the regular locus $x_i\ne x_j$ the
+coefficient is regular at $p=0$. Setting $w=0$ restricts $n_i$ to
+$\{0,1\}$ and gives the eRS subset current (up to the choice of momentum
+frame). Setting $p=0$ first gives the trigonometric-coordinate
+degeneration of the KS current. Write $e_i$ for the $i$th coordinate vector
+and $e_I=\sum_{i\in I}e_i$. The common corner reached in either order is
+\[
+ J_{0,0}(z)=\sum_{I\subseteq\{1,\ldots,N\}}(-z)^{|I|}
+ \prod_{i\in I} y_i
+ \prod_{i<j}\frac{1-t^{(e_I)_i-(e_I)_j}x_i/x_j}
+                       {1-x_i/x_j}.
+\]
+For a pair with $i\notin I,j\in I$, reversal of the ratio contributes
+$t^{-1}$ relative to the oriented RS factor
+$(1-tx_j/x_i)/(1-x_j/x_i)$. Setting $y_i=t^{i-1}Y_i$ therefore leaves
+the single scalar $t^{k(k-1)/2}$ at $k=|I|$, giving the usual
+trigonometric RS subset sums in the $Y_i$. This proves equality of the two specializations for the normalized symbol. Propositions~\ref{prop:apexnew-rows} and~\ref{prop:apexnew-square}
+give the corresponding boundary values of the marked rows.
+
+
+\subsection{Quantum DELL and the affine Laumon eigenvalue problem}
+\label{sec:quantum-1}
+The marked surface oper determines the classical Hamiltonian level. To
+pass to the quantum problem one must also specify the space on which
+the Hamiltonians act and construct their joint eigenfunctions.
+Algebraic geometry and representation theory each supply part of this
+dictionary at the double-elliptic oval. A second version will address
+the correspondence between marked flags, affine Laumon
+classes and quantum states, including its specialization to the two
+Ruijsenaars ovals.
+
+In the position representation let $T_a$ replace $x_a$ by $q_{\rm s}x_a$
+and leave the other coordinates fixed. Thus $T_ax_b=q_{\rm s}^{\delta_{ab}}x_bT_a$.
+The deformation parameters are the interaction $t$ and the elliptic
+parameters $p$ and $\omega$ for the positions and momenta, respectively.
+It is convenient to use the Fourier normalization
+$\Theta_s(v)=\sum_{k\in\mathbb Z}(-v)^k s^{k(k-1)/2}$, so that
+$\Theta_0(v)=1-v$. A constant factor in this theta function cancels in
+every position quotient below. For $n=(n_1,\ldots,n_N)$ put $d(n)=\sum_a n_a(n_a-1)/2$
+and $|n|=\sum_a n_a$. Define
+\begin{align}
+ \mathcal D_{p,\omega}(z)
+ &=\sum_{n\in\mathbb Z^N}(-z)^{|n|}
+ \omega^{d(n)}
+ \prod_{a<b}\frac{t^{n_b}\Theta_p(t^{n_a-n_b}x_a/x_b)}
+                       {\Theta_p(x_a/x_b)}
+ \,T_1^{n_1}\cdots T_N^{n_N}
+ =\sum_{r\in\mathbb Z}(-z)^r D_r .\label{eq:qup-dell-current}
+\end{align}
+To compare with \cite[(3.2)--(3.3), version 3]{KS}, write
+$\widehat{\mathcal O}(z)=\sum_r z^r\widehat{\mathcal O}_r$ for the KS current.
+Fix square roots and let
+$\vartheta_p(X)=X^{-1/2}\Theta_p(X)$ and
+$V_{\rm odd}(x)=\prod_{a<b}\vartheta_p(x_a/x_b)$.
+The parameter in this theta series is $p$ itself. The KS momentum
+parameter and shift are $\omega$ and $q_{\rm s}$. Dividing a KS summand
+on the left by $V_{\rm odd}$ leaves the power $t^{-(n_a-n_b)/2}$
+per pair. Replacing this by $t^{n_b}$ multiplies a mode of degree $r$
+by $t^{(N-1)r/2}$. Thus in the monic frame
+\begin{equation}
+ \mathcal D_{p,\omega}(z)
+   =V_{\rm odd}^{-1}\widehat{\mathcal O}(t^{(N-1)/2}z),\qquad
+ D_r=(-1)^r t^{(N-1)r/2}V_{\rm odd}^{-1}\widehat{\mathcal O}_r .
+ \label{eq:qup-dell-gauge}
+\end{equation}
+The factor $V_{\rm odd}^{-1}$ acts by left multiplication and cancels
+between the two sides of the eigenvalue pencil. The wavefunction and
+its central shift character are unchanged.
+
+At each power of $\omega$ the sum is finite, and $D_0=1+O(\omega)$
+off the collision divisors. Fix the character $\chi_{\rm KS}$ of the
+central shift $T_{\rm tot}=\prod_a T_a$ and ordered Coulomb characters
+$a=(a_1,\ldots,a_N)$. The full-flag chamber wave is a leading character
+times a formal series in $x_i/x_{i+1}$ for $i<N$ and $px_N/x_1$.
+Their product $p$ records one turn of the affine flag. Write $\mathcal Z_a$
+for the stationary wave obtained from the full-flag affine Laumon elliptic
+genus \cite[\S8]{LaumonELS}. Divide its fixed-point series at nonzero
+$\epsilon_2$ by the bulk partition function, normalize the degree-zero
+term, and take $\epsilon_2\to0$.
+
+\begin{conjecture}[Shakirov and the author, {\cite[Conjecture~1.2]{KS}}]\label{conj:apex-laumon-state}
+In this chamber the stationary series $\Psi_a=\mathcal Z_a$ satisfies
+\[
+ \mathcal D_{p,\omega}(z)\Psi_a=\mathcal E_a(z)D_0\Psi_a,\qquad
+ T_{\rm tot}\Psi_a=\chi_{\rm KS}\Psi_a ,
+\]
+where the coefficients of $\mathcal E_a(z)$ are independent of position.
+\end{conjecture}
+Theorem~\ref{thm:dell-all-rank-laumon} below proves this historical
+conjecture in the stated formal chamber. Translating every $n_a$ by one gives
+$D_{r+N}=\omega^r t^{N(N-1)/2}D_rT_{\rm tot}$.
+The spectral problem is therefore determined by the $N-1$ ratios
+\begin{equation}
+ D_r\Psi=E_rD_0\Psi,\qquad
+ H_r=D_0^{-1}D_r,\qquad 1\le r<N .
+ \label{eq:qup-dell-pencil}
+\end{equation}
+\noindent\begin{minipage}{\linewidth}
+\begin{dellstatement}{proof:dell-full-quantum}\label{thm:dell-full-quantum}
+Let $Q=q_{\rm s}$. For every $N$ and generic independent $Q,t$, the
+left-normalized Hamiltonians of \eqref{eq:qup-dell-pencil} satisfy
+\[
+ [H_r,H_s]=0,\qquad 1\le r,s<N .
+\]
+This is an identity of difference operators on the position cover,
+coefficientwise in $\omega$ and meromorphic in the positions and in
+$p$ for $0<|p|<1$. It extends to $p=0$ at regular positions.
+The normalized currents at any two spectral arguments consequently
+commute in the same formal expansion.
+\end{dellstatement}
+\begin{dellstatement}{proof:dell-all-rank-laumon}\label{thm:dell-all-rank-laumon}
+In the full-flag cyclic chamber of Conjecture~\ref{conj:apex-laumon-state},
+the normalized stationary affine Laumon elliptic genus satisfies the
+KS spectral pencil in every rank for generic framing and generic
+\(Q,t\), coefficientwise to all orders in both elliptic parameters.
+It is the unique formal chamber wave with the prescribed leading
+character once the position-constant term of the relative series is
+normalized to one.
+It satisfies the same pencil at each \(t=Q^{-r}\), \(r\ge1\),
+for generic framing and \(Q\).
+\end{dellstatement}
+\end{minipage}\par\smallskip
+The \hyperref[proof:dell-full-quantum]{commutativity proof} begins
+with the shift $(2,1,0,0)$ in four particles. The
+\hyperref[proof:dell-all-rank-laumon]{eigenfunction proof} uses
+the framing reflections at integer coupling and interpolation in $Q/t$.
+
+All inverses here may be read as formal series. To compare the symbol
+of \eqref{eq:qup-dell-current} with the surface determinant of
+Section~\ref{sec:dell-classical-current}, use $x_a=e^{2\pi i q_a}$
+and replace $T_a$ by $P_a$. Choose $t^{1/2}=e^{\pi i\eta}$.
+The triple product writes the additive odd theta as
+$\theta(v)=C(p)e^{-\pi i v}\Theta_p(e^{2\pi i v})$. For the pair
+$a<b$, the odd-theta quotient at mode $n$ thus carries the factor
+$t^{-(n_a-n_b)/2}$ times the multiplicative theta quotient. The
+monic coefficient in \eqref{eq:qup-dell-current} carries
+$t^{n_b}$ instead. The product of their ratios is
+\[
+ \prod_{a<b}t^{(n_a+n_b)/2}=t^{(N-1)|n|/2}.
+\]
+Write $z_{\rm surf}$ for the additive spectral coordinate of the
+surface determinant and $z$ for the argument of the quantum current.
+With $O_r$ as in Section~\ref{sec:dell-classical-current}, the
+mode-by-mode comparison is
+\begin{align}
+ \operatorname{symb}D_r
+ &=t^{r(N-1)/2}O_r,&
+ \operatorname{symb}H_r
+ &=t^{r(N-1)/2}\frac{O_r}{O_0},\nonumber\\
+ \frac{\det\mathbf W(z_{\rm surf},\lambda)}{\det\Xi(z_{\rm surf})}
+ &=\sum_{r\in\mathbb Z}(-z)^r
+   \frac{\theta(z_{\rm surf}-r\eta)}{\theta(z_{\rm surf})}
+   \operatorname{symb}D_r,&
+ \lambda&=t^{(N-1)/2}z .
+ \label{eq:qup-dell-symbol}
+\end{align}
+At $q_{\rm s}=e^\hbar$ with $p,\omega,t$ fixed, the term of order
+$\hbar$ in $[H_r,H_s]=0$ gives
+$\{O_r/O_0,O_s/O_0\}=0$ on the regular chart $O_0\ne0$ by
+\eqref{eq:qup-dell-symbol}, since the powers of $t$ are constant on
+phase space. The theta quotient in
+\eqref{eq:qup-dell-symbol} supplies the additional surface dependence
+of the characteristic determinant in \cite[(2.26)--(2.29)]{GZ}.
+Grekov derives elliptic Lax matrices from instanton observables
+\cite{LaumonGrekov}.
+
+\subsubsection{The formal spectrum, the Laumon series, and analytic boundary conditions}
+\label{sec:dell-spectral-questions}
+
+\paragraph{Does a formal joint wave exist?}
+Put $Q=q_{\rm s}$ and take generic $Q,t$. For every dominant integral
+weight $\lambda=(\lambda_1,\ldots,\lambda_N)$, the proof of
+Theorem~\ref{thm:dell-full-quantum} constructs a joint eigenline
+over formal series in $(p,\omega)$ with initial vector the Macdonald
+polynomial $P_\lambda(x;Q,t)$, allowing a determinant power for a
+Laurent weight. Each coefficient is a symmetric Laurent polynomial of
+degree $|\lambda|$, so $T_{\rm tot}$ acts by $Q^{|\lambda|}$.
+The eigenvalue of $H_1$ at $p=\omega=0$ is
+$\sum_i t^{N-i}Q^{\lambda_i}$. Its simplicity determines a unique
+formal wave when the coefficient of the initial Macdonald vector is
+fixed to one. Commutativity makes this wave a joint eigenvector.
+
+At $p=0$ the Pieri branching of Theorem~\ref{thm:dual-all-rank-pieri}
+gives its entire spectral current. With $s_i=t^{N-i}Q^{\lambda_i}$,
+the left normalization in \eqref{eq:qup-dell-pencil} gives
+\[
+ \sum_{r\in\mathbb Z}(-z)^r E_r(\lambda;0,\omega)
+   =
+ \frac{\displaystyle\prod_{i=1}^N\Theta_\omega(zs_i)}
+      {\displaystyle[z^0]\prod_{i=1}^N\Theta_\omega(zs_i)} .
+\]
+Here $[z^0]$ takes the constant Laurent coefficient in $z$.
+Thus $E_0=1$, and at $\omega=0$ the eigenvalues for $0\le r\le N$
+reduce to $e_r(s_1,\ldots,s_N)$. The first variations away from
+$\omega=0$ are given by \eqref{eq:quantum-dell-first-modes},
+\eqref{eq:quantum-dell-first-ratios} and
+Proposition~\ref{prop:outlook-first-order}.
+
+\paragraph{Does the geometric series give the joint wave?}
+To compare the chamber wave of Theorem~\ref{thm:dell-all-rank-laumon}
+with a partition $\lambda$ one must specify the order of the
+flag. With $\ell_i=\lambda_{N+1-i}$, $q_1=Q$ and $Q_m=Q/t$,
+the specialized framing weights are proportional to $Q^{-\ell_i}t^{N-i}$
+\cite[\S4.5, version 3]{KS}. At generic framing the leading chamber
+character need not be an integral weight. The formal Macdonald
+construction above applies to the integral-weight sector.
+
+Proposition~\ref{prop:dell-stationary-elliptic-genus} proves that
+the stationary limit exists coefficientwise at generic framing and
+coupling. Bulk normalization and position-constant normalization give
+the same eigenline.
+Writing $\mathcal E_a(z)=\sum_r(-z)^r E_r(a;p,\omega)$, the chamber
+energies have expansions $E_r(a;p,\omega)=\sum_{j,k\ge0}
+p^j\omega^k E_{r;jk}(a)$. If $\lambda_r^{\rm KS}$ is the coefficient
+of $z^r$ in the normalized KS eigenvalue, \eqref{eq:qup-dell-gauge}
+gives $E_r=(-1)^r t^{(N-1)r/2}\lambda_r^{\rm KS}$ and
+$E_N=t^{\binom N2}\chi_{\rm KS}$. The two boundary series are
+described in Sections~\ref{sec:quantum-2} and~\ref{sec:quantum-3}.
+
+At $t=Q^{-r}$, fixing all rows outside one color gives a finite family
+of theta identities and a reflection exchanging the adjacent framings.
+These identities determine the cleared current on each slice of cyclic
+degrees. Interpolation in the coupling gives the generic result.
+For two particles, the normalization $\operatorname{CT}_y f=1$ also
+identifies the elliptic genus with the residue wave of
+Proposition~\ref{prop:dell-folded-wilson}. In this rank the bulk elliptic
+$qq$-character gives the energy explicitly, and its folded residues give
+the individual wave coefficients. The principal-part calculations through
+$p^4$ in \eqref{eq:dell-fourth-winding-agreement} provide independent
+checks at generic coupling.
+
+\paragraph{Which waves satisfy analytic boundary conditions?}
+For fixed elliptic parameters, a spectral problem on the position
+curve must prescribe the period multipliers and the allowed poles of
+the wave. A Hilbert space realization also requires a domain for
+the difference operators and a norm. The character of $T_{\rm tot}$
+fixes the simultaneous quantum translation and does not determine
+the individual period multipliers. For example, the equal-shift
+formula in Section~\ref{sec:dell-equal-shift} gives explicit
+meromorphic waves on the position cover whose multipliers and poles
+can be tested against a chosen boundary condition. For generic
+coupling we have formal eigenlines. Their convergence, the selection
+by prescribed analytic boundary conditions, and completeness in a
+chosen domain remain separate questions.
+
+\subsubsection{The first momentum-elliptic modes}
+\label{sec:quantum-dell-first-order}
+Let $F(n;x)$ denote the product of position factors in
+\eqref{eq:qup-dell-current}. Write $T^n=\prod_a T_a^{n_a}$ and $e_I=\sum_{i\in I}e_i$. For every integer
+$r$ the coefficient of $\omega$ in $D_r$ is
+\begin{align}
+ D_r^{(1)}={}&
+ \sum_a\sum_{\substack{a\notin I\\ |I|=r+1}}
+    F(e_I-e_a;x)\,T^{e_I-e_a} \nonumber\\
+ &+\sum_a\sum_{\substack{a\notin I\\ |I|=r-2}}
+    F(e_I+2e_a;x)\,T^{e_I+2e_a},
+ \label{eq:quantum-dell-first-modes}
+\end{align}
+The two summands come from the only vectors of $d(n)=1$. One entry is
+$-1$ or $2$ and all
+other entries are $0$ or $1$. In particular,
+$D_0^{(1)}=\sum_{a\ne b}F(e_b-e_a;x)T_bT_a^{-1}$. Inverting the zero
+mode on the left gives
+\begin{equation}
+ H_r=D_r^{(0)}+\omega K_r+O(\omega^2),\qquad
+ K_r=D_r^{(1)}-D_0^{(1)}D_r^{(0)} .
+ \label{eq:quantum-dell-first-ratios}
+\end{equation}
+The product in the second term shifts its right coefficient. Explicitly,
+$(a(x)T^n)(b(x)T^m)=a(x)b(q_{\rm s}^n x)T^{n+m}$, where
+$(q_{\rm s}^n x)_j=q_{\rm s}^{n_j}x_j$.
+
+\begin{proposition}\label{prop:outlook-first-order}
+Fix the elliptic position parameter $p$ and the central character.
+Suppose $\Psi$ and $E_r$ solve $D_r\Psi=E_rD_0\Psi$ to first order
+in $\omega$. Write $D_j=D_j^{(0)}+\omega D_j^{(1)}+O(\omega^2)$,
+with the same convention for $E_j$ and $\Psi$. Then $\Psi^{(0)}$
+solves the ordinary eRS equations, and for $1\le r<N$,
+\[
+ (D_r^{(0)}-E_r^{(0)})\Psi^{(1)}
+ =\bigl(E_r^{(1)}+E_r^{(0)}D_0^{(1)}-D_r^{(1)}\bigr)\Psi^{(0)} .
+\]
+\end{proposition}
+\begin{proof}
+Since $D_0^{(0)}=1$, the constant term of the pencil gives
+$D_r^{(0)}\Psi^{(0)}=E_r^{(0)}\Psi^{(0)}$. Equating the coefficients
+of $\omega$ and collecting the terms in $\Psi^{(1)}$ gives the
+displayed identity.
+\end{proof}
+The term $E_r^{(0)}D_0^{(1)}$ comes from the denominator of the DELL
+Hamiltonian. Formula~\eqref{eq:quantum-dell-first-modes} expresses
+the forcing term as a finite sum of shifts at fixed $p$, together with
+the scalar energy correction. The affine Laumon proposal can thus be
+tested by extracting $\Psi^{(1)}$ and $E_r^{(1)}$ from the normalized
+genus and substituting the ordinary eRS eigenfunction for $\Psi^{(0)}$.
+At $p=0$ this reduces to a Macdonald eigenfunction \cite{KS,QEllLNS}.
+Taking the coefficient of $p$ in this first-order equation tests the
+mixed $p\omega$ term of the pencil on the same state.
+The operator identity of Theorem~\ref{thm:dell-full-quantum} is
+independent of this test. Completeness for a choice of analytic
+boundary conditions is a further spectral question.
+
+\input{sections/quantum-dell-schur}
+\input{sections/quantum-dell-laumon-special}
+\input{sections/quantum-dell-coupling-translate}
+\input{sections/quantum-dell-deformation}
+\input{sections/quantum-dell-midpoint}
+\input{sections/quantum-dell-resonances}
+\input{sections/quantum-dell-full-commutativity}
+\input{sections/quantum-dell-momentum-shift}
+\input{sections/quantum-dell-third-order}
+\input{sections/quantum-dell-coupling-trees}
+\input{sections/quantum-dell-first-position-commutator}
+\input{sections/dell-elliptic-laumon}
+
+\subsubsection{Other specializations of the quantum pencil}
+The two elliptic boundaries give further checks of the pencil. At $\omega=0$ the vectors $n$
+are subset indicators, and the coefficient $D_r$ becomes
+\[
+ t^{r(r-1)/2}\!
+ \sum_{|I|=r}\prod_{a\in I,\,b\notin I}
+       \frac{\Theta_p(tx_a/x_b)}{\Theta_p(x_a/x_b)}
+       \prod_{a\in I}T_a .
+\]
+Each internal pair in $I$ contributes one $t$; reversing an external pair
+uses $\Theta_p(v^{-1})=-v^{-1}\Theta_p(v)$. This gives the ordinary
+elliptic RS eigenvalue problem of Section~\ref{sec:oval3}. At $p=0$
+with $\omega$ fixed we obtain the other upper edge, developed in
+Section~\ref{sec:quantum-2}. A different scaling, where the interaction
+also diverges, gives the double Inozemtsev limits of \cite{QUpInoz}.
+
+\subsubsection{Calculations in two and three particles}
+\label{sec:dell-finite-rank-checks}
+The proofs above hold for arbitrary $N$. We now evaluate the
+first momentum correction, compare two specializations in rank two,
+and give independent checks of the three-particle commutator.
+
+\paragraph{The first momentum correction.}
+For $N=2$, $D_1^{(1)}=0$. At $p=0$ there are two immediate tests with
+$\Psi=1$ and $\Psi=x_1+x_2$, and with $u=t$ and $u=tq_{\rm s}$,
+respectively. Their central characters are $1$ and $q_{\rm s}$.
+The zeroth-order mode $D_1^{(0)}$ has eigenvalue $1+u$.
+The two terms of $D_0^{(1)}$ have coefficients
+$(t-t^{-1}X_{12})/(1-X_{12})$ and
+$(t^{-1}-tX_{12})/(1-X_{12})$, with shifts $T_1^{-1}T_2$
+and $T_1T_2^{-1}$, respectively. Substituting either $\Psi$ gives
+$D_0^{(1)}\Psi=(u+u^{-1})\Psi$, hence
+\[
+ E_1= (1+u)\bigl(1-\omega(u+u^{-1})\bigr)+O(\omega^2).
+\]
+At $p=\omega=0$ the $(1,0)$ state has monic energy $1+tQ$.
+Its coefficient in the KS convention is $-t^{-1/2}(1+tQ)$ by
+\eqref{eq:qup-dell-gauge}. At generic coupling its first correction
+in $p$ contains both $x_1^2/x_2$ and $x_2^2/x_1$
+\cite[(4.20), version 3]{KS}.
+
+In rank three, the first commutator test is
+$[D_1^{(0)},K_2]+[K_1,D_2^{(0)}]$. Grouping by shifts tests each
+coefficient independently, including the shifts from the left
+normalization. The ancillary calculation performs this test in ranks
+three and four at trigonometric and elliptic positions. These evaluations complement
+the perturbative checks of \cite[\S1.4]{KS}.
+An exact theta identity for three particles is proved in
+Section~\ref{sec:dell-rank-three-elliptic}.
+
+\paragraph{Specializing the framing at $t=Q$.}
+The order of specialization matters at a partition weight. For example,
+at $N=2$ and $p=0$ the generic equal-coupling branch divided by its
+leading monomial is $(1-x_1/x_2)^{-1}$. If the framing is first
+specialized at generic $t$ to $a_1/a_2=tQ^J$, $J\ge0$, the
+coefficient ratio in \cite[(4.17)]{KS} terminates at degree $J$.
+Sending $t$ to $Q$ afterwards gives $\sum_{k=0}^J(x_1/x_2)^k$.
+For $\ell_2-\ell_1=J$, multiplying this finite wave, including
+$x^\ell$, by $\Delta_0$ gives
+\[
+ x_1^{\ell_2+1}x_2^{\ell_1}-x_1^{\ell_1}x_2^{\ell_2+1}.
+\]
+Both monomials have the same unordered shift characters. Thus the
+partition wave also solves the full momentum-elliptic pencil on this
+rank-two boundary. The apparent $0/0$ at degree $J+1$ distinguishes
+the two limits.
+
+\paragraph{A nontrivial torsion shift.}
+Translation by $p^\ell$ acts trivially on the position elliptic
+curve. A nontrivial torsion translation already changes the calculation.
+For example, take $N=2$ and $X=x_1/x_2$. In the products of the
+summands with $m=(1,0)$ and $n=(-1,0)$, in the two orders, the
+coefficients are
+\[
+ \frac{\Theta_p(tX)\Theta_p(t^{-1}QX)}
+      {\Theta_p(X)\Theta_p(QX)},\qquad
+ \frac{\Theta_p(t^{-1}X)\Theta_p(tQ^{-1}X)}
+      {\Theta_p(X)\Theta_p(Q^{-1}X)} .
+\]
+At $X=t^{-1}$ the first vanishes and the second is generically
+nonzero whenever $Q\notin p^{\mathbb Z}$. This includes points with
+$Q^b\in p^{\mathbb Z}$, $b>1$, for which the elementary shift has
+order $b$ on the elliptic curve when $b$ is minimal. At such points
+any commutator proof using the full modes has to account for
+cancellations between different summands.
+
+\paragraph{The three-vertex tree contribution.}
+For three vertices with Fourier exponents $(a,b,-a-b)$, $a,b>0$,
+in increasing order of radii, the basic identity is
+\[
+ \frac{1}{(1-u)(1-v)}
+ =\frac{1}{(1-u)(1-uv)}+\frac{v}{(1-v)(1-uv)},
+ \qquad u=p^a,\quad v=p^b .
+\]
+It combines the two trigonometric chambers in which the third
+particle is last. At cubic coupling degree, a tree on four vertices
+therefore requires no new calculation. In three particles repeated
+edges and the triangle can occur. On a cycle the edge frequencies
+are no longer uniquely prescribed by $\alpha$ and the integer edge
+heights must satisfy an additional compatibility condition. The proof
+above does not dispose of those terms.
+
+\input{sections/quantum-dell-rank-three-elliptic}
+\input{sections/quantum-dell-boundary-rank-three}
+\input{sections/quantum-dell-cubic-poles}
+
+\subsubsection{The rank-two Fourier equation}
+\label{sec:night-fourier}
+Use the monic normalization of \eqref{eq:qup-dell-current}.
+In the sector of trivial central character write $X_{12}=x_1/x_2$
+and $Tf(X_{12})=f(q_{\rm s}X_{12})$. Multiplying on the left by the
+common denominator $\Theta_p(X_{12})$ and extracting the signed
+mode $s=0,1$ gives
+\[
+ \mathcal O_s=\sum_{n\in\mathbb Z}\omega^{b_s(n)} t^{s-n}
+   \Theta_p(t^{2n-s}X_{12})T^{2n-s},\qquad
+ b_0(n)=n^2,\quad b_1(n)=n(n-1).
+\]
+Here $n_1=n$, $n_2=s-n$. The factor $t^{s-n}$ therefore survives
+even when $T_{\rm tot}$ acts trivially.
+For a Laurent wavefunction $f(X_{12})=\sum_j f_j X_{12}^j$, take the coefficient
+of $X_{12}^m$ in $(\mathcal O_1-E\mathcal O_0)f=0$.
+A theta coefficient $X_{12}^k$ acts on the input $f_{m-k}$ after the
+shift has supplied $q_{\rm s}^{(2n-s)(m-k)}$. Grouping terms gives the exact
+formal lattice equation
+\begin{align*}
+ 0&=\sum_{k\in\mathbb Z}(-1)^k p^{k(k-1)/2}
+          V_E\big(q_{\rm s}^m(t/q_{\rm s})^k\big)f_{m-k},\\
+ V_E(U)&=\sum_{n\in\mathbb Z}\omega^{n(n-1)} t^{1-n}U^{2n-1}
+        - E\sum_{n\in\mathbb Z}\omega^{n^2}t^{-n}U^{2n}.
+\end{align*}
+The calculation is coefficientwise in the two elliptic parameters on Laurent
+polynomials, or analytic when the displayed sums can be interchanged.
+Here $E=E_1=-t^{1/2}\lambda^{\rm KS}_1$ is the monic eigenvalue. Recovering a
+dual transfer matrix from the surface Bethe data requires an independent
+representation, boundary conditions and an eigenvector map.
+The surface transport has finite order, while $T$ has infinite
+order for generic $q_{\rm s}$. The formal identity alone supplies no
+identification of these transports.
+
+\input{sections/dell-elliptic-chamber-two}
+\input{sections/dell-rank-two-spectral-pencil}
+\input{sections/dell-folded-wilson}
+
+\subsubsection{Integer-coupling identities for the two-particle Laumon wave}
+\label{sec:dell-integer-wave-proof}
+The proof uses the coupling-period law to bound the degree of the
+spectral determinant in \(\beta=Q/t\). At \(t=Q^{-r}\) the position
+modes reduce to finitely many representatives. We first derive their
+translation from the fixed points at \(r=1\), then prove the identities
+for every \(r\) in Section~\ref{sec:dell-integer-wave-all-r}.
+\input{sections/dell-elliptic-period-wave}
+\input{sections/dell-integer-position-wave}
+
+\subsubsection{Three particles and the full-flag eigenfunction in arbitrary rank}
+\label{sec:dell-many-color-wave}
+\input{sections/dell-three-color-reflections}
+\input{sections/dell-three-color-current}
+\input{sections/dell-three-color-pencil}

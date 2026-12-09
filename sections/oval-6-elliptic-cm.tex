@@ -1,0 +1,898 @@
+\section[Elliptic Calogero-Moser]{Elliptic differential opers and elliptic Calogero-Moser}
+\label{sec:oval6}
+\subsection{Elliptic soliton poles and the quantum Lam\'e equation}
+In 1977 Airault, McKean and Moser found that the poles of elliptic KdV solutions
+obey constraints from a many-body problem \cite{HistAMM}. In 1980 Krichever
+identified the motion of poles of elliptic KP solutions with
+Calogero-Moser dynamics and constructed the spectral curve from the
+auxiliary linear problem \cite{IntroKrichever}. This explains how
+the same elliptic functions can occur in the entries of a particle
+Lax matrix and in a meromorphic wavefunction. Nekrasov subsequently
+realized elliptic particle systems with spin through moduli of
+holomorphic bundles and Hitchin Hamiltonians \cite{IntroNekrasov}.
+
+In the two-particle quantum problem separation of the center of mass
+leaves a one-variable Schr\"odinger equation with a Weierstrass
+potential. At integral Lam\'e coupling its Bloch solutions admit the
+classical Hermite product formula. Felder and Varchenko recovered its
+difference analogue from the two-particle Ruijsenaars problem \cite{FVB}.
+Etingof and Kirillov derived elliptic Schr\"odinger equations
+from affine Lie algebra traces, and Felder and Varchenko constructed
+eigenfunctions by critical-level limits on a torus
+\cite{HistEK,FVKZBCurve}. Kuroki and Takebe constructed an elliptic
+Gaudin lattice model and its Bethe eigenvectors from the critical-level
+Wess-Zumino-Witten model \cite{KurokiTakebe}. For
+$\mathfrak{sl}_2$, Thompson and Varchenko related eigenfunctions of
+the dynamical elliptic Bethe algebra to pairs of theta polynomials
+with prescribed Wronskian \cite{TV}.
+
+\par\smallskip\noindent\textbf{Summary of the results.}
+Fix a source elliptic Calogero-Moser matrix and $N$ target positions.
+The joint eigenvalues of the color-exchange operators
+\eqref{eq:ecm-color-exchange} on $\mathbb C[S_N]$ give all $N!$
+momentum tuples in the generic fiber. We call this the
+\emph{Kronecker permutation model}. On the nonspecial Abel chart the
+resulting spectral line determines an evaluation divisor. Ordering
+its points selects the horizontal flag, and the jets of the
+Baker-Akhiezer section give the oper flag. The top Wronskian records
+the target positions. If the source and target divisors are reduced
+and disjoint and the retained vector has nonzero residues, the source
+sites have color $1$ and the target sites have color $N-1$
+(Proposition~\ref{prop:ecm-graded-sites}).
+Proposition~\ref{prop:ecm-marked-qq} gives the
+differential $qq$-system for the proper Wronskians and its Bethe
+equations. For nontrivial relative characters these equations and the
+prescribed period multipliers recover the adjacent minors. Constructing
+the permutation eigenvectors directly from
+admissible roots with these markings remains open
+(Section~\ref{sec:ecm-marked-eigenlines}).
+
+We also treat the one-point oper at positive integral coupling. There
+the nested Bethe equations are equivalent to cancellation of the
+apparent poles of the scalar Miura operator at simple separated roots
+(Proposition~\ref{prop:ecm-one-point-apparency}). For the quantized
+particles we recall the commuting elliptic differential operators
+\eqref{eq:quantum-ecm-family} and the formal elliptic deformation of a
+Jack state on an isolated nonresonant branch \cite{QEllOshima,QEllLang}.
+In the mirror comparison, the oval~4 wave gives a solution of a
+nonstationary equation with this quadratic Hamiltonian acting in the
+spectral labels (Theorem~\ref{thm:mirror-ecm-heat}).
+
+\subsection{The one-point oper and the elliptic Calogero-Moser level}
+Fix $\mathcal E_\tau=\mathbb C/(\mathbb Z+\tau\mathbb Z)$,
+$\operatorname{Im}\tau>0$, the origin, and the invariant differential $du$.
+
+\begin{definition}
+On an open subset of $\mathcal E_\tau$, a differential oper consists of
+a vector bundle $V$ of rank $N$, a connection $\nabla$ and a complete
+flag $V_\bullet$ of subbundles. Contraction with $\partial_u$ sends
+$V_i$ into $V_{i+1}$, and the induced morphisms
+$\beta_i:V_i/V_{i-1}\to V_{i+1}/V_i$ are isomorphisms on the regular
+locus. On a specified extension of the flag, the order of vanishing
+of $\beta_i$ gives the multiplicity of a site of color $i$.
+A puncture of the connection is regular singular if a meromorphic
+frame gives at most a simple pole. A Miura structure is a second
+complete flag preserved by $\nabla$. On the split Bloch locus it is
+specified by ordering independent horizontal solution lines on which
+the two periods act by characters. In determinant one we fix a
+horizontal trivialization of $\det V$.
+\end{definition}
+
+For $m\in\mathbb Z_{>0}$ and $E_0\in\mathbb C$ the rank-two
+one-point oper is the companion connection of the Lam\'e equation
+\[
+  [-\partial_u^2+m(m+1)\wp(u)]\psi=E_0\psi.
+\]
+In the frame $Y=(\psi,\partial_u\psi)^{\mathsf t}$ this is the
+horizontal equation for
+\[
+ \nabla=d-
+ \begin{pmatrix}0&1\\m(m+1)\wp(u)-E_0&0\end{pmatrix}du ,
+ \qquad V_1=\ker(Y\longmapsto Y_1).
+\]
+Its determinant connection is trivial. The image of the generator
+$(0,1)^{\mathsf t}$ of $V_1$ under $\nabla_{\partial_u}$ is
+$(-1,0)^{\mathsf t}$, so the induced map $V_1\to V/V_1$ is an
+isomorphism away from $0$. Near $u=0$ the local frame
+$(\psi,u\partial_u\psi)$ gives a first-order system with a simple
+pole. Its residue in the horizontal equation has eigenvalues
+$-m,m+1$. Thus $0$ is a regular singular point.
+To select a Miura structure, choose a common eigenline of the two
+period monodromies. The jet $(\psi,\partial_u\psi)^{\mathsf t}$ of
+a Bloch solution spans this horizontal line globally on the punctured
+curve. A zero of $\psi$ is precisely an intersection of this line with
+$V_1$ and supplies a Bethe root. The two Bloch multipliers specify
+the character of the chosen solution. In the Lam\'e equation the
+potential is even and the resonance is odd, so the Frobenius recurrence has zero
+logarithmic obstruction. The spectral level has a direct description by a divisor on the
+elliptic curve. Here $\sigma$ and $\zeta=\sigma'/\sigma$ are the
+Weierstrass functions for its period lattice.
+
+\begin{proposition}
+Choose lifts of $m$ distinct points $s_a$ away from the puncture.
+Write
+\[
+ Q_+(u)=\prod_{a=1}^{m}\sigma(u-s_a),\qquad
+ \psi(u)=e^{bu}Q_+(u)/\sigma(u)^m.
+\]
+Then $\psi$ solves the one-point equation for some $E_0$ if and only if
+\[
+ b+\sum_{j\ne a}\zeta(s_a-s_j)-m\zeta(s_a)=0,
+ \qquad a=1,\ldots,m.
+\]
+In this case $E_0=-(2m-1)\sum_a\wp(s_a)$ and the multiplier of $\psi$
+along $\omega=1,\tau$ is $\exp(\omega b-2\zeta(\omega/2)\sum_a s_a)$.
+\end{proposition}
+\begin{proof}
+The logarithmic derivative $B=\psi'/\psi$ is elliptic. At $u=s_a$
+it has the form $(u-s_a)^{-1}+B_a+O(u-s_a)$, where $B_a$ is the
+left side of the displayed Bethe equation. The residue of $B'+B^2$
+is $2B_a$. Summing the equations gives $b=\sum_a\zeta(s_a)$ by
+oddness. Near zero,
+\[
+ B(u)=-m/u-u\sum_a\wp(s_a)+O(u^2).
+\]
+Thus $m(m+1)\wp-B'-B^2$ is elliptic and holomorphic, with the
+stated constant value at zero. The period formula follows from the
+quasiperiodicity of $\sigma$.
+\end{proof}
+
+When $\psi(u)$ and $\psi(-u)$ are independent, their Wronskian is a
+nonzero constant. Scale $Q_-(u)=\mathrm{const}\prod_a\sigma(u+s_a)$
+so that
+\[
+ Q_+Q'_--Q_-Q'_+-2bQ_+Q_-=\sigma(u)^{2m}.
+\]
+The cleared Wronskian therefore has degree $2m$, twice the degree of
+$Q_+$. Prescribed quantum boundary conditions restrict its two Bloch
+multipliers.
+
+To recover the particle level, use the Schr\"odinger momentum convention
+and set $\Phi(x,u)=\theta'(0)\theta(x+u)/(\theta(x)\theta(u))$.
+The identity $\Phi(x,u)\Phi(-x,u)=\wp(u)-\wp(x)$ gives
+\[
+ L(u)=\begin{pmatrix}p&i\nu\Phi(x,u)\\i\nu\Phi(-x,u)&-p\end{pmatrix},
+ \qquad
+ \det(\lambda-L(u))=\lambda^2+\nu^2\wp(u)-H,\quad
+ H=p^2+\nu^2\wp(x).
+\]
+Here $x$ is relative position. For $\hbar(m+1)\to\nu$ and
+$\hbar^2E_0\to H$, the same equation is the semiclassical characteristic
+curve. In rank two its coefficients also match at
+$\nu^2=\hbar^2m(m+1)$ and $H=\hbar^2E_0$. A particle point additionally
+requires a spectral line. The logarithmic lattice of the oper gives a
+nonsplit bundle in the limit and selects a collision point in the completed
+level. Imposing $p=0$ instead gives the collision-free turning point
+$\wp(x)=H/\nu^2$ modulo particle exchange.
+
+There is a simple obstruction to identifying the Bethe roots with the
+momenta on an arbitrarily chosen position slice. For $m=1$ the Bethe
+energy map $s\mapsto-\wp(s)$ has three finite branch values. For fixed
+$x$, the map $p\mapsto p^2+\nu^2\wp(x)$ has one. Even after an affine
+energy renormalization these two double covers cannot be isomorphic.
+In higher rank the one-point Fourier family has regular split
+partial Wronskians of degrees $im$ for $1\le i<N$. The last simple
+root carries the source $Nm[0]$. The classical spectral-line construction
+gives a particle matrix on the locus where its pushforward splits into
+distinct degree-zero lines. Extending the construction to nonregular
+levels, and relating the one-point Bethe characters to a specified regular
+particle slice, remain open for this one-point realization.
+\subsection{From the quantum spectral equation to a one-point oper}
+The single puncture on the elliptic curve has an independent origin in the Fourier transform of a quantum spectral equation. We spell out the ordering, since it determines both the coupling and the accessory parameter. In the conventions of \cite{GN,NPSFourier} let $\mathfrak q=e^{2\pi i\tau}$, let $n$ be the mass parameter, and let $\mathcal Y$ be monic of degree two. The right-ordered equation for the wavefunction $\Psi$ reads
+\[
+ \sum_{l\in\mathbb Z}(-1)^l\mathfrak q^{l(l+1)/2}
+ \mathcal Y(w-\hbar n(l+1))\Psi(w-\hbar l)=0 .
+\]
+In the Fourier series in $u$ put $\widehat w=\hbar\partial_u/(2\pi i)$. Translating the argument of the wavefunction by $\hbar l$ changes the polynomial argument into $w-\hbar-\hbar(n-1)(l+1)$. Expand this quadratic at $w-\hbar$. Each factor $l+1$ differentiates the theta series. More precisely, in the multiplicative Fourier frame set $\Theta(u)=\sum_{j\in\mathbb Z}(-1)^j\mathfrak q^{j(j-1)/2}e^{2\pi iju}$. Up to a nonzero common Fourier prefactor the equation becomes
+\[
+ \bigl[\Theta\mathcal Y(\widehat w-\hbar)
+ -a\Theta'\mathcal Y'(\widehat w-\hbar)+a^2\Theta''\bigr]\chi=0,
+ \qquad a=\frac{\hbar(n-1)}{2\pi i}.
+\]
+All theta coefficients act on the left. These manipulations hold as formal power series in $\mathfrak q$ or on domains of normal convergence. Directly eliminating the first-derivative term by $\psi=e^{-2\pi iu+(\pi i/\hbar)\mathcal Y'(0)u}\Theta^{1-n}\chi$ yields
+\[
+ [-\partial_u^2+n(n-1)\wp(u)]\psi=E\psi,
+ \quad
+ E=\Big(\frac{2\pi i}{\hbar}\Big)^2
+    \Big(\mathcal Y(0)-\tfrac14\mathcal Y'(0)^2\Big)
+       -2\zeta(1/2)n(n-1).
+\]
+Indeed $-(\log\Theta)''=\wp+2\zeta(1/2)$ since the multiplicative and odd theta frames differ by an exponential. Completing the square in $\mathcal Y$ explains why only the displayed translation-invariant combination of its two coefficients occurs. The branch $n=m+1$ gives the coupling used in the Hermite equations. A choice of Fourier lattice fixes a lifted Bloch multiplier; it must be matched to the multiplier obtained from the divisor of the oper solution \cite{StandaloneECM}.
+
+For general $N$ one can absorb the affine change of the differential variable into a centered monic $\mathcal Y$, and choose the odd theta frame after an exponential regauging. The operator before removing its subprincipal term is
+\[
+ \mathcal D_{\mathcal Y}\chi=
+ \frac{1}{\theta(u)}\sum_{k=0}^N\frac{(-m)^k}{k!}
+       \theta^{(k)}(u)\mathcal Y^{(k)}(\partial_u)\chi=0 .
+\]
+The $k=1$ summand contributes $-Nm\theta'/\theta$ to the subprincipal coefficient. Thus $\psi=\theta^{-m}\chi$ gives the determinant-one oper. The companion form uses the flag of jets, and in the local jet frame of $\chi$ all lower coefficients have at most a simple pole. Its indicial polynomial is
+$r(r-1)\cdots(r-N+2)(r-N+1-Nm)$. For $m$ a positive integer the meromorphic normalized solutions have exponents
+\[
+ -m,\ 1-m,\ldots, N-2-m,\ (N-1)(m+1).
+\]
+The indicial calculation supplies the exponents. Vanishing of logarithmic solutions at the resonant index is the apparency assertion. Appendix~\ref{app:apparency} gives the deformation proof of \cite{StandaloneECM}. It constructs an open set of these operators from meromorphic Wronskians at fixed elliptic modulus. In the theta gauge the last Frobenius compatibility is polynomial in the centered coefficients, so vanishing on that open set proves the assertion for the entire polynomial family. This is the step that permits a full flag of single-valued local solutions at the marked point.
+
+\subsection{Coalescing sites and the quadratic Hamiltonian}
+There is a representation-theoretic check on the integer coupling. Coalesce $Nm$ fundamental sites and take the symmetric Cartan component of the tensor product, with Dynkin reversal if the source is on the last node. The central-weight monomial in $\operatorname{Sym}^{Nm}\mathbb C^N$ is $v=(x_1\cdots x_N)^m$. In the polynomial representation $e_{ij}=x_i\partial_{x_j}$, one has $e_{ij}e_{ji}v=m(m+1)v$ for $i\ne j$. After subtraction of the diagonal collision term in the Knizhnik-Zamolodchikov-Bernard connection the quadratic Hamiltonian on this line has exactly the scalar elliptic CM coupling $m(m+1)$, up to the standard additive function of the modulus \cite{FVKZBCurve,StandaloneECM}. The individual site Hamiltonians have collision poles. Their regularization depends on the internal channel, which explains why the quadratic calculation by itself only fixes one fused operator.
+\subsection{The one-point system in general rank}
+In rank $N$ take the determinant-one companion connection of the
+normalized scalar equation above. Away from $0$ its fiber consists of
+jets $(\psi,\psi',\ldots,\psi^{(N-1)})$ at the specified point.
+The rank-$i$ oper subbundle is the kernel of the projection to the first
+$N-i$ jet coordinates. The superdiagonal of the companion matrix
+identifies the consecutive graded lines. On the split Bloch locus,
+ordering $N$ independent simultaneous period eigenlines gives a
+horizontal flag of solution jets. A choice of this flag is the Miura
+marking. The Wronskians of the first $i$ Bloch solutions are its
+minors. At $0$ the integer $m>0$ fixes the exponents computed above.
+In the sigma frame take $q_i$ of degree $im$, $q_0=1$, $q_N=\sigma^{Nm}$, $\sum\gamma_i=0$. Form
+\[
+ b_i=\gamma_i+\partial_x\log(q_i/q_{i-1})-m\zeta(x),\qquad
+ \mathcal D=(\partial_x-b_N)\cdots(\partial_x-b_1).
+\]
+With $s_{i,a}$ denoting the roots of $q_i$, the cancellation of
+poles has the following local form.
+
+\begin{proposition}\label{prop:ecm-one-point-apparency}
+Fix compatible sigma product frames for the $q_i$ and suppose their
+proper zeros are simple, disjoint from $0$ and pairwise distinct
+across colors.
+Write $C_{ij}$ for the Cartan matrix of type $A_{N-1}$. The scalar
+operator $\mathcal D$ has holomorphic coefficients at every proper
+root if and only if
+\[
+ 0=\gamma_{i+1}-\gamma_i+Nm\,\delta_{i,N-1}\zeta(s_{i,a})
+ -\sum_{(j,b)\ne(i,a)} C_{ij}\zeta(s_{i,a}-s_{j,b}).
+\]
+\end{proposition}
+\begin{proof}
+The $b_i$ sum to zero, so the subprincipal coefficient vanishes.
+At a simple root put $y=x-s_{i,a}$. The two adjacent factors have
+$b_i=1/y+c+O(y)$ and $b_{i+1}=-1/y+d+O(y)$. Their product has
+holomorphic subprincipal coefficient. The zero-order coefficient is
+$b_{i+1}b_i-b_i'=(d-c)/y+O(1)$.
+All other factors are regular there. For the converse the pole
+contributes $(d-c)/y$ to the coefficient of
+$\partial_x^{N-2}$. Thus it must vanish. Expanding the sigma products
+in $d-c$ gives the displayed equation, including the contribution of
+$q_N$ when $i=N-1$.
+\end{proof}
+Prescribing the two period multipliers requires the Abel sums and
+the corresponding choices of exponential characters as well. For
+$N=2$, the equation reduces to the Hermite system above after taking
+$\gamma_1=b$ and $\gamma_2=-b$. The fixed-position construction below
+starts with a spectral line and has a different degree for its
+interior minors.
+\subsection{The Baker-Akhiezer oper at fixed particle positions}
+\label{sec:ecm-fixed-ba-oper}
+Fix a source configuration with positions $t_i$ and momenta $h_i$,
+and prescribe new positions $z_i$ on $\mathcal E_\tau$. We seek the
+momenta $p_i$ at these positions for which the two particle matrices
+have the same spectral curve. We work at $\nu\ne0$ on the smooth
+spectral chart, with reduced, disjoint source and target divisors.
+In the holomorphic momentum convention the Kronecker function and
+the source Lax matrix are
+\[
+ \Phi(v,u)=\frac{\theta'(0)\theta(v+u)}{\theta(v)\theta(u)},\qquad
+ L_{ij}(u;t,h)=
+ \begin{cases}
+ h_i,& i=j,\\
+ \nu\Phi(t_i-t_j,u),&i\ne j.
+ \end{cases}
+\]
+We normalize the characteristic curve to obtain a cover of genus $N$,
+\[
+  \det\bigl(\lambda I-L(u;t,h)\bigr)=0,\qquad
+  \pi:C\longrightarrow\mathcal E_\tau,\quad P\longmapsto u .
+\]
+The oper lives on a second copy of $\mathcal E_\tau$, in the variable $x$
+of the Baker-Akhiezer section. The source particle point fixes the
+degree-$(N-1)$ spectral line $\mathcal M_0$ on $C$. Over a simple
+eigenvalue its fiber is the one-dimensional cokernel of
+$\lambda I-L(u;t,h)$. Write $B_x=\mathcal O_{\mathcal E_\tau}([x]-[0])$.
+In the chosen theta frame the source bundle splits, and the projection
+formula gives
+\[
+ \pi_*\mathcal M_0\simeq\bigoplus_{j=1}^N B_{-t_j},\qquad
+ H^0(C,\mathcal M_0\otimes\pi^*B_x)
+ \simeq\bigoplus_{j=1}^N H^0(\mathcal E_\tau,B_{x-t_j}).
+\]
+A degree-zero line on an elliptic curve has a nonzero section exactly
+when it is trivial. Thus a section appears precisely at a source
+position $x=t_j$.
+Let $P_+$ be the distinguished branch over $u=0$. Off the source
+divisor there is a unique section of
+$\mathcal M_0(P_+)\otimes\pi^*B_x$ with leading pole coefficient
+one at $P_+$. Denote it by $\chi(x,P)$ as in
+Section~\ref{sec:amsreader-evaluation}. The normalized wave and its
+exponential factor are
+\[
+ \psi_0(x,P)=e^{x\Gamma(P)}\chi(x,P),\qquad
+ \Gamma(P)=\frac{\lambda(P)}{\nu}+\zeta_A\bigl(\pi(P)\bigr),
+ \qquad \zeta_A=\frac{\theta'}{\theta}.
+\]
+Over $u=0$ the simple pole of $\zeta_A(u)$ cancels the pole of
+$\lambda(P)/\nu$ on every sheet except $P_+$, where $\Gamma(P)$
+has principal part $N/u$.
+
+Choose $N$ distinct regular points $P_a$ on $C$ over $u_a\ne0$,
+with compatible lifts of the $u_a$. Set
+\[
+ u_a=\pi(P_a),\qquad
+ \gamma_a=\Gamma(P_a),\qquad \psi_a(x)=\psi_0(x,P_a).
+\]
+In the period frames of the evaluation lemma,
+$e^{-\gamma_a x}\psi_a(x)$ has multipliers $1,e^{2\pi i u_a}$.
+The wave itself is therefore a meromorphic section of the flat line
+$F_a$ on the $x$-curve with multipliers
+\[
+ \psi_a(x+1)=e^{\gamma_a}\psi_a(x),\qquad
+ \psi_a(x+\tau)=e^{\tau\gamma_a+2\pi i u_a}\psi_a(x).
+\]
+
+\begin{definition}\label{def:ecm-fixed-ba-oper}
+Order the $P_a$ and form the rank-$N$ bundle
+$V=\bigoplus_{a=1}^N F_a$ with flat connection $\nabla=d$ in the
+constant-multiplier frames on the cover. The evaluated section
+$s=(\psi_1,\ldots,\psi_N)^{\mathsf t}$ determines the oper flag.
+Writing $V_0=0$ and taking the saturated spans in $V$, set
+\[
+ V_i=\operatorname{sat}_V
+   \langle s,\partial_xs,\ldots,\partial_x^{i-1}s\rangle,
+ \qquad 1\le i\le N.
+\]
+We work where the $N$ jets are generically independent, so $V_N=V$.
+The horizontal flag of the Miura oper is the ordered sequence of tail
+sums $\bigoplus_{a>i}F_a$, of rank $N-i$.
+\end{definition}
+
+Locally, saturation intersects the meromorphic span of the jets with
+the sheaf of holomorphic sections of $V$. At a source $t_j$, for
+example, one can start with $(x-t_j)s$ to clear the pole. The product
+rule gives the same meromorphic spans at every order. Differentiating
+the jets gives the successive maps of line bundles
+\[
+ \beta_i:V_i/V_{i-1}\longrightarrow
+              (V_{i+1}/V_i)\otimes\Omega^1_{\mathcal E_\tau}.
+\]
+Where the full Wronskian is regular and nonzero, each $\beta_i$ is
+an isomorphism. A simple zero of $\beta_i$ is a site of color $i$.
+
+The target positions now select the admissible divisors $\sum_aP_a$.
+With $\mathcal M=\mathcal M_0(NP_+-\sum_aP_a)$, the evaluation
+lemma gives
+\[
+ e^{-x\sum_a\gamma_a}
+ \operatorname{Wr}_x(\psi_1,\ldots,\psi_N)
+ \ \propto\ \frac{\tau_{\mathcal M}(x)}{\tau_0(x)},\qquad
+ \tau_0(x)=\prod_{j=1}^N\theta(x-t_j).
+\]
+Indeed, at a regular $x$ the exponential-stripped jets are a basis
+of sections of $\mathcal M_0(NP_+)\otimes\pi^*B_x$ with successive
+pole orders $1,\ldots,N$ at $P_+$. Their evaluation determinant
+vanishes when a nonzero section vanishes at every $P_a$, equivalently
+when $H^0(C,\mathcal M\otimes\pi^*B_x)\ne0$. This is the zero
+condition defining the determinant theta section $\tau_{\mathcal M}$.
+For our prescribed target it reads
+\[
+ \operatorname{div}(\tau_{\mathcal M})=\sum_{j=1}^N[z_j],
+ \qquad
+ \sum_{a=1}^N u_a=\sum_{j=1}^N(z_j-t_j)\quad\text{in }\mathcal E_\tau .
+\]
+The second equality follows from the period multiplier of the first.
+On the nonspecial Abel chart, a given target spectral line
+$\mathcal M$ determines the unordered divisor uniquely as the zeros
+of the unique section up to scale of
+$\mathcal M_0(NP_+)\otimes\mathcal M^{-1}$. An ordering of those
+zeros selects the horizontal flag. Several target spectral lines may
+have the same prescribed positions. The top Wronskian acquires only
+the sign of a reordering, while a proper minor records which points
+come first. Thus the Bloch multipliers are outputs of the marking
+and can vary among solutions with the same prescribed positions.
+\begin{proposition}\label{prop:ecm-graded-sites}
+Suppose the source and target divisors are reduced and disjoint and
+the retained evaluation vector has nonzero residue at each source.
+The saturated oper has a simple site of color $1$ at each $t_j$ and
+of color $N-1$ at each $z_j$. In rank two their multiplicities belong
+to the same color.
+\end{proposition}
+\begin{proof}
+At $t_j$ put $y=x-t_j$. The left eigenvector equation for
+$L(u;t,h)$ fixes the constant term of every wave with a given
+residue, as computed in Section~\ref{sec:ecm-differential-reconstruction}. For the evaluation
+vector this gives
+\begin{equation}\label{eq:ecm-source-jet}
+ \left.\partial_x(ys)\right|_{x=t_j}
+     =\frac{h_j}{\nu}\left.(ys)\right|_{x=t_j}.
+\end{equation}
+Thus the derivative of the holomorphic generator is still in $V_1$
+at $t_j$, so $\beta_1$ vanishes there. The top Wronskian of $ys$ is
+$y^N$ times that of $s$ and has order $N-1$. In a local frame
+adapted to the saturated flag, the coefficient of the $(k+1)$st
+graded line in the $k$th jet is $\beta_1\cdots\beta_k$ up to a
+unit. Taking the determinant gives
+\[
+ N-1=\sum_{i=1}^{N-1}(N-i)\operatorname{ord}_{t_j}\beta_i .
+\]
+The contribution of $\beta_1$ exhausts the order at the source.
+At a simple target the top determinant has order one. Its generator
+cannot have a common zero there, since that would contribute at
+least $N$. Only $\beta_{N-1}$ can account for this order.
+\end{proof}
+In rank two the cyclic line is $\mathcal O(-[t_1]-[t_2])$. Its first
+projection vanishes where $V_1$ meets the horizontal line $F_2$.
+After clearing the source poles this projection has two zeros, counted
+with multiplicity. These are the two Bethe roots. The sole graded
+map $\beta_1$ has four zeros, the sites $t_1,t_2,z_1,z_2$. To see how
+all four enter the same equation, write the two cleared projections as
+\[
+ q_1(x)=\tau_0(x)e^{-\gamma_1x}\psi_1(x),\qquad
+ q_1^-(x)=\tau_0(x)e^{-\gamma_2x}\psi_2(x).
+\]
+The determinant for the two waves then reads
+\[
+ \operatorname{Wr}_x\!\left(q_1,e^{(\gamma_2-\gamma_1)x}q_1^-\right)
+ \ \propto\ e^{(\gamma_2-\gamma_1)x}
+       \prod_{j=1}^2\theta(x-t_j)\theta(x-z_j).
+\]
+This is the elliptic Wronskian of Thompson and Varchenko for four
+fundamental sites, with $2\pi i\mu=\gamma_1-\gamma_2$ and
+$\mu\notin\mathbb Z$ in their nonresonant construction
+\cite[Eq.~(5.4), Lemma~9.3]{TV}. Here the marked spectral points
+determine $\mu$, and the fixed momenta $h_j$ prescribe the source
+expansions of the waves. The same construction gives the nested
+relations \eqref{eq:ecm-ba-qq} and \eqref{eq:ecm-ba-bethe} below.
+
+In higher rank the two end-node site factors are
+$\prod_j\theta(x-t_j)$ and $\prod_j\theta(x-z_j)$. Each cleared
+proper principal minor has degree $N$ by the evaluation lemma.
+In the elliptic Gaudin equations these are the weights of $N$ vector
+sites at $t_j$ and $N$ dual vector sites at $z_j$. Their sum is
+$N(\omega_1+\omega_{N-1})=N\sum_{i=1}^{N-1}\alpha_i$, which
+accounts for $N$ roots of each simple color in the zero-weight sector.
+The dynamical Gaudin eigenfunctions take values in the zero-weight
+space of this tensor product \cite{FVKZBCurve}. Already for $N=2$
+that space has dimension six. The two color assignments in the
+permutation model require a further identification at the level
+of states.
+For simple roots, disjoint adjacent divisors, compatible automorphies
+and nontrivial relative Bloch characters, Section~\ref{sec:ecm-differential-reconstruction}
+reconstructs the adjacent minors by integrating a differential with
+zero residues.
+
+On the split chart the same argument with the target divisor gives
+$\pi_*\mathcal M\simeq\bigoplus_{j=1}^N B_{-z_j}$. In this splitting,
+multiplication by $\lambda$ pushes forward to the target matrix
+$L(u;z,p)$. It acts on the same
+spectral cover, hence
+\[
+ \det\bigl(\lambda I-L(u;z,p)\bigr)
+       =\det\bigl(\lambda I-L(u;t,h)\bigr)
+       \qquad\text{for all regular }u.
+\]
+The momenta $p_i$ can also be read as joint eigenvalues on the
+permutation sector. Write $\pi(i)$ for the color at site $i$. Each
+color occurs once, and the elliptic parameters $t_a$ and diagonal
+weights $h_a$ belong to the colors. The color-exchange Hamiltonian
+at site $i$ acts by
+\begin{equation}
+ (B_i v)_\pi=h_{\pi(i)}v_\pi+
+ \nu\sum_{j\ne i}\Phi(z_i-z_j,t_{\pi(i)}-t_{\pi(j)})
+                    v_{\pi\circ(ij)} .
+ \label{eq:ecm-color-exchange}
+\end{equation}
+The assignment $\pi\circ(ij)$ interchanges the colors at $i$ and $j$.
+All positions $z_a$ stay fixed. These commuting matrices are the
+first-order terms of the normalized inverse Felder transports along
+$3\to6$ (Section~\ref{sec:diamond-transport-limit}).
+The elliptic Dunkl substitution identity gives the same characteristic
+polynomial for every joint tuple $p$. Generic simplicity gives $N!$
+tuples, exhausting the fiber since the leading homogeneous parts of the
+level equations are the elementary symmetric polynomials in $p$.
+For $N=2$ take the assignments $(1,2),(2,1)$ in this order and put
+$t=t_1-t_2$, $z=z_1-z_2$. Then
+\[
+ B_1=\begin{pmatrix}h_1&\nu\Phi(z,t)\\
+                     \nu\Phi(z,-t)&h_2\end{pmatrix}.
+\]
+The off-diagonal entries exchange the two colors. With $h_2=-h_1$
+the two eigenvalues $p$ satisfy
+\[
+ p^2=h_1^2+\nu^2[\wp(z)-\wp(t)] .
+\]
+It follows from the product of the two exchange entries of $B_1$.
+Thus on the generic chart each joint eigenline supplies a point on the
+particle fiber and, after ordering its Abel divisor, a marked oper.
+
+The connection to oval~4 can be stated in a common theta frame.
+Translate the centered degree-$N$ Wronskian to the standard frame and
+expand it in the $N$ sections $\theta_{k/N}(Nx\mid N\tau)$. Its
+projective coefficient vector $[\Theta_0:\cdots:\Theta_{N-1}]$
+is fixed by its zero divisor. In Marshakov's frame \cite{Mar} this identifies
+the dual Hamiltonians $\Theta_k/\Theta_0$ where $\Theta_0\ne0$.
+The auxiliary curve at oval~6 fixes the action periods
+$\oint\lambda\,du$ in a local choice of cycles. Its exchange eigenlines
+therefore describe the fixed-action slice on the common chart.
+Whether this slice admits a Gaudin description at a single fixed
+A-multiplier remains a separate question.
+
+
+\subsubsection{Recovering a Kronecker permutation eigenline}
+\label{sec:ecm-marked-eigenlines}
+For the converse, fix the source $(t,h)$, target positions $z$, modulus
+and coupling. Given a solution of the elliptic Gaudin root equations
+\eqref{eq:ecm-ba-bethe}, one would like to construct a simultaneous
+eigenvector of the $B_i$ in \eqref{eq:ecm-color-exchange}. In rank two
+a reduction of the four-site dynamical Gaudin problem must select the
+two permutation eigenlines from states depending on a Cartan variable
+and valued in the six-dimensional zero-weight space \cite{FVKZBCurve,TV}.
+It must recover the individual site eigenvalues for each line.
+There is also a test at the level of the normalized waves. At every
+source $t_j$ the constant coefficient must equal $h_j/\nu$ times the
+residue by \eqref{eq:ecm-source-jet}. Vanishing of the residues at the
+Bethe roots alone does not specify these source coefficients.
+
+In general rank the vector and dual vector sites above give a candidate
+Gaudin problem with the required root counts. One still needs to
+construct all $N!$ permutation eigenlines from admissible roots,
+account for the ordering of their Abel divisors, and match their marked
+Wronskians. A complementary problem is to construct operators on the
+permutation space by a trace over an auxiliary representation, with the
+partial theta minors as their eigenvalues.
+The Felder permutation eigenlines of Section~\ref{sec:ers-marked-eigenlines}
+must specialize to the Kronecker eigenlines in a way that respects the
+small-step limit of each site operator in Section~\ref{sec:diamond-transport-limit}.
+
+\subsection{Differential reconstruction from the principal minors}
+\label{sec:ecm-differential-reconstruction}
+Write $\tau_0(x)=\prod_j\theta(x-t_j)$. Assume $\nu\ne0$, nonvanishing source residue rows, and simple proper roots disjoint from all neighboring and source divisors. Write $q_0=q_N=1$. Use product theta frames, since an extra exponential changes the logarithmic derivative by a constant. In the period frames of the evaluation construction the interior functions are
+\[
+ q_i=\tau_0(x)e^{-x\sum_{a\le i}\gamma_a}\operatorname{Wr}(\psi_1,\ldots,\psi_i),
+ \qquad
+ \sum_{b=1}^{N}s_{i,b}=\sum_jt_j+\sum_{a\le i}u_a\quad\text{in }\mathcal{E}_\tau .
+\]
+Although differentiating the columns raises their individual pole orders, the exterior jet determinant has only the common pole divisor cleared by $\tau_0$. Indeed near a simple source each column has a simple pole, and in a Laurent-adapted basis of the column space the orders can be taken at least $-1,0,1,\ldots,i-2$. A simple pole of the Wronskian alone would not follow from this bound. The evaluation functions in this construction have a common apparent-source jet constraint: at a source the expansion of a pole-free linear combination starts at order at least one. In the chosen frame the source row relates the constant coefficient to the pole coefficient by the same scalar for all columns. This improves the orders to $-1,1,2,\ldots,i-1$, and subtracting the derivative orders $0,1,\ldots,i-1$ gives $-1$. One can see the constraint directly from the left eigenvector equation in the next paragraph. The automorphies now give degree $N$ for every cleared interior minor.
+
+Form the Wronskian with ordered columns $P_1,\ldots,P_{i-1},P_{i+1}$.
+Clearing it by $\tau_0$ and stripping the exponential for these columns
+gives the adjacent minor $q_i^-$.
+Put $\Delta_i=\gamma_{i+1}-\gamma_i$ and let $a_{ij}$ be the Cartan
+matrix of $A_{N-1}$. Denote the two source and target products by
+$\tau_0$ and $\tau_z$, and put
+$\Lambda_i=\tau_0^{\delta_{i1}}\tau_z^{\delta_{i,N-1}}$.
+
+\begin{proposition}\label{prop:ecm-marked-qq}
+On the separated chart above, with compatible theta frames and the
+constant in the top determinant absorbed into $\tau_z$, the adjacent
+minor identity and the Bethe equations are
+\begin{align}
+ q_i(q_i^-)' -q_i'q_i^-+\Delta_i q_i q_i^- &=\Lambda_iq_{i-1}q_{i+1},\label{eq:ecm-ba-qq}\\
+ 0&=\Delta_i+(\log\Lambda_i)'(s_{i,b})
+  -\sum_{(j,c)\ne(i,b)}a_{ij}\zeta_A(s_{i,b}-s_{j,c}).\label{eq:ecm-ba-bethe}
+\end{align}
+For a nontrivial relative character, the root equations with the given
+automorphies reconstruct each adjacent minor from these principal minors.
+\end{proposition}
+\begin{proof}
+For the unstripped determinants the Wronskian of the two adjacent
+$i$-minors is the product of the common $(i-1)$-minor and the
+$(i+1)$-minor, by the Jacobi determinant identity. Restoring the
+exponentials gives $\Delta_i$. Clearing the common pole cancels the
+interior powers of $\tau_0$ and leaves precisely the end factors.
+Dividing \eqref{eq:ecm-ba-qq} by $q_i^2$ and using an integrating
+factor gives the meromorphic differential
+$e^{\Delta_i x}\Lambda_i q_{i-1}q_{i+1}\,dx/q_i^2$.
+At a simple root its residue vanishes exactly when
+\eqref{eq:ecm-ba-bethe} holds.
+After integration, translating by each period gives an affine transformation of a primitive. The commuting translations have one common fixed origin if at least one multiplicative character differs from one. With this choice, multiplying the primitive by $e^{-\Delta_i x}$ recovers the meromorphic quotient $q_i^-/q_i$, and multiplying by $q_i$ recovers the holomorphic adjacent minor.
+\end{proof}
+This reconstruction is conditional on the spectral curve and its marked
+$P_a$. The residue equations reconstruct one adjacent minor at a time.
+
+For two sites, let $h_2=-h_1$, $t=t_1-t_2$ and choose a regular point $(u,\lambda)$ of
+\[
+ \lambda^2=h_1^2+\nu^2(\wp(u)-\wp(t)).
+\]
+One left eigenvector is $v=(\nu\Phi(-t,u),\lambda-h_1)$ wherever this pair is nonzero. With $\gamma=\lambda/\nu+\zeta_A(u)$, a wave in a local frame is
+$\psi(x)=e^{\gamma x}\sum_j v_j\Phi(t_j-x,u)$.
+In its Laurent expansion at $x=t_i$ the residue is $-e^{\gamma t_i}v_i$. The constant is $e^{\gamma t_i}[(\zeta_A(u)-\gamma)v_i+\sum_{j\ne i}v_j\Phi(t_j-t_i,u)]$. The left eigenvector equation makes the ratio of constant to residue $h_i/\nu$, independent of the spectral point. This verification works with $N$ summands. Two such waves give the scalar equation
+\[
+ \mathcal D f=\frac{\operatorname{Wr}(\psi_1,\psi_2,f)}
+                       {\operatorname{Wr}(\psi_1,\psi_2)}=0.
+\]
+This monic scalar equation has $\partial_x$ coefficient $-(\log\operatorname{Wr})'$. Multiplying each solution by $\operatorname{Wr}^{-1/2}$ gives a local determinant-one lift; at a simple zero or pole its central character is $-1$. In rank $N$ the multiplier is $\operatorname{Wr}^{-1/N}$ with a chosen local root. Taking one minor instead of two singles out the ordered horizontal line. Taking the determinant of multiplication on the pushforward recovers the particle curve and both signs of $p$ at a target $z$.
+\subsection{From the Felder to the Kronecker permutation model}
+\label{sec:diamond-transport-limit}
+The degeneration $3\to6$ preserves the permutation state space. The normalized observables of the Felder permutation model yield the Hamiltonians of the Kronecker permutation model to first order in the step. Take distinct site positions $z_i$ and distinct color positions $t_a$ on the elliptic curve in fixed lifts, away from all the poles below. Fix $h_a$ and $\nu$, set $\eta=\nu\epsilon$, and use $-t_a$ for the \emph{auxiliary eRS positions}. On the permutation sector at oval~3 let $Y_i^{\rm op}(\epsilon)$ be the ordered inverse transport of Section~\ref{sec:diamond-ers}, with diagonal inverse twist
+\[
+ (K^{-1})_{aa}
+ =\exp\!\left(\epsilon\Big[h_a+
+    \nu\sum_{b\ne a}\zeta_A(t_a-t_b)\Big]\right),
+ \qquad \zeta_A=\theta'/\theta .
+\]
+The site-normalized operator is
+\[
+ \widetilde Y_i(\epsilon)=
+ \exp\!\left(\epsilon\nu\sum_{j\ne i}\zeta_A(z_i-z_j)\right)
+ Y_i^{\rm op}(\epsilon).
+\]
+Then for any finite $N$ on this sector,
+\[
+ \widetilde Y_i(\epsilon)=I+\epsilon B_i+O(\epsilon^2),\qquad
+ (B_i f)_\pi=h_{\pi(i)} f_\pi+
+ \nu\sum_{j\ne i}\Phi(z_i-z_j,t_{\pi(i)}-t_{\pi(j)})
+                     f_{\pi\circ(ij)} .
+\]
+Here $\pi$ labels the colors at the sites and
+$\Phi(v,d)=\theta'(0)\theta(v+d)/(\theta(v)\theta(d))$.
+To verify the formula take $d=t_{\pi(i)}-t_{\pi(j)}$, $v=z_i-z_j$.
+The diagonal entry of the inverse crossing is
+$\Phi(-d,\eta)/\Phi(v,\eta)$, whose expansion begins with
+$1-\eta[\zeta_A(d)+\zeta_A(v)]$.
+Its exchange entry is $-\Phi(-d,-v)/\Phi(v,\eta)
+=\eta\Phi(v,d)+O(\eta^2)$.
+Both identities follow from $\Phi(u,\eta)=\eta^{-1}+\zeta_A(u)+O(\eta)$
+and the oddness of $\theta$. To first order the contributions from the factors in the ordered product add. Each remaining color occurs once. The color sum cancels against the inverse twist and the site sum against the external scalar. This gives precisely the Kronecker permutation Hamiltonian $B_i$ in \eqref{eq:ecm-color-exchange}.
+
+At $\epsilon=0$ all the normalized transports equal the identity. A simple eigenline of a generic linear combination of the $B_i$ can nevertheless be recovered as a limit. Indeed the commuting matrices
+$(\widetilde Y_i(\epsilon)-I)/\epsilon$ extend holomorphically to zero. If a combination $\sum_i c_i B_i$ has simple spectrum, its rank-one spectral projectors continue holomorphically from zero by a small-contour resolvent integral. The deformed matrices preserve those lines, and their eigenvalues have the displayed first-order limit. This gives a local comparison at a simple joint spectrum. The formula concerns the finite site transports. Identifying normalized Baxter operators and their eigenvalues through the same limit still requires an auxiliary-space construction.
+
+The hypotheses for recovery of an oper at oval~3 are stronger than a tuple of root equations. The Baker-Akhiezer evaluation points $P_a$ must lie on the fixed normalized spectral curve, with compatible characteristics for the partial minors. On the flag chart the first $j$ evaluation rows must have rank $j$ for $j<N$ wherever the regular flag is required, after removing the prescribed common factors. The top Wronskian may vanish at the prescribed sites there. Local cancellation at a simple root determines neither the global characteristics nor the proper-row condition at every point.
+
+
+\subsection{The nodal limit to oval 8 and the ordinary elliptic face}
+\label{sec:limit-6-8}
+Use $Q=e^{2\pi i\tau}$ and $\epsilon$ as independent parameters. Divide the odd theta function by its common leading constant, so that $\theta_0(x)=\sin\pi x$. On a compact set of lifts away from theta denominators, $\theta_Q$, $\zeta_Q=\theta_Q'/\theta_Q$ and the regularized crossing factors are holomorphic in $Q$ at zero. The coupling is $\eta=\nu\epsilon$. In the matrix normalization of oval 3 put
+\[
+ Y_j=\exp\bigl(\epsilon[p_j-\nu\sum_{k\ne j}\zeta_Q(z_j-z_k)]\bigr).
+\]
+Then $A_jY_j=1+\epsilon p_j+O(\epsilon^2)$. Spectral reflection is essential to the following formula:
+\[
+ L^R_Q(-u)=I+\epsilon\{L^C_Q(u)^{\mathsf T}+\nu\zeta_Q(u)I\}
+             +O(\epsilon^2).
+\]
+For $i\ne j$, use $-\Phi(v,-u)=\Phi(-v,u)$. The diagonal theta quotient is $\theta_Q(-u-\eta)/\theta_Q(-u)=1+\eta\zeta_Q(u)+O(\eta^2)$. In particular the polynomial
+\[
+ \epsilon^{-N}\det\left((1+\epsilon[a+\nu\zeta_Q(u)])I-L^R_Q(-u)\right)
+\]
+extends holomorphically to the two-parameter origin with value $\det(aI-L^C_0(u))$. Indeed before taking the determinant every entry is divisible by $\epsilon$. This proves commutation of the two limits for every coefficient and for the correspondingly normalized principal minors. It allows $p_j$ to vary holomorphically on a simple joint spectral branch. On the auxiliary side one uses positions $-t$ and the inverse twist of Section~\ref{sec:diamond-transport-limit}, giving $A_j(-t)(K^{-1})_{jj}=1+\epsilon h_j+O(\epsilon^2)$. At fixed $u$, replacing every $t_i$ by $-t_i$ transposes the off-diagonal eCM kernel and preserves its determinant. The comparison of marked Baker-Akhiezer columns uses the simultaneous reflections of spectral coordinate, evaluation argument and both site tuples in Section~\ref{sec:limit-3-5}.
+
+\subsubsection{The two nodal pencils}
+Introduce $U=e^{2\pi i u}$, $t=e^{2\pi i\eta}$. At $Q=0$ the coefficient multiplier $\sin\pi(u-k\eta)/\sin\pi u$ is $e^{i\pi k\eta}(1-Ut^{-k})/(1-U)$. If $P(a)$ is the characteristic polynomial at $U=0$, the entire nodal pencil becomes
+\[
+ \det(aI-L^R_0(u))=\frac{P(a)-Ut^{-N}P(ta)}{1-U}.
+\]
+A representative of the endpoint matrix has entries
+$-\sin(\pi\eta)[\cot\pi(z_i-z_j-\eta)-i] A_jY_j$, where the $A_j$ are now trigonometric. This follows from $\Phi_0(v,u)=\pi(\cot\pi v+\cot\pi u)$ and $\cot\pi u\to-i$ at $U=0$. Thus all the nodal spectral coefficients are encoded in one fixed trigonometric RS matrix.
+
+For the additive limit set $X_i=e^{2\pi iz_i}$ and $C_{ii}=p_i$,
+$C_{ij}=2\pi i\nu/(X_i/X_j-1)$ for $i\ne j$. Put $s=2\pi i\nu U/(U-1)$ and $D=\operatorname{diag}(X_i)$.
+Let $J_N$ be the $N\times N$ matrix with every entry equal to one, and let $I_N$ be the identity matrix. Then
+\[
+ L^C_0(u)+sI_N=C+sJ_N,\qquad
+ C+2\pi i\nu J_N=DCD^{-1}+2\pi i\nu I_N .
+\]
+\begin{proposition}
+For pairwise distinct multiplicative positions $X_i$ and $U\ne1$,
+let $Y(a)=\det(aI_N-C)$. The nodal elliptic Calogero-Moser pencil is
+\[
+ \det(aI_N-L^C_0(u)-sI_N)=\frac{Y(a)-U Y(a-2\pi i\nu)}{1-U}.
+\]
+\end{proposition}
+\begin{proof}
+Since $J_N$ has rank one, $\det(aI_N-C-sJ_N)$ is
+affine in $s$. At $s=0$ it equals $Y(a)$ and at $s=2\pi i\nu$ it
+equals $Y(a-2\pi i\nu)$ by the diagonal conjugation above.
+Interpolation gives the formula. The zero-coupling case follows by
+continuity.
+\end{proof}
+In rank two the polynomial is
+$Y(a)=(a-p_1)(a-p_2)-C_{12}C_{21}$. The two interpolation identities
+retain the spectral parameter at the nodal limit.
+
+\subsubsection{Identifying the two endpoint matrices with the canonical Zoo}
+Let $w_i=\prod_{j\ne i}(X_i-X_j)$ and $W=\operatorname{diag}(w_i)$. In oval~5 put $q=t^{-1}$, $\xi_i=X_i$ and $p_i^{(5)}=t^{1-N/2}Y_i$, using the chosen additive lift of $\eta$. The interpolation matrix $L_5$ of Section~\ref{sec:oval5} satisfies
+\[
+ L^R_0\big|_{U=0}=W L_5^{\mathsf T}W^{-1}.
+\]
+Indeed expanding $\cot\pi(v)-i=2i/(e^{2\pi i v}-1)$ and the sine product $A_j$ gives the $(i,j)$ entry $t^{1-N/2}Y_j\prod_{k\ne i}(tX_j-X_k)/w_j$. This equals $w_i (L_5)_{ji}/w_j$ by cardinal interpolation. The characteristic polynomial of the source fixes the lower site polynomial on this slice.
+
+For the CM endpoint set $c=2\pi i\nu$, $\xi_i=X_i$, and $p_i^{(8)}=p_i+c X_i\sum_{j\ne i}(X_i-X_j)^{-1}$. Then
+\[
+ C=(W^{-1}L_8W)^{\mathsf T},\qquad
+ L_8=\operatorname{diag}(p_i^{(8)})-c\operatorname{diag}(X_i)D(X).
+\]
+Comparing the off-diagonal entries uses $D(X)_{ji}=w_j/[(X_j-X_i)w_i]$; the diagonal shift is precisely the derivative of the cardinal polynomial at its own node. The two formulas supply explicit changes of momentum and matrix gauge for the edges $3\to5$ and $6\to8$.
+
+\subsubsection{Specialization of the transport eigenlines}
+On the $N!$-dimensional one-of-each-color sector put $A_i(Q,\epsilon)=(\widetilde Y_i(Q,\epsilon)-I)/\epsilon$, using the same reflected auxiliary positions and site gauge. The common pole of $\Phi(v,\eta)$ at $\eta=0$ cancels in each crossing; the crosses approach identity and the quotient defining $A_i$ is holomorphic jointly on a small bidisc. The $A_i$ commute there by continuation from the generic elliptic model. At $\epsilon=0$ they are precisely the exchange operators $B_i(Q)$. At $Q=0$ their entries use $\Phi_0$. Choose $c_i$ so that $A=\sum c_iB_i(0)$ has simple spectrum. Such choices and source tuples exist: scale distinct $h_a$ by a common large parameter and choose $c_i$ to separate all permuted diagonal tuples. For a contour enclosing one eigenvalue only, its spectral projector is
+\[
+ \frac1{2\pi i}\oint (wI-\sum c_iA_i(Q,\epsilon))^{-1}\,dw .
+\]
+It has rank one, is holomorphic after shrinking the bidisc, and commutes with all the $A_i$. Its restriction to either coordinate axis therefore limits to the same line at the origin. This proves the square for the finite transport eigenlines at regular simple spectrum. It leaves a precise representation-theoretic question at the edge: which auxiliary-space XXX or XXZ Baxter operator, with which prescribed boundary, acts on these same lines?
+
+\subsubsection{The nodal one-point spectral equation}
+For the ordered Fourier spectral equation of this oval, only
+$l=0,-1$ contribute to the constant term in $\mathfrak q$.
+At fixed mass parameter $n$ these two terms give
+\[
+ \mathcal Y(w-\hbar n)\Psi(w)-\mathcal Y(w)\Psi(w+\hbar)=0 .
+\]
+This operator uses two consecutive shifts. A generic XXX Baxter operator uses three consecutive shifts. Conjugation by a nowhere-vanishing scalar multiplies each shift coefficient by a nonzero ratio and a common translation shifts all indices by the same integer. The widths therefore cannot agree by these operations. Constructing an integral transform, taking a different scaled limit, or specifying a degenerate boundary at which one extreme coefficient vanishes would give a different comparison. The fixed-coupling obstruction is compatible with the two-parameter result for the finite exchange sector \cite{GN,Limit}.
+
+
+\subsection{The quantum elliptic Calogero-Moser spectrum}
+\label{sec:quantum-6}
+Let $z_1,\ldots,z_N$ be additive particle coordinates,
+$D_i=\hbar\partial_{z_i}$, and let $\wp$ have periods $1,\tau$.
+Write $G=g(g-\hbar)$ for the quantum coupling. In Schr\"odinger
+normalization the energy operator is
+\begin{equation}
+ \mathsf H=-\tfrac12\sum_iD_i^2+
+      G\sum_{i<j}\wp(z_i-z_j\mid\tau).
+ \label{eq:quantum-ecm-H}
+\end{equation}
+For type $A$ all higher integrals have a formula in the same coordinates.
+For $S\subset\{1,\ldots,N\}$ let $M$ run through the matchings of $S$,
+including the empty matching. Write $V(M)$ for the union of its pairs. Set
+\begin{equation}
+ \mathsf I_r=\sum_{|S|=r}\ \sum_{M}
+   \prod_{\{i,j\}\in M}G\wp(z_i-z_j)
+   \prod_{k\in S\setminus V(M)}D_k .
+ \label{eq:quantum-ecm-family}
+\end{equation}
+Derivatives in a summand act only in coordinates disjoint from its
+potential factors. The principal symbols are the elementary symmetric
+polynomials in the cotangent variables (with $D_i$ as momenta);
+the operators commute by the type-$A$ elliptic integrability theorem
+\cite[\S3]{QEllOshima}. In particular $\mathsf I_1=\sum D_i$,
+$\mathsf I_2=\sum_{i<j}(D_iD_j+G\wp(z_i-z_j))$ and
+$\mathsf H=\mathsf I_2-\mathsf I_1^2/2$. If
+$\mathsf I_r\Psi=c_r\Psi$, the energy in
+\eqref{eq:quantum-ecm-H} is $c_2-c_1^2/2$. Prescribing a permutation
+symmetry, collision exponent and period characters selects a class of
+local Bloch solutions over the complex parameter space.
+
+\subsubsection{The Jack deformation at fixed elliptic parameter}
+Set $p=e^{2\pi i\tau}$, $k=g/\hbar$ and $X_i=e^{2\pi i z_i}$.
+Choose a local branch of the collision factor
+$J_0(z)=\prod_{i<j}\sin^k(\pi(z_i-z_j))$ and put
+$\rho_i=k(N+1-2i)/2$. Starting with a dominant integral weight
+$\lambda$ in the symmetric Laurent sector, seek an eigenpair
+\[
+ \Psi_\lambda=J_0\left(P_\lambda^{(1/k)}(X)+
+                  \sum_{j\ge1}p^jF_{\lambda,j}(X)\right),\qquad
+ E_\lambda(p)=E_\lambda(0)+\sum_{j\ge1}p^j\varepsilon_{\lambda,j}.
+\]
+The leading polynomial is the monic Jack polynomial. In the
+normalization of \eqref{eq:quantum-ecm-H} the leading energy is
+\[
+ E_\lambda(0)=2\pi^2\hbar^2\sum_i(\lambda_i+\rho_i)^2
+              -\frac{\pi^2}{3}g(g-\hbar)\binom N2 .
+\]
+Indeed, $\wp(z\mid\tau)=\pi^2\csc^2(\pi z)-\pi^2/3+O(p)$.
+After removing the constant for each pair, conjugation by $J_0$
+gives the trigonometric Jack operator. At each positive order the
+Fourier coefficient of the remaining potential has finite Laurent
+support in the ratios $X_i/X_j$. Multiplying by the lower-order
+waves therefore gives finite linear equations in the Jack basis.
+On an isolated nonresonant branch these determine the energy and,
+after scalar normalization, the wave \cite{QEllLang}. When the
+energy is degenerate one must diagonalize on its eigenspace,
+using the joint integrals \eqref{eq:quantum-ecm-family} when they
+separate the branches.
+
+\subsubsection{The relative Hamiltonian and the Lam\'e spectral curve}
+One can see the quantum correction $g(g-\hbar)$ already in the
+two-particle difference equation. In odd-theta gauge take the
+zero-center-of-mass operator
+\[
+ (L_\delta f)(z)=
+ \frac{\vartheta(z+\beta\delta)}{\vartheta(z)}f(z+\delta)
+ +\frac{\vartheta(z-\beta\delta)}{\vartheta(z)}f(z-\delta),
+ \qquad \beta=g/\hbar .
+\]
+This is the rank-two eRS operator with
+$q_s=e^{2\pi i\delta}$ and $t=e^{2\pi i\beta\delta}$ after removing the
+common scalar $t^{1/2}$ in \eqref{eq:quantum-ers-family}. Thus on
+functions of $z=z_1-z_2$ we use $L_\delta=t^{-1/2}\mathsf D_1$,
+with $\vartheta=\theta_1(\,\cdot\,\mid\tau)$. Write
+$B=(\log\vartheta)'$. Expanding both shifts, the first derivative in
+the coefficient of $\delta^2$ is $2\beta B\partial_z$. Conjugation by
+$\vartheta^\beta$ removes it, giving locally away from collisions
+\[
+ \vartheta^\beta L_\delta\vartheta^{-\beta}
+   =2+\delta^2\bigl[\partial_z^2+\beta(\beta-1)B'(z)\bigr]
+         +O(\delta^4).
+\]
+Put $\eta_1(\tau)=\zeta(1/2)$ in the lattice with periods $1,\tau$.
+Since $B'=-\wp-2\eta_1$, the rescaled operator has the limit
+\[
+ -\hbar^2\lim_{\delta\to0}
+   \frac{\vartheta^\beta L_\delta\vartheta^{-\beta}-2}{\delta^2}
+   =\mathsf H_{\rm rel}+2g(g-\hbar)\eta_1(\tau),\qquad
+ \mathsf H_{\rm rel}=-\hbar^2\partial_z^2+g(g-\hbar)\wp(z\mid\tau).
+\]
+Consequently one subtracts $2g(g-\hbar)\eta_1(\tau)$ from the
+rescaled centered energy to recover the relative energy in
+\eqref{eq:quantum-ecm-H}.
+
+For $N=2$, set $R=(z_1+z_2)/2$ and $z=z_1-z_2$. Removing the factor
+$e^{iKR/\hbar}$ subtracts $K^2/4$ from the total energy. For
+$g=(m+1)\hbar$ the reduced equation divided by $\hbar^2$ is the
+one-point Lam\'e oper of this section. The case $m=1$ makes the period
+data and the stationary energy explicit. For $a\notin\mathbb Z+\tau\mathbb Z$,
+put
+\[
+ f_a(z)=\frac{\sigma(z-a)}{\sigma(z)}e^{z\zeta(a)},\qquad
+ \mathsf H_{\mathrm{rel}} f_a=-\hbar^2\wp(a)f_a .
+\]
+Indeed $f_a'/f_a=\zeta(z-a)-\zeta(z)+\zeta(a)$. The Weierstrass addition
+formula gives $f_a''/f_a=2\wp(z)+\wp(a)$. For $w=1,\tau$, let
+$\eta_w=\zeta(z+w)-\zeta(z)$. Then
+$f_a(z+w)/f_a(z)=\exp(w\zeta(a)-a\eta_w)$.
+Thus the choice of $a$ determines both Bloch characters and the energy.
+In the integer-coupling calculation of \cite{StandaloneECM} the cancellation
+of apparent poles generalizes this computation to higher-degree Hermite
+divisors. For higher particle rank the scalar quantum spectral curve in a
+single spectral coordinate and the joint eigenvalue system
+\eqref{eq:quantum-ecm-family} in $N$ coordinates play different roles
+\cite{GN,StandaloneECM}.
+
+More generally, at $g=(m+1)\hbar$, $m\in\mathbb Z_{\ge0}$,
+set $E=E_{\rm rel}/\hbar^2$. At generic elliptic modulus the
+Lam\'e spectral curve has an affine model $Y^2=Q_{2m+1}(E)$ with
+$Q_{2m+1}$ a polynomial of degree $2m+1$, up to scaling of $Y$.
+At its finite branch energies there are Lam\'e polynomial solutions
+on the algebraic cover of the $\wp(z)$-line, including the required
+half-period factors \cite{MaierLame}. For $m=1$, $E=-\wp(a)$ and
+$Y=\wp'(a)$ give
+\[
+ Y^2=4(-E)^3-g_2(-E)-g_3 .
+\]
+At a nonzero half-period $\omega_i$ the energy is $-e_i$,
+$e_i=\wp(\omega_i)$, and a wave is locally proportional to
+$\sqrt{\wp(z)-e_i}$. This wave behaves as $z^{-1}$ at a collision.
+The Jack sector at $g=2\hbar$ instead selects exponent $2$.
+Thus the branch energies and the regular Jack deformation solve
+different collision problems for the same operator. In higher rank
+the generalized Lam\'e theorem gives algebraic integrability at
+integral multiplicities and Bloch eigenfunctions on a spectral
+variety \cite{GeneralLame}.
+
+\subsubsection{The affine Laumon equation}
+There is a precise geometric eigenfunction statement on the affine Laumon
+diagonal, with an additional derivative in the elliptic parameter. We give the
+normalization because it explains which energy is computed by the
+cohomological integral in the Tokyo review \cite{IntroReview}. Use cyclic
+variables $y_{i+N}=y_i$ and $d_i=y_i\partial_{y_i}$.
+Let $\alpha=(i,j)$ range over $i<j$ modulo simultaneous translation by
+$N$, and put $y_\alpha=\prod_{h=i}^{j-1}y_h$,
+$\Delta_{\!A}=\prod_\alpha(1-y_\alpha)$.
+With one rotation weight scaled to $1$ and the other denoted $\kappa$,
+let $\ell=(\ell_1,\ldots,\ell_N)$ record the degrees of an affine quasiflag and form the localized equivariant integral
+\[
+ Z_m=\sum_{\ell\ge0}\mathbf y^{\ell}
+     \int_{\mathcal L_{\ell}}c(T\mathcal L_{\ell},2m),
+ \qquad
+ Y_m=\mathbf y^{\mathbf b}\Delta_{\!A}^{\,m+1} Z_m .
+\]
+Here $c(T,2m)$ is the equivariant Chern polynomial in Negu\c{t}'s
+convention. In terms of the framing weights $a_i$ and
+$\bar a=N^{-1}\sum_i a_i$, the exponents satisfy
+$b_i-b_{i-1}=a_i-\bar a+\kappa(i-(N+1)/2)/N$. For generic parameters
+Negu\c{t}'s theorem gives the formal solution with leading monomial
+$\mathbf y^{\mathbf b}$ to
+\begin{equation}
+ \left[\sum_i d_i(d_i-d_{i-1}+\kappa/N)
+ +\sum_\alpha\frac{m(m+1)}{(1-y_\alpha)(1-y_\alpha^{-1})}\right]Y_m
+ =\left[\sum_i b_i(b_i-b_{i-1}+\kappa/N)\right]Y_m .
+ \label{eq:quantum-ecm-laumon}
+\end{equation}
+This is the non-stationary affine Calogero-Moser equation
+\cite[Thm.~1.5]{QEllNegut}. Indeed $p=\prod_i y_i$ is the winding
+variable, and simultaneous scaling of the $y_i$ gives
+$N^{-1}\sum_i d_i=p\partial_p$ at fixed $y_i/p^{1/N}$. An eigenfunction
+of the fixed-$\tau$ particle Hamiltonian requires control of the
+stationary specialization and its scalar normalization. The spectral
+parameter $a$ in the two-particle Bloch calculation gives an example at fixed elliptic parameter where this energy can be read directly from the oper.

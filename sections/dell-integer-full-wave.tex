@@ -1,0 +1,99 @@
+\paragraph{Translation and the representative equations for all \(r\).}
+\begin{theorem}\label{thm:dell-integer-geometric-wave}
+Let \(r\ge1\), \(t=Q^{-r}\), and take generic \(Q\) and framing ratio
+\(a\). Let \(f_m=[y^m]f\) for the stationary two-particle Laumon
+series with \(f_0=1\). Then
+\[
+             f_{m+r}=p^m f_r f_m \qquad(m\in\mathbb Z).
+\]
+The representative coefficients \(J_0(Z),\ldots,J_r(Z)\) of the
+cleared current have a common zero \(Z_*(p)\) with \(Z_*(0)=1\).
+Consequently \(f\) is the normalized formal particle wave at this coupling.
+\end{theorem}
+\begin{proof}
+First keep the rotation \(\kappa\) generic. Exchange the retained
+row sequences and the two framing characters in the common scale
+\((1,V)\), where \(V=a/\kappa\). The two optional lists have the same
+lower strings and top strings beginning at \(\alpha\) and \(b\).
+Their minimum modes \(m_0=\dim D-t_0\) and
+\(\widetilde m_0=\dim D-s_0\) obey \(m_0+\widetilde m_0+n=r\).
+Thus \(j\) optional boxes on one side and \(n-j\) on the other
+give modes \(m,r-m\). In \eqref{eq:dell-fused-complement} the
+factor for selecting all slots in the original list is the reciprocal
+of the corresponding factor in the exchanged list. The formula therefore
+compares the original weight sum relative to its minimum with the
+exchanged weight sum relative to its maximum. Multiplication by
+\eqref{eq:dell-integer-extreme-ratio} and summation over retained rows
+give the finite-rotation reflection
+\begin{equation}\label{eq:dell-all-integer-horizontal}
+ B_{m,k}(a,\kappa)
+   =\left((-1)^r\prod_{s=1}^r H(VQ^{-s})\right)
+                         B_{r-m,k}(\kappa^2/a,\kappa).
+\end{equation}
+Here exchanging the frames sends \(V\) to \(V^{-1}\), hence \(a\)
+to \(\kappa^2/a\). The prefactor is independent of the winding.
+
+Write \(B_m=\sum_k p^kB_{m,k}\) and \(F_m=B_m/B_0\) at finite
+rotation. Color exchange gives \(B_{-m}(a,\kappa)=p^m B_m(1/a,\kappa)\)
+because it exchanges the two cyclic degrees. Apply
+\eqref{eq:dell-all-integer-horizontal} at \(m+r\) and then use the
+color exchange. Taking the quotient by the same relation at \(m=0\)
+gives
+\[
+ F_{m+r}(a,\kappa)=p^m F_r(a,\kappa)F_m(a/\kappa^2,\kappa).
+\]
+At each cyclic degree these normalized coefficients are regular at
+\(\kappa=1\) by Proposition~\ref{prop:dell-stationary-elliptic-genus}.
+This regularity specializes in \(\beta\) since the raw denominators
+are independent of \(\beta\) and division by \(B_0\) is polynomial
+in finitely many raw coefficients in each bidegree. Substitution of
+\(a/\kappa^2\) preserves regularity at generic \(a\). This proves
+the asserted translation, with unit \(\mu=f_r\) by the nonzero
+single-row coefficient at \(p=0\).
+
+It remains to show that the representatives share one spectral zero.
+Put \(c=aQ^r\), \(c'=aQ^{r+1}\), and \(d_j=j(j-1)/2\).
+For an even theta section \(E\in V_r^+(c')\), change indices to
+\(n=m-j\) in \eqref{eq:dell-rank-two-root-recurrence}. This gives
+\begin{align}
+ \sum_{m\in\mathbb Z} E(Q^m) J_m(Z)
+ &=\sum_{n\in\mathbb Z} f_n
+ \left[\sum_{j\in\mathbb Z}(-1)^j p^{d_j}
+           E(Q^j x) F_Z(Q^{-rj}x)\right]_{x=Q^n}=0 .
+ \label{eq:dell-integer-adjoint-test}
+\end{align}
+Indeed each coefficient in the brackets belongs to \(V_{r+1}^-(c)\).
+Under \(x\mapsto\omega x\) it has multiplier
+\(\omega^{-r-1}c^{r+1}x^{-2(r+1)}\), since
+\(a(c')^r=c^{r+1}\). Under \(x\mapsto c/x\), evenness of \(E\)
+and \(F_Z(a/x)=F_Z(x)\) exchange \(j\) and \(1-j\), with opposite
+signs. The vanishing in \eqref{eq:dell-integer-adjoint-test} now
+follows coefficientwise from Proposition~\ref{prop:dell-integer-frozen-moments}.
+The position translation gives quadratic growth of the least winding
+in both directions, so all rearrangements are finite in each power of \(p\).
+
+The equation \(J_0(Z)=0\) has a unique root \(Z_*(p)\) near \(1\),
+since \(J_0(Z)|_{p=0}=F_Z(1)\) has a simple zero there. At this
+root the translation \(J_{m+r+1}=-\mu p^m J_m\) kills the entire
+class \(m=0\bmod r+1\). Group the other terms of
+\eqref{eq:dell-integer-adjoint-test} by \(m=i+(r+1)l\), \(1\le i\le r\).
+The factor multiplying \(J_i(Z_*)\) in \(J_{i+(r+1)l}(Z_*)\) is
+\[
+       (-\mu)^l p^{li+(r+1)l(l-1)/2}.
+\]
+For \(l\ne0\) the exponent is strictly positive. Choose the \(r\) tests
+\[
+ E_\nu(x)=\prod_{\substack{0\le h\le r\\h\ne\nu}}
+       \Theta_\omega(Q^{-h}x)\Theta_\omega(Q^{-h}c'/x),
+       \qquad 1\le\nu\le r .
+\]
+At \(p=0\) the matrix of the resulting system is
+\((E_\nu(Q^i))_{\nu,i=1}^r\). It is diagonal with entries already
+nonzero at \(\omega=0\) for generic \(Q,a\).
+It is therefore invertible over \(\mathbb C(a,Q)[[\omega]][[p]]\).
+All \(J_i(Z_*)\) vanish. Translation gives the same zero in every
+mode. The degree-two theta sections vanishing there form a line,
+so division by its constant spectral coefficient gives the full
+pencil by Lemma~\ref{lem:dell-two-particle-spectral-line}.
+Proposition~\ref{prop:dell-unique-chamber} identifies its normalized wave.
+\end{proof}

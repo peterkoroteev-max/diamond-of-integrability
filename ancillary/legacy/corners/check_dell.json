@@ -1,0 +1,12 @@
+{
+  "scaled_errors": {
+    "theta-row translation 0": 7.850462293418876e-17,
+    "full orbit multiplier 0": 1.0834182010976697e-15,
+    "theta-row translation 1": 3.925231146709438e-16,
+    "full orbit multiplier 1": 1.7360756234277387e-15,
+    "two-nome determinant": 5.578801654593729e-16,
+    "eRS boundary": 8.95090418262362e-16
+  },
+  "maximum": 1.7360756234277387e-15,
+  "tolerance": 1e-10
+}

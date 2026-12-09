@@ -1,0 +1,1222 @@
+\section[Dual elliptic Calogero-Moser]{Floquet opers and dual elliptic Calogero-Moser}
+\label{sec:oval4}
+The degree-one Floquet oper realizes the dual elliptic Calogero-Moser
+levels as fibers of the zero divisor of its top Wronskian. The adjacent
+Wronskians give momenta conjugate to these zeros, so the regular fibers
+are Lagrangian (Proposition~\ref{prop:oval4-wronskian-integrability}).
+For the quantized particles, Corollary~\ref{cor:dual-cm-ordered}
+proves commutativity in every rank, to all orders in $\omega$, for
+arbitrary coupling $g$ and shift $h$ at generic positions.
+Theorem~\ref{thm:oval-four-joint-wave} constructs normalized joint
+waves with $N-1$ independent relative spectral parameters by taking a
+continuum limit of the elliptic Pieri rule. For $h>0$ and $g/h>0$ the
+waves are entire in the positions and holomorphic for small $|\omega|$.
+Corollary~\ref{cor:oval-four-formal-gaps} gives their formal expansion
+in the spectral gaps at generic complex coupling.
+
+\subsection{Elliptic action variables and the elliptic Gaudin model}
+The dual of elliptic Calogero-Moser already occurs in the two-body
+construction of Braden, Marshakov, Mironov and Morozov in 1999
+\cite{DualCMBMMM}. Choosing the dual position so that its square is
+proportional to the energy of the elliptic model leads to a Hamiltonian elliptic in
+the conjugate momentum. Marshakov's description by generating
+functions related the dual Hamiltonians to coefficients of theta
+functions on the Jacobian of the original spectral curve \cite{Mar}.
+This gives a reason to look for the dual commuting functions among
+coefficients of a determinant section. Theorem~\ref{thm:zotov-oval4} below
+gives the commuting functions for the explicit KS current.
+
+The quantum spin problem at this oval comes from elliptic Gaudin
+Hamiltonians. The elliptic Knizhnik-Zamolodchikov-Bernard equations
+put these operators into a connection over the moduli of pointed tori.
+Felder and Varchenko used the critical-level asymptotics of integral
+solutions to obtain eigenfunctions \cite{FVKZBCurve}. Felder and
+Schorr compared separation of variables in the differential and
+difference problems on elliptic curves \cite{HistFS}. For the
+quantized particle system we take the additive-position limit
+of the elliptic-momentum current of \cite{KS,DualCMGZ}.
+
+The classical two-particle dual illustrates the meaning of elliptic momentum.
+In the Jacobi normalization of Braden-Marshakov-Mironov-Morozov,
+let $Q$ be the dual position, $P$ its conjugate momentum, $k$ the modulus
+and $g_{\rm cl}$ the classical coupling. The dual Hamiltonian satisfies
+\begin{equation}
+ \left(\frac{\partial H}{\partial P}\right)^2
+ =\left(1-\frac{2g_{\rm cl}^2}{Q^2}-H^2\right)
+  \left(1-k^2+k^2H^2\right).
+ \label{eq:dual4-classical-quartic}
+\end{equation}
+The coefficients of this quartic are rational in $Q$. At fixed generic $Q$
+its solution is elliptic in $P$, with an effective modulus that varies with
+$Q$ when the interaction is present. The free branch is
+$H=\operatorname{cn}(P\mid k)$ at $g_{\rm cl}=0$
+\cite[\S3, (16)--(19)]{DualCMBMMM}. In the many-particle construction
+the ratios of theta coefficients are functions of the original particle
+positions. This gives their Poisson commutativity and explains why the
+divisor of the top Wronskian enters the dual system \cite[\S3.2]{Mar}.
+
+\par\smallskip\noindent\textbf{Summary of the results.}
+For arbitrary $N$, we construct the oper by coalescing translated rows into jets
+of theta sections with prescribed characters around both periods.
+On the split chart with simple, separated roots and nonresonant
+characters, the residue Bethe equations suffice to reconstruct the
+ordered columns once the Wronskians and their scalar factors are fixed
+(Proposition~\ref{prop:mon-diff-completion}).
+When each column has degree one, the top Wronskian has degree $N$.
+Its zeros fix the projective magnetic determinant, and the kernels of
+the jet matrix at simple sites recover the unit-coupling electric Calogero-Moser
+connection (Proposition~\ref{prop:oval-four-magnetic-determinant}
+and the construction following it). The resulting symplectic coordinates give a Wronskian proof of
+Zotov's classical integrability theorem (Theorem~\ref{thm:zotov-oval4}).
+On the electric side the period characters constrain the monodromy of
+the connection. Identifying the corresponding spectral invariants of
+the particle matrix at oval~6 requires a further comparison.
+On the quantum side we treat the fundamental first-order dynamical
+Gaudin operators. Comparing the scalar oper coefficient by coefficient
+with a generating operator for the full dynamical Bethe algebra
+remains open. For the quantum particle problem,
+Corollary~\ref{cor:dual-cm-ordered} proves commutativity at arbitrary
+coupling by taking the additive limit of the normalized Pieri operators.
+Theorem~\ref{thm:oval-four-joint-wave} takes that limit in their
+eigenfunctions for all spectral labels $a_1>\cdots>a_N$ when
+$h>0$ and $g/h>0$. Its interlacing integral has normalized eigenvalue
+current
+\[
+ \frac{\prod_i\Theta_\omega(ze^{-ha_i})}
+      {[z^0]\prod_i\Theta_\omega(ze^{-ha_i})}.
+\]
+At fixed total translation this family has $N-1$ independent relative
+parameters. It includes the determinant wave at $g=h$ and gives the
+one-row wave by coalescing labels. Corollary~\ref{cor:oval-four-formal-gaps}
+continues the result coefficientwise near coincident labels at generic
+complex coupling. In the spectral labels the same wave satisfies a
+quadratic eCM heat equation after multiplication by a scalar factor
+(Theorem~\ref{thm:mirror-ecm-heat}). Boundary conditions and completeness
+for the oval~4 pencil remain open.
+
+For $N=2$ with two fundamental sites, elliptic addition turns the Bethe
+equation into a single magnetic Hamiltonian level. A logarithmic
+derivative of the same theta product gives the change of variables
+between magnetic and electric coordinates, with
+$dp\wedge dz=dQ\wedge ds$
+(Proposition~\ref{prop:oval-four-rank-two-level}).
+
+\subsection{A differential oper with prescribed cycle characters}
+\label{sec:dual4global}\label{sec:diamond-differential}
+Write $\mathcal{E}=\mathbb C/(\mathbb Z+\tau\mathbb Z)$ and denote an odd theta
+function by $\vartheta$. The differential $du$ trivializes
+$K_{\mathcal E}$. We first describe the oper intrinsically, and then
+choose a splitting in which its two period characters can be read off.
+
+\begin{definition}\label{def:oval-four-oper}
+A rank-$N$ differential oper with prescribed effective site divisors
+$\mathcal B_1,\ldots,\mathcal B_{N-1}$ on $\mathcal E$ consists of a holomorphic bundle
+$V$, a holomorphic connection $\nabla$, and a complete flag of subbundles
+$0=V_0\subset V_1\subset\cdots\subset V_N=V$. We require
+$\nabla V_k\subset V_{k+1}\otimes K_{\mathcal E}$ and require the induced
+morphism of lines
+\[
+ \beta_k:V_k/V_{k-1}\longrightarrow (V_{k+1}/V_k)\otimes K_{\mathcal E}
+\]
+to be nonzero with zero divisor $\mathcal B_k$. The Leibniz rule makes this
+morphism $\mathcal O_{\mathcal E}$-linear. A Miura structure is a second
+complete flag preserved by $\nabla$. Isomorphisms preserve the connection
+and the flags. For an $\mathrm{SL}(N)$-oper we also fix a horizontal
+trivialization of $\det V$.
+\end{definition}
+
+\begin{definition}\label{def:oval-four-floquet}
+A split Floquet twist identifies $(V,\nabla)$ with an ordered sum
+$\bigoplus_{a=0}^{N-1}(L_a,d+c_a\,du)$ of degree-zero lines with flat
+connections. Write $A_a,B_a$ for the two constant multipliers
+of $L_a$ in a chosen frame upstairs. The sums of the last $k$ summands
+give the horizontal Miura flag. The prescribed twist includes the
+identifications around both periods.
+\end{definition}
+
+In horizontal coordinates $f_a=e^{c_a u}s_a$ the
+constant parts of the two multipliers are $e^{c_a}A_a$ and
+$e^{\tau c_a}B_a$. Fix $d\ge1$. We take the degree-$d$ theta line $M$
+with multipliers $1,e^{-2\pi i d u}$, absorbing other constant factors
+of a prescribed characteristic into the $L_a$.
+
+The cyclic line is specified by a map $M^{-1}\to V$ with components
+$s_a\in H^0(\mathcal E,M\otimes L_a)$. We work on the chart where
+these components have no common zero and the top jet determinant is
+generically nonzero. For a local generator $s$ of the image, take
+$V_k$ to be the saturation of
+$\langle s,\nabla_{\partial_u}s,\ldots,\nabla_{\partial_u}^{\,k-1}s\rangle$.
+On the full-rank locus differentiation of the last jet gives the next
+one, as required in Definition~\ref{def:oval-four-oper}.
+Changing the frame of $M$ adds lower jets to the higher ones and
+rescales the leading terms, so the flag descends to $\mathcal E$.
+In the theta frame the cyclic components satisfy
+\[
+ s_a(u+1)=A_a s_a(u),\qquad
+ s_a(u+\tau)=B_a e^{-2\pi i d u}s_a(u).
+\]
+Thus $s_k/s_l$ is a meromorphic section of the flat line
+$L_k\otimes L_l^{-1}$ with multipliers $(A_k/A_l,B_k/B_l)$.
+Projecting the first $r$ jets to the first $r$ summands gives the
+principal minors
+\[
+ D_r=e^{-u\sum_{a<r}c_a}\operatorname{Wr}(f_0,\ldots,f_{r-1})
+     =\det_{0\le j,a<r}\big[(\partial_u+c_a)^js_a(u)\big].
+\]
+\begin{proposition}\label{prop:oval-four-jet-divisor}
+The minor $D_r$ is a section of $M^r\otimes\bigotimes_{a<r}L_a$.
+A simple zero of $D_N$ at which the first $N-1$ jets are independent
+is a simple site of $\beta_{N-1}$. A zero of a proper $D_r$ away from
+$\operatorname{div}(D_N)$ is a failure of transversality with the
+Miura flag.
+\end{proposition}
+\begin{proof}
+Under a period the product rule expands each transformed jet in
+lower jets, with the same theta multiplier on the diagonal. Taking the
+determinant gives the $r$th power of that multiplier and one flat
+multiplier from each column. Near a point where the first $N-1$ jets
+are independent, complete them to a local frame. In this frame the
+top determinant is a unit times the last coefficient of the $N$th jet,
+which represents $\beta_{N-1}$. Where $D_N$ is nonzero the jets form
+a frame and $D_r$ is the determinant of the projection of $V_r$ to
+the first $r$ summands. Its kernel is the intersection with the
+horizontal $(N-r)$-plane.
+\end{proof}
+In particular $D_r$ has degree $rd$. The free zeros of the projected
+minors supply the Bethe variables. Fix $D_0=1$. The monic scalar equation of this cyclic flag
+is the product, with the largest index on the left,
+\[
+ \prod_{j=N-1,\ldots,0}
+ \left(\partial_u-c_j-\partial_u\log(D_{j+1}/D_j)\right)f=0 .
+\]
+Indeed each successive factor kills the next column after the previous
+factors have acted, by the ordinary Wronskian quotient formula.
+The poles of its separate factors at a proper $D_r=0$ are apparent
+for the product in the generic simple-root chart.
+
+\subsection{A global inverse for the nested differential equations}
+In the same raw-minor convention as in oval~2 the equations are
+\begin{equation}
+ c_r-c_{r-1}
+ +\frac{D'_{r+1}(v)}{D_{r+1}(v)}
+ +\frac{D'_{r-1}(v)}{D_{r-1}(v)}
+ -\frac{D''_r(v)}{D'_r(v)}=0,\qquad D_r(v)=0,\quad 1\le r<N .
+ \label{eq:mon-diff-bethe}
+\end{equation}
+If $D_r=C\exp(\beta_ru)\prod_j\vartheta(u-v_{rj})$, its last quotient
+at $v_{ri}$ is $2\beta_r+
+2\sum_{j\ne i}\vartheta'(v_{ri}-v_{rj})/\vartheta(v_{ri}-v_{rj})$.
+This gives the familiar double coefficient for roots of the same color.
+The constants $\beta_r$ must be retained when changing period lifts.
+
+\begin{proposition}
+\label{prop:mon-diff-completion}
+Prescribe the nonzero sections $D_r$ with these characteristics. Suppose
+the proper roots are simple and neighboring sections have no common
+zeros there. For every $k>l$ assume the pair of multipliers
+\[
+ \left(e^{c_k-c_l} A_k/A_l,\;
+ e^{\tau(c_k-c_l)} B_k/B_l\right)
+\]
+is different from $(1,1)$. Then \eqref{eq:mon-diff-bethe} holds if and
+only if the $D_r$ are the stripped Wronskians of an ordered tuple with
+the prescribed $c_a$ and characteristics. Fixing the sections, including
+their constants, fixes the tuple uniquely.
+\end{proposition}
+\begin{proof}
+For the new column $k$ write $H_r$ for the stripped minor with columns
+$0,\ldots,r-2,k$. Differential condensation gives the triangular system
+\begin{equation}
+ \label{eq:dual-ecm-wronskian-qq}
+ D_rH'_r-D'_r H_r+(c_k-c_{r-1})D_r H_r
+           =H_{r+1}D_{r-1},\qquad H_{k+1}=D_{k+1}.
+\end{equation}
+When $k=r$, the two minors $D_r,H_r$ differ only in their last column.
+These adjacent identities give the differential $qq$-system of oval~4.
+As in the difference case it suffices to solve downwards for $H_1$.
+Set $\delta=c_k-c_{r-1}$, $g=H_r/D_r$ and
+$R=H_{r+1}D_{r-1}/D_r^2$. The equation becomes
+$(e^{\delta u}g)'=e^{\delta u}R$. At a root $v$ of $D_r$ a local
+meromorphic primitive exists precisely when the residue of the right
+hand side vanishes. For a double pole the condition is
+\[
+ (H_{r+1}D_{r-1})'(v)
+ +\left(\delta-\frac{D''_r(v)}{D'_r(v)}\right)
+       (H_{r+1}D_{r-1})(v)=0 .
+\]
+At $r=k$ this is \eqref{eq:mon-diff-bethe}. For $r<k$ evaluate the
+step already solved at $r+1$ at $v$. Its right hand side has
+a factor $D_r(v)=0$, whence
+\[
+ H'_{r+1}(v)=
+ \left(\frac{D'_{r+1}(v)}{D_{r+1}(v)}-c_k+c_r\right)H_{r+1}(v).
+\]
+Substitution reduces the required residue to the original level-$r$
+equation; this holds even if $H_{r+1}(v)=0$.
+
+After cancellation of all residues, a primitive $P$ on $\mathbb C$ is
+meromorphic and has at worst simple poles above the roots. Its period
+laws have the form $P(u+\lambda)=\chi_\lambda P(u)+b_\lambda$,
+$\lambda=1,\tau$, where $\chi$ is the displayed character for
+$l=r-1$. Commuting the two periods gives
+$(\chi_1-1)b_\tau=(\chi_\tau-1)b_1$. At least one multiplier differs
+from one. A unique additive constant therefore removes both $b$'s.
+Now $g=e^{-\delta u}P$ has its required multipliers and $H_r=gD_r$
+is holomorphic. Recover $s_k=H_1$. Differential condensation ascending
+from this column reproduces every prescribed $H_r$, including $D_{k+1}$.
+Starting with $s_0=D_1$ finishes the induction. Necessity follows from the
+same residue equation applied to the actual minors.
+\end{proof}
+
+For the trivial character, the ordinary periods of $e^{\delta u}R\,du$
+are extra data and adding a constant to the primitive is possible.
+The proposition is global on its nonresonant chart for each $d\ge1$.
+If prescribed site divisors $B_j$ are distributed among the graded maps
+of an oper, the relation between successive quotients is
+$G_{j+1}=G_j(B_j)$ for the ascending cyclic flag, since
+$G_j\to G_{j+1}\otimes K_{\mathcal{E}}$ has zeros $B_j$. Equivalently, the
+Wronskian has common site factors. Removing those at each stage in
+this convention gives free zero counts
+$M_j=jd-\sum_{a<j}(j-a)\deg B_a$, since the $j$-jet determinant
+has vanishing multiplicity $j-a$ at a simple zero of graded map $a$.
+Thus $2M_j-M_{j-1}-M_{j+1}=\deg B_j$ if $M_0=M_N=0$ and the
+determinant has only the prescribed site zeros. This recovers zero
+weight for the free divisors. The all-column reconstruction above
+applies directly to the end-source configuration with $Nd$ simple
+sites; collision and general weighted strata need separate analysis.
+
+\subsection{The magnetic determinant and the electric connection}
+Set $d=1$, $s_a=\vartheta(u-t_a)$, and let the $c_a$ be distinct.
+For interpolation at $c_a$ put $w_a=\prod_{b\ne a}(c_a-c_b)$,
+$W=\operatorname{diag}(w_a)$, and define
+\[
+ J_{aa}=\sum_{b\ne a}\frac1{c_a-c_b},\qquad
+ J_{ab}=\frac1{c_b-c_a}\ (a\ne b),\qquad
+ \mathbb L_4(u)=\sum_{m=0}^{N-1}\frac{J^m}{m!}
+                  \operatorname{diag}_a\vartheta^{(m)}(u-t_a).
+\]
+\begin{proposition}\label{prop:oval-four-magnetic-determinant}
+On the degree-one chart with distinct $c_a$, the Wronskian of the
+Floquet components gives the classical determinant section
+\[
+  D_N(u)=\Delta(c)\det\mathbb L_4(u),\qquad
+  \Delta(c)=\prod_{a<b}(c_b-c_a).
+\]
+Thus prescribing its zero divisor fixes the magnetic characteristic
+section up to a single constant when its line and characteristic
+are fixed.
+\end{proposition}
+\begin{proof}
+Let $V_{ja}=c_a^j$, let $\ell_a$ be the cardinal polynomials at
+the nodes $c_a$, and put $D_{ab}=\ell'_b(c_a)$. Differentiation on
+polynomials of degree $<N$ gives $D^N=0$ and $J=WD^{\mathsf T}W^{-1}$.
+In row $b$, column $a$, the Taylor expansion of
+$\ell_b(c_a+\partial_u)\vartheta(u-t_a)$ gives
+\[
+ \mathbb L_4
+ =WV^{-1}\left[(c_a+\partial_u)^j\vartheta(u-t_a)\right]_{ja}W^{-1},
+ \qquad \det V=\Delta(c).
+\]
+Taking determinants proves the identity. The quotient of two sections
+of the same line with the same zeros is a nowhere vanishing function
+on the compact elliptic curve and hence constant.
+\end{proof}
+
+We now compare this Wronskian directly with the rational-coordinate
+KS current. Use canonical particle coordinates
+$\{P_a,Q_b\}=\delta_{ab}$, fix $C\ne0$, and let $\vartheta$ be the odd
+theta function with momentum modulus $\widetilde\tau$ in the upper
+half-plane. For $\eta\in\mathbb C$ write
+\[
+ D_{\rm rat}(u_Z)=
+ \det_{\substack{0\le k<N\\1\le a\le N}}
+ \left[(Q_a-\eta\partial_{u_Z})^k
+                  \vartheta(u_Z+P_a/C)\right],\qquad
+ \mathcal H_{\rm rat}(u_Z)=\frac{D_{\rm rat}(u_Z)}{D_{\rm rat}(0)} .
+\]
+To specify the Fourier normalization let $\lambda=e^{2\pi i u}$ and write
+$e^{\pi iNu}\mathcal H_{\rm rat}(u)=\sum_{r\in\mathbb Z}A_r(-\lambda)^r$.
+The following theorem is due to Zotov
+\cite[Theorem~1, \S7.1 and (C.4)]{ZotovKS2026}.
+
+\begin{theorem}\label{thm:zotov-oval4}
+For every $N\ge1$ and fixed $\widetilde\tau,C,\eta$ as above, the
+functions $\mathcal H_{\rm rat}(u)$ and $\mathcal H_{\rm rat}(v)$
+Poisson-commute for all fixed spectral arguments on the chart
+$D_{\rm rat}(0)\ne0$. One can choose $N$ arguments so that the
+resulting $N$ commuting Hamiltonians are functionally independent on
+a dense open subset of the full $2N$-dimensional phase space.
+On the chart $A_0\ne0$, the $N$ ratios $A_r/A_0$, $1\le r\le N$,
+also give a complete family of commuting Hamiltonians.
+\end{theorem}
+
+For $\eta\ne0$ take $u_Z=-v$, $P_a/C=t_a$ and $Q_a=\eta c_a$.
+Oddness identifies the $k$th row at $u_Z=-v$ with
+$-\eta^k(c_a+\partial_v)^k\vartheta(v-t_a)$ in column $a$. Thus
+\[
+ D_{\rm rat}(-v)=(-1)^N\eta^{N(N-1)/2}D_N(v),\qquad
+ \mathcal H_{\rm rat}(-v)=D_N(v)/D_N(0).
+\]
+The row factors are nonzero constants, so at a simple zero the two
+matrices have the same right null line. The canonical particle bracket
+in these oper variables is $\{t_a,c_b\}=\delta_{ab}/(C\eta)$.
+
+\subsubsection{Liouville integrability from the jet Wronskians}
+The following argument recovers Theorem~\ref{thm:zotov-oval4} from the
+nested differential $qq$-relations. Number the colors from $1$ to $N$
+in this argument. Let $Z_k$ be the zero divisor of the principal
+$k$-column Wronskian $D_k$ and put $Z_0=\varnothing$. Work first where
+each divisor is simple and successive divisors are disjoint. Choose
+local orderings and lifts with $\sum_{z\in Z_k}z=\sum_{a=1}^k t_a$.
+In the odd theta frame the quotient
+$D_k(v)/\prod_{z\in Z_k}\vartheta(v-z)$ is then constant in $v$.
+
+\begin{proposition}\label{prop:oval4-wronskian-integrability}
+For $z_i\in Z_k$, put $\rho=\vartheta'/\vartheta$ and define
+\begin{equation}
+ \pi_i^{(k)}=c_k-\sum_{y\in Z_{k-1}}\rho(z_i-y)
+                      +2\sum_{\substack{l=1\\l\ne i}}^{k}\rho(z_i-z_l).
+ \label{eq:oval4-wronskian-momenta}
+\end{equation}
+At $k=N$ these functions and the zeros give local coordinates in which
+\[
+ \sum_{i=1}^N d\pi_i^{(N)}\wedge dz_i
+       =\sum_{a=1}^N dc_a\wedge dt_a .
+\]
+Consequently the map to the unordered top divisor has Lagrangian fibers
+on its regular locus. The center is included in this identity.
+\end{proposition}
+\begin{proof}
+Let $z_i\in Z_k$ and $y_j\in Z_{k-1}$. At $y_j$ equation
+\eqref{eq:mon-diff-bethe}, with the colors indexed from one, gives
+\[
+ c_k-c_{k-1}
+  +\frac{D_k'}{D_k}(y_j)+\frac{D'_{k-2}}{D_{k-2}}(y_j)
+       =\frac{D''_{k-1}}{D'_{k-1}}(y_j).
+\]
+The last quotient is $2\sum_{l\ne j}\rho(y_j-y_l)$ since
+$\vartheta$ is odd. Substituting the factorizations of $D_k$ and
+$D_{k-2}$ into this adjacent-minor identity gives a second expression
+for the preceding momentum,
+\[
+ \pi_j^{(k-1)}=c_k-\sum_{i=1}^k\rho(z_i-y_j).
+\]
+Set $\lambda_k=\sum_i\pi_i^{(k)}\,dz_i$. By the Abel sum,
+$d\sum_i z_i-d\sum_j y_j=dt_k$. Subtracting the two expressions for
+successive ranks and using $\rho(-v)=-\rho(v)$ gives
+\[
+ \lambda_k-\lambda_{k-1}-c_k\,dt_k
+ =-d\log\prod_{i,j}\vartheta(z_i-y_j)
+       +2\,d\log\prod_{i<l}\vartheta(z_i-z_l).
+\]
+All differentials here vary the particle data at fixed modulus.
+At rank one $z_1=t_1$ and $\pi_1^{(1)}=c_1$. Taking an exterior
+derivative and summing in $k$ proves the two-form identity. Its
+right-hand side has rank $2N$, so the $N$ pairs on the left are
+independent. In these coordinates fixing all $z_i$ leaves a
+Lagrangian fiber.
+
+The regular chart is nonempty. Inductively choose $t_k$ away from
+$Z_{k-1}$ on the elliptic curve. The leading term of $D_k(v)$ as a
+polynomial in $c_k$ is $c_k^{k-1}\vartheta(v-t_k)D_{k-1}(v)$.
+It has $k$ simple zeros after the power of $c_k$ is removed. At an
+old zero $y$ the coefficient of $c_k^{k-2}$ is
+$-\vartheta(y-t_k)D'_{k-1}(y)$. Indeed the cofactor omitting the
+penultimate jet is the derivative of the unstripped preceding
+Wronskian, and stripping the exponentials adds a multiple of
+$D_{k-1}(y)=0$. Thus for generic large $c_k$ all new zeros are
+simple and avoid the old ones. This gives the induction from
+$D_1(v)=\vartheta(v-t_1)$.
+\end{proof}
+
+Write $\mathcal R(v)=D_N(v)/D_N(0)$ on the chart $D_N(0)\ne0$.
+In the odd theta frame the product formula gives
+\[
+ \mathcal H_{\rm rat}(-v)=\mathcal R(v)
+      =\prod_{i=1}^N\frac{\vartheta(v-z_i)}{\vartheta(-z_i)}.
+\]
+Proposition~\ref{prop:oval4-wronskian-integrability} shows that the
+$z_i$ Poisson commute for the particle bracket, which differs from
+the one in the displayed two-form by a nonzero constant.
+All fixed evaluations of $\mathcal R$ therefore commute.
+To see their independence, choose a reference configuration $m_0$ on
+this chart and fix the spectral arguments $v_i=z_i(m_0)$. At $m_0$
+the variation with respect to the particles satisfies
+\[
+ d\mathcal R(v_i)=-\frac{D'_N(v_i)}{D_N(0)}\,dz_i .
+\]
+The nonzero diagonal factors exhibit $N$ independent evaluations.
+Meromorphicity extends involution wherever the ratios are defined,
+and the rank is $N$ on a dense open set for every $\eta\ne0$.
+
+Finally the theta period law gives
+$A_{r+N}=\omega^r M A_r$, where $\omega=e^{2\pi i\widetilde\tau}$
+and $M=\exp(2\pi i\sum_a t_a)=A_N/A_0$.
+The normalized Fourier coefficients depend only on the top divisor,
+so their ratios commute. The recurrence and
+$\mathcal H_{\rm rat}(0)=1$ express every fixed evaluation in terms
+of $A_1/A_0,\ldots,A_N/A_0$ on their common chart. The independent
+evaluations above thus imply independence of all $N$ ratios. This
+also identifies the last ratio with Zotov's total momentum character
+\cite[(C.3)--(C.4), (C.11)]{ZotovKS2026}.
+Locally its logarithm generates common translation of the $c_a$ up
+to a constant. Fixing the lifted Abel sum and reducing by this
+translation leaves $N-1$ independent Hamiltonians.
+
+At $\eta=0$ the determinant factors into a Vandermonde in the $Q_a$
+times $\prod_a\vartheta(u_Z+P_a/C)$. Its normalized ratio depends
+only on the momenta, and its simple zeros $-P_a/C$ are independent.
+The fixed-evaluation and Fourier arguments apply to this free family.
+
+\subsubsection{The electric connection at the sites}
+Returning to the oper determinant $D_N$, its zeros $z_i$, with
+$\sum_i z_i=\sum_a t_a$ in compatible lifts, specify the magnetic level. They also give
+the electric particle positions. At a simple zero choose
+$b_i\in W^{-1}\ker\mathbb L_4(z_i)$ nonzero and set
+\[
+ \Psi_{ia}(u)=b_{ia}e^{c_a u}
+       \frac{\vartheta(z_i+u-t_a)}{\vartheta(u)},\qquad
+ K(u)=\Psi'(u)\Psi(u)^{-1}.
+\]
+On the split chart where the $z_i$ are distinct and $\det\Psi$ is
+nonzero at one regular point, this yields the unit-coupling connection
+\[
+ K_{ii}=p_i,\qquad
+ K_{ij}=\frac{\vartheta'(0)\vartheta(u+z_i-z_j)}
+ {\vartheta(u)\vartheta(z_i-z_j)}\quad(i\ne j)
+\]
+after a constant diagonal gauge. Indeed the column sum of $\Psi$
+vanishes to order $N-1$ by the kernel jet constraints, and each
+other column has at worst a simple pole at zero. Thus
+$e^{-u\sum c_a}\det\Psi$ is holomorphic there and doubly periodic by
+the Abel equality. Since it is nonzero, the local factorization of
+$\Psi$ after that column operation has powers
+$-1,\ldots,-1,N-1$ times a holomorphic invertible left factor.
+The residue of $K$ plus the identity has rank one and diagonal entries
+one: the latter follows because each diagonal of $K$ is elliptic
+with at most a single simple pole. The constant diagonal gauge
+normalizes every off-diagonal residue to one. The period laws then
+give the displayed Kronecker section by uniqueness in its nontrivial
+degree-zero relative line. The two right period matrices of the
+fundamental solution have eigenvalues $e^{c_a}$ and
+$e^{\tau c_a+2\pi i t_a}$, with left $B$ transition
+$\operatorname{diag}(e^{-2\pi i z_i})$. Hence the electric problem
+here prescribes simultaneous monodromy characters of a connection.
+An independent isospectral statement for the autonomous eCM Higgs
+matrix would require a map taking these to its characteristic
+coefficients. Reference~\cite{StandaloneECM} gives the corresponding symplectic
+calculation and the inverse on the regular split chart.
+
+For $N=2$, $c_0=c$, $c_1=-c$, a normalized top section
+$D_2=C\vartheta(u-z_1)\vartheta(u-z_2)$ and
+$D_1=C'\vartheta(u-t)$ give
+\[
+ 2c=\frac{\vartheta'(t-z_1)}{\vartheta(t-z_1)}
+    +\frac{\vartheta'(t-z_2)}{\vartheta(t-z_2)} .
+\]
+The odd theta has $\vartheta''(0)=0$. The electric determinant is
+$(y-p_1)(y-p_2)-\Phi(z_1-z_2,u)\Phi(z_2-z_1,u)$, with $\Phi$
+the displayed Kronecker kernel. The product is $\wp(u)-\wp(z_1-z_2)$
+by its poles and zeros. This exhibits both the spectral parameter of
+the electric matrix and the distinct role of the lifted character $c$
+in the Bethe equation.
+
+
+\subsection{The two-site Wronskian and the monodromy level at oval~4}
+Take two fundamental sites $z_1,z_2$, put $Z=(z_1+z_2)/2$,
+$z=z_1-z_2$, and write $\bar t=2Z-t$, $s=t-Z$, $Q=2c$.
+The two cleared evaluations on the A-regular chart are
+$f_+(u)=e^{cu}\theta(u-t)$ and $f_-(u)=e^{-cu}\theta(u-\bar t)$.
+The equation $\operatorname{Wr}(f_+,f_-)=C\theta(u-z_1)\theta(u-z_2)$
+reduces, by evaluation at a site, to
+\[
+ Q=\zeta_A(t-z_1)+\zeta_A(t-z_2),\qquad
+ p=\tfrac12[\zeta_A(t-z_1)-\zeta_A(t-z_2)]+\zeta_A(z).
+\]
+For distinct sites, $e^{2c}\ne1$ and regular roots, the first
+equation describes the Bloch lines of the two-site dynamical Gaudin
+problem with the specified A-multiplier. The logarithmic lifts matter
+for this band spectrum.
+
+\begin{proposition}\label{prop:oval-four-rank-two-level}
+Suppose the sites and roots are separated, the displayed theta
+denominators are nonzero, and $\wp(s)\ne\wp(z/2)$.
+Where $Q-2\zeta_A(s)\ne0$, the two-site Bethe equation is the
+equation of the magnetic Hamiltonian level
+\[
+ \wp(z/2)=H_D(Q,s)=\wp(s)-\frac{\wp'(s)}{Q-2\zeta_A(s)}.
+\]
+On its graph the electric and magnetic two-forms satisfy
+$dp\wedge dz=dQ\wedge ds$.
+\end{proposition}
+\begin{proof}
+Set $a=z/2$. The elliptic addition law gives
+\[
+ \zeta_A(s-a)+\zeta_A(s+a)-2\zeta_A(s)
+     =\frac{\wp'(s)}{\wp(s)-\wp(a)}.
+\]
+Indeed the linear difference between $\zeta_A$ and the Weierstrass
+zeta cancels from the left side. The Bethe equation identifies the
+sum of its first two terms with $Q$, giving the asserted level.
+For the two-form take a local branch of
+$F=\log[\theta(s-a)\theta(s+a)/\theta(z)]$.
+Its $s$ derivative is $Q$ and its $z$ derivative at fixed $s$ is
+$-p$. Applying $d$ to $dF=Q\,ds-p\,dz$ proves the identity.
+\end{proof}
+The level fixes the site separation on
+the magnetic side. On the electric side the corresponding invariant
+is the A-monodromy of the unit-coupling connection $\partial_u-L(u)$.
+The independent calculation of $H$ at oval~6 shows why replacing
+this monodromy by the energy needs an additional argument.
+
+For $N$ fundamental sites with simple Wronskian zeros,
+Proposition~\ref{prop:oval-four-magnetic-determinant} gives the
+cleared determinant for $f_a(u)=e^{c_au}\theta(u-t_a)$. Expanding
+its theta columns in Fourier series gives the classical
+KS generating function at the dual-eCM specialization,
+up to the scalar and spectral exponential of the theta frame. This
+fixes the momentum modulus to $\tau$. On the regular chart the site
+functions commute. A kernel at each simple zero supplies a horizontal
+matrix whose logarithmic derivative reconstructs the unit-coupling
+Krichever connection. The two Darboux forms satisfy
+$\sum_i dp_i\wedge dz_i=\sum_a dc_a\wedge dt_a$.
+
+The resulting many-site quantum statement concerns the fundamental
+joint first-order Gaudin equations on the generically split Floquet
+chart. There the $N!$ joint lines are labeled by bijections between
+colors and cycle characters. This counts the lines at fixed connection
+data. Fixing A-multipliers alone allows additional logarithmic sheets.
+Identification with a specified full higher-rank Bethe algebra still
+requires a generating-operator theorem. Coalescing $N$ sites yields
+the $m=1$ one-point Fourier oper when the limiting Wronskian is
+nonzero and proportional to $\theta^N$, the first $N-1$ jets stay
+independent, and their common null vector has no zero components.
+Quadratic KZB fusion at higher $m$ on the symmetric channel gives the
+scalar coupling $m(m+1)$, while control of all fused site operators
+remains open. The A-cycle Fourier transform in rank two yields an
+infinite-shift equation at finite modulus. Its trigonometric boundary
+recovers the XXX Baxter equation. The finite-modulus bispectral oper,
+its global $QQ$ system and its quantum chain are outstanding parts of
+the reflected presentation.
+\subsection{The fundamental dynamical Gaudin eigenproblem}
+\label{amsframe:gaudin-floquet}
+
+There is a quantum problem whose spectral parameters are precisely the
+cycle characters of the electric connection at this oval. Take $N$
+fundamental sites at distinct $z_i\in \mathcal{E}_\tau$, with one occurrence
+of each color in $(\mathbb C^N)^{\otimes N}$. This is the weight
+$(1,\ldots,1)$ sector for $\mathrm{GL}(N)$ and the zero-weight sector for
+$\mathrm{SL}(N)$. Its coefficient space has dimension $N!$. Wavefunctions
+are meromorphic in the dynamical coordinates
+$\lambda_1,\ldots,\lambda_N$. Label a component by the permutation
+$\pi$ sending a color $a$ to the site $\pi(a)$ carrying that color.
+We fix the sign by taking the derivative part of the site operator to
+be $\sum_a E_{aa}^{(i)}\partial_{\lambda_a}$ and subtracting the
+Kronecker exchange term. The $\mathrm{GL}(N)$ diagonal interaction at distinct
+sites vanishes in this sector. In this convention the simultaneous
+equations $\mathcal G_i\Psi=p_i\Psi$ are
+\begin{equation}
+ \partial_{\lambda_a}\Psi_\pi
+  =p_{\pi(a)}\Psi_\pi+
+   \sum_{b\ne a}\Phi(z_{\pi(a)}-z_{\pi(b)},\lambda_a-\lambda_b)
+                 \Psi_{\pi\circ(ab)},\qquad 1\le a\le N .
+ \label{amsframe:gaudin-perm}
+\end{equation}
+Indeed the matrix units at the two sites exchange their colors, and
+the derivative at site $\pi(a)$ differentiates the $a$th dynamical
+coordinate. On removing the scalar Cartan term, the convention
+$\sigma_w(z)=\Phi(z,-w)$ of \cite{FVKZBCurve} is related by reversing
+the dynamical coordinates and conjugating the components by
+$\operatorname{sgn}(\pi)$. We use \eqref{amsframe:gaudin-perm}
+throughout this comparison.
+
+A shift of $\lambda_a$ by $1$ acts in the trivial period frame.
+A shift by $\tau$ uses the diagonal bundle transition with entries
+$e^{-2\pi i z_{\pi(a)}}$. The Floquet multipliers are the residual
+scalars after these transitions have been removed. The flatness of
+\eqref{amsframe:gaudin-perm} can be seen in the three-color sector:
+in the commutator of two covariant derivatives, disjoint exchanges
+commute and the two orders of overlapping exchanges cancel by the
+three-term Fay identity for $\Phi$. Near $\lambda_a=\lambda_b$, with
+their average fixed, the residue of the normal equation is the
+transposition matrix $S_{ab}$. Its exponents are $-1,+1$. Equivariance
+under exchanging the two colors makes the constant Taylor coefficient
+anticommute with $S_{ab}$ and the linear coefficient commute with it.
+In the solution starting at exponent $-1$ the first correction has
+eigenvalue $+1$. The forcing at the resonant second correction therefore
+has eigenvalue $-1$, so the logarithmic obstruction vanishes. The
+local monodromy of each diagonal meridian is trivial. The resulting
+cycle operators commute \cite{StandaloneECM}.
+
+The rank-$N$ equation $\partial_u Y=K(u)Y$ of the electric chart
+recovers their joint characters. Fix a color $a$, let its dynamical
+coordinate be $u$, and coalesce the other dynamical coordinates at
+zero. In the $a$th equation the denominators involve only differences
+with $u$. On the subspace invariant under permutations of the passive
+colors, components depend only on $i=\pi(a)$. The restricted system
+has diagonal entries $p_i$ and off-diagonal entries
+$\Phi(z_i-z_j,u)$, exactly $K(u)$. On the generic split chart its
+$N$ ordered cycle characters are pairs $(A_j,B_j)$. The joint
+lines of the permutation problem assign these pairs bijectively
+to colors. To see the count, take widely separated imaginary momenta
+with pairwise distinct $e^{p_i}$. Along real-period paths away from
+collisions, averaging the oscillatory exchange terms gives the
+permuted free phases to leading order. A generic linear combination of
+the cycle matrices has $N!$ simple eigenlines there. Color equivariance
+gives one free permutation orbit. On continuation off the discriminants,
+coalescence of the passive colors identifies the possible one-color
+pairs with the $N$ pairs of $K$ \cite{StandaloneECM}. Thus fixing
+sites and A-multipliers imposes
+$\operatorname{Spec}M_A(\partial_u-K)=\{e^{c_a}\}$.
+The count $N!$ refers to lines at fixed $p,z$. Prescribing a multiplier
+instead can admit many distinct momenta. Identifying the scalar oper
+with a universal generating differential operator of a full dynamical
+Bethe algebra would require a coefficientwise comparison in one
+representation and theta gauge \cite{TV}.
+
+For example let $N=2$, $z=z_1-z_2$, $\lambda=\lambda_1-\lambda_2$ and
+$p_1=-p_2=p$. Put $Z=(z_1+z_2)/2$. The two-component solution at a
+regular root $t$ is
+\[
+ \Psi_t(\lambda)=e^{c\lambda}
+ \begin{pmatrix}\Phi(z_1-t,\lambda)\\-\Phi(z_2-t,\lambda)\end{pmatrix}.
+\]
+Substitution in the two rows gives
+$p=c+\zeta_A(z)-\zeta_A(t-z_2)$ and
+$p=-c+\zeta_A(z)+\zeta_A(t-z_1)$. Their difference recovers the
+one-root Bethe equation. Its A-multiplier is $e^c$. In the centered
+B-frame $\operatorname{diag}(e^{-\pi i z},e^{\pi i z})$, its
+B-multiplier is $e^{\tau c+2\pi i(t-Z)}$.
+The root $2Z-t$ has the same $p$ and the reciprocal A-multiplier.
+Finally, coalescence of the two fundamental sites in the symmetric
+channel selects the zero-weight line $\mathbb C X_1X_2$ in
+$\operatorname{Sym}^2\mathbb C^2$. Both
+$E_{12}E_{21}$ and $E_{21}E_{12}$ act on this line by $2$.
+The regularized quadratic KZB Hamiltonian consequently gives the
+one-point relative Lam\'e operator $-\partial_u^2+2\wp(u)$ up to a
+scalar function of $\tau$ in the Schr\"odinger normalization.
+The antisymmetric channel is the trivial spin representation and the
+root interaction vanishes there \cite{FVKZBCurve,StandaloneECM}.
+
+\subsection{The A-cycle Fourier transform of the rank-two equation}
+A second transformation of the differential equation uses the Fourier coefficients of the solution in its A-cycle, leaving the site data in the equation. This gives an explicit test of the relation to XXX. For the two-site solution $e^{cx}\theta_1(x-t)$ take the lattice of Fourier exponents $w\in c+\pi i+2\pi i\mathbb Z$. Multiplication by $e^{2\pi ijx}$ translates the argument of its Fourier coefficients by $-2\pi i j$. After clearing the two site theta factors in the scalar equation the transform therefore has the form
+\[
+ \sum_{j\in\mathbb Z}B_j(w)\Psi(w-2\pi ij)=0 .
+\]
+The coefficients are quadratic in $w$. To see the range of the shifts, multiply the two site theta series and sort their terms by total Fourier index $j$. The even and odd sums give theta constants in that index with modulus $2\tau$ and Gaussian weight $e^{\pi i\tau j^2/2}$. At finite modulus the resulting operator generally has infinitely many shifts; the explicit coefficients are derived in \cite{StandaloneECM}. In the common trigonometric normalization three shifts survive. With $z=z_1-z_2$ and the Bloch convention of \cite{StandaloneECM}, the two sites in the transformed problem are $\pm c$, the step is $-2\pi i$, and the Bethe equation reads
+\[
+ \frac{(u-c-\pi i)(u+c-\pi i)}
+      {(u-c+\pi i)(u+c+\pi i)}=e^{2\pi iz}.
+\]
+For $e^{2\pi iz}\ne1$, multiplication of the denominators gives
+\[
+ u^2+2\pi\cot(\pi z)u-(c^2+\pi^2)=0.
+\]
+Consequently $u=-\pi\cot(\pi z)\pm p$ precisely at
+$c^2=p^2-\pi^2/\sin^2(\pi z)$. Its discriminant is therefore $4p^2$ on the trigonometric CM level. On the branch $u=-p-\pi\cot(\pi z)$ a meromorphic Baxter solution, rational after removal of its exponential, is
+\[
+ \Psi(w)=e^{-z_1w}\,
+ \frac{w-u}{[(w+\pi i)^2-c^2][(w-\pi i)^2-c^2]} .
+\]
+The Fourier coefficients of the limiting Bloch section are recovered as residues on the lattice. At $w=c\pm\pi i$ the ratio of the two residues (positive shift over negative shift) is
+\[
+ -e^{-2\pi iz_1}\frac{(c-u+\pi i)(c-\pi i)}{(c-u-\pi i)(c+\pi i)}
+ =-e^{-2\pi it}.
+\]
+For the equality, put $A=c-(c^2+\pi^2)/u$. The rational factor equals $(A-\pi i)/(A+\pi i)$, and on the indicated branch $A=c+p-\pi\cot(\pi z)=\pi\cot(\pi(t-z_1))$ by the nodal Bethe equation of the two-site oper. For generic $c$ all other residues on this lattice vanish. This is exactly the ratio of the two coefficients of $e^{cx}\sin\pi(x-t)$, fixing the distinction between the meromorphic Baxter function and its Fourier data. This cycle transform acts on a two-site Bloch section. The fixed-coupling nodal limit of the one-puncture folded-instanton equation in Section~\ref{sec:oval6} begins with a first-order difference operator. The domains and the two Fourier operations explain the different shift widths.
+\subsection{The electric two-form in the differential limit}
+There are two small-step regimes. To reach the differential oper take $x_a=e^{hc_a}$, holding the lifted $c_a$ fixed as $h\to0$. Assume that the site kernels and simple site roots extend holomorphically after taking divided differences, and that the limiting fundamental matrix is invertible at a regular $u$. On this chart the electric transfer $\vartheta(u)B_h(u)/\vartheta(u+h)$ is $I+hK(u)+O(h^2)$ in the kernel frame. Its diagonal entries do not depend on the residue-normalizing constant diagonal conjugation. Comparing them with \eqref{eq:mon-dual2-electric} gives, with $p_i=K_{ii}$ in the differential electric convention,
+\[
+ h^{-1}\log Y_i\ \longrightarrow\ p_i+\sum_{j\ne i}\zeta_A(z_i-z_j).
+\]
+Expanding the adjacent-minor expression for $Y_i$ in
+Section~\ref{sec:dual2-exact-symplectic} identifies the left-hand limit
+with $\pi_i^{(N)}$ of \eqref{eq:oval4-wronskian-momenta}. Thus the
+Wronskian momentum and the diagonal electric momentum differ by the
+logarithmic gradient of the theta Vandermonde.
+Indeed the diagonal theta factor in the transfer is $\vartheta(w+h)/\vartheta(w)$, $w=u-(N-1)h$. Its linear term cancels the external $\vartheta(u)/\vartheta(u+h)$; the product of the position factors leaves $-h\sum_{j\ne i}\zeta_A(z_i-z_j)$. The logarithmic branch is the one vanishing at $h=0$. The holomorphic expansions hold with one derivative in the varying particle parameters away from the discriminants. Divide \eqref{eq:dual2-exact-symplectic} by $h$ at fixed step before taking its limit. The additional one-form $\sum_{i,j\ne i}\zeta_A(z_i-z_j)\,dz_i$ is $d\log\prod_{i<j}\vartheta(z_i-z_j)$. It therefore drops out on differentiation, giving
+\[
+ \sum_i dz_i\wedge dp_i=\sum_a dt_a\wedge dc_a .
+\]
+This derives the unit-coupling connection-chart two-form directly from the eRS family and gives an independent comparison with the regular differential construction in \cite{StandaloneECM}. The action periods of the autonomous spectral curve and the fixed monodromy of this connection still define distinct spectral specifications.
+
+\subsection{The rank-two trace in the fixed-exponent limit}
+\label{sec:rank-two-mirror-trace-differential}
+Take $k=hc$ in Section~\ref{sec:rank-two-mirror-trace}. Write
+$\rho=\vartheta'/\vartheta$ and let $s_0$ be a regular simple solution of
+\[
+ 2c=\rho(s_0+T)-\rho(s_0-T).
+\]
+This is the two-site Wronskian equation with sites $s_0,-s_0$ and
+source point $T$. Dividing \eqref{eq:mon-rank2-k} by $h$ gives an
+even holomorphic equation in $h$ at fixed $c$. The simple-root
+assumption yields $s=s_0+O(h^2)$. The limit of $l/h-\rho(2s_0)$ is
+the electric momentum
+\[
+ P=\rho(2s_0)-\tfrac12\big[\rho(s_0+T)+\rho(s_0-T)\big].
+\]
+The logarithms of the summands of \eqref{eq:rank-two-mirror-trace}
+are $\pm hP+\tfrac12h^2\rho'(2s_0)+O(h^3)$. Since changing the sign
+of $h$ exchanges them, the trace gives
+\begin{equation}
+ H=2+h^2\big(P^2+\rho'(2s_0)\big)+O(h^4) .
+ \label{eq:rank-two-mirror-trace-differential}
+\end{equation}
+The identity $\rho'(v)=-\wp(v)-2\zeta(1/2)$ identifies the coefficient,
+up to a scalar, with $P^2-\wp(2s_0)$. This is the energy coefficient
+of the two-particle Lax determinant at the unit off-diagonal coupling
+used in the connection chart.
+
+The coefficient in \eqref{eq:rank-two-mirror-trace-differential}
+also varies along a fixed-$c$ family. To see this, take $|c|$ large
+on the branch $s_0=T+b$, where the simple pole of $\rho$ gives
+$b=-1/(2c)+O(c^{-2})$ at regular $T$. Set $A=\rho(s_0+T)$,
+$B=\rho(s_0-T)$ and $C=\rho(2s_0)$. Since $2c=A-B$, the difference
+between the coefficient and $c^2$ is $(C-A)(C-B)+\rho'(2s_0)$.
+Expanding at $b=0$ gives
+\[
+ P^2+\rho'(2s_0)-c^2
+ =b\big(\rho\rho'+\tfrac12\rho''\big)(2T)+O(b^2)
+ =-\frac{1}{4c}\left(\frac{\vartheta''}{\vartheta}\right)'(2T)
+   +O(c^{-2}).
+\]
+Thus the lifted exponent $c$ alone does not give the energy on the
+varying chart. The second cycle has its own period characters, which
+vary with $T$ in this comparison. The magnetic Hamiltonians are
+determined by the jet Wronskian
+(Theorem~\ref{thm:zotov-oval4} and
+Proposition~\ref{prop:oval4-wronskian-integrability}). To recover
+the electric eCM level in these coordinates one must explain how
+the remaining period data enter its spectral coefficients, or give
+another canonical map that identifies the levels.
+
+\subsection{The small-step limit in the two conventions}
+There is a direct scalar comparison with the XYZ root equations. Lift
+all parameters to the universal cover and stay away from the diagonals
+and sites. Let $\gamma$ tend to zero, set $\zeta=e^{\gamma c_{\rm FV}}$,
+and keep the site centers $\xi_m$ fixed. In the additive theta frame,
+the zero-weight root equations obtained from the difference oper are
+\[
+ \prod_{j\ne i}
+ \frac{\theta(t_j-t_i-\gamma)}{\theta(t_j-t_i+\gamma)}
+ \prod_m
+ \frac{\theta(t_i-\xi_m-(k_m+1)\gamma/2)}
+      {\theta(t_i-\xi_m+(k_m-1)\gamma/2)}
+ = e^{2\gamma c_{\rm FV}} .
+\]
+The logarithm of each quotient has a unique local branch vanishing at
+$\gamma=0$. Its first derivative is respectively
+$2\zeta_A(t_i-t_j)$ and $-k_m\zeta_A(t_i-\xi_m)$. Thus any regular
+family of solutions limits to the elliptic Gaudin equation
+\[
+ \sum_m k_m\zeta_A(t_i-\xi_m)
+ -2\sum_{j\ne i}\zeta_A(t_i-t_j)=2c_{\rm G},
+ \qquad c_{\rm G}=-c_{\rm FV}.
+\]
+For two fundamental sites and one root this reproduces the equation
+for $Q=2c$ in the two-site normalization. With $2m$ units of site weight at the origin, passage
+from $\theta$ to $\sigma$ gives the one-point Hermite equations with
+$b=c_{\rm G}+2\zeta(1/2)\sum_a s_a$. This computation fixes the
+twist signs along the edge. A comparison of the eigensheaves requires
+control of the limiting transfer operators, root collisions and
+Bloch conditions in the same family.
+
+
+\subsection{Lifting Gaudin roots through the difference limit}
+The small-step calculation can be reversed locally. This gives a way to test an edge at the level of solutions and separates two choices one can make for the Bloch data. Fix local lifts of the roots and sites, and suppose all theta factors at distinct roots and at sites are nonzero. Let $B_i(t,\gamma)$ denote the product on the left of the XYZ root equation in Section~\ref{sec:oval4}. It equals $1$ at $\gamma=0$. Use the local logarithm with value zero there and define
+\[
+ F_i(t,c,\gamma)=\gamma^{-1}\log B_i(t,\gamma)-2c.
+\]
+This extends holomorphically to zero with value
+\[
+ F_i(t,c,0)=2\sum_{j\ne i}\zeta_A(t_i-t_j)
+       -\sum_m k_m\zeta_A(t_i-\xi_m)-2c .
+\]
+Here $c$ is in the FV convention. Let $J$ denote the Jacobian with respect to the ordered roots at a solution $(t^0,c^0,0)$. Its entries are
+\[
+ J_{ij}=-2\zeta_A'(t_i^0-t_j^0)\quad(i\ne j),\qquad
+ J_{ii}=2\sum_{j\ne i}\zeta_A'(t_i^0-t_j^0)
+               -\sum_m k_m\zeta_A'(t_i^0-\xi_m).
+\]
+
+\begin{proposition}
+At fixed $c=c^0$, a solution with $\det J\ne0$ lifts uniquely near $t^0$ to a holomorphic family of ordered scalar XYZ roots for sufficiently small $\gamma$. Alternatively, prescribe the Abel lift $\sum_i t_i=S(\gamma)$, where $S$ is holomorphic and $S(0)=\sum_i t_i^0$. Allow the Bloch exponent $c$ to vary. Let $e=(1,\ldots,1)^{\mathsf T}$ have one entry for each root. The same local existence and uniqueness hold for $(t,c)$ provided that
+\[
+ \det\begin{pmatrix}J&-2e\\[1pt]e^{\mathsf T}&0\end{pmatrix}\ne0.
+\]
+\end{proposition}
+\begin{proof}
+The logarithms exist in a common neighborhood of this admissible configuration. Their numerators vanish on $\gamma=0$, giving a removable singularity in each $F_i$. The two displayed matrices are precisely the respective Jacobians for the root equations and for the root equations with the Abel constraint. The holomorphic implicit function theorem applies. Exponentiating at nonzero step returns $B_i=e^{2\gamma c}$ on the selected logarithmic sheet.
+\end{proof}
+For one root the bordered determinant is $2$, independently of $J$. The Abel condition gives $t=S(\gamma)$, and $c=(2\gamma)^{-1}\log B_1(S(\gamma),\gamma)$ gives its unique local framing. At fixed framing the equation may instead ramify at $J=0$. This distinction persists even on the regular locus of theta functions. The proposition is local in lifted scalar roots. A limit of Miura opers additionally uses the compatible theta characteristic and reconstruction at non-torsion steps. A limit of transfer spectra requires control of the eigenline and of the quantum-space boundary.
+\subsection{The nodal limit to oval 7 and the elliptic momentum face}
+\label{sec:dualface}
+The arrows on this face change either the displacement of the flag or
+the modulus of its theta sections. To compare the paths one must keep
+the twist to first order when the displacement vanishes. Work with
+\[
+ z=e^{2\pi i u},\quad p_a=e^{2\pi i t_a},\quad
+ q=e^{2\pi i\epsilon},\quad x_a=e^{\epsilon c_a},\quad
+ F_\omega(v)=\theta_\omega(e^{-2\pi i v}),\quad
+ F_0(v)=1-e^{-2\pi i v}.
+\]
+The additive theta section $e^{\pi i v}F_\omega(v)$ equals
+$i\omega^{-1/8}\vartheta(v)$ with the odd first Jacobi theta
+normalization. At $\omega=0$ this section equals $2i\sin(\pi v)$.
+Column constants, a common row factor depending on $u$, and factors
+depending on the row number convert between the two frames exactly.
+
+\subsubsection{Difference to differential at fixed modulus}
+For a holomorphic section $s_a$ in the additive frame set
+$f_a=e^{c_a u}s_a(u)$. The row of order $b$ of the translated cyclic
+matrix is $e^{-c_a u} f_a(u+b\epsilon)$ in column $a$. Subtracting
+lower rows replaces the first $j$ evaluations by forward differences
+of orders $0,\ldots,j-1$ without changing the determinant. Hence
+\begin{equation}
+ \epsilon^{-j(j-1)/2} D_j^{(\epsilon)}(u)
+   \longrightarrow
+ e^{-u\sum_{a<j}c_a}\operatorname{Wr}(f_0,\ldots,f_{j-1})(u).
+ \label{eq:mon-dual-confluence}
+\end{equation}
+Each divided row extends holomorphically at $\epsilon=0$, with entries
+$(\partial_u+c_a)^b s_a$. The same statement holds for every column
+subset and all its $u$ derivatives on compact subsets of the cover.
+For distinct $c_a$ the Vandermonde
+$\Delta(x)/\epsilon^{N(N-1)/2}$ tends to $\Delta(c)$. When $N=2$
+the first nonconstant row gives $f_0 f'_1-f'_0 f_1$ after removal
+of the two character exponentials.
+
+The equations follow at the same time. At a simple root $v_\epsilon$
+of the normalized $D_r^{(\epsilon)}$, the ratio of its evaluations at
+$v_\epsilon-\epsilon$ and $v_\epsilon+\epsilon$ is
+\[
+ -1+\epsilon\,
+ \frac{(D_r^{(\epsilon)})''(v_\epsilon)}
+      {(D_r^{(\epsilon)})'(v_\epsilon)}+O(\epsilon^2).
+\]
+The neighbor ratios in \eqref{eq:mon-dual-bethe} have logarithmic
+increments $\epsilon D'_{r\pm1}/D_{r\pm1}$ to first order.
+Adding the twist increment $\epsilon(c_r-c_{r-1})$ gives exactly
+\eqref{eq:mon-diff-bethe}. The implicit function theorem supplies
+$v_\epsilon$ near each simple limiting root. This calculation holds
+also if all normalized sections depend holomorphically on $\epsilon$.
+A common exponential in each column shifts the logarithmic derivative
+of $D_j$ by $j$ times a constant; these contributions cancel between
+the three colors. This is the flag and Bethe arrow $2\to4$.
+
+\subsubsection{Nodal sections, the finite matrices and a commuting square}
+At fixed nonzero displacement the nodal limit replaces $F_\omega(u-t_a)$
+by $1-p_a/z$. Multiplication of the $b$th row by $q^b z$ gives
+$(q^bz-p_a)x_a^b$, the linear sections and the cyclic polynomials of
+oval~5. In particular the principal minor of size $j$ changes by
+$q^{j(j-1)/2}z^j$. This explicit factor fixes how the twists enter if
+one writes the Bethe equations in monic polynomial conventions.
+The matrix has limit $I-z^{-1}SP$, where $S$ and $P$ are as in
+oval~2. Nodal characteristic sites are its eigenvalues. These claims
+hold with bounded nonzero positions in the multiplicative chart.
+They compare simple divisors away from its missing two endpoints.
+
+Here is a matrix comparison through the remaining corner for all $N$.
+Change the interpolation nodes to
+$y_a=(e^{\epsilon c_a}-1)/\epsilon$. Affine reparametrization leaves
+the values of Lagrange polynomials unchanged. With $t=q^{-1}$,
+\[
+ (S^n)_{ba}=
+ \ell_b^{(y)}\left(t^n y_a+(t^n-1)/\epsilon\right)
+ \ \longrightarrow\ 
+ \ell_b^{(c)}(c_a-2\pi i n)
+ =\big(e^{-2\pi i nD^{\mathsf T}}\big)_{ba},
+\]
+where $D_{ab}=\ell'_b(c_a)$. This limit includes negative integers
+$n$. The interpolation polynomials have fixed degree $N-1$ and
+coefficients uniformly bounded for separated $c_a$ and small $\epsilon$.
+Their evaluations in this display grow at most polynomially in $|n|$
+times $e^{C|n|}$ on compact parameter sets, since
+$(e^{-2\pi i n\epsilon}-1)/\epsilon=O(|n|e^{C|n|})$.
+The theta weights decay quadratically exponentially in $n$ at a
+fixed modulus bound $|\omega|<\rho<1$. Thus the full matrix limit
+may be taken termwise. Set $A=D^{\mathsf T}$. In the multiplicative
+theta frame it is
+\begin{equation}
+ \mathcal L_0(u)=\sum_{m=0}^{N-1}\frac{A^m}{m!}
+                \operatorname{diag}_a F_\omega^{(m)}(u-t_a).
+ \label{eq:mon-dual-frame-current}
+\end{equation}
+Indeed the $n$th Fourier mode has derivative $-2\pi i n$ and $A^N=0$.
+With $\kappa=\omega^{1/8}/i$, $D_t=\operatorname{diag}(t_a)$ and
+$W=\operatorname{diag}(w_a)$ as in oval~4, changing to the odd theta
+gives the full relation
+\[
+ \mathcal L_0(u)=\kappa^{-1}e^{-\pi i u}e^{-\pi iA}
+       W^{-1}\mathbb L_4(u)W e^{\pi iD_t}.
+\]
+Thus the diagonal and left factors are explicit even away from zeros
+of the determinant. At the node \eqref{eq:mon-dual-frame-current}
+becomes
+\[
+ I-z^{-1}e^{-2\pi iA}P,\qquad P=e^{2\pi iD_t}.
+\]
+Conjugating by $W$ gives the rational RS matrix
+$e^{-2\pi iJ}P$, at coupling $2\pi i$ in these units. Alternatively
+one obtains precisely this matrix by the confluence of $SP$ in the
+nodal polynomial problem $5\to7$.
+
+For a direct check in the odd-theta frame, the leading matrix at
+$4\to7$ is
+\[
+ \kappa^{-1}\mathbb L_4(u)
+ = e^{-\pi i u}e^{\pi iJ}
+   \left(e^{2\pi i u}I-e^{-2\pi iJ}P\right)e^{-\pi iD_t}
+     +O(\omega).
+\]
+The error here is additive locally uniformly, including at a site.
+In rank two $A^2=0$ so the translated interpolation matrix is
+$I-2\pi i A$; its two invariant coefficients are immediate from
+the trace and determinant, with determinant $p_0p_1$.
+The same division of differences in
+\eqref{eq:mon-dual-confluence}, applied to $F_\omega$, gives a
+holomorphic two-parameter family of every normalized principal and
+mixed minor through $(\epsilon,\omega)=(0,0)$. Hence on the
+noncolliding chart the two routes agree for minors, Bethe roots and
+their equations, and in the displayed interpolation frame for the
+matrix current itself. This compares the classical characteristic
+levels and the scalar nested systems. It leaves open limits of
+physical state spaces as roots collide or go to the node.
+
+
+\subsection{The quantum elliptic-momentum CM pencil and a solvable coupling}
+\label{sec:quantum-4}
+The canonical confluence in \eqref{eq:mon-dual-frame-current} also
+gives a direct quantization of the magnetic characteristic current.
+In \eqref{eq:qup-alternant} set
+\[
+ x_a=e^{\epsilon c_a},\qquad t=e^{\epsilon g},\qquad
+ q_{\rm s}=e^{\epsilon h},\qquad
+ (U_af)(c)=f(c+h e_a).
+\]
+Here $e_a$ is the $a$th coordinate vector. In these logarithmic
+coordinates the shift $T_a$ becomes $U_a$ exactly; $h$ and $g$ are
+independent. On distinct $c_a$ the two Vandermondes in a summand
+vanish to the same order, $N(N-1)/2$. Their leading terms give
+\begin{equation}
+ \mathcal C_{\omega,g,h}(z)=
+ \sum_{n\in\mathbb Z^N}(-z)^{|n|}
+ \omega^{d(n)}
+ \frac{\Delta(c+gn)}{\Delta(c)}
+ \prod_a U_a^{n_a}
+ =\sum_{r\in\mathbb Z}(-z)^r C_r .
+ \label{eq:qup-dualcm}
+\end{equation}
+This is a coefficientwise limit in $\omega$, so it involves no exchange
+of an analytic limit with an infinite sum. The $c_a$ enter rationally.
+The theta series in translations keeps the elliptic momentum
+dependence. Taking $g=-2\pi i$ and replacing $U_a$ by $e^{2\pi i t_a}$
+gives the shifts $c_a-2\pi i n_a$ in the classical interpolation
+calculation. The ratios of the resulting scalar modes are the classical
+Fourier Hamiltonians of Theorem~\ref{thm:zotov-oval4}.
+The eigenvalue problem on functions of the $c_a$ is
+$C_r\Psi=E_rC_0\Psi$ at fixed total translation character.
+The fundamental Gaudin equations earlier in the chapter instead act on
+spin components and specify monodromy of the associated connection.
+
+\input{sections/quantum-dual-confluence}
+
+The coupling $g=h$ admits a direct solution for every rank.
+\begin{proposition}\label{prop:oval-four-free-shifts}
+Fix $g=h$ and let $k_1,\ldots,k_N$ be distinct. On the open set of
+distinct coordinates $c_a$, the following symmetric function
+diagonalizes the full current coefficientwise in $\omega$:
+\begin{align*}
+ \Psi_{k}(c)
+ &=\frac{\det_{a,b}[e^{k_bc_a}]}{\Delta(c)},&
+ \mathcal C_{\omega,h,h}(z)\Psi_{k}
+ &=\left(\prod_b\Theta_\omega(ze^{hk_b})\right)\Psi_{k}.
+\end{align*}
+\end{proposition}
+\begin{proof}
+Writing $M_\Delta$ for multiplication by $\Delta(c)$ gives
+\[
+ \mathcal C_{\omega,h,h}(z)
+ =M_\Delta^{-1}
+    \left(\prod_a\Theta_\omega(zU_a)\right)M_\Delta .
+\]
+Indeed applying the translations to $\Delta(c)f(c)$ produces precisely
+the ratio of Vandermondes in \eqref{eq:qup-dualcm}. In the determinant
+expansion every exponential has the same multiset of shift
+eigenvalues $\{e^{hk_b}\}_{b=1}^N$. The product of theta functions
+therefore acts on every summand by the same scalar.
+\end{proof}
+The ratios of its signed Laurent coefficients give the $E_r$.
+Fixing $\sum_b k_b$ fixes the central translation eigenvalue. For
+$N=2$ and $k_1=-k_2=k$ this yields, up to overall normalization,
+$2\sinh(k(c_1-c_2))/(c_1-c_2)$ and the eigenvalue
+$\Theta_\omega(ze^{hk})\Theta_\omega(ze^{-hk})$. These are local
+meromorphic spectral solutions, with continuous labels until one imposes
+a global function space and boundary conditions.
+
+\subsubsection{Polynomial states and a formal solution at general coupling}
+The current \eqref{eq:qup-dualcm} preserves the degree filtration on
+symmetric polynomials in $c$. Indeed, for $f$ of degree $m$ the
+coefficient of any power of $\omega$ in
+$\Delta(c)\mathcal C_{\omega,g,h}(z)f$ is alternating and has degree
+at most $m+\binom N2$. After division by $\Delta(c)$ its highest
+homogeneous part is
+\[
+ \bigl(\mathcal C_{\omega,g,h}(z)f\bigr)_{[m]}
+     =\Theta_\omega(z)^N f_{[m]}.
+\]
+In the top degree the translations of both $\Delta$ and $f$ leave
+their leading terms fixed. In particular $1$ is an exact wave at
+every coupling, and $e^{\sigma\sum_i c_i}$ has exact scalar current
+$\Theta_\omega(ze^{h\sigma})^N$. Every joint eigenpolynomial at
+trivial central character has the normalized eigenvalue tuple of $1$
+when the zero mode is invertible. The same argument on the associated
+graded applies to a formal deformation of uniformly bounded degree.
+If instead a wave obeys $U^n\Psi/\Psi\to\prod_i s_i^{n_i}$ as the
+coordinate differences tend to infinity along a regular ray, its
+normalized scalar current must be
+$\prod_i\Theta_\omega(zs_i)/[z^0]\prod_i\Theta_\omega(zs_i)$.
+Here the limit is taken at each $\omega$ degree and the zero mode is
+assumed nonzero. An analytic limit also requires control of the
+series. This condition alone gives no existence assertion.
+
+A confluence of the one-row polynomials gives noncentral spectral
+data even away from $g=h$. Write $k=g/h$, $h\ne0$, and let
+$(a)_j=a(a+1)\cdots(a+j-1)$ with $(a)_0=1$. Define a linear
+functional by
+\[
+ M_k(v^\alpha)=\frac{\prod_i(k)_{\alpha_i}}{(Nk)_{|\alpha|}} .
+\]
+Whenever its denominators are nonzero this functional factors through
+$\sum_i v_i=1$, since $\sum_i(k+\alpha_i)=Nk+|\alpha|$.
+With $\Theta=\Theta_\omega$, define the power series
+\[
+ B(s)=\frac{\Theta(e^{-hs})}
+            {s\,\left.\frac{d}{du}\Theta(e^{-hu})\right|_{u=0}},
+ \qquad W_K(v)=\prod_{i=1}^N B(Kv_i)^{k-1}.
+\]
+The zero of $\Theta$ at $1$ is simple, so $B(0)=1$ and these powers
+are defined by binomial expansion.
+
+\begin{proposition}\label{prop:dual-cm-moment-wave}
+At the regular values of $k$ above the following identities hold
+coefficientwise in $K$ and $\omega$. Put
+\[
+ \Phi_K(c)=
+ \frac{M_k\!\left(e^{-K\sum_i c_i v_i}W_K(v)\right)}
+      {M_k(W_K(v))},\qquad
+ d_K(z)=\Theta_\omega(ze^{-hK})\Theta_\omega(z)^{N-1}.
+\]
+Then $\Phi_K(0)=1$ and $\prod_i U_i\,\Phi_K=e^{-hK}\Phi_K$. Its
+$K^j$ coefficient has degree at most $j$ in $c$, and
+\[
+ [z^0]d_K(z)\,\mathcal C_{\omega,g,h}(v)\Phi_K
+       =d_K(v)C_0\Phi_K .
+\]
+\end{proposition}
+\begin{proof}
+In Proposition~\ref{prop:dual-rs-one-row} take a row of length $m$
+and divide its polynomial by its value at $(1,\ldots,1)$. Set
+$\epsilon=K/m$, $x_i=e^{-\epsilon c_i}$, $Q=e^{-\epsilon h}$,
+$t=e^{-\epsilon g}$. The shift $x_i\mapsto Qx_i$ is then exactly
+$c_i\mapsto c_i+h$. The one-variable weights factor as
+\[
+ b_l=\frac{(k)_l}{l!}\prod_{j=1}^l
+           \frac{B(\epsilon(j-1+k))}{B(\epsilon j)} .
+\]
+For $l\le m$ the product differs from $B(Kl/m)^{k-1}$ by
+$O(m^{-1})$ in each coefficient of $K$, uniformly in $l$. In fact,
+on expanding $\log B$ the coefficient of degree $r\ge1$ uses
+\[
+ m^{-r}\sum_{j=1}^l\bigl((j-1+k)^r-j^r\bigr)
+     =(k-1)(l/m)^r+O(m^{-1}).
+\]
+This follows by summing powers and applies coefficientwise in $\omega$.
+
+For real $k>0$ normalize the weights $\prod_i(k)_{\alpha_i}/\alpha_i!$
+on $|\alpha|=m$ by $(Nk)_m/m!$. Their factorial moments satisfy
+\[
+ \mathbb E_m\!\left[\prod_i\alpha_i^{\underline{\nu_i}}\right]
+    =m^{\underline{|\nu|}}M_k(v^\nu)
+\]
+by the binomial series, where the underline denotes a falling factorial.
+Consequently $\mathbb E_m[F(\alpha/m)]\to M_k(F)$ for every
+polynomial $F$. The uniform product estimate applies separately to
+the numerator and the denominator in the wave normalized at $c=0$,
+giving precisely $\Phi_K$. At each bidegree the limiting expressions
+are rational in $k$, so the identity extends to the stated regular
+complex parameters.
+
+At fixed order of $\omega$ only finitely many translations occur.
+The individual Vandermonde ratios tend to
+$\Delta(c+gn)/\Delta(c)$ on distinct $c_i$, and the one-row
+spectral product tends to $d_K(z)$ since $Q^m=e^{-Kh}$. Passing to
+the limit in the cross-multiplied pencil proves the identity there,
+and polynomiality extends it across the diagonals. The degree bound
+and the central translation character follow from the exponential
+and the relation $\sum_i v_i=1$.
+\end{proof}
+For $N=2$ and $g=h$ the functional $M_1$ is uniform integration on
+the unit interval and $W_K=1$. The wave becomes
+\[
+ \Phi_K(c)=\frac{e^{-Kc_2}-e^{-Kc_1}}{K(c_1-c_2)},
+\]
+the normalized instance of Proposition~\ref{prop:oval-four-free-shifts}.
+The one-row construction has a single spectral gap. We first record
+a consequence of its moments, then let all the rows of the branching
+polynomial grow to obtain independent gaps.
+
+\input{sections/quantum-dual-cm-moments}
+\input{sections/oval-four-joint-wave}
+
+At arbitrary $g$ the other edge can still be computed explicitly.
+Putting $\omega=0$ restricts the current to subset shifts and makes
+$C_0=1$. For $1\le r\le N$,
+\[
+ C_r\big|_{\omega=0}
+ =\sum_{|I|=r}
+    \prod_{a\in I,\,b\notin I}
+       \frac{c_a-c_b+g}{c_a-c_b}\prod_{a\in I}U_a .
+\]
+These are the rational Ruijsenaars operators of Section~\ref{sec:oval7}.
+At $g=h$ the same conjugation diagonalizes this entire boundary family,
+with eigenvalues $e_r(e^{hk_1},\ldots,e^{hk_N})$.
+
+\paragraph{The proposed dual rational elliptic DAHA.}
+We use \emph{dual $\mathrm{rat.el.DAHA}$} for the proposed finite-rank
+algebra at oval~4. Here duality exchanges particle positions and spectral
+variables between ovals 6 and 4. The name refers to the rational elliptic
+DAHA of \cite[\S3.6]{IntroReview} in the opposite polarization.
+On the ordinary elliptic side Etingof's Cherednik sheaf satisfies the
+Poincar\'e-Birkhoff-Witt theorem \cite[Thm.~2.17]{DualCMEtingof}.
+At the critical twist the global sections of its spherical subalgebra
+form the polynomial algebra generated by the quantum elliptic
+Calogero-Moser integrals. There are $N-1$ independent generators in
+relative type $A_{N-1}$ \cite[Thm.~6.1]{DualCMEFMV}.
+
+One can take the limit $2\to4$ before restricting to symmetric functions.
+Grekov and Zotov factor the elliptic-momentum RS current on symmetric
+functions as a product of operators involving shifts and reflections.
+The order matters because the elliptic factors generally fail to commute
+\cite[(1.7), (1.17)--(1.18)]{DualCMGZ}. Write $s_{ij}$ for
+the transposition of variables $i$ and $j$. For the $n$th mode of a
+single factor, the substitution $x_a=e^{\epsilon c_a}$, $t=e^{\epsilon g}$
+gives, away from $c_i=c_j$,
+\begin{equation}
+ R_{ij}(t^n)
+ =1+\frac{(t^n-1)x_j}{x_i-x_j}(s_{ij}-1)
+ \ \longrightarrow\
+ 1+\frac{ng}{c_i-c_j}(s_{ij}-1).
+ \label{eq:dual4-rational-reflection}
+\end{equation}
+The rational reflection coefficient survives for every integer $n$.
+The elliptic momentum parameter $\omega$ still weights the sum over $n$ in
+\eqref{eq:qup-dualcm}. Thus the limit gives explicit operators to test
+before symmetrization, as well as the particle pencil after symmetrization.
+The proposed identification asks for relations and a PBW theorem for
+the full algebra, a spherical action realizing $C_0^{-1}C_r$ at generic
+coupling, and an intertwiner exchanging the two spectral problems.
+Here $C_0^{-1}$ exists formally since $C_0=1+O(\omega)$.
+The rational RS boundary and the exact solution at $g=h$ give two
+checks on such a realization. Constructing the generic intertwiner
+requires specifying the function spaces and their period characters.

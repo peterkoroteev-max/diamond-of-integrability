@@ -1,0 +1,92 @@
+% Shared layout for the particle, spin and oper plates.
+\newsavebox{\DiamondTitleBox}
+\newsavebox{\DiamondCaptionBox}
+\newsavebox{\DiamondDrawingBox}
+\newlength{\DiamondGap}
+\newlength{\DiamondMeasured}
+\newif\ifDiamondMeasuring
+\definecolor{diamondOrdStroke}{HTML}{806722}
+\definecolor{diamondOrdFill}{HTML}{FCF8E9}
+\definecolor{diamondAffStroke}{HTML}{236A62}
+\definecolor{diamondAffFill}{HTML}{F0F7F5}
+\definecolor{diamondNeutralStroke}{HTML}{66727A}
+\definecolor{diamondNeutralFill}{HTML}{FAFAF8}
+
+\newcommand{\DiamondOval}[3]{%
+  \node[card,card #1] (v#1) at (position#1)
+    {{\bfseries\hyperref[sec:oval#1]{#1.}\enspace #2}\par\smallskip #3};}
+\newcommand{\DiamondEdge}[3]{%
+  \expandafter\def\csname DiamondLabel#1#2\endcsname{#3}}
+% Stack the five rows using the tallest card in each. This leaves a
+% clear band of equal height for the arrows even when formulas wrap.
+\newcommand{\DiamondNextCenter}[2]{%
+  \expandafter\edef\csname DiamondCenter#2\endcsname{\the\dimexpr
+    \csname DiamondCenter#1\endcsname-\DiamondGap
+    -(\csname DiamondHeight#1\endcsname+\csname DiamondHeight#2\endcsname)/2\relax}}
+\newcommand{\DiamondCenters}{%
+  \def\DiamondCenterA{0pt}%
+  \DiamondNextCenter{A}{B}\DiamondNextCenter{B}{C}%
+  \DiamondNextCenter{C}{D}\DiamondNextCenter{D}{E}}
+\newcommand{\DiamondDrawing}[1]{%
+  \begin{tikzpicture}[x=1pt,y=1pt,
+    card/.style={rounded corners=12pt,line width=.65pt,align=center,
+      inner xsep=4pt,inner ysep=5pt,minimum height=58pt,
+      outer sep=.35pt,font=\small},
+    ordinary/.style={draw=diamondOrdStroke,fill=diamondOrdFill},
+    affine/.style={draw=diamondAffStroke,fill=diamondAffFill},
+    neutral/.style={draw=diamondNeutralStroke,fill=diamondNeutralFill},
+    card 1/.style={affine,text width=272pt},
+    card 2/.style={ordinary,text width=205pt},
+    card 3/.style={affine,text width=205pt},
+    card 4/.style={neutral,text width=141pt},
+    card 5/.style={ordinary,text width=141pt},
+    card 6/.style={affine,text width=141pt},
+    card 7/.style={neutral,text width=205pt},
+    card 8/.style={ordinary,text width=205pt},
+    card 9/.style={neutral,text width=272pt}]
+    \foreach \i/\x/\row in {1/0/A,2/-110/B,3/110/B,4/-157/C,5/0/C,
+                               6/157/C,7/-110/D,8/110/D,9/0/E}
+      \coordinate (position\i) at (\x,\csname DiamondCenter\row\endcsname);
+    #1
+    \ifDiamondMeasuring
+      \foreach \i/\row in {1/A,2/B,3/B,4/C,5/C,6/C,7/D,8/D,9/E}{%
+        \pgfextracty{\DiamondMeasured}{\pgfpointdiff
+          {\pgfpointanchor{v\i}{south}}{\pgfpointanchor{v\i}{north}}}%
+        \ifdim\DiamondMeasured>\csname DiamondHeight\row\endcsname\relax
+          \expandafter\xdef\csname DiamondHeight\row\endcsname{\the\DiamondMeasured}%
+        \fi}%
+    \else
+    \foreach \i/\j in {1/2,1/3,2/4,2/5,3/5,3/6,4/7,5/7,5/8,6/8,7/9,8/9}{%
+      \draw[->,>=stealth,draw=diamondNeutralStroke,line width=.7pt,
+        shorten <=1pt,shorten >=1pt] (v\i) --
+        coordinate[midway] (edge\i\j) (v\j);
+      \ifcsname DiamondLabel\i\j\endcsname
+        \node[fill=white,text=black!83,inner xsep=1.6pt,inner ysep=.8pt,
+          font=\scriptsize,align=center] (label\i\j) at (edge\i\j)
+          {\csname DiamondLabel\i\j\endcsname};
+      \fi}%
+    \fi
+  \end{tikzpicture}}
+\NewDocumentEnvironment{DiamondPlate}{m m +m +b}{%
+  \begin{figure}[!p]
+    \sbox{\DiamondTitleBox}{\scshape\Large #1}%
+    \setbox\DiamondCaptionBox=\vbox{\caption[#1]{#3}\label{#2}}%
+    \foreach \row in {A,B,C,D,E}{\expandafter\gdef\csname DiamondHeight\row\endcsname{0pt}}%
+    \setlength{\DiamondGap}{95pt}\DiamondCenters
+    \DiamondMeasuringtrue
+    \sbox{\DiamondDrawingBox}{\DiamondDrawing{#4}}%
+    \DiamondMeasuringfalse
+    \setlength{\DiamondGap}{\dimexpr(\textheight
+      -\ht\DiamondTitleBox-\dp\DiamondTitleBox
+      -\ht\DiamondCaptionBox-\dp\DiamondCaptionBox
+      -\DiamondHeightA-\DiamondHeightB-\DiamondHeightC
+      -\DiamondHeightD-\DiamondHeightE-22pt)/4\relax}%
+    \DiamondCenters
+    \vbox{\offinterlineskip
+      \hbox to \linewidth{\hfil\usebox{\DiamondTitleBox}\hfil}%
+      \vskip 12pt
+      \hbox to \linewidth{\hfil\DiamondDrawing{#4}\hfil}%
+      \vskip 5pt
+      \box\DiamondCaptionBox}%
+  \end{figure}%
+}{}

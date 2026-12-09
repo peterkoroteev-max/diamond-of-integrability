@@ -1,0 +1,89 @@
+\paragraph{Regularity through one winding in every rank.}
+At generic $Q,t,s$, the constant-term-normalized Laumon coefficient
+$[y^d]$ is regular at $\kappa=1$ whenever $\min_i d_i\leq 1$.
+In particular, on the entire first winding layer one can form the
+stationary wave before asking whether it satisfies the spectral
+equation.
+
+Here is the pole calculation. Write $F_d(\kappa)$ for the coefficient
+of the affine series before constant-term division, and put
+$\mathbf 1=(1,\ldots,1)$. If $\min_i d_i=1$, the normalized
+coefficient is exactly
+\[
+ F_d(\kappa)-F_{\mathbf 1}(\kappa)F_{d-\mathbf 1}(\kappa).
+\]
+Consider a tuple of partitions in the fixed-point sum. At generic
+framing, only a self-pair in the denominator of
+\cite[Definition~1.1]{QEllShiraishi} can give a pole at $\kappa=1$.
+The first product in that definition has strictly negative $Q$-exponent
+for a self-pair. In the second product the exponent can be zero only
+at the first factor of a shifted factorial, with
+$\lambda_\alpha=\lambda_\beta>\lambda_{\beta+1}$ and
+$\beta-\alpha+1$ divisible by $N$. Thus a block of $h$ equal
+positive rows gives $\lfloor h/N\rfloor$ vanishing denominator
+factors. A block of $N$ equal rows of width $w$ contributes at least
+$w$ to each $d_i$. On the first winding layer the only possible pole
+is therefore simple. It occurs when one partition ends in at least
+$N$ unit rows, and the vanishing factor is $1-\kappa^{-N}$. Deleting
+$N$ terminal unit rows gives a tuple of degree $d-\mathbf 1$. Conversely,
+appending $N$ such rows in any one framing color to any tuple of that
+degree gives exactly one of the singular summands.
+
+It remains to compare the residues in this bijection. The following
+short tangent-character calculation keeps track of the nonvanishing
+factors. In the notation $d_{i,l}=\lambda^{(l)}_{i-l+1}$ of
+\cite[Proposition~3.2]{QEllShiraishi}, put
+\[
+ A_i=\sum_{l\le i}s_l(1-Q^{-d_{i,l}}),\qquad
+ B_i=\sum_{l\le i}s_l^{-1}(1-Q^{d_{i,l}}).
+\]
+Indices on framings and partitions are periodic and only finitely many
+summands are nonzero. At $\kappa=1$ the tangent character in that
+proposition is
+\[
+ \frac{Q}{1-Q}\sum_{i=1}^N
+  \left(A_i(B_{i-1}-B_i)+s_i B_{i-1}-s_i^{-1}A_i\right).
+\]
+Appending the rows in color $a$ adds $s_a(1-Q^{-1})$ to every $A_i$
+and $s_a^{-1}(1-Q)$ to every $B_i$. The cross terms cancel by cyclic
+summation. Thus the change in character is independent of the
+original tuple and equals the character of a single column of height
+$N$ in color $a$,
+\[
+ \sum_{i=1}^N \bigl(Qs_i/s_a+s_a/s_i\bigr).
+\]
+After removing its unique unit weight, the specialized multiset of
+weights therefore factors into those of the original tuple and those
+of this column with its unit weight omitted. The omitted denominator
+in both singular summands is $1-\kappa^{-N}$, and the sector
+monomial contributes the same factor $(t/Q)^N$ for the appended
+rows. Consequently the residue of each enlarged tuple is its original
+weight at $\kappa=1$ times the residue of the isolated column.
+Summing over the original tuples and the choice of color gives
+\[
+ \operatorname*{Res}_{\kappa=1}F_d
+  =F_{d-\mathbf 1}(1)\operatorname*{Res}_{\kappa=1}F_{\mathbf 1}.
+\]
+This cancels the pole in the normalized coefficient. The argument
+also yields a finite formula for its value by subtracting the two
+summands before taking the limit. Equality of this finite part with
+the coefficient dictated by the particle equation is a further
+condition when $d-\mathbf 1$ is nonzero.
+
+This also compares the two normalizations through one instanton
+in every rank. Give the uninserted bulk ADHM sum rotations
+$Q,\kappa^N$, adjoint mass $Q/t$ and regular framings with
+$a_i(1)=s_i$. At the one-box point of color $a$ the tangent weights
+are $Q,\kappa^N$ and
+$a_a/a_i,Q\kappa^N a_i/a_a$ for $i\ne a$
+\cite[(4.9)--(4.14)]{QEllBKK}. At $\kappa=1$ these are precisely
+the weights of the isolated Laumon column above. In both sums the
+weight is the product of
+$(1-(Q/t)y^{-1})/(1-y^{-1})$ over the tangent weights $y$,
+times $(t/Q)^N$. In both sums the exceptional denominator is
+$1-\kappa^{-N}$. Thus the residue of the bulk one-box sum equals
+that of $F_{\mathbf 1}$. Their finite parts may differ. The ratio
+of the position-constant term to the bulk sum has a regular limit
+through degree one in $p$, with leading term one. For the same
+affine Laumon numerator the two normalizations therefore give
+the same eigenfunction equation through this degree.

@@ -1,0 +1,78 @@
+\paragraph{The two-variable minor with column powers three and zero.}
+Use $F_m,G_m,Y,b_m,c_m,e_m$ from
+Lemma~\ref{lem:dual-rs-missing-column}, with $s=t/Q$.
+For every $m\ge0$ one has
+\begin{align}
+ A_{30}(z)F_m={}&
+ c_m c_{m+1}\Theta(z)\Theta(zt^3Q^m)G_{m+2}
+ + M_m(z)\,Y G_m \notag\\
+ &+e_m e_{m-1}\Theta(zt^2)\Theta(ztQ^m)Y^2G_{m-2},
+ \label{eq:dual-rs-a30-minor}\\
+ M_m(z)={}&
+ b_1\frac{\Theta(Q^m)}{\Theta(sQ^m)}
+       \Theta(zQ)\Theta(zt^3Q^{m-1})\notag\\
+ &-b_1 Q\frac{\Theta(s)\Theta(Q^{m+1})}
+                   {\Theta(sQ)\Theta(sQ^{m+2})}
+       \Theta(z)\Theta(zt^3Q^m).\notag
+\end{align}
+The last summand in \eqref{eq:dual-rs-a30-minor} is omitted for
+$m=0,1$. The first summand of $M_0$ vanishes.
+
+\begin{proof}
+For the coefficient of $x^\beta y^\gamma$, put $u=Q^\beta$,
+$v=Q^\gamma$, so $uv=Q^{m+3}$. Divide the coefficient by that of
+$G_{m+2}$ when $\beta\ne\gamma$. With
+$B(u)=\prod_{h=0}^2\Theta(u/Q^h)/\Theta(su/Q^h)$ the quotient is
+\[
+ L(u,v)=\frac{\Theta(su)\Theta(sv)}
+                   {\Theta(s)v\Theta(u/v)}
+ \left[B(u)\Theta(zs^3u)\Theta(zv)
+      -B(v)\Theta(zs^3v)\Theta(zu)\right].
+\]
+This expression includes the polynomial boundaries, since $B(Q^j)=0$
+for $j=0,1,2$. It is symmetric in $u,v$ and elliptic under
+$(u,v)\mapsto(\omega u,v/\omega)$. To see the removable zeros of
+$\Theta(u/v)$, clear the denominators of $B$ in the numerator.
+The result is an alternant of two sections of degree four in a
+single variable. Their theta arguments have the same product,
+$zs^3/Q^3$, after omitting the common fourth power of the variable.
+It therefore vanishes along $u/v\in\omega^{\mathbb Z}$.
+The only possible poles are simple and occur when either $u$ or $v$
+is $Q/s$ or $Q^2/s$ on the elliptic curve.
+
+The coefficients of $Y^jG_{m+2-2j}$ relative to $G_{m+2}$ are
+\[
+ K_j(u,v)=Q^{-j}\prod_{h=0}^{j-1}
+ \frac{\Theta(u/Q^h)\Theta(v/Q^h)}
+      {\Theta(su/Q^{h+1})\Theta(sv/Q^{h+1})},
+ \qquad 0\le j\le2 .
+\]
+The three functions span the symmetric elliptic functions with these
+allowed poles. Indeed subtracting a multiple of $K_2$ removes the
+second pair of poles, and then a multiple of $K_1$ removes the first.
+The remaining function is constant. Consequently the polynomial
+identity has only the three indicated terms. When $m=0,1$, every
+unequal pair $\beta,\gamma\ge0$ of sum $m+3$ has its smaller
+entry at most one. On these pairs $K_2$ vanishes. Equal exponents
+give zero by alternation.
+
+At the leading monomial $x^{m+3}$ the quotient is
+$(b_m/b_{m+2})\Theta(z)\Theta(zt^3Q^m)$ and
+$b_m/b_{m+2}=c_m c_{m+1}$. At $x^{m+2}y$ the left side has
+coefficient $b_{m-1}b_1\Theta(zQ)\Theta(zt^3Q^{m-1})$,
+with $b_{-1}=0$. On the right the coefficient of $YG_m$ is $b_m$,
+and that of $G_{m+2}$ is
+\[
+ b_{m+2}b_1
+ \frac{Q\Theta(s)\Theta(Q^{m+1})}
+      {\Theta(sQ)\Theta(sQ^{m+2})}.
+\]
+These two monomials determine $M_m$. Finally the limit of $L/K_2$ at
+$u=Q^2/s$, $v=sQ^{m+1}$ is
+\[
+ \frac{\Theta(s^2Q^{m+1})\Theta(s^2Q^m)}
+      {\Theta(sQ^{m+1})\Theta(sQ^m)}
+ \Theta(zt^2)\Theta(ztQ^m).
+\]
+This gives the stated last coefficient.
+\end{proof}

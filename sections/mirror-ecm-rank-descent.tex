@@ -1,0 +1,98 @@
+\paragraph{The stationary obstruction in higher rank.}
+\begin{corollary}\label{cor:mirror-ecm-stationary-rank}
+For the interacting elliptic parameters of
+Proposition~\ref{prop:mirror-ecm-stationary-two}, the obstruction holds
+for every $N\ge2$. On an open chamber of distinct real labels no
+nonvanishing scalar factor depending only on the labels turns the
+family $\Phi_A(c)$ into eigenfunctions of the ordinary eCM energy
+operator in $A$. In fact, the conclusion holds for any local
+Schr\"odinger operator with the same flat kinetic energy and a scalar
+potential independent of $c$. It also holds after removing the center
+of mass.
+\end{corollary}
+
+\begin{proof}
+We show that a stationary equation in $r$ labels would give one in
+$r-1$ labels. Use $\Psi_r(A;c)=\Delta(A)^kF_r(A;c)$ from
+Theorem~\ref{thm:mirror-ecm-heat}. Its ratio to $\Phi_A(c)$ is
+independent of $c$. Write $A'=(a_1,\ldots,a_{r-1})$ and take $c=(z,c')$ with $z\to+\infty$
+and $c'$ fixed. The minimum of $|A|-|B|$ is $a_r$, attained at the
+upper corner $B=A'$. With $\delta_i=a_i-b_i$ the phase relative to
+this minimum is $z\sum_i\delta_i$. In the recursion for $\Psi_r$ the
+factor multiplying $\Psi_{r-1}$, apart from the exponential and the
+constant $\Gamma(rk)/\Gamma(k)^r$, is
+\[
+ \prod_{i=1}^{r-1}\delta_i^{k-1}
+ \left(1-(k-1)\sum_{i<r}L(a_i-a_r)\delta_i
+                      +O(|\delta|^2)\right).
+\]
+Indeed $T(\delta)=\delta+O(\delta^3)$. In the coefficient of
+$\delta_i$, the pair factors involving $a_j$, $j<r$, $j\ne i$,
+cancel between the mixed and child products of theta functions.
+The sole remaining factor involves $a_r$. Taylor expansion of
+$\Psi_{r-1}(A'-\delta;c')$ and integration against
+$e^{-z\sum\delta_i}\prod_i\delta_i^{k-1}$ give
+\begin{align*}
+ \Psi_r(A;z,c') &=
+ \frac{\Gamma(rk)}{\Gamma(k)} e^{-za_r}z^{-(r-1)k}
+ \left(G+\frac{B_1}{z}+O(z^{-2})\right),\qquad
+ G=\Psi_{r-1}(A';c'),\\
+ B_1&=-k\sum_{i<r}\left(\partial_{a_i}G+
+                     (k-1)L(a_i-a_r)G\right).
+\end{align*}
+
+The expansion inside the parentheses holds with two label derivatives
+on compact subsets of the strict chamber. Near the corner all omitted
+factors are smooth and the Laplace moments bound the Taylor remainder.
+For the complementary region, divide the full interlacing array into
+cells by ordering all its entries. In each interval between consecutive
+top entries, use fractions of that interval as integration coordinates.
+Every ordered difference is then a nonnegative linear combination of
+top gaps. Its logarithmic derivatives with respect to these gaps are
+bounded on compact subsets. The divided factor $T(s)/s$ is smooth
+and nonzero there for the elliptic parameters under consideration.
+Consequently the absolute values of the differentiated integrands
+are bounded by the integrable interlacing density times a polynomial
+in $z$. Away from the upper corner the exponential still gives
+exponential decay after $e^{-za_r}$ is removed. This argument also
+gives smooth dependence of the child integral at strict rows.
+
+Suppose that some scalar factor $P(A)$ gives
+\[
+ \left(-\tfrac12\sum_{i=1}^r\partial_{a_i}^2+V(A)\right)
+       (P \Psi_r)=E(z,c')P \Psi_r .
+\]
+The quotient of the left side by $P \Psi_r$ has leading terms
+$-z^2/2+z\,\partial_{a_r}\log P$. It follows by comparison at two
+sets of labels that $\partial_{a_r}\log P$ is constant in $A$.
+The next coefficient receives the term
+\[
+ \partial_{a_r}(B_1/G)=k(k-1)\sum_{i<r}L'(a_i-a_r),
+\]
+which is independent of $c'$. Fix $a_r$ and set $P_*(A')=P(A',a_r)$.
+The constant coefficient of the quotient is therefore
+\[
+ \frac{-\tfrac12\sum_{i<r}\partial_{a_i}^2(P_* G)}{P_* G}
+ +V(A)-\frac{\partial_{a_r}^2P}{2P}
+ + k(k-1)\sum_{i<r}L'(a_i-a_r).
+\]
+It too is independent of the labels. The last three terms are a
+potential in $A'$ independent of $c'$. This gives the required
+stationary equation for $\Psi_{r-1}$ and hence for the lower-rank
+family up to a scalar factor. The quotients can first be taken near
+$c'=0$, where the child wave is nonzero. Cross multiplication and
+analyticity in $c'$ then give the identity for the family. The same
+observation justifies using large real $z$ if the original identities
+were stated only on an open set of $c$.
+
+A center constraint does not avoid descent. Translation of all the
+labels or all the $c_i$ in the integral separates the factor
+$\exp(-r\bar a\bar c)$, with bars denoting averages. A stationary
+equation for centered variables therefore lifts to the full variables
+with gauge and potential constant in the center direction and a
+scalar center energy. Conversely, at rank two take centered $c$ and
+fix $\bar a$. The center derivative on the proposed scalar factor
+contributes only a potential independent of $c$. The remaining
+one-variable equation contradicts
+Proposition~\ref{prop:mirror-ecm-stationary-two}.
+\end{proof}

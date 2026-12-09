@@ -1,0 +1,11 @@
+{
+  "particles": 3,
+  "step": "1E-9",
+  "tolerance": "1E-16",
+  "absolute_residuals": {
+    "trigonometric quadratic coefficient": "6.2421197270550098698153497332584754738660724E-21",
+    "rational quadratic coefficient": "4.0066587484652580811838769084644827899990422E-21",
+    "trigonometric to rational CM": "1.520999999999999998289889000000000002186175893E-19",
+    "trigonometric to rational RS": "7.225479598061230767059538792472672094674399E-21"
+  }
+}

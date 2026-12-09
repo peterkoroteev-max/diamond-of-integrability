@@ -1,0 +1,94 @@
+\subsubsection{Two specializations of the affine Laumon wave}
+\label{sec:dell-equal-shift-laumon}
+At $t=Q=q_{\rm s}$ one can compute the defect wave itself. We use
+the full flag and the chamber of \cite[(4.11)--(4.14), version 3]{KS}.
+Keep the framing and rotation characters generic in the localization formula,
+specialize the adjoint mass
+$Q_m=Q/t$ to one, and then take the stationary limit. Let
+$x^\ell=\prod_i x_i^{\ell_i}$ be the leading chamber character, so that
+$a_i/a_{i+1}=Q^{1+\ell_{i+1}-\ell_i}$. Nonintegral exponents are
+understood on the logarithmic cover.
+
+\begin{proposition}\label{prop:dell-equal-shift-laumon}
+With this specialization, Conjecture~\ref{conj:apex-laumon-state}
+holds in every rank, to all orders in $p$ and $\omega$. With empty
+fixed point of weight one, the bulk-normalized wave is
+\begin{equation}\label{eq:dell-equal-shift-laumon-product}
+ \mathcal Z_a(x)=x^\ell
+ \prod_{i<j}\prod_{m\ge0}
+ \frac{1}{(1-p^m x_i/x_j)(1-p^{m+1}x_j/x_i)} .
+\end{equation}
+Its total shift character is $Q^{\sum_i\ell_i}$. Writing $[z^0]$ for the constant Laurent coefficient, its normalized
+spectral current is
+\[
+ \mathcal E_a(z)=
+ \frac{\prod_{i=1}^N\Theta_\omega(zQ^{\ell_i+i-1})}
+      {[z^0]\prod_{i=1}^N\Theta_\omega(zQ^{\ell_i+i-1})}.
+\]
+\end{proposition}
+\begin{proof}
+An invariant tangent weight $y$ contributes
+$\vartheta(Q_m/y\mid\omega)/\vartheta(y\mid\omega)$ to the full
+defect localization formula. At $Q_m=1$ this is $-1$ by odd inversion.
+The projected tangent dimension is $2\sum_i k_i$, where $k_i$ counts
+boxes of color $i$. Indeed, in the tangent character
+\cite[(4.3), (4.11)]{KS} the term proportional to $(1-q_1)V V^*$ has zero
+dimension after projection because the first plane rotation carries
+trivial color. Each framing color has multiplicity one, so the two
+framing terms each contribute $\sum_i k_i$. The total sign is thus
+positive at every fixed point. The same argument in the bulk gives
+the sign $(-1)^{2Nk}=1$ at charge $k$. Both series are now independent
+of the second rotation parameter before its stationary limit.
+
+Write $u_i=x_i/x_{i+1}$ for $i<N$ and $u_N=p x_N/x_1$, with cyclic
+indices. A row of length $d$ in the diagram of framing color $i$
+contains one box of each successive color, counted with multiplicity.
+It contributes $u_i\cdots u_{i+d-1}$. Row multiplicities of every
+length are arbitrary, so the full defect sum before bulk division is
+\[
+ \prod_{i=1}^N\prod_{d\ge1}(1-u_i\cdots u_{i+d-1})^{-1}.
+\]
+For $d=mN$ the monomial is $p^m$. These factors give precisely the
+bulk sum $\prod_{m\ge1}(1-p^m)^{-N}$, the generating function for
+$N$ ordinary partitions. Each remaining interval goes between
+distinct colors. For $i<j$ the intervals from $i$ to $j$ give
+$p^m x_i/x_j$, and those from $j$ to $i$ give $p^{m+1}x_j/x_i$,
+with $m\ge0$. This proves \eqref{eq:dell-equal-shift-laumon-product}
+as a series in the sector fugacities.
+
+By the Jacobi triple product and our definition of $\Delta_p$,
+\[
+ \Delta_p(x)\mathcal Z_a(x)
+ =\left(-\prod_{m\ge1}(1-p^m)\right)^{\binom N2}
+    \prod_{i=1}^N x_i^{\ell_i+i-1}.
+\]
+The conjugation \eqref{eq:dell-equal-shift-conjugation} now gives the
+displayed scalar current. Its constant mode is $1+O(\omega)$ and is
+invertible. The factors multiplying $x^\ell$ in
+\eqref{eq:dell-equal-shift-laumon-product} depend only on position
+ratios, which gives the central character.
+\end{proof}
+
+The proposition proves the generic chamber statement on the
+equal-coupling locus. A resonant partition specialization with
+nonzero $p$ requires its own limiting argument.
+
+There is a second specialization for generic framing. At $t=1$ the
+stationary defect wave reduces to its leading monomial, in every rank
+and for both elliptic parameters. To see this, take any fixed point of
+positive instanton charge. Translating the first ADHM matrix by a
+scalar preserves the ADHM equation and the color grading. Its tangent
+direction survives the gauge quotient since it changes the trace by
+that scalar times the charge. This gives an invariant tangent weight
+$y=q_1=Q$, the rotation character of the defect plane. The same
+translation exists in the bulk. Now $Q_m=Q$, so every nonempty
+diagram has a vanishing numerator $\vartheta(1\mid\omega)$ at generic
+framing and generic rotations. Only the empty diagram survives in
+either series, already before the stationary limit. All position
+factors in \eqref{eq:qup-dell-current} equal one at $t=1$. Thus
+$\mathcal Z_a=x^\ell$ solves the pencil with scalar current
+\[
+ \mathcal E_a(z)=
+ \frac{\prod_i\Theta_\omega(zQ^{\ell_i})}
+      {[z^0]\prod_i\Theta_\omega(zQ^{\ell_i})}.
+\]

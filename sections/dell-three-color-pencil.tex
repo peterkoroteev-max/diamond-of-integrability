@@ -1,0 +1,157 @@
+\paragraph{The twelve representative equations for three particles.}
+At \(t=Q^{-1}\) the two columns \((2,1),(1,2)\) in
+\eqref{eq:dell-N-relative-translations} generate the wave translations.
+For the cleared current the columns are \((4,2),(2,4)\). Thus one can
+take \(0\le m_1<6,\ 0\le m_2<2\) as representatives. We show that
+all twelve coefficients have the same normalized spectral dependence.
+The argument also gives the representative equations when the number
+of particles or the integer \(r\) increases.
+
+Let \(J(z)\) be the current applied to the normalized geometric wave,
+with the leading character removed and the position denominators
+cleared as in \eqref{eq:dell-many-cleared-slice-current}. Write
+\(J^{(0)}=[z^0]J(z)\). The following quotient of position-constant
+series prescribes the common spectral factor.
+\begin{equation}\label{eq:dell-N-balanced-current}
+ \mathcal E_s(z)=
+ \frac{\operatorname{CT}_x J(z)}
+      {\operatorname{CT}_x J^{(0)}},\qquad
+ U_s(z)=J(z)-\mathcal E_s(z)J^{(0)} .
+\end{equation}
+The denominator has constant term one at \(p=\omega=0\), and all
+balanced coefficients of \(U_s\) vanish. Multiplication by a scalar
+in \(p\) preserves the even test identities of
+Lemma~\ref{lem:dell-many-cleared-slice-moments}. Indeed a shift by
+\(p^h\) subtracts \(h\) from the input degree in every color,
+and \(E(Q^h x)\) has center \(Q^{-2h}\) times the output center.
+The proof below uses these identities on \(U_s\).
+
+In three particles, fix the two transverse degrees \(b,c\) and put
+\(M=\max(b,c)\). Once all coefficients with smaller sum of the
+two smallest degrees are known, reflection confines the undetermined
+coefficients on this slice to
+\[
+              M\le n\le 2+b+c-M .
+\]
+If \(b\ne c\) there are at most two. The two even theta evaluations
+on the slice distinguish these coefficients. If \(b=c=M\), there
+are three, at \(M,M+1,M+2\). The first is the balanced coefficient
+in \eqref{eq:dell-N-balanced-current}, leaving exactly two for the
+same evaluations. This explains why fixing the spectral normalization
+is necessary at the intersection of the two walls.
+
+\refstepcounter{theorem}\label{proof:dell-all-rank-laumon}
+\begin{proof}[Proof of Theorem~\ref{thm:dell-all-rank-laumon}]
+Theorem~\ref{thm:dell-rank-two-laumon} gives the two-particle statement.
+Fix \(N\ge3\) and \(t=Q^{-r}\). At any framing permutation write
+\(d=(d_1,\ldots,d_N)\) for the cyclic degrees and define
+\[
+             S(d)=\sum_j d_j-\max_j d_j .
+\]
+We prove simultaneously that \(U_s\) vanishes at all degrees of
+index \(S\) and that the coefficients of \(\mathcal E_s(z)\) and
+\(\mathcal E_{\sigma_i s}(z)\) at \(p^h\) agree when \(S=(N-1)h\).
+The induction starts at \(S=0\) with no assumptions. It applies at
+every cyclic cut by Lemma~\ref{lem:dell-many-cleared-slice-moments}.
+
+Choose an index \(i\) and fix its transverse degrees with sum \(S\).
+Set \(n=d_i\), \(M=\max_{j\ne i}d_j\), \(D=d_{i-1}+d_{i+1}\),
+and \(L=r+1\). For \(n<M\) the residual vanishes by smaller index
+or by nonnegative cyclic support. We claim it also vanishes for
+\(n>L+D-M\). In the reflected degree \(n'=L+D-n\) one then has
+\(n'<M\). By \eqref{eq:dell-many-cleared-slice-exchange}, the
+coefficient of \(U_s\) is obtained in that degree from
+\[
+ -A_i(s;p)\bigl(U_{\sigma_i s}
+       +(\mathcal E_{\sigma_i s}-\mathcal E_s)J^{(0)}_{\sigma_i s}\bigr),
+\]
+where \(A_i\) is a unit independent of \(z\). Shifting by the
+nonnegative powers of \(p\) in \(A_i\) preserves the strict inequality
+between \(n'\) and the transverse maximum. The first term therefore
+vanishes by induction. In the second term a possibly unequal scalar
+coefficient at \(p^h\) has \((N-1)h\ge S\). Its contribution requires
+each transverse degree and \(n'\) to be at least \(h\). Since the
+transverse degrees sum to \(S\), they must all equal \(h=M\),
+contradicting \(n'<M\). This proves the claim.
+
+On this slice the residual thus has support in \([M,L+D-M]\).
+Even sections in \(V_r^+(c')\) give independent evaluations on
+any \(l\le r+1\) distinct nodes \(Q^{n_1},\ldots,Q^{n_l}\) at
+generic framing, where \(c'=(s_i/s_{i+1})Q^{D+L}\).
+Indeed, for column \(j\) use a section containing the \(l-1\) factors
+\[
+ \prod_{h\ne j}\Theta_\omega(Q^{-n_h}x)
+                 \Theta_\omega(Q^{-n_h}c'/x).
+\]
+Complete it with \(r-l+1\) such pairs at generic arguments. The
+evaluation matrix is diagonal with entries that are units already
+at \(\omega=0\). If \(D<2M\) this proves that the whole slice
+vanishes since its interval contains at most \(r+1\) nodes. Settle
+these slices first, for every index and permuted framing at this \(S\).
+
+If \(D=2M\), both neighbors have degree \(M\) and the interval contains
+\(r+2\) nodes. At \(n=M\) the residual is already zero if every degree
+equals \(M\), by \eqref{eq:dell-N-balanced-current}. Otherwise the
+cyclic sequence contains a maximal entry adjacent to a smaller one.
+Use that maximal entry as the running index. At least one other
+maximal entry remains, and the sum of the new neighboring degrees
+is strictly less than \(2M\). This is one of the slices just settled
+at the same \(S\). Hence the first coefficient vanishes in either
+case. The \(r+1\) even tests give vanishing of the rest. Every degree
+of index \(S\) is covered by choosing a maximal entry.
+
+Finally, when \(S=(N-1)h\), take all transverse degrees equal to \(h\).
+The residuals at both framings vanish throughout this slice, including
+the lower-index coefficients in the scalar convolution. Apply the
+exchange formula with reflected degree \(n'=h\). Only the \(p^h\)
+coefficient of \(\mathcal E_{\sigma_i s}-\mathcal E_s\) can remain,
+multiplied by the vacuum coefficient of \(A_iJ^{(0)}_{\sigma_i s}\),
+a unit. Thus this scalar coefficient agrees as well, including \(h=0\).
+This completes the induction and verifies all the representative
+equations at every indicated integer coupling.
+
+For generic coupling keep the vacuum characters \(b_i\) fixed, or
+equivalently fix the framing ratios and the common spectral scale.
+Use the unnormalized determinant
+\[
+     J(z)\operatorname{CT}_x J^{(0)}
+           -J^{(0)}\operatorname{CT}_x J(z).
+\]
+In each cyclic multidegree and at each fixed order in \(\omega\)
+this is a Laurent polynomial in \(\beta=Q/t\) over the field of
+rational functions of the other parameters, with Laurent polynomial
+dependence on \(z\). Indeed each raw diagram contributes finitely
+many Laurent powers of \(\beta\) at that order, with denominators
+independent of \(\beta\). Dividing by the position-constant series
+in a fixed cyclic degree uses finitely many raw coefficients. Taking
+the stationary Laurent coefficient preserves this property. In
+\eqref{eq:dell-many-cleared-slice-current} the momentum argument at
+general coupling is \(zb_j Q^{\lambda_j}\beta^{-\delta_j}\).
+Only finitely many momentum terms contribute at the specified order
+in \(\omega\), and the position convolution is finite in each cyclic
+degree. Thus the asserted Laurent polynomial vanishes at the infinitely
+many distinct values \(Q^{r+1}\), and is zero identically.
+
+Removing the common position factor, a unit in the cyclic chamber,
+gives \(\mathcal D_{p,\omega}(z)\Psi_s=\mathcal E_s(z)D_0\Psi_s\).
+The relative variables are invariant under the simultaneous shift,
+so restoring the leading character supplies its specified eigenvalue.
+Bulk normalization preserves the pencil by
+Proposition~\ref{prop:dell-stationary-elliptic-genus}.
+
+For uniqueness, order the cyclic degrees by their total. The position
+denominators are units in this chamber, so the first mode equation
+\(D_1\Psi_s=E_1 D_0\Psi_s\) is triangular in this order. At an
+unbalanced degree the diagonal coefficient on the new wave coefficient
+has value at \(\omega=0\)
+\[
+       \sum_{j=1}^N b_j\bigl(Q^{d_j-d_{j-1}}-1\bigr).
+\]
+Here only the constant cyclic term of the position factors can act on
+that same degree. The displayed value is nonzero for generic framing
+and hence the coefficient is a unit in the formal \(\omega\)-series.
+At a balanced degree the wave coefficient is prescribed by
+normalization, and the new energy coefficient multiplies a unit with
+constant term \(-1\). The vacuum begins the recursion. Thus the first
+mode already determines the normalized formal wave uniquely.
+\end{proof}

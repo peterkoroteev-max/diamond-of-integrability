@@ -1,0 +1,61 @@
+\paragraph{Translation of the coupling by a momentum period.}
+Fix $0<|\omega|<1$, put $Q=q_{\rm s}\ne0$, and write
+$M=\binom N2$. On symmetric homogeneous polynomials of degree $d$ let
+$A(z;t)=\Delta D(z;t)$, with $D(z;t)$ given by
+\eqref{eq:qup-alternant}. The map $A(z;t)$ takes values in alternating
+polynomials of degree $d+M$. Multiplication by $\Delta$ identifies
+these two spaces. For $m\in\mathbb Z$ let $\Gamma_m$ act on monomials by
+\[
+ \Gamma_m x^\alpha=Q^{-m\sum_i\binom{\alpha_i}{2}}x^\alpha .
+\]
+It is invertible and preserves both symmetry types.
+
+\begin{proposition}\label{prop:dual-rs-coupling-period}
+Replacing $t$ by $\omega^m t$ preserves commutativity of the
+left-normalized pencil on each homogeneous block, wherever the
+reference operators used for normalization are invertible.
+In particular, for $t=\omega^m$ and $t=Q\omega^m$ all the
+Hamiltonians $D_0^{-1}D_r$ commute on every such block.
+\end{proposition}
+\begin{proof}
+Use the column powers $j=N-1,\ldots,0$ in \eqref{eq:qup-alternant}.
+The identities
+\[
+ \Theta_\omega(\omega^{mj}v)
+ =(-v)^{-mj}\omega^{-\binom{mj}{2}}\Theta_\omega(v),
+ \qquad
+ \Gamma_m x_i^j\Gamma_m^{-1}
+ =Q^{-m\binom j2}x_i^jT_i^{-mj}
+\]
+hold for all the indicated integers. The first applies to
+$v=zt^j T_i$ since each $T_i$ is diagonal on monomials.
+The second follows by acting on $x^\alpha$. Thus, with a nonzero
+scalar $C$ independent of $z$ and $d$, the determinant gives
+\[
+ A(z;\omega^m t)
+ = C z^{-mM}\,\Gamma_m A(z;t)\Gamma_m^{-1},
+ \qquad
+ C=\prod_{j=0}^{N-1}(-1)^{mj}
+ \omega^{-\binom{mj}{2}}t^{-mj^2}Q^{m\binom j2}.
+\]
+The left $\Gamma_m$ acts on the alternating target and the right
+one on the symmetric source. For an invertible reference $A(u;t)$
+the ratio $A(u;t)^{-1}A(z;t)$ on the source equals
+$D(u;t)^{-1}D(z;t)$. At the translated coupling the corresponding
+ratio is $(z/u)^{-mM}$ times its conjugate by $\Gamma_m$.
+If one reference produces commuting coefficients, so does every
+invertible reference coefficient. Indeed, writing the reference
+ratio as $J(z)$, normalization by its zero coefficient gives
+$([z^0]J(z))^{-1}J(z)$, whose coefficients still commute.
+The converse uses the translation by $-m$.
+
+At $t=1$ the current is $\prod_i\Theta_\omega(zT_i)$.
+At $t=Q$ it is the conjugate of that product by multiplication by
+$\Delta$, as in Theorem~\ref{thm:dell-quantum-equal-shift}. These formulas give
+commutativity before translating the coupling. All statements on a
+homogeneous block are meromorphic in the parameters. No invertibility
+at an exceptional zero of the chosen denominator is required.
+\end{proof}
+All translates of a given $t$ represent the same point of the
+momentum elliptic curve. This translation identity alone therefore
+does not give commutativity at a general point of that curve.

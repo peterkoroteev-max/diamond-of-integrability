@@ -1,0 +1,163 @@
+% Alternative proof for the homogeneous chamber. Uses the notation of Section 3.
+\paragraph{An alternative separation argument using the Noumi-Sano operators.}
+We derive the separated scalar equation for the actual particle energies
+in any rank. Let $Q$ denote the particle shift,
+$t$ the coupling, $s_1,\ldots,s_N$ the ordered framing, and $p$ the
+elliptic parameter, with all statements coefficientwise in $p$.
+Assume that $Q,t,s$ are generic. Write
+\[
+ \chi_E(w)=\sum_{r=0}^N(-w)^r E_r,\qquad E_0=1.
+\]
+Transpose all auxiliary partitions in the Wilson polynomial
+\eqref{eq:wilson-folded-characters}. This exchanges $u=t/Q$ and
+$v=1/t$ while leaving the normalized polynomial unchanged. Using the
+partition involution with this order, the Wilson polynomial satisfies
+the separated equations in the manuscript with $u$ replaced by $1/t$.
+This harmless exchange puts the equations in the convention of the
+particle operators.
+
+For a positive integer $m$ put
+$(z;Q,p)_m=\prod_{b=0}^{m-1}\Theta_p(zQ^b)$
+and give the empty product value one. Let
+$\Delta(X)=\prod_{i<j}X_i\Theta_p(X_j/X_i)$.
+In the normalization of \eqref{eq:quantum-ers-family} introduce
+\[
+ \mathsf H_l=
+ \sum_{\substack{\mu\in\mathbb Z_{\ge0}^N\\ |\mu|=l}}
+ \frac{\Delta(Q^\mu X)}{\Delta(X)}
+ \prod_{i,j=1}^N
+ \frac{(t X_i/X_j;Q,p)_{\mu_i}}
+      {(Q X_i/X_j;Q,p)_{\mu_i}}\ T^\mu .
+\]
+Theorem~1.2 of M.~Noumi and A.~Sano,
+\emph{An infinite family of higher-order difference operators that
+commute with Ruijsenaars operators of type $A$},
+\href{https://arxiv.org/abs/2012.03135}{arXiv:2012.03135},
+gives, for $l\ge1$,
+\[
+ \sum_{r+m=l}(-1)^r\Theta_p(t^rQ^m)\mathsf D_r\mathsf H_m=0.
+\]
+Indeed, choose the odd function in their formula proportional to
+$X^{-1/2}\Theta_p(X)$ in multiplicative variables. Their $D_r$ is
+$t^{-r(N-1)/2}\mathsf D_r$, and their $H_m$ is
+$Q^{m/2}t^{-Nm/2}\mathsf H_m$. For the latter formula the odd
+Vandermonde contributes $Q^{-(N-1)m/2}$ times our Vandermonde
+ratio, and the shifted factorials together contribute
+$(Q/t)^{Nm/2}$. The factors in the Wronskian identity therefore
+differ from the displayed identity by the same scalar
+$t^{-Nl/2}$ times the constant from the odd function.
+The identity recursively expresses $\mathsf H_l$ as a polynomial in
+the $\mathsf D_r$ over the coefficient field. Thus the actual joint
+particle wave has an eigenvalue $h_l$ for $\mathsf H_l$, with $h_0=1$.
+
+Set $h(z)=\sum_{l\ge0}h_l z^l$. The Jacobi series for
+$\Theta_p$ turns the Wronskian identity into
+\[
+ \sum_{j\in\mathbb Z}(-1)^jp^{j(j-1)/2}
+   \chi_E(zt^j)h(zQ^j)=0 .
+\]
+The $z^0$ coefficient vanishes since $\Theta_p(1)=0$.
+Replace $j$ by $1-j$, put $w=zt$, and set
+$\mathcal X_E(w)=h(wQ/t)$. Then
+\begin{equation*}
+ \sum_{j\in\mathbb Z}(-1)^jp^{j(j-1)/2}
+   \chi_E(wt^{-j})\mathcal X_E(wQ^{-j})=0.
+\end{equation*}
+We need the behavior on the framing orbits, since the formal functional
+equation at $w=0$ by itself places no constraint on the energies.
+
+To find it, compute $h_l$ on the normalized stripped particle wave
+$f(y_1,\ldots,y_N)$ in the cyclic variables
+$y_i=X_{i+1}/X_i$ for $i<N$, $y_N=pX_1/X_N$.
+Its position-constant part is identically one. Thus $[p^k]h_l$
+is the coefficient of $\prod y_i^k$ after stripping the leading
+character from $\mathsf H_l\Psi$.
+Write $b_i=Q^{\mu_i}$, $c_m=(t;Q)_m/(Q;Q)_m$.
+We claim that the contribution of $\mu$ to this coefficient is
+\[
+ \left(\prod_i s_i^{\mu_i}c_{\mu_i}\right)
+ P_k(b_1,\ldots,b_N),
+\]
+where $P_k$ is a Laurent polynomial independent of the particular
+nonnegative integers $\mu_i$ and of $l$, with coefficients in the
+parameter field. In particular $P_0=1$.
+
+Here is a direct proof of the uniformity in $\mu$. A pair $i<j$
+contributes $Q^{\mu_i}$ as the constant of the Vandermonde quotient.
+For the shifted factorial with $i<j$, invert each large ratio using
+$\Theta_p(z)=-z\Theta_p(z^{-1})$. Its constant is $(t/Q)^{\mu_i}$.
+The ratio for $i>j$ is already in the chamber and has constant one.
+In the diagonal $i=j$ discard the trigonometric factor $c_{\mu_i}$.
+Combining the remaining constants with the leading shift character
+$\prod_i(t^{i-N}s_i)^{\mu_i}$ gives exactly the displayed prefactor.
+All remaining factors have cyclic constant one. For a mixed shifted
+factorial, every coefficient of its logarithm is a finite sum of
+terms proportional to
+\[
+ \sum_{b=0}^{\mu_i-1}Q^{\pm d b}
+     =\frac{1-b_i^{\pm d}}{1-Q^{\pm d}},
+ \qquad d\ge1 .
+\]
+This follows by expanding each logarithm of $1-CQ^{\pm b}Y$ with
+$Y$ a nonconstant cyclic monomial from the theta product. For the
+diagonal shifted factorial the same calculation applies to the
+elliptic corrections with monomials $p^d$ after division by $c_{\mu_i}$.
+The nonconstant Vandermonde factors give powers of $b_i/b_j$.
+A shift of a monomial of $f$ contributes a Laurent monomial in the
+$b_i$. For the coefficient of $\prod y_i^k$ only the finite box
+$0\le\deg_{y_i}\le k$ is needed. Exponentiation, multiplication
+and extraction of this coefficient preserve finite Laurent support.
+This proves the claim.
+
+For $|Q|>1$ the $q$-binomial theorem gives
+\[
+ G(z)=\sum_{m\ge0}c_m z^m
+  =\frac{(z/Q;Q^{-1})_\infty}{(tz/Q;Q^{-1})_\infty}.
+\]
+Writing $P_k(b)=\sum_{\ell}P_{k,\ell}b^\ell$ and summing independently
+over the $\mu_i$ now yields
+\[
+ [p^k]h(z)=\sum_{\ell}P_{k,\ell}\prod_i G(Q^{\ell_i}s_i z).
+\]
+The right side continues the formal series at $z=0$ to a meromorphic
+function. At $w_n=Q^n/s_a$ in $\mathcal X_E(w)$ there is at most one
+singular color for generic framings. Its denominator can have only a
+simple zero, since the powers of $Q$ are distinct. At fixed $k$ the
+sum over $\ell$ is finite, so there are no poles for all sufficiently
+negative $n$. At $k=0$ the pole at $w_0$ is simple with nonzero
+coefficient. Thus the pole coefficients normalized by the one at
+$w_0$ give sequences with $x^{(a)}_0=1$ satisfying the same separated
+equations as the Wilson polynomial.
+
+For completeness, the lower bound just obtained improves to
+$x^{(a)}_n=O(p^{\max(0,-n)})$. At $k=0$ this follows from the
+product. For $n<-k$, the lower-degree terms in the pole equation
+vanish by induction: if $j<0$ its cost $j(j-1)/2$ is at least $-j$,
+and if $j>0$ the shifted index $n-j$ is smaller than $n$. This leaves
+the degree-$k$ two-term recursion
+\[
+ \chi_0(w_n)[p^k]x_n^{(a)}
+   =\chi_0(w_n/t)[p^k]x_{n-1}^{(a)},\qquad
+ \chi_0(w)=\prod_i(1-s_iw).
+\]
+Since $\chi_0(w_n)\ne0$ at $n<0$, regularity sufficiently far to the
+left starts the induction in $n$. All these arguments can first
+be made at generic complex parameters with $|Q|>1$, and equalities
+of rational energy coefficients then extend to the generic parameter field.
+
+Finally the separated constraints determine the polynomial uniquely.
+Indeed let two solutions have the same lower coefficients through
+$p^{k-1}$ for the polynomial and all normalized residues. For $n<0$
+the vacuum residues vanish and the only terms involving the new
+polynomial coefficient multiply zero. The triangular recursion from
+the left thus gives the same new negative modes for both solutions.
+At $n=0$ their difference gives the new polynomial difference at
+$w=1/s_a$ equal to zero, since $x^{(a)}_0=1$ and the vacuum
+$x^{(a)}_{-1}$ vanishes. The degree-$k$ difference has degree at most
+$N-1$ because the determinant is fixed, and vanishes identically
+by the distinct framing evaluations. The two-term recursion then
+propagates equality to all positive modes. At degree zero the vacuum
+polynomial is prescribed and its normalized solutions follow from
+the same recursion. This proves $E_r=\mathcal L_r$ for all $r$ at
+generic framing as formal series in $p$. No inverse transformation
+of the full multivariable wave is needed for this conclusion.
