@@ -1,0 +1,1 @@
+Passed: N=4, m=0,2, Q=2/3, t=3/5, x=(2,3,7,13), z=4/7, all coefficients through omega^3.

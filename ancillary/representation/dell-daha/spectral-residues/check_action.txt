@@ -1,0 +1,2 @@
+N = 2 ordered generators, rotation, spherical shifts, inverse and residues passed.
+N = 3 ordered generators, rotation, spherical shifts, inverse and residues passed.

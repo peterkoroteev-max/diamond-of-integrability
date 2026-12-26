@@ -1,0 +1,51 @@
+p=(0.037 + 0.004j), kappa=(0.173 + 0.06j)
+  N=2, five shifted seed rows vs. M_n T_1^n                6.9403341e-67
+  N=3, raw, 125 braid tests                                9.0874682e-67
+  N=3, raw, 125 inverse tests                              5.9347298e-67
+  N=3, framed, 125 braid tests                             1.2234759e-66
+  N=3, framed, 125 inverse tests                           1.29557e-66
+  N=3, shifted, 125 braid tests                            1.1291919e-62
+  N=3, shifted, 125 inverse tests                          1.1291919e-62
+  N=4, shifted longest permutation, two reduced words      2.5474107e-66
+  N=5, shifted distant commutation                         0.0
+  Static 12/13/23 identity, common coupling                5.4746979e-68
+  Static 12/13/23 mixed defect (nonzero)                   1.0587894
+  Static s12 coefficient vs. explicit formula              3.009255e-68
+  Absolute static s12 coefficient (nonzero)                0.23265826
+  Frozen flag h_d=(kappa X t^d)^(-1) defect (nonzero)      0.084999155
+  Additive triples (19), maximum discrepancy               5.9351373e-67
+  Other triples (106), minimum defect (nonzero)            0.15645741
+p=0.037, kappa=0.173
+  N=2, five shifted seed rows vs. M_n T_1^n                1.0849238e-66
+  N=3, raw, 125 braid tests                                6.4904744e-67
+  N=3, raw, 125 inverse tests                              5.9347298e-67
+  N=3, framed, 125 braid tests                             1.3472002e-66
+  N=3, framed, 125 inverse tests                           1.186946e-66
+  N=3, shifted, 125 braid tests                            1.8535348e-62
+  N=3, shifted, 125 inverse tests                          4.1810884e-61
+  N=4, shifted longest permutation, two reduced words      1.0484847e-65
+  N=5, shifted distant commutation                         0.0
+  Static 12/13/23 identity, common coupling                2.7377308e-68
+  Static 12/13/23 mixed defect (nonzero)                   1.0579211
+  Static s12 coefficient vs. explicit formula              3.0091653e-68
+  Absolute static s12 coefficient (nonzero)                0.23263623
+  Frozen flag h_d=(kappa X t^d)^(-1) defect (nonzero)      0.097814943
+  Additive triples (19), maximum discrepancy               8.9020948e-67
+  Other triples (106), minimum defect (nonzero)            0.15647011
+p=0.0, kappa=0.173
+  N=2, five shifted seed rows vs. M_n T_1^n                2.150204e-67
+  N=3, raw, 125 braid tests                                7.3543218e-67
+  N=3, raw, 125 inverse tests                              3.210234e-67
+  N=3, framed, 125 braid tests                             1.7598259e-66
+  N=3, framed, 125 inverse tests                           1.186946e-66
+  N=3, shifted, 125 braid tests                            6.8368088e-63
+  N=3, shifted, 125 inverse tests                          4.1081624e-61
+  N=4, shifted longest permutation, two reduced words      1.0889264e-65
+  N=5, shifted distant commutation                         0.0
+  Static 12/13/23 identity, common coupling                5.2421917e-68
+  Static 12/13/23 mixed defect (nonzero)                   1.2401465
+  Static s12 coefficient vs. explicit formula              0.0
+  Absolute static s12 coefficient (nonzero)                0.23743797
+  Frozen flag h_d=(kappa X t^d)^(-1) defect (nonzero)      0.075079476
+  Additive triples (19), maximum discrepancy               5.9347298e-67
+  Other triples (106), minimum defect (nonzero)            0.15043147

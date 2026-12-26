@@ -1,0 +1,6 @@
+N=2  literal suffix determinants                9.677e-67
+N=3  literal suffix determinants                1.7996e-65
+Dynamical reverse exchange                      4.178e-64
+Unrestricted mixed exchange                     3.2959e-66
+Left normalized outer coefficient               1.2982e-66
+Relative difference VL versus LV at sample        7.33699

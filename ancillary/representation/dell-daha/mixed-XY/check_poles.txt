@@ -1,0 +1,19 @@
+N=3, t=2, exact rational arithmetic
+  degree 0: m=0: 1
+  degree 1: m=1: 2
+  degree 2: m=1: 2
+  degree 3: m=2: 1
+  PASS: self-adjoint generators, orthogonal lifts, Hecke stability, dimension 6
+  PASS: span agrees in every degree with 1, ell_1, ell_2, q_1, q_2, d_t
+N=4, t=2, exact rational arithmetic
+  degree 0: m=0: 1
+  degree 1: m=1: 3
+  degree 2: m=1: 5
+  degree 3: m=1: 3, m=2: 3
+  degree 4: m=2: 5
+  degree 5: m=2: 3
+  degree 6: m=3: 1
+  PASS: self-adjoint generators, orthogonal lifts, Hecke stability, dimension 24
+  PASS: dim Hom_H(L_{4,2}, L_{2,1})=1, rank of e2 perturbation=2
+  PASS: perturbed lifts keep pole bound, quotient and Hecke action, lose orthogonality
+N=4, t=1. PASS: Alt(f g)/Vandermonde = -12

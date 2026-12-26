@@ -1,0 +1,19 @@
+Q=13/16, t=7/6, x=(0.73,1.23,2.13) truncated to N, fixed marks a=1.09 b=1.72.
+p0=0.013+0.002i, small p=p0*1e-31, small omega=1e-31, 85 digits.
+N = 2
+  Finite Hecke/Y Bernstein relation and mixed commutator matrix vs graph, max scaled error 1.06963e-85
+  p -> 0, order 0 elementary nonzero mixed coefficients 36 rational vs direct 1.22942e-85 small-p error 1.16918e-33
+  p -> 0, order 1 elementary nonzero mixed coefficients 64 rational vs direct 1.2662e-85 small-p error 1.60665e-33
+  p -> 0, order 1 theta nonzero mixed coefficients 64 rational vs direct 5.26892e-85 small-p error 6.99118e-34
+  omega -> 0, subset vs direct 4.36992e-86
+  omega^1 truncation at small omega, elementary error from specialization 8.71776e-31
+  omega^1 truncation at small omega, theta error from specialization 1.37033e-31
+N = 3
+  Finite Hecke/Y Bernstein relation and mixed commutator matrix vs graph, max scaled error 3.00572e-81
+  p -> 0, order 0 elementary nonzero mixed coefficients 772 rational vs direct 3.4158e-84 small-p error 7.47101e-33
+  p -> 0, order 1 elementary nonzero mixed coefficients 2406 rational vs direct 5.22598e-84 small-p error 3.06219e-32
+  p -> 0, order 1 theta nonzero mixed coefficients 2406 rational vs direct 1.51947e-83 small-p error 7.48985e-32
+  omega -> 0, subset vs direct 3.14966e-84
+  omega^1 truncation at small omega, elementary error from specialization 1.75216e-27
+  omega^1 truncation at small omega, theta error from specialization 3.64063e-28
+PASS

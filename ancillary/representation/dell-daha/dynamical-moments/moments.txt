@@ -1,0 +1,6 @@
+Complex p = 0.017+0.003i, Q = 0.813, t = 1.177, 85 working digits
+N=3  6 single swaps, min |commutator| 0.363086, min shifted scalar gap 0.12521
+  max scaled errors for commutator, character cocycle and terminal conjugation 1.5875e-86 1.9483e-85 3.0953e-86
+N=4  12 single swaps, min |commutator| 0.022592, min shifted scalar gap 0.237184
+  max scaled errors for commutator, character cocycle and terminal conjugation 1.4767e-86 5.5103e-86 1.0019e-86
+All checks passed.

@@ -1,0 +1,22 @@
+Exact rational graph tests at two collision-free points per rank.
+All counts below are per point and include the affine node.
+N = 2
+  idempotence: 2 rotation: 2 Leibniz: 8 cyclic scaling: 1
+  braids: 0 commuting pairs: 0
+  negative controls: no commutation or length-three braid in affine A1
+  reduced expressions by length: [1, 2, 2, 2, 2, 2, 2] total: 13
+  distinct elements by length: [1, 2, 2, 2, 2, 2, 2] total: 13
+  leading graph tests with right rotations: 39
+N = 3
+  idempotence: 3 rotation: 3 Leibniz: 18 cyclic scaling: 1
+  braids: 3 commuting pairs: 0
+  reduced expressions by length: [1, 3, 6, 12, 18, 30, 42] total: 112
+  distinct elements by length: [1, 3, 6, 9, 12, 15, 18] total: 64
+  leading graph tests with right rotations: 192
+N = 4
+  idempotence: 4 rotation: 4 Leibniz: 32 cyclic scaling: 1
+  braids: 4 commuting pairs: 2
+  reduced expressions by length: [1, 4, 12, 32, 80, 184, 416] total: 729
+  distinct elements by length: [1, 4, 10, 20, 34, 52, 74] total: 195
+  leading graph tests with right rotations: 585
+All checks passed.

@@ -1,0 +1,2 @@
+N=2: left normalization recovered the rotation through p^3. Right normalization first failed at p^2. 6 nonzero (degree, graph) pairs.
+N=3: left normalization recovered the rotation through p^3. Right normalization first failed at p^2. 18 nonzero (degree, graph) pairs.

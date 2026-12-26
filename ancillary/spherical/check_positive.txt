@@ -1,0 +1,5 @@
+N=2, x=6, (1, 0) -> (2, 0)  positive-mode defect = 314/53
+N=2, x=6, (1, 1) -> (2, 1)  positive-mode defect = -522/17
+N=3, x=12, (1, 0, 0) -> (2, 0, 0)  positive-mode defect = 16644/535
+N=3, x=12, (1, 1, 0) -> (2, 1, 0)  positive-mode defect = -220732/1819
+All positive-mode tests passed.

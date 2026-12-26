@@ -1,0 +1,4 @@
+N=2  theta logarithm OK through p^3, omega^5
+N=2  both residue normalizations OK, 4 ordered points, 2 eigenrow identities, nonzero shift retained
+N=3  theta logarithm OK through p^3, omega^5
+N=3  both residue normalizations OK, 12 ordered points, 3 eigenrow identities, nonzero shift retained

@@ -1,0 +1,4 @@
+N=3  PASS  Fourier sum, recurrence, first correction, inverse and normalized product through omega^5 (36 nonzero coefficients)
+N=4  PASS  Fourier sum, recurrence, first correction, inverse and normalized product through omega^5 (46 nonzero coefficients)
+N=5  PASS  Fourier sum, recurrence, first correction, inverse and normalized product through omega^5 (56 nonzero coefficients)
+N=6  PASS  Fourier sum, recurrence, first correction, inverse and normalized product through omega^5 (62 nonzero coefficients)

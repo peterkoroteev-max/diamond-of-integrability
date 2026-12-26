@@ -1,0 +1,15 @@
+N=3, p=0.017+0.003i, Q=0.813, t=1.177, a=1.03, b=1.67
+x=(0.71,1.24,1.89), 80 working digits. All nine products Y_i X_j.
+Elementary convention, shear c=0
+  omega^0: 102 graphs, max scaled error 6.9589e-79, wrong unshifted argument 1.9919, wrong reversed order 1.9461
+  omega^1: 294 graphs, max scaled error 8.2079e-78, wrong unshifted argument 1.9851, wrong reversed order 1.9945
+Theta convention, shear c=0
+  omega^0: 102 graphs, max scaled error 6.9589e-79, wrong unshifted argument 1.9919, wrong reversed order 1.9461
+  omega^1: 294 graphs, max scaled error 1.9458e-78, wrong unshifted argument 1.9972, wrong reversed order 1.9945
+Elementary convention, shear c=2
+  omega^0: 120 graphs, max scaled error 1.125e-76, wrong unshifted argument 1.991, wrong reversed order 1.9461
+  omega^1: 330 graphs, max scaled error 5.7367e-76, wrong unshifted argument 1.9999, wrong reversed order 1.9945
+Shear c=2 in Y_2 Y_3 on symmetric inputs, elementary convention
+  omega^0: max scaled defect formula error 2.9474e-84, largest change in a shift coefficient 5.478207
+  omega^1: max scaled defect formula error 1.3375e-81, largest change in a shift coefficient 139.008
+All checks passed.

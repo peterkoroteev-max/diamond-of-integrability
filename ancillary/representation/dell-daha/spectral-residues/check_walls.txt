@@ -1,0 +1,7 @@
+N = 2 finite s1 term: -2*(-Q + t)*(t - 1)/(Q*t - 1)
+Direct shifted reversal at Q=3, t=2: 256/255
+N = 3 finite s1 term: -t*(-Q + t)*(t - 1)*(t**2 + t + 1)/((t + 1)*(Q*t**2 - 1))
+Direct shifted reversal at Q=3, t=2: 73984/155925
+Target (1, 1, t) value and derivative amplitudes at Q=3, t=2: 64/2975 -64/1071
+Target (1, t, t) value and derivative amplitudes at Q=3, t=2: 64/2975 -128/1071
+Zero-translation trace checked for t=2 and symbolic Q through N=9.

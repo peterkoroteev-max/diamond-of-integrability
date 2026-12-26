@@ -1,0 +1,4 @@
+N=2. Symbolic A,t: basis substitution, d^sharp, idempotence, Leibniz, Hecke and Bernstein passed.
+N=2. Q=-1, t=7: 8 ordered labels, first position correction, d^sharp, Bernstein and nonzero mixed rotation overlap passed.
+N=3. Symbolic A,t: basis substitution, d^sharp, idempotence, Leibniz, Hecke and Bernstein passed.
+N=3. Q=-1, t=7: 48 ordered labels, first position correction, d^sharp, Bernstein and nonzero mixed rotation overlap passed.

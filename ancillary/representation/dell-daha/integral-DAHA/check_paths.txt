@@ -1,0 +1,15 @@
+N = 2 charge assignments 36
+N = 3 charge assignments 216
+N = 4 charge assignments 1296
+N = 5 charge assignments 7776
+N = 6 charge assignments 46656
+N = 7 charge assignments 279936
+N = 2 profiles 2 moves 30 max order 1
+N = 3 profiles 4 moves 212 max order 2
+N = 4 profiles 8 moves 946 max order 4
+N = 5 profiles 16 moves 3408 max order 6
+N = 6 profiles 32 moves 10830 max order 9
+N = 7 profiles 64 moves 31692 max order 12
+N = 8 profiles 128 moves 87498 max order 16
+N = 9 profiles 256 moves 231368 max order 20
+PASS

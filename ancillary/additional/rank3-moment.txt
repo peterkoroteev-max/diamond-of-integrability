@@ -1,0 +1,1 @@
+Passed: N=3, k=2, h=1, c=(1,4,8), z=3/7; all 15 coefficients through K^4 and omega^2.

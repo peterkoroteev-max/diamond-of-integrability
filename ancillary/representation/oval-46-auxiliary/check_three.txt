@@ -1,0 +1,37 @@
+Scaled residuals for all N=3 matrix entries
+Finite reflection 1                             2.542e-15
+Finite reflection 2                             2.128e-14
+Affine label shift                              6.514e-13
+Spectral and auxiliary spherical averages       3.599e-14
+Ordered triangular projector                    4.278e-16
+KZ inverse detour                               2.547e-15
+KZ braid                                        1.397e-14
+KZ Hecke relation                               5.442e-15
+L_* smallest singular value 0.18799389578594586
+Turn comparison condition number 9.272171276789305
+H reconstructed from six identity-row turns     3.745e-13
+KZ and detour compatibility 1                   6.227e-15
+KZ and detour compatibility 2                   1.557e-14
+D1 spherical                                    1.112e-13
+D1 complement                                   2.602e-13
+D1 full                                         2.122e-13
+D2 spherical                                    8.412e-14
+D2 complement                                   1.36e-13
+D2 full                                         1.229e-13
+D3 spherical                                    3.458e-14
+D3 complement                                   1.31e-13
+D3 full                                         1.194e-13
+View average matches finite projector           1.326e-16
+Trigonometric L1 six-view transport             1.877e-13
+Trigonometric L1 complement                     1.625e-13
+Trigonometric L1 mean from continued turns      3.577e-13
+Trigonometric L2 six-view transport             4.827e-13
+Trigonometric L2 complement                     5.416e-13
+Trigonometric L2 mean from continued turns      6.265e-13
+Trigonometric L3 six-view transport             9.943e-14
+Trigonometric L3 complement                     1.142e-13
+Trigonometric L3 mean from continued turns      4.047e-13
+Projected Cherednik derivative 1                1.436e-14
+Projected Cherednik derivative 2                1.655e-14
+First elliptic matrix coefficient norm 3.9905629955892654
+First elliptic W on full projected matrix       2.409e-12

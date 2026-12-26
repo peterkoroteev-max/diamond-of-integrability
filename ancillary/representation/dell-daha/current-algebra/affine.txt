@@ -1,0 +1,5 @@
+Rank 3, translations in [-2,2]^3, all permutations: 750 elements
+Reduced words, left inversion sets and signed reflection descents: 3825 inversions
+Length-zero rotation and all affine conjugations passed. Maximum length 11.
+Local wall tests for fixed loci, regularity, Leibniz rule and signed antipode: 2625
+All exact checks passed.

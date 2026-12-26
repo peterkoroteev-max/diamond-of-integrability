@@ -1,0 +1,6 @@
+N=2: 30 row identities, max scaled error 2.69e-15
+  cyclic 3.3e-16  gamma 3.9e-16  interpolation 5.1e-16  inverse 2.2e-16  joint 3.3e-16  mixed 1.4e-16  parallel 2.7e-15  polynomial B 3.3e-16
+N=3: 144 row identities, max scaled error 2.93e-15
+  braid 5e-16  cyclic 4.2e-16  gamma 1.2e-15  interpolation 2.1e-15  inverse 4.4e-16  joint 5.6e-16  mixed 1.9e-16  parallel 2.9e-15  polynomial B 5.7e-16
+N=4: 840 row identities, max scaled error 6.02e-15
+  braid 7e-16  cyclic 3.8e-16  gamma 6e-15  interpolation 2.5e-15  inverse 6.1e-16  joint 4.4e-16  mixed 4.5e-16  parallel 3.3e-15  polynomial B 1.3e-15

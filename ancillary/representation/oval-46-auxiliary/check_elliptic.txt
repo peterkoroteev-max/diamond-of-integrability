@@ -1,0 +1,12 @@
+N=2 two consecutive turns          2.309e-14
+N=2 flatness                       0.000e+00
+N=2 deck covariance                5.326e-16
+N=2 first period                   2.207e-16
+N=2 all reflected views            8.489e-14
+N=2 parallel turns                 1.672e-13
+N=3 two consecutive turns          3.720e-14
+N=3 flatness                       1.400e-16
+N=3 deck covariance                9.106e-16
+N=3 first period                   4.670e-16
+N=3 all reflected views            4.132e-14
+N=3 parallel turns                 4.238e-14

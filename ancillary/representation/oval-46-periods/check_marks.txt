@@ -1,0 +1,14 @@
+N=2 minimum cross-ratio mismatch: 0.8508088
+N=2 absolute jet determinant: 0.8049416
+N=2 exchange maximum relative residual: 1.217641e-75
+N=2 deck maximum relative residual: 5.480261e-76
+N=2 unit label lift maximum relative residual: 2.033685e-75
+N=2 collision maximum relative residual: 1.4678e-59
+N=2 individual squares maximum relative residual: 3.014296e-75
+N=2 inverse maximum relative residual: 2.752378e-75
+N=2 lift maximum relative residual: 3.053213e-75
+N=2 collision square maximum relative residual: 7.035487e-76
+N=3 inverse maximum relative residual: 1.308221e-72
+N=3 braid maximum relative residual: 1.161905e-74
+N=3 individual squares maximum relative residual: 5.671575e-74
+N=3 composition maximum relative residual: 2.185497e-76

@@ -1,0 +1,11 @@
+N nodes case first forward inverse (relative sup norm)
+2 36 regular 1.495e-06 1.81e-15 1.99e-15
+2 36 collision 8.27e-07 6.563e-15 6.332e-15
+2 36 shifted 1.809e-06 2.442e-15 2.116e-15
+2 76 regular 8.593e-13 1.584e-13 1.778e-13
+2 76 collision 5.772e-13 5.017e-13 5.186e-13
+2 76 shifted 1.165e-12 1.99e-13 1.571e-13
+3 36 regular 5.215e-05 6.648e-08 4.53e-08
+3 36 collision 3.883e-05 5.384e-08 3.496e-08
+3 108 regular 2.421e-11 2.048e-13 1.929e-13
+3 108 collision 1.86e-11 2.084e-13 2.164e-13

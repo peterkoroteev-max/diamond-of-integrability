@@ -1,0 +1,7 @@
+Triple product at t=1: derivative verified in p degrees 1..8.
+N=2: Fourier signs, orbit row and rotated distances 2..9 verified.
+     First-p identity graph modulo omega^6 and seven nonzero pole tests verified.
+N=3: Fourier signs, orbit row and rotated distances 2..9 verified.
+     First-p identity graph modulo omega^6 and seven nonzero pole tests verified.
+N=4: Fourier signs, orbit row and rotated distances 2..9 verified.
+     First-p identity graph modulo omega^6 and seven nonzero pole tests verified.

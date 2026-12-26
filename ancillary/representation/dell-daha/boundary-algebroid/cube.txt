@@ -1,0 +1,6 @@
+Exact three-particle cube at finite anchors, all six word orders
+Oriented edges, including comparison with remaining shifts: 144
+Square tests, including reversed directions: 144
+Edge covariance under adjacent exchanges: 288
+Corner paths checked against original word: 36
+All checks passed.

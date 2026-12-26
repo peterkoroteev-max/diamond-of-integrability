@@ -1,0 +1,17 @@
+p = 0.037, kappa = 0.173
+N=2  R and L two-sided inverses                 2.9674e-67
+N=2  C1[n] C2[n] before restriction             1.9288e-66
+N=2  25 modes on symmetric inputs               1.2712e-66
+N=3  125 modes on symmetric inputs              1.0929e-65
+N=3  bare reflection unitarity                  1.4837e-67
+N=3  generic Yang-Baxter equation               1.0761e-67
+N=3  spectator specialization                   4.316e-67
+p = 0.0, kappa = 0.0
+N=2  R and L two-sided inverses                 2.9674e-67
+N=2  C1[n] C2[n] before restriction             4.0801e-67
+N=2  25 modes on symmetric inputs               1.5977e-67
+N=2  individual GZ factors                      1.2482e-66
+N=3  125 modes on symmetric inputs              6.7715e-67
+N=3  bare reflection unitarity                  1.4837e-67
+N=3  generic Yang-Baxter equation               9.6666e-68
+N=3  spectator specialization                   1.0951e-67

@@ -1,0 +1,27 @@
+p = 0.037   choice = bloch
+  fixed mode, forward                         1.5193e-64
+  fixed mode, reverse                         3.8894e-62
+  two line multipliers                        3.1646e-64
+  exchange, forward                           6.0772e-64
+  exchange, reverse                           3.8894e-62
+  all spherical mode orbits with degree       3.1964e-63
+p = (0.021 + 0.017j)   choice = bloch
+  fixed mode, forward                         1.5227e-64
+  fixed mode, reverse                         2.771e-63
+  two line multipliers                        3.0124e-64
+  exchange, forward                           1.5458e-64
+  exchange, reverse                           2.7552e-63
+  all spherical mode orbits with degree       8.2771e-63
+p = 0.037   choice = cover
+  fixed mode, forward                         1.5193e-64
+  fixed mode, reverse                         3.8894e-62
+  exchange, forward                           1.5193e-64
+  exchange, reverse                           1.4449e-62
+  all spherical mode orbits with degree       4.0945e-63
+p = 0.0   choice = cover
+  fixed mode, forward                         1.5193e-64
+  fixed mode, reverse                         3.8894e-62
+  GZ forward coefficients                     1.4318e-64
+  exchange, forward                           1.5193e-64
+  exchange, reverse                           3.8894e-62
+  all spherical mode orbits with degree       5.7921e-63

@@ -1,0 +1,14 @@
+Four-label sign test. Nonzero: True eligible orderings: 4
+Four-label sign test. Nonzero: True eligible orderings: 6
+Four-label sign test. Nonzero: True eligible orderings: 4
+Full reversal 2 : 256/255
+Full reversal 3 : 73984/155925
+Full reversal 4 : 0
+Full reversal 5 : 0
+Full reversal 6 : 0
+Full reversal 7 : 0
+Full reversal 8 : 0
+Full reversal 9 : 0
+Full reversal 10 : 0
+First-order source patterns checked through N=15.
+Maximum contact counts on all ordered compositions through N=16.

@@ -1,0 +1,4 @@
+N=2 product multiplier absolute residual 6.9089e-77
+N=2 winding translation scaled residual 2.5038e-76
+N=2: 10 squares, max scaled residual 5.008e-16, max residual with unshifted exchange 1.307
+N=3: 42 squares, max scaled residual 3.957e-13, max residual with unshifted exchange 16.45

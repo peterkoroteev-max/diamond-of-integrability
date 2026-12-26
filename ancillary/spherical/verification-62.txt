@@ -1,0 +1,112 @@
+Python 3.12.4 NumPy 1.26.4 SymPy 1.14.0 mpmath 1.3.0
+Passed spherical/check_boundaries.py
+N=2, Q=3, t=2. Sources 3, targets 4, signed modes -1 through 3.
+  p^0 omega^0: 60 entries, 9 nonzero, exact agreement.
+  p^1 omega^0: 60 entries, 8 nonzero, exact agreement.
+  p^0 omega^1: 60 entries, 9 nonzero, exact agreement.
+  p^1 omega^1: 60 entries, 24 nonzero, exact agreement.
+  Mixed first mode on diagonal at (3, -1) = -110697270517/149911560
+N=2, Q=2, t=5. Sources 3, targets 4, signed modes -1 through 3.
+  p^0 omega^0: 60 entries, 9 nonzero, exact agreement.
+  p^1 omega^0: 60 entries, 8 nonzero, exact agreement.
+  p^0 omega^1: 60 entries, 9 nonzero, exact agreement.
+  p^1 omega^1: 60 entries, 24 nonzero, exact agreement.
+  Mixed first mode on diagonal at (3, -1) = -3264977241/344500
+N=3, Q=3, t=2. Sources 6, targets 10, signed modes -1 through 4.
+  p^0 omega^0: 360 entries, 24 nonzero, exact agreement.
+  p^1 omega^0: 360 entries, 56 nonzero, exact agreement.
+  p^0 omega^1: 360 entries, 24 nonzero, exact agreement.
+  p^1 omega^1: 360 entries, 112 nonzero, exact agreement.
+  Mixed first mode on diagonal at (4, 0, -1) = -12213089641174829/290528603280
+N=3, Q=2, t=5. Sources 6, targets 10, signed modes -1 through 4.
+  p^0 omega^0: 360 entries, 24 nonzero, exact agreement.
+  p^1 omega^0: 360 entries, 56 nonzero, exact agreement.
+  p^0 omega^1: 360 entries, 24 nonzero, exact agreement.
+  p^1 omega^1: 360 entries, 112 nonzero, exact agreement.
+  Mixed first mode on diagonal at (4, 0, -1) = -11092693392436689/9392792500
+Signed-mode recurrences and the two rank-two generator formulas passed.
+Passed spherical/check_minors.py
+N=2, 4 by 4 matrices over Q, seed=17
+  p^0  Laurent terms   2, nonzero entries   4, match
+  p^1  Laurent terms   2, nonzero entries  16, match
+  p^2  Laurent terms   0, nonzero entries   0, match
+  p^3  Laurent terms   2, nonzero entries  16, match
+  p^4  Laurent terms   0, nonzero entries   0, match
+  p^5  Laurent terms   0, nonzero entries   0, match
+  p^6  Laurent terms   2, nonzero entries  16, match
+  30 individual minors match, 26 repeated gaps, nonzero crossings 2
+  Reversing the companion product fails for 3 minors.
+N=3, 8 by 8 matrices over Q, seed=17
+  p^0  Laurent terms   6, nonzero entries   8, match
+  p^1  Laurent terms   6, nonzero entries  64, match
+  p^2  Laurent terms  12, nonzero entries  64, match
+  p^3  Laurent terms   0, nonzero entries   0, match
+  p^4  Laurent terms  12, nonzero entries  64, match
+  p^5  Laurent terms   6, nonzero entries  64, match
+  p^6  Laurent terms  12, nonzero entries  64, match
+  30 individual minors match, 21 repeated gaps, nonzero crossings 5
+  Reversing the companion product fails for 8 minors.
+All exact checks passed.
+Passed spherical/check_stable.py
+N=2, Q=3, t=2: 67 determinant-free minors match through degree 8.
+N=3, Q=3, t=2: 67 determinant-free minors match through degree 8.
+Passed calculations/check_cofactor_momenta.py
+Passed calculations/check_dual_new.py
+Passed calculations/check_figure_limits.py
+Passed calculations/check_lower_new.py
+Passed calculations/check_macdonald_vertex.py
+Passed calculations/check_mirror_poisson.py
+Passed calculations/check_mirror_trace.py
+Passed calculations/check_ordinary_face.py
+Passed calculations/check_quantum_dell_first_order.py
+Passed calculations/check_top_new.py
+Passed representation/check_cartan.py
+Passed representation/check_cm_affine.py
+Passed representation/check_cm_bloch_exchange.py
+Passed representation/check_cm_block_exchange.py
+Passed representation/check_cm_block_modes.py
+Passed representation/check_cm_braid.py
+Passed representation/check_cm_chamber.py
+Passed representation/check_cm_collisions.py
+Passed representation/check_cm_dual_crossing.py
+Passed representation/check_cm_dynamical_path.py
+Passed representation/check_cm_factorization.py
+Passed representation/check_cm_hopf.py
+Passed representation/check_cm_opposite.py
+Passed representation/check_cm_poincare.py
+Passed representation/check_cm_wall.py
+Passed representation/check_composition.py
+Passed representation/check_coproduct_cover.py
+Passed representation/check_dynamical_descent.py
+Passed representation/check_elliptic_deck.py
+Passed representation/check_finite_rank_kernel.py
+Passed representation/check_geometry.py
+Passed representation/check_graded_mukai.py
+Passed representation/check_gz_ordered.py
+Passed representation/check_laumon_branch.py
+Passed representation/check_laumon_poincare.py
+Passed representation/check_lower_daha.py
+Passed representation/check_meromorphic_coproduct.py
+Passed representation/check_miki_coproduct.py
+Passed representation/check_miki_energy.py
+Passed representation/check_ordered_descent.py
+Passed representation/check_oval46.py
+Passed representation/check_pairing.py
+Passed representation/check_representations.py
+Passed representation/check_rotation.py
+Passed representation/check_sheaf_actions.py
+Passed representation/check_shifted_pieri_obstruction.py
+Passed representation/check_spectral_framing.py
+Passed representation/check_springer_interpolation.py
+Passed representation/check_square.py
+Passed representation/check_toroidal_algebra.py
+Passed representation/check_toroidal_cubic.py
+Passed representation/check_toroidal_moments.py
+Passed representation/check_twist.py
+Passed representation/dell-daha/bernstein-limits/check_columns.py
+Passed representation/dell-daha/bernstein-limits/check_limits.py
+Passed representation/dell-daha/bernstein-limits/check_strip.py
+Passed representation/dell-daha/bernstein-limits/check_vacuum.py
+Passed representation/filtered/check_filtered.py
+Passed representation/audit/check_revision.py
+All 62 programs passed.

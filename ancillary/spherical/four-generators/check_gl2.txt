@@ -1,0 +1,54 @@
+GL(2) spherical DAHA, exact position shifts, K = (1+t)(1+Q/t)
+PASS  U U^-1 = 1
+PASS  U^-1 U = 1
+PASS  V V^-1 = 1
+PASS  V^-1 V = 1
+PASS  b U = a
+PASS  d V = c
+PASS  R = sum_i Xi fi Ti
+
+Positive axes
+PASS  a U = U a
+PASS  c V = V c
+PASS  c U = Q U c
+PASS  R U = Q U R
+PASS  V a = Q a V
+PASS  V R = Q R V
+PASS  V U = Q^2 U V
+PASS  c a = a c + (Q-1) R
+PASS  R a = Q a R + (1-Q) U c
+PASS  c R = Q R c + (1-Q) a V
+PASS  R^2 = Q a R c - Q U c^2 - Q a^2 V + K U V
+
+Inverse axes with (a,c,U,V,R) replaced by (b,d,U^-1,V^-1,Rminus)
+PASS  a U = U a
+PASS  c V = V c
+PASS  c U = Q U c
+PASS  R U = Q U R
+PASS  V a = Q a V
+PASS  V R = Q R V
+PASS  V U = Q^2 U V
+PASS  c a = a c + (Q-1) R
+PASS  R a = Q a R + (1-Q) U c
+PASS  c R = Q R c + (1-Q) a V
+PASS  R^2 = Q a R c - Q U c^2 - Q a^2 V + K U V
+
+Recovery of both determinants and their inverses from a,b,c,d
+PASS  K U = (Q+1) a^2 - [R,S]/(1-1/Q)
+PASS  K V = (Q+1) c^2 - [T,R]/(1-1/Q)
+PASS  K U^-1 = (Q+1) b^2 - [Rminus,T]/(1-1/Q)
+PASS  K V^-1 = (Q+1) d^2 - [S,Rminus]/(1-1/Q)
+
+Elliptic Ruijsenaars mixed laws, h arbitrary
+PASS  R = sum_i Xi h(Xi/Xj) Ti
+PASS  R a - Q a R = (1-Q) U G
+PASS  G R - Q R G = t^-1 sum_i (Xj-Q Xi) Fi V
+PASS  R^2 - Q a R G + Q U G^2 = t^-1 sum_i Xi (Xj-Q Xi) Fi V
+
+p = 0, h(z) = (1-t z)/(1-z)
+PASS  G reduces to c
+PASS  R reduces to the ordinary mixed generator
+PASS  t^-1 sum_i (Xj-Q Xi) Fi V = (1-Q) a V
+PASS  t^-1 sum_i Xi (Xj-Q Xi) Fi V = (K U - Q a^2) V
+
+All identities hold coefficientwise in the crossed product.

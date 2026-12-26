@@ -1,0 +1,20 @@
+p=0.017+0.003i, Q=0.813, t=1.177, 160 decimal digits
+N=3, 8 sheets, 27 candidate shifts through omega^2
+  sheet involution          max scaled discrepancy 9.82004e-161
+  forward and backward      max scaled discrepancy 3.91754e-161
+  primitive element         max scaled discrepancy 1.05487e-158
+  shifted nodes             max scaled discrepancy 3.74185e-158
+  graph extraction          max scaled discrepancy 2.83829e-140
+  unit shift                max scaled discrepancy 1.72121e-142
+  pair factor               max scaled discrepancy 1.36283e-161
+  three-shift cocycle       max scaled discrepancy 1.70473e-161
+N=4, 16 sheets, 28 candidate shifts through omega^1
+  sheet involution          max scaled discrepancy 9.82004e-161
+  forward and backward      max scaled discrepancy 9.66336e-161
+  primitive element         max scaled discrepancy 7.5319e-159
+  shifted nodes             max scaled discrepancy 5.08057e-159
+  graph extraction          max scaled discrepancy 1.21508e-134
+  unit shift                max scaled discrepancy 2.74768e-135
+  pair factor               max scaled discrepancy 1.48341e-161
+  three-shift cocycle       max scaled discrepancy 1.64653e-161
+PASS

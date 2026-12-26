@@ -1,0 +1,16 @@
+110 digits, p = 0.017 + 0.003i, kappa = 0.113 + 0.022i, Q = 0.813, t = 1.177
+Modes 1 and -2. Errors for single-swap formula, filtered coefficient, ellipticity
+  N=3  i=1  surviving swap s12  3.256e-111  8.871e-111  3.315e-110
+  N=3  i=2  surviving swap s23  1.519e-111  1.005e-111  6.594e-111
+  N=4  i=1  surviving swap s12  2.903e-111  1.222e-114  1.399e-112
+  N=4  i=2  surviving swap s23  1.659e-111  2.617e-113  2.81e-111
+  N=4  i=3  surviving swap s34  1.577e-111  2.207e-112  1.545e-111
+Collective poles in t^r Z_1 - 1, mode 1. Offsets 1e-25 and 1e-46
+  N=3  r=0  |residue| 0.0777203  scaled error 4.861e-47
+  N=3  r=1  all 4 paths finite  max change 5.509e-25
+  N=3  r=2  |residue| 0.07017765  scaled error 2.768e-47
+  N=4  r=0  |residue| 0.05697252  scaled error 3.621e-47
+  N=4  r=1  all 8 paths finite  max change 4.647e-25
+  N=4  r=2  |residue| 0.02776077  scaled error 3.204e-48
+  N=4  r=3  |residue| 0.1050788  scaled error 2.442e-47
+All checks passed.

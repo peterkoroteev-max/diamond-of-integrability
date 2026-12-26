@@ -1,0 +1,5 @@
+Symbolic rank-two first-order obstruction agrees and is nonzero.
+N=2, sign +1, source (2, 0): 2 edges pass including p*omega.
+N=2, sign -1, source (2, 0): 2 edges pass including p*omega.
+N=3, sign +1, source (2, 1, 0): 3 edges pass including p*omega.
+N=3, sign -1, source (2, 1, 0): 3 edges pass including p*omega.

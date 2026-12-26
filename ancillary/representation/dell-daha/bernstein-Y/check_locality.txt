@@ -1,0 +1,33 @@
+omega=0, p=0.017+0.003i, Q=0.813, t=1.177, precision=80 decimal digits
+
+N = 3, 6 orbit points
+  r=1  KS tail = (2.522508731219146 - 0.002742901224745629j)  A_1 = (2.746326392879341 + 0.6559887140247789j)
+  r=2  KS tail = (2.950265139898243 - 0.003223009394275508j)  A_2 = (1.707962033916953 + 0.9014774124874184j)
+  forced A_2 = (-4.639970340762731 + 0.5290562845992498j)
+  forced A_2 / A_2 = (-1.996881657992346 + 1.36373054461176j)
+  absolute discrepancy from 1 = 3.29257660052
+  Hecke multiplication max scaled error = 1.5605e-81
+  Hecke normalization max scaled error = 5.1129e-82
+  KS subset coefficients max scaled error = 5.0419e-81
+  tail multiplier max scaled error = 1.3132e-81
+  tail coefficients max scaled error = 5.2022e-81
+  two-step factorization max scaled error = 3.9013e-81
+  fixed product max scaled error = 5.6625e-82
+  fixed-product zero max scaled error = 0
+
+N = 4, 24 orbit points
+  r=1  KS tail = (3.563922057416591 - 0.00731841577418982j)  A_1 = (0.002058792500713698 - 0.03602686816442306j)
+  r=2  KS tail = (5.70872341767886 - 0.01595867446640008j)  A_2 = (-0.0004172224977332647 - 0.001932668114893799j)
+  forced A_2 = (6.43148764586596e-6 - 4.597673676854078e-5j)
+  forced A_2 / A_2 = (0.02204354699648835 + 0.008086515870056786j)
+  absolute discrepancy from 1 = 0.97798988528
+  Hecke multiplication max scaled error = 4.4566e-78
+  Hecke normalization max scaled error = 1.6056e-80
+  KS subset coefficients max scaled error = 5.1063e-79
+  tail multiplier max scaled error = 4.9407e-79
+  tail coefficients max scaled error = 1.7381e-80
+  two-step factorization max scaled error = 1.1701e-80
+  fixed product max scaled error = 8.9971e-82
+  fixed-product zero max scaled error = 0
+
+PASS. Both ranks violate single-output-shift locality at these parameters.

@@ -1,0 +1,6 @@
+N=2, degree <= 3: ordered dimension 2, invariant dimension 1
+N=2, degree <= 3, k=2/3, d=5/4, 10 basis vectors: pairings, permutation and translation intertwiners, linear and quadratic terms OK
+N=3, degree <= 3: ordered dimension 6, invariant dimension 1
+N=3, degree <= 3, k=2/3, d=5/4, 20 basis vectors: pairings, permutation and translation intertwiners, linear and quadratic terms OK
+N=4, degree <= 3: ordered dimension 15, invariant dimension 1
+N=4, degree <= 3, k=2/3, d=5/4, 35 basis vectors: pairings, permutation and translation intertwiners, linear and quadratic terms OK

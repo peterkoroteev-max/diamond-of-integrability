@@ -1,0 +1,2 @@
+N=2, Q=3, t=2: 67 determinant-free minors match through degree 8.
+N=3, Q=3, t=2: 67 determinant-free minors match through degree 8.

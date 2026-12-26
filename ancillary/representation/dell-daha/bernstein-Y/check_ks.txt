@@ -1,0 +1,26 @@
+N=3, p=0.017+0.003i, Q=0.813, t=1.177, x=(0.71,1.24,1.89)
+Monic KS coefficients, left pivot inverse, 80 working digits
+Scaled residuals                         omega^0      omega^1      omega^2
+[H_1, H_2] on symmetric input         6.4682e-82   2.7291e-80   8.2302e-80
+[Y_1, Y_2]                             9.659e-81      2.9e-80   8.3792e-80
+[Y_1, Y_3]                            8.4186e-80    8.286e-79   7.2575e-78
+[Y_2, Y_3]                            8.8743e-80   9.8914e-79   8.9483e-78
+T_1 Y_2 T_1 - t Y_1                   6.9284e-81   1.9255e-81   1.2231e-81
+T_2 Y_3 T_2 - t Y_2                   3.7608e-80   1.8505e-79   1.1653e-78
+[T_1, Y_3]                             1.244e-81   1.1332e-81   8.1449e-82
+[T_2, Y_1]                            4.0426e-81   4.1079e-81   5.2186e-81
+e_1(Y) - H_1 on symmetric input              0.0   1.8497e-82          0.0
+e_1(Y) - H_1 I in basis               5.3329e-82   7.4129e-82   3.6269e-82
+e_2(Y) - H_2 on symmetric input       3.9128e-80   1.9227e-79    1.209e-78
+e_2(Y) - H_2 I in basis               3.9128e-80   1.9227e-79    1.209e-78
+e_3(Y) - H_3 on symmetric input       5.6124e-80   1.2144e-78   1.3651e-77
+e_3(Y) - H_3 I in basis                6.567e-80   1.2144e-78   1.3651e-77
+
+Absolute values of the three coefficients on the symmetric test wave
+H_1 74.23198539 364.7622936 2293.5701
+H_2 71.3475701 351.0695241 2210.807374
+H_3 23.39507838 2.635549486e-81 1.444012118e-78
+
+Degree-two position pencil with a=1.03, b=1.67
+Bare total shift obstruction, direct graph: (-0.06935399453872232 + 2.09659269228215e-5j)
+All checks passed.

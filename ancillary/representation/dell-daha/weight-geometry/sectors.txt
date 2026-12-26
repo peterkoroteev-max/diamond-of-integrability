@@ -1,0 +1,4 @@
+N=3  tested 9408 matrix entries and 81 phase triples with twists
+N=4  tested 57600 matrix entries and 256 phase triples with twists
+N=5  tested 307520 matrix entries and 625 phase triples with twists
+All exact checks passed.

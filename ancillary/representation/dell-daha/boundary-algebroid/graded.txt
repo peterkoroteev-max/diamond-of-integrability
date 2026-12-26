@@ -1,0 +1,7 @@
+S3, exact Laurent monomials, three neutral basis vectors per factor
+Raw involution, neutral flip, equivalent representative: 324 pairs
+Balanced relation and left/right D-linearity: 3888 tests each
+Grade coproduct: 1944 tests; both antipode contractions: 36 each
+Semilinear involution covariance: 648 pairs
+Associativity, raw braid and both balanced hexagons: 5832 triples each
+All checks passed.

@@ -1,0 +1,5 @@
+N = 2 strips 11 max scaled discrepancy 1.38179e-76
+N = 3 strips 60 max scaled discrepancy 3.57347e-76
+N = 4 strips 327 max scaled discrepancy 3.68478e-76
+N = 5 strips 1782 max scaled discrepancy 1.08845e-75
+PASS

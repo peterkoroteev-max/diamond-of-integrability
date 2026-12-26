@@ -1,0 +1,2 @@
+N=3, dim=6, field F_1009, t=7. PASS: averaged frames, both Bernstein relations, commuting Y, center and rotation.
+N=4, dim=24, field F_1009, t=7. PASS: averaged frames, both Bernstein relations, commuting Y, center and rotation.

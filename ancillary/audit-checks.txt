@@ -1,0 +1,80 @@
+Python 3.12.4, SymPy 1.14.0, mpmath 1.3.0
+
+check_cofactor_momenta.py
+Exit status 0
+
+check_dual_new.py
+Exit status 0
+
+check_figure_limits.py
+Exit status 0
+
+check_lower_new.py
+Exit status 0
+
+check_macdonald_vertex.py
+Exit status 0
+
+check_mirror_poisson.py
+Exit status 0
+
+check_mirror_trace.py
+Exit status 0
+
+check_ordinary_face.py
+Exit status 0
+
+check_quantum_dell_first_order.py
+Exit status 0
+
+check_top_new.py
+Exit status 0
+
+check_laumon_tangent_rows.py
+rank 2: 139 tuples through size 6
+rank 3: 415 tuples through size 6
+rank 4: 990 tuples through size 6
+rank 5: 2052 tuples through size 6
+3596 tuples: both ordered ranges and all denominator weights agree.
+Exit status 0
+
+check_oval4_audit.py
+Baxter polynomial residual and the two-pole residue ratio: exact
+rank 2: max electric diagonal error 3.537e-74
+rank 3: max electric diagonal error 1.769e-73
+rank 4: max electric diagonal error 1.415e-73
+rank 5: max electric diagonal error 1.415e-73
+rank 6: max electric diagonal error 3.537e-73
+Exit status 0
+
+check_ers_shiraishi_first_winding.py
+The zero-winding identity, three boundary identities, and unrestricted
+first-winding recurrence all hold over Q(a,Q,t,x).
+Direct Nekrasov-factor comparisons pass separately for all four shapes
+at m=1,...,14 and for every endpoint shape, with kappa unspecialized.
+Exit status 0
+
+check_ers_shiraishi_second_winding.py
+Stable tail shape counts: 4 14
+rank two, Q = 1/2 t = 1/3 : complete generic-framing p^2 wave verified.
+rank two, Q = 2/3 t = 3/5 : complete generic-framing p^2 wave verified.
+Exit status 0
+
+prove_dual_gl3_minor.py
+GL(3) one-box identity proved: 16 theta products; 7, 28, 13 elliptic evaluations at successive levels; all leaves cancel as signed products.
+Exit status 0
+check_dual_pieri_branch.py 3,3,0
+N=3, mu=(3, 3, 0), strip=1, F_1000003: 9 alternating row/root comparisons
+N=3, mu=(3, 3, 0), strip=2, F_1000003: 10 alternating row/root comparisons
+input wave symmetry passed; 19 distinct branching waves
+check_dual_pieri_branch.py 2,1,1,0
+N=4, mu=(2, 1, 1, 0), strip=1, F_1000003: 7 alternating row/root comparisons
+N=4, mu=(2, 1, 1, 0), strip=2, F_1000003: 12 alternating row/root comparisons
+N=4, mu=(2, 1, 1, 0), strip=3, F_1000003: 10 alternating row/root comparisons
+input wave symmetry passed; 35 distinct branching waves
+check_dual_pieri_branch.py 2,1,1,0,0
+N=5, mu=(2, 1, 1, 0, 0), strip=1, F_1000003: 12 alternating row/root comparisons
+N=5, mu=(2, 1, 1, 0, 0), strip=2, F_1000003: 17 alternating row/root comparisons
+N=5, mu=(2, 1, 1, 0, 0), strip=3, F_1000003: 20 alternating row/root comparisons
+N=5, mu=(2, 1, 1, 0, 0), strip=4, F_1000003: 17 alternating row/root comparisons
+input wave symmetry passed; 64 distinct branching waves

@@ -1,0 +1,25 @@
+nodes labels path detour in delta | scalar and turned relative errors
+36 regular 1 below 2.84133e-24 2.82377e-24
+36 regular 1 above 2.84133e-24 4.61609e-26
+36 regular 2 below 2.27472e-24 3.29535e-13
+36 regular 2 above 2.27472e-24 3.29535e-13
+36 equal 1 below 2.48489e-24 2.99693e-24
+36 equal 1 above 2.48489e-24 1.08083e-24
+36 equal 2 below 2.16143e-24 6.13897e-13
+36 equal 2 above 2.16143e-24 6.13897e-13
+36 shifted 1 below 3.19306e-24 2.8927e-24
+36 shifted 1 above 3.19306e-24 1.1964e-24
+36 shifted 2 below 2.39198e-24 2.30473e-13
+36 shifted 2 above 2.39198e-24 2.30473e-13
+96 regular 1 below 2.03281e-47 2.10942e-47
+96 regular 1 above 2.02325e-47 1.54433e-47
+96 regular 2 below 1.56646e-47 1.2436e-33
+96 regular 2 above 1.10165e-47 1.2436e-33
+96 equal 1 below 1.80511e-47 2.21745e-47
+96 equal 1 above 1.80366e-47 1.65089e-47
+96 equal 2 below 2.10479e-47 2.3062e-33
+96 equal 2 above 1.7505e-47 2.3062e-33
+96 shifted 1 below 2.02406e-47 1.69731e-47
+96 shifted 1 above 2.01091e-47 1.33057e-47
+96 shifted 2 below 1.30378e-47 8.72393e-34
+96 shifted 2 above 7.69543e-48 8.72393e-34

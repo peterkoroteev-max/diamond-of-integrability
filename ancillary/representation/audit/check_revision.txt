@@ -1,0 +1,16 @@
+Jet k=2/5, through degree 28, quadratic coefficient 1/180
+Jet k=5/3, through degree 28, quadratic coefficient -5/468
+N=2, degree 2 on the Abel fiber
+N=3, degree 9 on the Abel fiber
+N=4, degree 48 on the Abel fiber
+N=5, degree 300 on the Abel fiber
+N=6, degree 2160 on the Abel fiber
+N=7, degree 17640 on the Abel fiber
+N=8, degree 161280 on the Abel fiber
+N=9, degree 1632960 on the Abel fiber
+N=10, degree 18144000 on the Abel fiber
+Cyclic defect and product constraint at Q=2, t=3, ranks 2-6
+Cyclic defect and product constraint at Q=3/5, t=7/4, ranks 2-6
+Cyclic defect and product constraint at Q=4/3, t=5/2, ranks 2-6
+Simultaneous normal form on 2 orderings through degree 4
+Simultaneous normal form on 6 orderings through degree 4

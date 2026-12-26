@@ -1,0 +1,7 @@
+Q=3, t=2: Laurent cutoff identities r=1,2,3 and six samples pass.
+  N=2, r=1..3: 12 strip coefficients, 16 distinct-row paths (4 blocked), 40 repeated-row zeros.
+  N=3, r=1..4: 56 strip coefficients, 120 distinct-row paths (52 blocked), 840 repeated-row zeros.
+Q=2, t=5: Laurent cutoff identities r=1,2,3 and six samples pass.
+  N=2, r=1..3: 12 strip coefficients, 16 distinct-row paths (4 blocked), 40 repeated-row zeros.
+  N=3, r=1..4: 56 strip coefficients, 120 distinct-row paths (52 blocked), 840 repeated-row zeros.
+Both signs agree through omega^2, with v formal.

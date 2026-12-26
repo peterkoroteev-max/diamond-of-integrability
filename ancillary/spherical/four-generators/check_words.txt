@@ -1,0 +1,8 @@
+Q=3, t=2, modulo (p^2, omega^2); 955 expression nodes before pruning.
+  Forward four-letter words match the independent KS sum through p omega.
+  Inverse change recovers c,d. All 16 defining relations vanish on all three source signatures.
+Q=2, t=5, modulo (p^2, omega^2); 955 expression nodes before pruning.
+  Forward four-letter words match the independent KS sum through p omega.
+  Inverse change recovers c,d. All 16 defining relations vanish on all three source signatures.
+Q=3, t=2, modulo (p^4, omega^3); 11144 expression nodes before pruning.
+  Inverse change recovers c,d. All 16 defining relations vanish on all three source signatures.

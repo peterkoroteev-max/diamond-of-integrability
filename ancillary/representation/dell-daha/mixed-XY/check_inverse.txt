@@ -1,0 +1,15 @@
+N=3, complex p, 80 working digits
+order-one subtraction 1.63991e-81
+positive projection 3.77091e-82
+direct correction 0.0
+inverse projection 1.80232e-81
+complement inverse 2.34993e-81
+untwisted pair 1.85272e-81
+N=4, complex p, 80 working digits
+order-one subtraction 3.55281e-81
+positive projection 1.37688e-81
+direct correction 3.99057e-83
+inverse projection 9.12572e-81
+complement inverse 9.21952e-81
+untwisted pair 9.0521e-82
+PASS

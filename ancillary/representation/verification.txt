@@ -1,0 +1,376 @@
+Python 3.12.4
+43 programs passed with assertions enabled.
+
+=== check_cartan.py ===
+N=2 twist=0  Cartan 3.11e-61  raising 2.18e-60  lowering 2.18e-60
+N=3 twist=0  Cartan 1.56e-60  raising 5.29e-60  lowering 5.45e-60
+N=3 twist=-1  Cartan 3.42e-60  raising 1.42e-59  lowering 9.33e-60
+N=4 twist=0  Cartan 8.09e-60  raising 5.73e-59  lowering 4.26e-59
+
+=== check_cm_affine.py ===
+N=2, height <= 8, winding <= 4: 35 tilt comparisons, 90 cyclic identities, 16 signed dilations
+N=2, ordered finite-wall coefficients: 8
+N=3, height <= 6, winding <= 3: 74 tilt comparisons, 252 cyclic identities, 16 signed dilations
+N=3, ordered finite-wall coefficients: 16
+N=4, height <= 5, winding <= 2: 111 tilt comparisons, 504 cyclic identities, 16 signed dilations
+N=4, ordered finite-wall coefficients: 24
+N=5, height <= 4, winding <= 1: 105 tilt comparisons, 630 cyclic identities, 16 signed dilations
+N=5, ordered finite-wall coefficients: 32
+
+=== check_cm_bloch_exchange.py ===
+Two Bloch characters, both chambers, pole order 3: 210 exact Laurent coefficients through elliptic order 4.
+
+=== check_cm_block_exchange.py ===
+Blocks (1, 1), 2 words, max residual 2.08e-76
+Blocks (2, 1), 6 words, max residual 8.469e-76
+Blocks (1, 2), 6 words, max residual 3.8e-76
+Blocks (1, 1, 1), 6 words, max residual 4.328e-76
+Blocks (2, 2), 24 words, max residual 9.892e-76
+Blocks (3, 1), 24 words, max residual 1.125e-75
+Blocks (1, 2, 1), 24 words, max residual 1.172e-75
+Blocks (2, 2, 1), 120 words, max residual 3.09e-75
+Blocks (3, 1, 1), 120 words, max residual 3.09e-75
+Detuned (2, 1), defect 0.09621, special-orbit formula residual 1.727e-77
+
+=== check_cm_block_modes.py ===
+Ranks 2-4: {'two-block cuts': 30, 'single modes': 45, 'mixed shuffle rows': 22, 'dilated shuffle rows': 44, 'three-block cocycles': 20, 'coordinate entries': 2332, 'bridge dilations': 4, 'reflection entries': 748, 'cyclic comparisons': 776, 'signed cocycle matrices': 90}
+The mixed modes (1,2,1) violate the common-mode Yang-Baxter identity.
+
+=== check_cm_braid.py ===
+72 finite matrix comparisons, max residual 7.02e-75
+6 signed trigonometric limits, max error 2.765e-54
+The tested unequal scales (1,2,3) violate the common-scale braid.
+N=3, sign=-1, 12 affine comparisons, max residual 6.284e-74
+N=3, sign=+1, 12 affine comparisons, max residual 4.055e-74
+N=4, sign=-1, 17 affine comparisons, max residual 1.367e-74
+N=4, sign=+1, 17 affine comparisons, max residual 1.127e-74
+
+=== check_cm_chamber.py ===
+N=2, height <= 5: 12 difference, 12 differential, 18 dilation tests passed
+N=3, height <= 5: 63 difference, 63 differential, 63 dilation tests passed
+N=4, height <= 5: 224 difference, 224 differential, 168 dilation tests passed
+
+=== check_cm_collisions.py ===
+Projectors through six slots: 44168 pairs of partitions, 51460 substitutions of three variables.
+Singular pair equation: 12 normal orders. Bezout and nine order-raising identities exact.
+Spherical commutators exact, 490 mixed derivative tests and nonzero collision values.
+Cubic commutator for three arbitrary pair functions exact. Fifth-order coefficient -4 c^2 at h=1.
+
+=== check_cm_dual_crossing.py ===
+m=2, M / determinant / evaluation / coevaluation residuals 7.122e-77, 3.259e-76, 9.771e-77, 1.524e-76 min wrong-prefix defect 0.1457, ranks [1, 3]
+m=3, M / determinant / evaluation / coevaluation residuals 2.236e-76, 5.182e-76, 1.976e-76, 3.356e-76 min wrong-prefix defect 0.577, ranks [1, 8]
+m=4, M / determinant / evaluation / coevaluation residuals 1.438e-75, 9.964e-76, 1.748e-75, 3.356e-76 min wrong-prefix defect 3.157, ranks [1, 15]
+
+=== check_cm_dynamical_path.py ===
+27 words, prefix, braid residual 1.2636e-75
+27 words, suffix, braid residual 1.849
+27 words, none, braid residual 0.51808
+Unshifted 112 defect formula residual 6.9089e-77
+Block length 2, preceding slots 0, kernel dimension 3
+Block length 3, preceding slots 0, kernel dimension 1
+Block length 4, preceding slots 0, kernel dimension 0
+Block length 2, preceding slots 1, kernel dimension 9
+Block length 3, preceding slots 1, kernel dimension 3
+
+=== check_cm_factorization.py ===
+N=2  splits=1  triples=0  theta terms=19  differential terms=9
+N=3  splits=2  triples=1  theta terms=28  differential terms=28
+N=4  splits=3  triples=3  theta terms=37  differential terms=76
+N=5  splits=4  triples=6  theta terms=42  differential terms=192
+N=6  splits=5  triples=10  theta terms=47  differential terms=464
+All comparisons passed through elliptic order 4.
+Stable quadratic coproduct: 3230 power-sum comparisons passed through elliptic order 4, mixed height 6.
+Signed reversal: 12164 shuffle decompositions passed.
+
+=== check_cm_hopf.py ===
+Signed block degrees: 343 triples, both hexagons.
+Distinct-color terms through rank 5: 1132 frame comparisons.
+Jet kernel: 280 triple splits, repeated centers included.
+Dual shifts and antipode contractions: 3125 scalar weight tests.
+
+=== check_cm_opposite.py ===
+N=2, 18 tests, max absolute residual 1.449e-64, fixed exchange dilation defect 3.2488
+N=3, 144 tests, max absolute residual 1.298e-63, fixed exchange dilation defect 16.733
+N=4, 1080 tests, max absolute residual 4.946e-63, fixed exchange dilation defect 59.004
+Stable distribution: orders 0 through 12, modes -12 through 12.
+
+=== check_cm_poincare.py ===
+N=2, 40 line comparisons, maximum relative error 1.066e-74
+N=3, 240 line comparisons, maximum relative error 1.261e-74
+N=4, 1440 line comparisons, maximum relative error 1.283e-74
+n=+2, cross ratio changes by 2.4955 under a nontrivial choice of division point
+n=+3, cross ratio changes by 1.8169 under a nontrivial choice of division point
+n=-2, cross ratio changes by 2.4955 under a nontrivial choice of division point
+
+=== check_cm_wall.py ===
+continued value and derivative 3.8314e-56
+ordered 1.2409e-54
+ordered frame 2.1217e-52
+correction 2.1217e-52
+inverse path 2.1095e-61
+quadratic relation 3.5284e-61
+shift periodicity 4.0884e-61
+normalized row sum 7.779e-62
+cyclic lift on ones 7.7788e-62
+contiguous determinant 7.8393e-62
+dressed factorization 1.5337e-61
+affine rotation 0
+cyclic transition on ones 7.7788e-62
+Gamma reflection 1.2705e-61
+scalar rotation 2.4599e-61
+ordered rotation 3.1108e-61
+cyclic telescoping 8.3969e-62
+double rotation 1.2011e-61
+linear determinant coefficient 3.171e-57
+Yang-Baxter 3.4682e-61
+
+=== check_composition.py ===
+N=1 {'genus': 36, 'pairs': 29, 'triples': 31} max scaled error=4.5278e-71
+N=2 {'genus': 758, 'pairs': 629, 'triples': 733} max scaled error=1.9922e-70
+N=3 {'genus': 24, 'pairs': 14, 'triples': 14} max scaled error=3.26e-70
+N=4 {'genus': 24, 'pairs': 14, 'triples': 14} max scaled error=3.6223e-70
+N=5 {'genus': 24, 'pairs': 14, 'triples': 14} max scaled error=1.9008e-69
+Virtual genera, Cartan exponentials and composition checks passed.
+
+=== check_coproduct_cover.py ===
+33 normalization checks passed. Maximum scaled error 2.50316e-63
+Three period-shift comparisons detected failure of scalar descent.
+
+=== check_dynamical_descent.py ===
+N=2 passed
+N=3 passed
+N=4 passed
+N=5 passed
+ordered Q period 56 2.1884e-154
+ordered t period 56 7.6142e-154
+ordered z period 56 5.4327e-156
+ordered xi period 56 1.3619e-154
+ordered X period 242 7.8588e-154
+ordered commutation 306 1.6279e-152
+reflection involution 4 0
+reflection z period 4 2.3829e-156
+reflection Q period 4 2.6351e-155
+reflection t period 4 1.0269e-155
+opposite strips 88 4.2056e-155
+Laumon inversion 46 1.3984e-155
+rotation square 8 5.8522e-144
+rotation fourth power 8 2.3307e-156
+Cartan exchange 39 5.3844e-155
+mixed bracket 71 3.8187e-152
+two distinct upper steps 46 5.4339e-156
+spectral determinant 24 1.1459e-155
+omitted determinant 84 6.5991e-155
+lifted matrix periods 144 6.563e-152
+
+=== check_elliptic_deck.py ===
+Ranks 2-4: 348 checks passed {'G cocycle': 3, 'gauge cocycle': 3, 'two periods': 3, 'reflection': 6, 'collision': 3, 'theta': 126, 'ratios': 126, 'theta gauge': 18, 'columns': 60}
+Maximum scaled error 4.09051e-72
+
+=== check_finite_rank_kernel.py ===
+Three evaluations, 300 x 125 matrix. Rank 124
+Multidegree (4,4,4) checked on 230 additional pairs including collisions and translates.
+Mixed rank-two identity checked on all paths at 80 inputs.
+All cleared pair divisors checked for 465 length pairs up to 30.
+
+=== check_geometry.py ===
+N=2  subsets=4  AO blocks=16  max scaled error=5.506e-55
+N=3  subsets=8  AO blocks=0  max scaled error=7.137e-56
+N=4  subsets=16  AO blocks=0  max scaled error=1.427e-55
+N=5  subsets=32  AO blocks=0  max scaled error=2.243e-55
+N=6  subsets=64  AO blocks=0  max scaled error=3.365e-55
+All stable-envelope, elliptic-genus and Cartan checks passed.
+
+=== check_graded_mukai.py ===
+N=2  signatures=5  nonzero graded terms=9
+N=3  signatures=5  nonzero graded terms=20
+N=4  signatures=5  nonzero graded terms=59
+N=5  signatures=5  nonzero graded terms=347
+Checks=4401  max normalized error=1.3114e-70
+
+=== check_gz_ordered.py ===
+N=2: 14 individual modes, 2 walls, cyclic recovery, 16 symmetric coefficients through order 2 passed
+N=3: 21 individual modes, 3 walls, cyclic recovery, 56 symmetric coefficients through order 2 passed
+N=4: 28 individual modes, 4 walls, cyclic recovery, 176 symmetric coefficients through order 2 passed
+49 commutators on the fourth power and the order-one constant mode passed
+
+=== check_laumon_branch.py ===
+N=2  interlacing=208  zero=40  max relative error=7.245e-71
+N=3  interlacing=224  zero=426  max relative error=1.63e-70
+N=4  interlacing=326  zero=954  max relative error=2.354e-70
+N=5  interlacing=502  zero=418  max relative error=3.079e-70
+
+=== check_laumon_poincare.py ===
+N=2  determinants=124  zero=20  nonzero with kappa != 0: 48  min kappa=-30  max relative error=2.717e-70
+N=3  determinants=325  zero=213  nonzero with kappa != 0: 79  min kappa=-38  max relative error=5.071e-70
+N=4  determinants=640  zero=477  nonzero with kappa != 0: 134  min kappa=-48  max relative error=6.52e-70
+N=5  determinants=460  zero=209  nonzero with kappa != 0: 215  min kappa=-63  max relative error=1.539e-69
+
+=== check_lower_daha.py ===
+N=2  Bernstein, mixed commutators, four commuting families and all spherical shift degrees passed.
+N=3  Bernstein, mixed commutators, four commuting families and all spherical shift degrees passed.
+N=4  Bernstein, mixed commutators, four commuting families and all spherical shift degrees passed.
+
+=== check_meromorphic_coproduct.py ===
+mixed off-diagonal       60   max scaled error 1.4287e-81
+simple poles              8   max scaled error 3.9367e-64
+double pole               6   max scaled error 4.7068e-100
+two rows                 64   max scaled error 4.6577e-99
+three rows              448   max scaled error 1.2562e-98
+moving edge residue       2   max scaled error 6.6118e-20
+regular return            2   max scaled error 1.4951e-21
+
+=== check_miki_coproduct.py ===
+N=2, bound 10, 121 coefficient pairs passed
+N=3, bound 5, 1296 coefficient pairs passed
+N=4, bound 2, 729 coefficient pairs passed
+All 2146 normal symbol pairs passed
+Both two-row gauge ratios passed through elliptic order 8
+
+=== check_miki_energy.py ===
+mu = (1, 0)  rows = (1, 2)  mixed difference = -49/506
+mu = (1, 0, 0)  rows = (1, 2)  mixed difference = -25371/663850
+mu = (2, 1, 0)  rows = (1, 3)  mixed difference = 23806547/6550207950
+mu = (1, 0, 0, 0)  rows = (1, 2)  mixed difference = -18366813/1505677250
+mu = (1, 1, 0, 0)  rows = (1, 3)  mixed difference = 24666199/14082510750
+All 20 evaluations agree with (10.35).
+
+=== check_ordered_descent.py ===
+{'gamma gauge': 56, 'deck': 242, 'mixed residue': 4, 'Q line': 14, 't line': 14}
+
+=== check_oval46.py ===
+Finite Q and t, N=2..7: PASS  90 branching and 2787 strip identities
+Prime 1000000007. All shifts, through indicated degree in s (omega=s^2).
+N=2, s^10, c=(11, 104), h=3, g=5: PASS  78 pencil and 1012 coordinate nonzero entries
+N=3, s^8, c=(-21, 10, 99), h=3, g=5: PASS  455 pencil and 4091 coordinate nonzero entries
+N=4, s^6, c=(11, 72, 171, 268), h=3, g=5: PASS  1316 pencil and 6608 coordinate nonzero entries
+N=5, s^4, c=(-189, 70, 121, 204, 380), h=3, g=5: PASS  1773 pencil and 3715 coordinate nonzero entries
+
+=== check_pairing.py ===
+N=1  signatures=5  allowed=10  walls=0  commutators=20  max scaled error=2.917e-62
+N=2  signatures=15  allowed=80  walls=10  commutators=100  max scaled error=7.001e-61
+N=3  signatures=35  allowed=370  walls=120  commutators=300  max scaled error=1.089e-60
+N=4  signatures=70  allowed=1290  walls=810  commutators=700  max scaled error=1.595e-60
+N=5  signatures=126  allowed=3752  walls=4060  commutators=1400  max scaled error=4.978e-60
+All checks passed.
+
+=== check_representations.py ===
+N = 2 both wall tests and all strip tests passed.
+N = 3 both wall tests and all strip tests passed.
+N = 4 both wall tests and all strip tests passed.
+N = 5 both wall tests and all strip tests passed.
+N = 6 both wall tests and all strip tests passed.
+N = 2 degree <= 12 triangular basis labels checked: 25
+N = 3 degree <= 9 triangular basis labels checked: 136
+N = 4 degree <= 7 triangular basis labels checked: 295
+N = 5 degree <= 6 triangular basis labels checked: 456
+N = 2 additive coordinates, all commutators through s^6 and wall values passed.
+N = 3 additive coordinates, all commutators through s^5 and wall values passed.
+N = 4 additive coordinates, all commutators through s^4 and wall values passed.
+
+=== check_rotation.py ===
+N=1  oval 2 edges=6  oval 3 edges=4  L=10  subsets=2  pairings=3  max scaled error=8.902e-67
+N=2  oval 2 edges=18  oval 3 edges=8  L=26  subsets=6  pairings=6  max scaled error=1.078e-65
+N=3  oval 2 edges=36  oval 3 edges=12  L=48  subsets=14  pairings=10  max scaled error=1.192e-65
+N=4  oval 2 edges=60  oval 3 edges=16  L=76  subsets=30  pairings=15  max scaled error=2.444e-65
+N=5  oval 2 edges=90  oval 3 edges=20  L=110  subsets=62  pairings=21  max scaled error=2.645e-65
+All checks passed.
+
+=== check_sheaf_actions.py ===
+N = 2   cumulative checks = 99  worst = 6.222e-71
+N = 3   cumulative checks = 361  worst = 1.305e-70
+N = 4   cumulative checks = 967  worst = 2.127e-70
+N = 5   cumulative checks = 2296  worst = 3.279e-70
+{'vacuum': 52, 'moment': 52, 'point': 505, 'function': 204, 'strip': 403, 'walls': 666, 'Pieri Fourier': 207, 'Cartan Fourier': 207}
+
+=== check_shifted_pieri_obstruction.py ===
+Q=2, t=3. Augmented matrix [u_2 ... u_8 | RHS] modulo 29
+(3,2)   8 20 16  0  0  0  0 | 23
+(4,2)   7 27 11 14  0  0  0 |  1
+(5,2)   0 27  5  9 15  0  0 | 24
+(5,3)   4 25  4 17 19  0  0 |  9
+(6,2)   0  0 15 20 20  6  0 | 23
+(6,3)  26 17 12 17  0 27  0 |  6
+(7,2)   0  0  0 14 12  6 17 |  2
+(7,3)   0 25 19 10 19 23 21 | 18
+Exact augmented determinant = -5516371324625049000/2381085560672724615919
+Determinant modulo 29 = 27. Coefficient rank 7, augmented rank 8.
+The first-order two-term Pieri system is inconsistent.
+
+=== check_spectral_framing.py ===
+N=2: kernel and paired fourth powers 21, point modes 588, walls 42, target shifts 36, target modes 238, interlacing flags 4, vanishing flags 17
+N=3: kernel and paired fourth powers 33, point modes 1080, walls 168, target shifts 106, target modes 528, interlacing flags 12, vanishing flags 213
+N=4: kernel and paired fourth powers 48, point modes 1716, walls 420, target shifts 252, target modes 992, interlacing flags 63, vanishing flags 477
+N=5: kernel and paired fourth powers 66, point modes 2496, walls 840, target shifts 524, target modes 1672, interlacing flags 151, vanishing flags 209
+N=6: kernel and paired fourth powers 87, point modes 3420, walls 1470, target shifts 994, target modes 2610, interlacing flags 811, vanishing flags 1349
+
+=== check_springer_interpolation.py ===
+N=2  width=5  size=21  kernel pairs=1197  determinants=2  exact
+N=3  width=4  size=35  kernel pairs=3150  determinants=2  exact
+N=4  width=3  size=35  kernel pairs=2975  determinants=2  exact
+N=5  width=3  size=56  kernel pairs=7448  determinants=2  exact
+
+=== check_square.py ===
+N=2  mu=(1, 0)  delta_E=7/99  mixed=-49/506
+N=2  mu=(2, 0)  delta_E=26/1035  mixed=-91/10810
+N=3  mu=(2, 1, 0)  delta_E=62479/716958  mixed=-1501199/91611300
+All matrix and Pieri corrections agree. All three squares fail additivity.
+
+=== check_toroidal_algebra.py ===
+Trigonometric cubic modulo the two quadratics: exact
+Cartan jets                 84   max scaled error 4.0095e-82
+double-pole bracket          4   max scaled error 3.9556e-90
+Laurent expansion           24   max scaled error 1.3543e-76
+square character           308   max scaled error 8.0143e-91
+fourth power               308   max scaled error 6.1364e-91
+rotated moments           1232   max scaled error 0.0
+loop intertwiner character  308   max scaled error 3.3424e-91
+Cartan square              108   max scaled error 7.4293e-91
+reflected root modes       756   max scaled error 3.8621e-86
+
+=== check_toroidal_cubic.py ===
+Nonzero ordered wheel coefficient = -196.4837533
+N=2  matrix entries by total step pattern {(3,): 6, (2, 1): 8}
+N=3  matrix entries by total step pattern {(3,): 6, (2, 1): 18, (1, 1, 1): 6}
+N=4  matrix entries by total step pattern {(3,): 6, (2, 1): 30, (1, 1, 1): 14}
+N=5  matrix entries by total step pattern {(3,): 6, (2, 1): 48, (1, 1, 1): 32}
+Maximum normalized errors
+  collinearity             8.0342e-91
+  cyclic shuffle           4.4583e-90
+  lower cubic              3.3437e-91
+  particle period          3.4395e-90
+  projective periods       1.1045e-90
+  residues                 2.6133e-86
+  upper cubic              2.3119e-91
+  wheel interpolation      6.7159e-89
+  wheel zeros              0.0
+
+=== check_toroidal_moments.py ===
+N=2  signatures=8  checks=928
+N=3  signatures=13  checks=2754
+N=4  signatures=18  checks=6610
+N=5  signatures=24  checks=14592
+Cartan commutation           252  max error 0.0
+Laumon commutation           432  max error 1.2764e-89
+Q period                     126  max error 4.2955e-90
+degree zero                   13  max error 0.0
+ellipticity                  126  max error 2.0286e-90
+lower strips                2272  max error 1.7305e-89
+mixed words                13632  max error 3.0574e-89
+moment ratio                  63  max error 2.0233e-91
+next determinant              63  max error 2.0795e-91
+previous determinant          63  max error 2.3034e-91
+reflected Laumon             432  max error 7.335e-90
+reflection squared            63  max error 2.3932e-90
+reflection swaps moments     252  max error 2.2091e-90
+section period                 1  max error 1.1966e-90
+transport of y              4823  max error 3.1482e-91
+upper strips                2272  max error 1.5959e-89
+All 24885 checks passed.
+
+=== check_twist.py ===
+N=2 passed. Cumulative maximum scaled error 8.1139e-69
+N=3 passed. Cumulative maximum scaled error 1.6035e-68
+N=4 passed. Cumulative maximum scaled error 1.7672e-68
+N=5 passed. Cumulative maximum scaled error 2.452e-68
+{'skew': 60, 'CK': 60, 'operator E': 60, 'theta product': 60, 'cocycle': 188, 'K sign': 456, 'raising': 228, 'psi': 228, 'lowering': 228, 'J_mu': 121}
+All 1689 checks passed.

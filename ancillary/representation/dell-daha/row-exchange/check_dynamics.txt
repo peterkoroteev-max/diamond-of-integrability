@@ -1,0 +1,17 @@
+Rank 3
+  exchange with changed flag at both endpoints        1.7155e-71
+  ascending elementary transport                      6.7786e-73
+  descending elementary transport                     3.2659e-74
+  descending vs. original word at boundary            1.0578e-74
+  two-stage composition                               7.3575e-73
+  literal reversal with two boundary operators        4.4161e-74
+  omitting the translation correction (nonzero)       0.53028725
+  merged support n=1, m=2 (nonzero)                   0.2330758
+  individual periods of all cross-flag coefficients   2.0895e-76
+Rank 4
+  exchange with changed flag at both endpoints        6.0209e-70
+  ascending elementary transport                      1.0619e-71
+  descending elementary transport                     4.5179e-72
+  descending vs. original word at boundary            5.0522e-73
+  two-stage composition                               1.2657e-70
+  individual periods of all cross-flag coefficients   4.2192e-76

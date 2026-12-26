@@ -1,0 +1,6 @@
+Working digits 75 p = (0.017 + 0.003j) Q = 0.27 t = 1.177
+N=3 branches=28 deck checks=84 paths=8  torus and degree 1.04035e-75  gamma 1.01052e-75
+    12x12 resultant s_min/s_max  physical 3.542542e-77  shifts omitted 1.594001e-8
+N=4 branches=60 deck checks=240 paths=64  torus and degree 1.80151e-75  gamma 2.42058e-75
+    16x16 resultant s_min/s_max  physical 2.489331e-77  shifts omitted 9.598694e-11
+All checks passed.

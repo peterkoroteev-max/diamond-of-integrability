@@ -1,0 +1,10 @@
+G = K = S3, conjugation action, 36 semidirect product grades
+Total grade, invertibility, neutral exchange: 1296 pairs
+Balance and both moments: 7776 cases each
+Raw and neutral braids, both block hexagons: 46656 triples each
+Nontrivial balanced monodromy: 648 of 1296 pairs
+Neutral witness: ((12),(23)) -> ((13),(12)) -> ((23),(13))
+H: 1296 basis elements, moment identities and noncocommutative grade coproduct passed
+Coassociativity on 36 projectors, coproduct and antipode on 46656 composable products
+Takeuchi: 7776 cases. Both counits and both balanced antipode identities: 1296 cases each
+All exact checks passed.

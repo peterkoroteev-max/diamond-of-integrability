@@ -1,0 +1,7 @@
+Shifted reversal at (Qt,1/Q): t*(Q - 1)**3*(Q + 1)**2*(t - 1)/(Q*(Q*t - 1)*(Q**2*t - 1))
+Isolated r=(-1,1) using nine left/right multiplications.
+After left translation, the only graph is s_1.
+Laurent regularity and c(tb,b)=k b^10 verified.
+k = (-Q + t)*(Q - 1)**7*(Q + 1)**3*(t - 1)**2*(Q*t - 1)*(Q*t + 1)*(Q*t**2 - 1)*(Q**3*t - 1)*(Q**2 + Q + 1)/(Q**11*t)
+k at Q=3,t=2 = -1086525440/177147
+Strong subtraction, normalized reflection and divided difference verified.

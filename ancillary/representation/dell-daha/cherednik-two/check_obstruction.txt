@@ -1,0 +1,2 @@
+Augmented determinant at (Q,t,u) = (2,3,5) is -58552000/1121931.
+The 15 equations in 14 unknowns are generically inconsistent.

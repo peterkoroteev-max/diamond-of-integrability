@@ -1,0 +1,189 @@
+Python 3.12.4
+22 programs passed with assertions enabled.
+
+=== dell-parabolic-hitchin/check_parabolic.py ===
+N=2, multiplicity 1: exact field products, flag direction and ideal OK
+N=2, multiplicity 2: exact field products, flag direction and ideal OK
+N=3, multiplicity 1: exact field products, flag direction and ideal OK
+N=3, multiplicity 2: exact field products, flag direction and ideal OK
+N=4, multiplicity 1: exact field products, flag direction and ideal OK
+N=4, multiplicity 2: exact field products, flag direction and ideal OK
+N=5, multiplicity 1: exact field products, flag direction and ideal OK
+N=5, multiplicity 2: exact field products, flag direction and ideal OK
+Cusp local model: projected kernel ideal (v,u^2), quotient basis 1,u OK
+Theta cutoff 7 retained residual 1.48369e-66 |Jacobian| 9.937729 relative current discrepancy 6.05226e-66
+Theta cutoff 10 retained residual 1.48369e-66 |Jacobian| 9.937729 relative current discrepancy 6.05226e-66
+
+=== dell-parabolic-poisson/check_edges.py ===
+Column order: omega limit, fixed p chart, half-period p chart, omega period identity
+rank 2 Im(period) 4 errors 1.9404e-11 1.4754e-11 5.2023e-6 5.8854e-55
+rank 2 Im(period) 8 errors 2.3598e-22 1.7943e-22 1.8142e-11 1.0138e-54
+rank 3 Im(period) 4 errors 2.0687e-11 2.595e-11 7.4411e-6 1.3508e-54
+rank 3 Im(period) 8 errors 2.5159e-22 3.1559e-22 2.595e-11 2.9036e-54
+rank 4 Im(period) 4 errors 2.3666e-11 2.7675e-11 7.9359e-6 1.1111e-54
+rank 4 Im(period) 8 errors 2.8781e-22 3.3657e-22 2.7675e-11 1.169e-54
+Both degenerations passed.
+
+=== dell-parabolic-poisson/check_oval2.py ===
+N=2  theta(v/P) gluing residual=8.55919e-66  theta(Pv) control=1.12973
+N=2  node=8.5592e-66  product=5.913e-66  two-form=9.5932e-65  interpolation=6.7144e-66  off-locus minor=0.12312
+N=3  node=1.5638e-65  product=1.1218e-65  two-form=1.6831e-64  interpolation=1.6195e-65  off-locus minor=0.090132
+N=4  node=9.177e-65  product=7.3369e-65  two-form=1.3368e-63  interpolation=4.0559e-65  off-locus minor=0.093939
+
+=== dell-parabolic-poisson/check_oval3.py ===
+N = 2 eta = (0.006 + 0.001j) Fourier cutoff = 10
+  relative determinant error 1.080137e-66
+  largest retained minor 3.501448e-56
+  absolute Abel sum error 6.550311e-55
+  multiplicative Abel error 1.101864e-57
+  smallest pivot Jacobian magnitude 0.05343545
+  interpolation determinant magnitude 0.4668643
+  maximum error in centered symplectic form 1.386351e-67
+N = 3 eta = (0.006 + 0.001j) Fourier cutoff = 10
+  relative determinant error 8.086069e-66
+  largest retained minor 4.395999e-57
+  absolute Abel sum error 1.427702e-55
+  multiplicative Abel error 6.799012e-58
+  smallest pivot Jacobian magnitude 0.009756223
+  interpolation determinant magnitude 0.1526156
+  maximum error in centered symplectic form 3.347405e-55
+N = 4 eta = (0.006 + 0.001j) Fourier cutoff = 10
+  relative determinant error 3.256136e-66
+  largest retained minor 5.776534e-64
+  absolute Abel sum error 3.069182e-62
+  multiplicative Abel error 5.53913e-65
+  smallest pivot Jacobian magnitude 0.001226618
+  interpolation determinant magnitude 0.07044748
+  maximum error in centered symplectic form 1.94627e-61
+All oval 3 checks passed.
+
+=== oval-46-biextension/check_biextension.py ===
+N=2 mixed Poincare cocycle passed (exact)
+N=3 mixed Poincare cocycle passed (exact)
+N=4 mixed Poincare cocycle passed (exact)
+N=2 distinct degree=30 width=5, theta, deck, inverse Fourier, forward, backward 3.63e-16 9.7e-16 2.49e-16 2.06e-15 2.8e-15
+N=2 equal degree=30 width=5, theta, deck, inverse Fourier, forward, backward 0 1.05e-15 1.35e-16 2.73e-16 9.36e-16
+N=2 distinct degree=72 width=6, theta, deck, inverse Fourier, forward, backward 2.43e-16 8.48e-16 1.84e-19 1.34e-14 1.11e-14
+N=2 equal degree=72 width=6, theta, deck, inverse Fourier, forward, backward 1.31e-16 9.24e-16 1.35e-16 1.66e-15 2.01e-15
+N=3 distinct degree=30 width=5, theta, deck, inverse Fourier, forward, backward 4.22e-16 1.06e-15 0 2.13e-06 5.57e-08
+N=3 equal degree=30 width=5, theta, deck, inverse Fourier, forward, backward 1.19e-16 8.34e-16 2.45e-16 8.39e-08 2.59e-08
+N=3 distinct degree=72 width=6, theta, deck, inverse Fourier, forward, backward 4.22e-16 1.32e-15 2.18e-16 9.39e-14 7.75e-14
+N=3 equal degree=72 width=6, theta, deck, inverse Fourier, forward, backward 1.19e-16 9.57e-16 1.23e-16 5.4e-15 3.05e-14
+
+=== oval-46-biextension/check_gaussian_equations.py ===
+N=2 order=20 heat 3.77e-14, pencil residuals 1.19e-14 2.22e-16
+N=3 order=20 heat 1.52e-13, pencil residuals 1.52e-14 1.34e-14 2.22e-16
+
+=== oval-46-biextension/check_marked.py ===
+N=2 max normalized crossing/period error 5.02e-33, level 4 rank 2, min singular value 0.523
+N=2 inverse and braid max relative residual 3.75e-16
+N=2 dense-wall residue scaled error 4.27e-08 for displacement 1e-10
+N=3 max normalized crossing/period error 6.85e-33, level 4 rank 6, min singular value 0.0228
+N=3 inverse and braid max relative residual 2.64e-16
+N=3 dense-wall residue scaled error 1.36e-08 for displacement 1e-10
+N=2 marked two-variable theta integral vs shifted quadrature 1.37e-18
+N=3 marked two-variable theta integral vs shifted quadrature 1.44e-16
+
+=== oval-46-biextension/check_zak.py ===
+distinct packet count 49 inverse, crossed inverse, deck, crossed deck, exchange 1.083e-78 7.039e-78 9.471e-78 2.602e-77 3.198e-79
+double packet count 49 inverse, crossed inverse, deck, crossed deck, exchange 7.992e-78 1.524e-78 1.356e-78 9.629e-78 2.018e-50
+mixed packet count 49 inverse, crossed inverse, deck, crossed deck, exchange 2.166e-78 1.974e-78 7.196e-78 1.474e-77 1.136e-49
+
+=== oval-46-collisions/check_elliptic.py ===
+N=2: 2 rows, max pair-period error 4.35e-70, max commutator norm 0.0
+N=2: maximum reflection-limit error 4.03e-27
+N=3: 6 rows, max pair-period error 4.36e-70, max commutator norm 7.11e-70
+N=3: maximum reflection-limit error 5.2e-27
+N=4: 24 rows, max pair-period error 4.36e-70, max commutator norm 1.03e-69
+N=4: maximum reflection-limit error 9.24e-27
+
+=== oval-46-collisions/check_exchange.py ===
+N=2: unitarity on all 2 classes at each adjacent pair passed
+N=3: unitarity on all 6 classes at each adjacent pair passed
+N=3: marked braid relation on all 6 classes passed
+N=3: both 2+1 string exchanges on the 3 internal invariants passed
+Exact in V, W, K through omega^4 inclusive.
+
+=== oval-46-collisions/check_reflection.py ===
+PASS rank 2: both channels, normal powers 0 through 8
+PASS rank 3: all orders of the three derivatives on all six lifts
+PASS rank 3: exact rational I2, I3, commutator and permutation covariance
+PASS rank 3: [I2,I3] at omega^0 and omega^1 through log degree 4
+PASS exact division by Vandermonde powers throughout (symbolic k)
+
+=== oval-46-poincare/check_affine.py ===
+36 distinct forward, inverse 2.841334e-24 7.718969e-25
+36 equal forward, inverse 2.484889e-24 6.834039e-25
+36 resonant forward, inverse 3.193063e-24 8.612762e-25
+76 distinct forward, inverse 5.561295e-50 3.407078e-51
+76 equal forward, inverse 4.854626e-50 3.010896e-51
+76 resonant forward, inverse 6.255426e-50 3.805258e-51
+
+=== oval-46-poincare/check_affine_three.py ===
+20 regular forward, inverse 0.00013989 1.3998e-05
+20 triple forward, inverse 8.4402e-05 7.5573e-06
+36 regular forward, inverse 1.7224e-07 2.1296e-09
+36 triple forward, inverse 1.0364e-07 1.1515e-09
+52 regular forward, inverse 2.4449e-10 3.7731e-13
+52 triple forward, inverse 1.4698e-10 1.7671e-13
+76 regular forward, inverse 2.3378e-13 2.9485e-13
+76 triple forward, inverse 2.4801e-13 3.2829e-13
+
+=== oval-46-poincare/check_gallery.py ===
+N=2 heights=(1, 0): 10 galleries, 1 singular endpoints, 10 adjacent equations (1 pole cancellations), 5 cyclic equations
+N=3 heights=(2, 1, 0): 66 galleries, 23 singular endpoints, 132 adjacent equations (12 pole cancellations), 28 cyclic equations
+N=3 heights=(0, 0, 1): 66 galleries, 16 singular endpoints, 132 adjacent equations (10 pole cancellations), 28 cyclic equations
+N=4 heights=(3, 2, 1, 0): 456 galleries, 185 singular endpoints, 1368 adjacent equations (90 pole cancellations), 192 cyclic equations
+N=4 heights=(2, 1, 1, 0): 456 galleries, 172 singular endpoints, 1368 adjacent equations (108 pole cancellations), 192 cyclic equations
+N=4 heights=(1, 1, 0, 0): 456 galleries, 180 singular endpoints, 1368 adjacent equations (102 pole cancellations), 192 cyclic equations
+N=4 heights=(0, 0, 0, 0): 456 galleries, 0 singular endpoints, 1368 adjacent equations (0 pole cancellations), 192 cyclic equations
+
+=== oval-46-poincare/check_theta.py ===
+N=2, min normalized determinant 0.565264, max relative error 2.1477e-65
+N=2, free-sheet interpolation at step 0.00000000000001, relative jet error 6.2832e-14
+N=3, min normalized determinant 0.189318, max relative error 6.0816e-65
+N=3, free-sheet interpolation at step 0.00000000000001, relative jet error 2.1267e-25
+
+=== oval-46-poincare/check_transition.py ===
+root clusters (0, 1), dimension 2, max relative error 1.85163e-96
+root clusters (0, 0), dimension 2, max relative error 5.15769e-99
+root clusters (0, 1, 2), dimension 6, max relative error 4.27083e-91
+root clusters (0, 0, 1), dimension 6, max relative error 8.02999e-90
+root clusters (0, 0, 0), dimension 6, max relative error 4.26353e-95
+
+=== oval-46-transform/check_bridge.py ===
+k=0.37 d=0.22 error 1.0613e-62
+k=0.37 d=0.0 error 5.4356e-63
+k=0.63 d=0.22 error 1.3091e-62
+k=0.63 d=0.0 error 1.3751e-62
+
+=== oval-46-transform/check_marked.py ===
+N=2, dimension=2, omega=0.017, max error 8.74634e-66
+N=3, dimension=6, omega=0.017, max error 9.38065e-65
+
+=== oval-46-transform/check_ordered.py ===
+N=2, u=(mpq(1,5), mpq(1,13)): first-order equations through degree 6, transports and projections through degree 7, inverse projection through 6 passed
+N=2, u=(mpq(0,1), mpq(0,1)): first-order equations through degree 6, transports and projections through degree 7, inverse projection through 6 passed
+N=2: sign coefficient divided by Delta(x) prod(d+k) = -7/6
+N=3, u=(mpq(1,5), mpq(1,13), mpq(-1,4)): first-order equations through degree 6, transports and projections through degree 7, inverse projection through 4 passed
+N=3, u=(mpq(0,1), mpq(0,1), mpq(0,1)): first-order equations through degree 6, transports and projections through degree 7, inverse projection through 4 passed
+N=3, u=(mpq(1,5), mpq(1,5), mpq(-1,4)): first-order equations through degree 6, transports and projections through degree 7, inverse projection through 4 passed
+N=3: sign coefficient divided by Delta(x) prod(d+k) = -343/144
+
+=== oval-46-transform/check_transport.py ===
+N=2: affine transport and commuting shifts passed (2 regular rows, symbolic u,k)
+N=2: 5 ordinary/translated stabilizers and their common intersection passed
+N=3: affine transport and commuting shifts passed (6 regular rows, symbolic u,k)
+N=3: 15 ordinary/translated stabilizers and their common intersection passed
+N=2: marked residue transpose passed through the first base jet (q²=0)
+
+=== oval-46-transform/check_winding.py ===
+N=2, distinct: relative errors at heights 10 and 20 7.976e-21, 2.7178e-38
+N=2, all coincident: relative errors at heights 10 and 20 7.6954e-21, 2.6298e-38
+N=3, distinct: relative errors at heights 10 and 20 5.1368e-19, 1.1565e-36
+N=3, all coincident: relative errors at heights 10 and 20 4.4662e-19, 1.0099e-36
+
+=== penciak-spectral-sheaves/check_penciak.py ===
+N=2  theta and periods, momentum, position, ordering (N<=3): 2.8871e-65 1.6786e-66 1.1641e-66 7.6463e-69
+N=3  theta and periods, momentum, position, ordering (N<=3): 3.8275e-65 1.8767e-66 4.2302e-67 1.0759e-66
+N=5  theta and periods, momentum, position, ordering (N<=3): 7.1282e-65 2.6958e-66 9.9805e-67

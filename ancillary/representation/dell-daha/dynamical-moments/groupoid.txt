@@ -1,0 +1,12 @@
+G = S3, H = A3. 18 matrix units
+  Moment maps, multiplication on 324 pairs, coassociativity, Takeuchi and counits passed
+  Involution and both balanced antipode identities passed on all 18 units
+  Balance on 108 inputs and intertwining on 648 inputs passed
+  Balanced square on 36 pairs, raw braid and both balanced hexagons on 216 triples passed
+  Ordered witness for g=(12), h=(23). Delta(p_gh) fixes (g,h) and kills (h,g)
+G = S3 x C2, H = S3 x {0}. 72 matrix units
+  Moment maps, multiplication on 5184 pairs, coassociativity, Takeuchi and counits passed
+  Involution and both balanced antipode identities passed on all 72 units
+  Balance on 864 inputs and intertwining on 10368 inputs passed
+  Balanced square on 144 pairs, raw braid and both balanced hexagons on 1728 triples passed
+  Ordered witness for g=(12), h=(23). Delta(p_gh) fixes (g,h) and kills (h,g)

@@ -1,0 +1,6 @@
+N = 2 all diagonal and 2 nonzero-shift channels verified modulo omega^4
+  eta_1 through degree one: 525/256 1353/448
+N = 3 all diagonal and 6 nonzero-shift channels verified modulo omega^4
+  eta_1 through degree one: 64025/28672 19727149/3311616
+N = 4 all diagonal and 12 nonzero-shift channels verified modulo omega^4
+  eta_1 through degree one: 332475/131072 30367269/2981888

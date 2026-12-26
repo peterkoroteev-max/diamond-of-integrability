@@ -1,0 +1,26 @@
+p=(0.017 + 0.003j), Q=0.813, t=1.177, a=1.03, b=1.67, 100 decimal digits
+N=2, d(2,-1,0,...)=2
+  order zero, 1 crossed subsets: max absolute value 0.0
+  reversed subsets: min absolute value 2.173867
+  finite Hecke exchange coefficient: (0.9830418235580889 - 0.3770549475162758j)
+  level 0: [omega T^(2,-1,0,...)] H_1 = (0.7756247697486626 + 0.0004370218373172324j)
+  level 1: [omega T^(2,-1,0,...)] H_1 = (-5.103078090937005 + 0.0006956773146641571j)
+  level 2: [omega T^(2,-1,0,...)] H_1 = (0.0 + 0.0j)
+  max scaled recursion error: 8.09351e-102
+N=3, d(2,-1,0,...)=2
+  order zero, 2 crossed subsets: max absolute value 0.0
+  reversed subsets: min absolute value 1.767102
+  finite Hecke exchange coefficient: (0.9830418235580889 - 0.3770549475162758j)
+  level 0: [omega T^(2,-1,0,...)] H_1 = (0.6801976382976239 + 0.05691730034905438j)
+  level 1: [omega T^(2,-1,0,...)] H_1 = (-3.962223723166735 - 1.228430818663613j)
+  level 2: [omega T^(2,-1,0,...)] H_1 = (0.0 + 0.0j)
+  max scaled recursion error: 0.0
+N=4, d(2,-1,0,...)=2
+  order zero, 4 crossed subsets: max absolute value 0.0
+  reversed subsets: min absolute value 1.957402
+  finite Hecke exchange coefficient: (0.9830418235580889 - 0.3770549475162758j)
+  level 0: [omega T^(2,-1,0,...)] H_1 = (0.7391413131999172 + 0.07670544994120989j)
+  level 1: [omega T^(2,-1,0,...)] H_1 = (-4.370281617605055 - 1.448939572394587j)
+  level 2: [omega T^(2,-1,0,...)] H_1 = (0.0 + 0.0j)
+  max scaled recursion error: 0.0
+PASS: level 1 fails the proposed inversion zero in every tested rank.

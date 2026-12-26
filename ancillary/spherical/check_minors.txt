@@ -1,0 +1,21 @@
+N=2, 4 by 4 matrices over Q, seed=17
+  p^0  Laurent terms   2, nonzero entries   4, match
+  p^1  Laurent terms   2, nonzero entries  16, match
+  p^2  Laurent terms   0, nonzero entries   0, match
+  p^3  Laurent terms   2, nonzero entries  16, match
+  p^4  Laurent terms   0, nonzero entries   0, match
+  p^5  Laurent terms   0, nonzero entries   0, match
+  p^6  Laurent terms   2, nonzero entries  16, match
+  30 individual minors match, 26 repeated gaps, nonzero crossings 2
+  Reversing the companion product fails for 3 minors.
+N=3, 8 by 8 matrices over Q, seed=17
+  p^0  Laurent terms   6, nonzero entries   8, match
+  p^1  Laurent terms   6, nonzero entries  64, match
+  p^2  Laurent terms  12, nonzero entries  64, match
+  p^3  Laurent terms   0, nonzero entries   0, match
+  p^4  Laurent terms  12, nonzero entries  64, match
+  p^5  Laurent terms   6, nonzero entries  64, match
+  p^6  Laurent terms  12, nonzero entries  64, match
+  30 individual minors match, 21 repeated gaps, nonzero crossings 5
+  Reversing the companion product fails for 8 minors.
+All exact checks passed.

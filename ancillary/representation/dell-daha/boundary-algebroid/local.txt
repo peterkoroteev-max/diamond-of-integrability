@@ -1,0 +1,20 @@
+D(H) = H23 H13 H12 - H12 H13 H23. Each pair (i,e) denotes Q^e x_i.
+Modes (1,2,-1), x=(1,3,5), t=2, Q=7
+Three particles, monic boundary
+  Frozen P nonzero defect entries: 0
+  Frozen Z nonzero defect entries: 152
+  Witness ((2, 1), (1, 1), (3, -2)) : -187425/145408
+  Corrected P both paths equal direct transition; 6 supports.
+  Corrected Z both paths equal direct transition; 42 supports.
+  Corrected 123 to 321 boundary square: exact.
+Three particles, finite anchors b=(-1,-3), p and kappa tend to zero
+  Frozen P nonzero defect entries: 6
+  Witness ((1, 0), (2, 0), (3, 0)) : 1629728426467/646568738816
+  Frozen Z nonzero defect entries: 152
+  Witness ((2, 1), (1, 2), (3, -3)) : 3270375/399872
+  Corrected P both paths equal direct transition; 6 supports.
+  Corrected Z both paths equal direct transition; 42 supports.
+  Corrected 123 to 321 boundary square: exact.
+Four particles, monic boundary, x4=11 and n4=0
+  Frozen P nonzero defect entries: 24
+  Witness ((1, 0), (2, 0), (3, 0), (4, 0)) : -86691/4096

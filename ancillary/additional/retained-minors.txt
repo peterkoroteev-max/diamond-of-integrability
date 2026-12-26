@@ -1,0 +1,40 @@
+a = [-0.04 -0.04j  0.495-0.37j] normalized minor residual = 2.0268016371071413e-16 implicit differential residual = 2.1616505247479296e-16
+rank 2 theta cutoff 5 seeds 1 distinct roots 1 max entrywise form error = 4.158946653012852e-17
+a = [-0.04 -0.04j  0.495-0.37j] normalized minor residual = 1.0044267133266728e-16 implicit differential residual = 3.960635766680807e-16
+rank 2 theta cutoff 7 seeds 1 distinct roots 1 max entrywise form error = 1.7898977735425155e-16
+a = [-0.19981145-0.12493223j -0.46028392+0.41174897j] normalized minor residual = 3.9393991594251273e-16 implicit differential residual = 2.733835254959001e-16
+a = [-0.19018855-0.15506777j  0.12028392+0.44825103j] normalized minor residual = 3.510018508336873e-16 implicit differential residual = 4.719394637221942e-16
+rank 3 theta cutoff 5 seeds 2 distinct roots 2 max entrywise form error = 1.1363696703589205e-15
+a = [-0.19981145-0.12493223j -0.46028392+0.41174897j] normalized minor residual = 1.5276966408740286e-16 implicit differential residual = 3.8720250478274308e-16
+a = [-0.19018855-0.15506777j  0.12028392+0.44825103j] normalized minor residual = 1.2970476642000186e-16 implicit differential residual = 4.2173646177331447e-16
+rank 3 theta cutoff 7 seeds 2 distinct roots 2 max entrywise form error = 1.9125812117720094e-15
+a = [-0.38145251-0.28813397j  0.43931777+0.35471519j] normalized minor residual = 7.418846566364828e-17 implicit differential residual = 5.945874073877317e-16
+a = [0.09438486-0.09588404j 0.13158363-0.32719307j] normalized minor residual = 4.4899217032660544e-17 implicit differential residual = 8.54542116683613e-16
+a = [-0.40293235-0.18598199j -0.29590139+0.44247787j] normalized minor residual = 7.876531402935289e-17 implicit differential residual = 4.971374858647391e-16
+rank 4 theta cutoff 5 seeds 13 distinct roots 3 max entrywise form error = 6.574264174792536e-15
+a = [-0.38145251-0.28813397j  0.43931777+0.35471519j] normalized minor residual = 1.0621993983654536e-16 implicit differential residual = 3.9967431318731366e-16
+a = [0.09438486-0.09588404j 0.13158363-0.32719307j] normalized minor residual = 1.53902791874973e-17 implicit differential residual = 2.807521765670847e-16
+a = [-0.40293235-0.18598199j -0.29590139+0.44247787j] normalized minor residual = 5.613972269892994e-17 implicit differential residual = 7.316228473332596e-16
+rank 4 theta cutoff 7 seeds 13 distinct roots 3 max entrywise form error = 3.950687137993668e-15
+a = [-0.12577218-0.32869649j  0.05982107+0.03862033j] normalized minor residual = 6.470727227010912e-18 implicit differential residual = 7.322802648752161e-16
+a = [0.08855569-0.21724416j 0.32044143-0.17935136j] normalized minor residual = 1.8536334619297245e-17 implicit differential residual = 1.3432268401062924e-15
+a = [-0.41525587-0.38362145j -0.32611744+0.30239494j] normalized minor residual = 2.4080878303802098e-17 implicit differential residual = 9.095462102319638e-16
+a = [-0.46752763-0.3704379j  -0.16414505+0.46833609j] normalized minor residual = 9.558580353598876e-18 implicit differential residual = 1.8153990245717085e-15
+rank 5 theta cutoff 5 seeds 22 distinct roots 4 max entrywise form error = 4.238251247485654e-14
+a = [-0.12577218-0.32869649j  0.05982107+0.03862033j] normalized minor residual = 1.562510202832837e-17 implicit differential residual = 1.1786385812641439e-15
+a = [0.08855569-0.21724416j 0.32044143-0.17935136j] normalized minor residual = 1.4868288419436948e-17 implicit differential residual = 1.144301149550815e-15
+a = [-0.41525587-0.38362145j -0.32611744+0.30239494j] normalized minor residual = 5.057792521450515e-18 implicit differential residual = 1.0617492317934387e-15
+a = [-0.46752763-0.3704379j  -0.16414505+0.46833609j] normalized minor residual = 4.801611759139319e-18 implicit differential residual = 1.1198419825506777e-15
+rank 5 theta cutoff 7 seeds 22 distinct roots 4 max entrywise form error = 2.5639574618547924e-14
+a = [ 0.15975998+0.20744622j -0.37580308-0.20967158j] normalized minor residual = 1.3475605401294371e-18 implicit differential residual = 4.035830347767009e-15
+a = [ 0.15123993-0.21938097j -0.12364657-0.13267114j] normalized minor residual = 2.8461237153770633e-19 implicit differential residual = 5.718981880803194e-15
+a = [-0.3629368 -0.29699917j -0.36934219+0.17542424j] normalized minor residual = 8.424236599004999e-19 implicit differential residual = 1.1166158363638204e-15
+a = [0.24006789-0.12445531j 0.16792323-0.25042267j] normalized minor residual = 1.6185008751058407e-19 implicit differential residual = 1.3941324274986575e-15
+a = [-0.34813101-0.29661076j -0.04413139+0.29734116j] normalized minor residual = 3.085012986766877e-19 implicit differential residual = 1.1912374403780374e-15
+rank 6 theta cutoff 5 seeds 22 distinct roots 5 max entrywise form error = 8.195066364610907e-14
+a = [ 0.15975998+0.20744622j -0.37580308-0.20967158j] normalized minor residual = 3.38348647701198e-19 implicit differential residual = 2.581737143515818e-15
+a = [ 0.15123993-0.21938097j -0.12364657-0.13267114j] normalized minor residual = 7.292599113936933e-19 implicit differential residual = 7.078914413350686e-15
+a = [-0.3629368 -0.29699917j -0.36934219+0.17542424j] normalized minor residual = 1.4888147416211126e-18 implicit differential residual = 1.2700132614213579e-15
+a = [0.24006789-0.12445531j 0.16792323-0.25042267j] normalized minor residual = 3.15147925718024e-19 implicit differential residual = 1.1376711002573901e-15
+a = [-0.34813101-0.29661076j -0.04413139+0.29734116j] normalized minor residual = 2.853305144595937e-19 implicit differential residual = 1.045564420289163e-15
+rank 6 theta cutoff 7 seeds 22 distinct roots 5 max entrywise form error = 9.736290419652906e-14

@@ -1,0 +1,9 @@
+N = 2 E1 first variation -221/630 all subset energies PASS
+N = 3 E1 first variation 28067/46116 all subset energies PASS
+N = 4 E1 first variation 140335/267624 all subset energies PASS
+N = 5 E1 first variation 169647335/285142032 all subset energies PASS
+N = 6 E1 first variation 10899342311/15362071200 all subset energies PASS
+N = 7 E1 first variation 656068959767/767106801216 all subset energies PASS
+N = 8 E1 first variation 130631480135/126667400832 all subset energies PASS
+regular polygon, t=p=1/11 after Q -> 1, ranks 2 through 10, gcd degree 0
+PASS

@@ -1,0 +1,25 @@
+N=2, Q=3, t=2. Sources 3, targets 4, signed modes -1 through 3.
+  p^0 omega^0: 60 entries, 9 nonzero, exact agreement.
+  p^1 omega^0: 60 entries, 8 nonzero, exact agreement.
+  p^0 omega^1: 60 entries, 9 nonzero, exact agreement.
+  p^1 omega^1: 60 entries, 24 nonzero, exact agreement.
+  Mixed first mode on diagonal at (3, -1) = -110697270517/149911560
+N=2, Q=2, t=5. Sources 3, targets 4, signed modes -1 through 3.
+  p^0 omega^0: 60 entries, 9 nonzero, exact agreement.
+  p^1 omega^0: 60 entries, 8 nonzero, exact agreement.
+  p^0 omega^1: 60 entries, 9 nonzero, exact agreement.
+  p^1 omega^1: 60 entries, 24 nonzero, exact agreement.
+  Mixed first mode on diagonal at (3, -1) = -3264977241/344500
+N=3, Q=3, t=2. Sources 6, targets 10, signed modes -1 through 4.
+  p^0 omega^0: 360 entries, 24 nonzero, exact agreement.
+  p^1 omega^0: 360 entries, 56 nonzero, exact agreement.
+  p^0 omega^1: 360 entries, 24 nonzero, exact agreement.
+  p^1 omega^1: 360 entries, 112 nonzero, exact agreement.
+  Mixed first mode on diagonal at (4, 0, -1) = -12213089641174829/290528603280
+N=3, Q=2, t=5. Sources 6, targets 10, signed modes -1 through 4.
+  p^0 omega^0: 360 entries, 24 nonzero, exact agreement.
+  p^1 omega^0: 360 entries, 56 nonzero, exact agreement.
+  p^0 omega^1: 360 entries, 24 nonzero, exact agreement.
+  p^1 omega^1: 360 entries, 112 nonzero, exact agreement.
+  Mixed first mode on diagonal at (4, 0, -1) = -11092693392436689/9392792500
+Signed-mode recurrences and the two rank-two generator formulas passed.

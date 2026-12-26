@@ -1,0 +1,19 @@
+Q=i, t=1.08+.04i, omega=.021+.006i, z=.38+.17i, theta exponents -6..6
+N = 2 dimension 16
+  positive columns 1.453e-15, reversed product 1.263, unshifted B 0.2014
+  negative columns 2.91e-15, reversed product 0.8416, unshifted B 0.1863
+  constant Laurent coefficient 3.399e-16, normalized KS current 6.207e-16
+  first p derivative, normalized current via hook 5.601e-15
+  columns (3, -1), A-normalized 4.12e-15, zero-mode normalized 3.354e-15
+  columns (4, -2), A-normalized 8.536e-15, zero-mode normalized 7.943e-15
+  columns (-1, 3), A-normalized 3.261e-15, zero-mode normalized 2.745e-15
+N = 3 dimension 64
+  positive columns 2.878e-14, reversed product 1.196, unshifted B 0.4405
+  negative columns 2.479e-14, reversed product 0.9253, unshifted B 0.3641
+  constant Laurent coefficient 4.441e-16, normalized KS current 1.778e-14
+  first p derivative, normalized current via hook 6.294e-14
+  columns (4, 1, -1), A-normalized 1.294e-14, zero-mode normalized 1.338e-14
+  columns (5, 3, -2), A-normalized 2.929e-13, zero-mode normalized 2.805e-13
+  columns (-1, 4, 0), A-normalized 1.848e-14, zero-mode normalized 1.824e-14
+  columns (4, 3, 2), A-normalized 1.202e-14, zero-mode normalized 2.986e-14
+PASS

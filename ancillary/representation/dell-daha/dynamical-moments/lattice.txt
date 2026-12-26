@@ -1,0 +1,4 @@
+N=3: 5832 cocycle identities, 324 splitting identities
+N=4: 373248 cocycle identities, 5184 splitting identities
+Ranks 2 through 25: least positive integral multiple is N
+All exact checks passed.

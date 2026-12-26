@@ -1,0 +1,7 @@
+N = 3  permutation representation size 6 max scaled Hecke and character residual 8.944248e-81
+  biquadratic, trace and norm on 18 new points, max scaled residual 3.919777e-75
+  ordinary Q scaling defect 0.1672833
+N = 4  permutation representation size 24 max scaled Hecke and character residual 4.433616e-78
+  biquadratic, trace and norm on 19 new points, max scaled residual 9.893682e-76
+  ordinary Q scaling defect 0.1091197
+All checks passed.

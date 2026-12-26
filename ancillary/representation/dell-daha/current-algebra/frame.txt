@@ -1,0 +1,8 @@
+N=3  all three single-slot weights excluded by parity
+Complex p = 0.017 + 0.003i, 75 digits, maximum relative errors
+ N          period           curl    permutation
+ 4       8.394e-76      3.084e-76      7.336e-76
+ 5       3.642e-75      1.623e-75      2.123e-75
+ 6       2.108e-75      2.231e-75      3.581e-75
+ 7       6.508e-75      2.411e-75      4.136e-75
+ 8       3.834e-75      2.016e-75      2.644e-75

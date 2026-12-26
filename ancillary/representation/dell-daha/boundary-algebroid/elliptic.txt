@@ -1,0 +1,21 @@
+Heights 0, 1, sqrt(2)/4 and 1+sqrt(2)/4. Complex p = (0.017 + 0.003j)
+Identity                                       supports   scaled residual
+12, outgoing vs. P                                6   6   0.0
+12, incoming vs. Z                               14  14   2.340511e-79
+13, outgoing vs. P                                6   6   0.0
+13, incoming vs. Z                                8   8   7.209162e-79
+23, outgoing vs. P                                2   2   0.0
+23, incoming vs. Z                                4   4   7.280224e-80
+(0, 0), braid (0, 1, 0) vs. full reversal         6   6   6.516629e-81
+(0, 0), braid (1, 0, 1) vs. full reversal         6   6   5.223058e-81
+(1, 0), braid (0, 1, 0) vs. full reversal        42  42   2.39982e-77
+(1, 0), braid (1, 0, 1) vs. full reversal        42  42   5.962872e-77
+(0, 1), braid (0, 1, 0) vs. full reversal        42  42   1.197032e-78
+(0, 1), braid (1, 0, 1) vs. full reversal        42  42   1.049395e-77
+(0, 0), vertical arrow                            8   8   1.920804e-81
+(0, 0), naturality of vertical arrow              6   6   4.142874e-81
+(0, 1), vertical arrow                           62  62   1.0861e-78
+(0, 1), naturality of vertical arrow             42  42   7.006266e-78
+(0, 0), N=4 block 1|23 with row 4                24  24   1.626821e-80
+(1, 0), N=4 block 1|23 with row 4                62  62   2.988081e-77
+(0, 1), N=4 block 1|23 with row 4               168 168   7.182461e-79

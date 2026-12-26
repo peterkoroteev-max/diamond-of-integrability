@@ -1,0 +1,63 @@
+p=(0.037 + 0.004j), N=3
+  Fused alternation, all 6 supports                              8.092742e-68
+  Fused longest element, two reduced words                       8.093004e-68
+  Repeated spectral labels, two words and vanishing w0 channel   0
+  Inhomogeneous longest element, 125 pairs of words              5.889538e-67
+  Extremal KS ratios, 125 shifts including repeats               2.217423e-67
+  Fused section product on symmetric input, 27 supports          1.613561e-65
+p=(0.037 + 0.004j), N=4
+  Fused alternation, all 24 supports                             3.424776e-67
+  Fused longest element, two reduced words                       3.424692e-67
+  Repeated spectral labels, two words and vanishing w0 channel   5.288453e-68
+  Inhomogeneous longest element, 83 pairs of words               1.977489e-65
+  Extremal KS ratios, 83 shifts including repeats                3.138425e-67
+  Fused section product on symmetric input, 81 supports          7.548146e-63
+p=(0.037 + 0.004j), N=5
+  Fused alternation, all 120 supports                            9.151366e-66
+  Fused longest element, two reduced words                       6.934358e-66
+  Repeated spectral labels, two words and vanishing w0 channel   4.359842e-67
+  Inhomogeneous longest element, 245 pairs of words              1.584537e-64
+  Extremal KS ratios, 245 shifts including repeats               5.736211e-67
+  Fused section product on symmetric input, 32 supports          2.264989e-61
+p=0.037, N=3
+  Fused alternation, all 6 supports                              4.045798e-68
+  Fused longest element, two reduced words                       8.091597e-68
+  Repeated spectral labels, two words and vanishing w0 channel   0
+  Inhomogeneous longest element, 125 pairs of words              1.177002e-66
+  Extremal KS ratios, 125 shifts including repeats               3.489452e-67
+  Fused section product on symmetric input, 27 supports          1.007092e-65
+p=0.037, N=4
+  Fused alternation, all 24 supports                             2.73962e-67
+  Fused longest element, two reduced words                       3.424525e-67
+  Repeated spectral labels, two words and vanishing w0 channel   0
+  Inhomogeneous longest element, 83 pairs of words               2.118046e-65
+  Extremal KS ratios, 83 shifts including repeats                4.308783e-67
+  Fused section product on symmetric input, 81 supports          1.972605e-62
+p=0.037, N=5
+  Fused alternation, all 120 supports                            8.809232e-66
+  Fused longest element, two reduced words                       9.434403e-66
+  Repeated spectral labels, two words and vanishing w0 channel   3.353648e-67
+  Inhomogeneous longest element, 245 pairs of words              1.525015e-64
+  Extremal KS ratios, 245 shifts including repeats               6.371047e-67
+  Fused section product on symmetric input, 32 supports          3.892285e-61
+p=0.0, N=3
+  Fused alternation, all 6 supports                              1.227482e-67
+  Fused longest element, two reduced words                       4.091607e-68
+  Repeated spectral labels, two words and vanishing w0 channel   0
+  Inhomogeneous longest element, 125 pairs of words              1.007319e-66
+  Extremal KS ratios, 125 shifts including repeats               1.783172e-67
+  Fused section product on symmetric input, 27 supports          7.694063e-66
+p=0.0, N=4
+  Fused alternation, all 24 supports                             1.402255e-67
+  Fused longest element, two reduced words                       1.402255e-67
+  Repeated spectral labels, two words and vanishing w0 channel   5.262759e-68
+  Inhomogeneous longest element, 83 pairs of words               2.046501e-65
+  Extremal KS ratios, 83 shifts including repeats                3.579575e-67
+  Fused section product on symmetric input, 81 supports          5.816503e-63
+p=0.0, N=5
+  Fused alternation, all 120 supports                            8.402502e-66
+  Fused longest element, two reduced words                       5.993393e-66
+  Repeated spectral labels, two words and vanishing w0 channel   4.172744e-67
+  Inhomogeneous longest element, 245 pairs of words              4.053541e-64
+  Extremal KS ratios, 245 shifts including repeats               6.387572e-67
+  Fused section product on symmetric input, 32 supports          2.997403e-61

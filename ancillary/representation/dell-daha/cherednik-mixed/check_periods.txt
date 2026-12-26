@@ -1,0 +1,10 @@
+  N=2 global frame vs. rank-two seed                       6.6903522e-67
+  N=3 global frame, Q-shifted braid                        1.6761291e-63
+  N=2 dynamical line multipliers                           4.5997089e-67
+  N=2 full flag row multipliers                            4.2357319e-67
+  N=3 dynamical line multipliers                           5.3018634e-67
+  N=3 full flag row multipliers                            4.8027777e-67
+  N=4 dynamical line multipliers                           1.0537543e-65
+  N=4 full flag row multipliers                            8.3532796e-67
+  N=5 dynamical line multipliers                           1.8720433e-67
+  N=5 full flag row multipliers                            1.1018515e-66

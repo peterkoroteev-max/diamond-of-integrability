@@ -1,0 +1,6 @@
+N=2, k=0.764298, supported entries=16, other entries=0, largest scaled errors dilation=2.704e-49, exponent=5.142e-50, mixed=0.0, prefix=2.755e-51
+N=2, k=1.2357, supported entries=16, other entries=0, largest scaled errors dilation=2.695e-49, exponent=7.929e-50, mixed=0.0, prefix=2.745e-51
+N=3, k=0.764298, supported entries=170, other entries=0, largest scaled errors dilation=2.704e-49, exponent=3.439e-50, mixed=0.0, prefix=6.331e-51
+N=3, k=1.2357, supported entries=170, other entries=0, largest scaled errors dilation=2.695e-49, exponent=6.893e-50, mixed=0.0, prefix=1.538e-50
+N=4, k=0.764298, supported entries=3768, other entries=96, largest scaled errors dilation=2.704e-49, exponent=1.486e-49, mixed=0.0, prefix=3.46e-50, support=1.039e-50
+N=4, k=1.2357, supported entries=3768, other entries=96, largest scaled errors dilation=2.695e-49, exponent=6.404e-50, mixed=0.0, prefix=5.259e-50, support=7.253e-49

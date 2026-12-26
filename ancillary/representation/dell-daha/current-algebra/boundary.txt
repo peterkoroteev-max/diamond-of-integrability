@@ -1,0 +1,5 @@
+N=3   period change 0.121608   ratio recovery error 1.727e-91
+N=4   period change 0.108067   ratio recovery error 3.3438e-91
+N=4   periodicity error of lifted row coefficients 6.8817e-76
+N=4   diagonal, largest term growth 1.0e+14    relative change after summation 1.4688e-19
+All tests passed.
