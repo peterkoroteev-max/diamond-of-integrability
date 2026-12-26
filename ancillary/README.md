@@ -2,6 +2,14 @@
 
 This collection includes the checks accompanying v1 and calculations prepared during work on v2. The manuscript on GitHub is v1. The newer scripts include exploratory tests and counterexamples. Section and theorem numbers in their headers refer to the drafts where the calculations originated.
 
+## Hall current and rank bound
+
+The [v2-r4 guide](VERIFICATION-v2-r4.md) lists commands, parameter ranges and proof dependencies. For Theorem 1.48 and Lemma 10.15, the [Hall script](audit-v2-r3/check_hall_bounds.py) compares ordered minors with signed alternants, maximizes initial strip sums and tests products of forward and backward shifts. The [recorded output](audit-v2-r3/results.txt) covers 973 alternants in ranks 1 through 7, 138 strip maxima and 90 mixed shifts. This check runs separately from the 66-program suite and needs only the Python standard library.
+
+```sh
+python3 -B ancillary/audit-v2-r3/check_hall_bounds.py
+```
+
 ## Reproduce a check
 
 Run these commands from the directory containing `ancillary/` and `requirements.txt`. Use Python 3.11 or 3.12 with assertions enabled.

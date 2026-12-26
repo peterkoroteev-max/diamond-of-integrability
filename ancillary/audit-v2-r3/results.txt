@@ -1,0 +1,4 @@
+Alternants and theta product, N=1..7, degrees 0..10: 973
+Repeated, distinct unsorted, distinct sorted gaps: 720 130 123
+Maximal initial strip sums, nonempty partitions through size 10: 138
+Mixed shift comparisons, one spectator and at most six roots: 90

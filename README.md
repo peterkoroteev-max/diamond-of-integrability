@@ -2,7 +2,7 @@
 
 Peter Koroteev. This repository accompanies v1 of the manuscript. [Read the paper](main.pdf), open the [TeX source](main.tex), or use the table below to find an individual calculation. GitHub’s **Code → Download ZIP** includes the paper, sources, figures, scripts, and recorded data.
 
-**[New calculations for v2](ancillary/README.md)** include the [spherical DELL current](ancillary/spherical/), [four generators](ancillary/spherical/four-generators/), [representation theory](ancillary/representation/) and a [66-program verification run](ancillary/spherical/verification.txt). The manuscript files here remain at v1.
+**[Calculations for v2](ancillary/README.md)** include the [spherical DELL current](ancillary/spherical/), [four generators](ancillary/spherical/four-generators/) and [representation theory](ancillary/representation/). The [v2-r4 verification guide](ancillary/VERIFICATION-v2-r4.md) covers the [Hall current and rank bound](ancillary/audit-v2-r3/check_hall_bounds.py), the [66-program suite](ancillary/spherical/verification.txt) and the separate Laumon, Pieri and Wilson calculations. The manuscript files here remain at v1.
 
 The [longer version of Section 1.8](ancillary/evidence/dell-quantum-section-long-version.pdf) preserves the earlier theorem numbers, specializations, and finite-order checks. The [commutator calculations](ancillary/evidence/dell-commutator-calculations.tex) and [rank-two identities](ancillary/evidence/dell-rank-two-specializations.tex) are also available as TeX.
 
