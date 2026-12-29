@@ -1,0 +1,8 @@
+h = 1/(4+sqrt(2)),  t = exp(0.38i), p = 0.056^3, omega = 0.003
+Relative Frobenius errors on the five interior input modes |n|_1 <= 1.
+box ±2, dim  25: ratios 1.185e-05, 3.468e-05   rows 5.339e-06, 1.275e-05
+box ±3, dim  49: ratios 5.174e-07, 1.517e-06   rows 2.431e-07, 6.299e-07
+box ±4, dim  81: ratios 2.401e-08, 7.050e-08   rows 1.509e-08, 3.232e-08
+box ±5, dim 121: ratios 1.469e-09, 4.294e-09   rows 1.431e-09, 1.632e-09
+box ±6, dim 169: ratios 9.596e-11, 2.789e-10   rows 8.065e-11, 1.304e-10
+box ±7, dim 225: ratios 1.073e-11, 3.136e-11   rows 3.787e-12, 1.422e-11

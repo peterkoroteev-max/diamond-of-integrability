@@ -1,0 +1,5 @@
+N=3, 6 Newton steps, 6 minors, scaled max before 1.0, after 5.0642e-104, center error 2.1801e-106, product error 0.0
+N=4, 6 Newton steps, 12 minors, scaled max before 0.61662, after 4.2834e-89, center error 1.1029e-89, product error 1.1232e-91
+N=5, 6 Newton steps, 20 minors, scaled max before 0.52746, after 1.7268e-101, center error 2.4838e-102, product error 4.3493e-104
+N=6, 6 Newton steps, 30 minors, scaled max before 0.42526, after 1.945e-94, center error 1.3495e-95, product error 1.028e-96
+N=7, 7 Newton steps, 42 minors, scaled max before 0.31474, after 1.9895e-98, center error 2.5001e-100, product error 1.3523e-101

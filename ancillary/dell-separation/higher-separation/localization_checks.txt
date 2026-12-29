@@ -1,0 +1,12 @@
+N=4, Q=4, t=9, alpha=(5, 7, 11, Fraction(1, 385)), field=rationals
+  Geometric sum: 46 colored fixed points, stationary poles canceled
+  Localization and wave agree through cyclic degree 1 per variable, 32 coefficients.
+N=4, Q=9, t=25, alpha=(2, 7, 11, 915584422), field=1000000007
+  Geometric sum: 11493 colored fixed points, stationary poles canceled
+  Localization and wave agree through cyclic degree 3 per variable, 1024 coefficients.
+N=5, Q=25, t=4, alpha=(3, 7, 11, 13, 41625042), field=1000000009
+  Geometric sum: 5164 colored fixed points, stationary poles canceled
+  Localization and wave agree through cyclic degree 2 per variable, 972 coefficients.
+N=6, Q=4, t=9, alpha=(5, 7, 11, 13, 17, 280390200), field=1000000007
+  Geometric sum: 321 colored fixed points, stationary poles canceled
+  Localization and wave agree through cyclic degree 1 per variable, 192 coefficients.

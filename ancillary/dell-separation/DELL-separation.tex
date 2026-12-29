@@ -1,0 +1,191 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=24mm,top=23mm,bottom=23mm,headheight=16pt,headsep=8mm,footskip=12mm]{geometry}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.92]{helvet}
+\usepackage{xcolor,microtype,fancyhdr,hyperref}
+\definecolor{navy}{HTML}{142F45}
+\definecolor{sea}{HTML}{00665F}
+\definecolor{slate}{HTML}{4D6473}
+\hypersetup{pdftitle={Quantum separation of variables for DELL},pdfauthor={Peter Koroteev},
+ pdfsubject={Formal DELL separation, Baxter functions and the marked classical limit},colorlinks=true,urlcolor=sea,linkcolor=sea}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{sea}DELL\quad / \quad SEPARATION OF VARIABLES}
+\fancyhead[R]{\small\sffamily\color{slate}RESEARCH NOTE}
+\fancyfoot[L]{\small\sffamily\color{slate}Peter Koroteev}
+\fancyfoot[R]{\small\sffamily\color{navy}\thepage\enspace/\enspace 4}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parskip}{5pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1.5em}
+\AtBeginDocument{\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\setlength{\abovedisplayshortskip}{4pt}\setlength{\belowdisplayshortskip}{4pt}}
+\raggedbottom
+\newcommand{\heading}[1]{{\LARGE\bfseries\color{navy}#1\par}\vspace{2pt}}
+\newcommand{\subt}[1]{\par\smallskip{\large\bfseries\color{navy}#1\par}\nopagebreak}
+\newcommand{\U}{\mathcal U}
+\newcommand{\Bq}{\mathcal Q}
+\newcommand{\La}{\mathcal Z}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\ee}{\mathrm e}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\eps}{\epsilon}
+\newcommand{\ct}{\operatorname{CT}}
+\newcommand{\om}{\omega}
+\newcommand{\Dref}[1]{\href{https://arxiv.org/abs/2612.14966v2}{#1}}
+\begin{document}
+\heading{Quantum separation of variables for DELL}
+{\sffamily\color{sea}Peter Koroteev\quad /\quad December 29, 2026\par}
+\medskip
+How can a quantum separation transform remember which column of the Wronskian was omitted? The key is the center of the remaining particles. For three particles, only one relative integration remains. Varying the center selects the two points of Theorem~1.10 of \Dref{\emph{The Diamond of Integrability}, v2}. This note sketches a construction at a shift of infinite order and a proposed factorization in every rank. I thank Ilia Gaiur and Vladimir Roubtsov for their work on cyclic interpolation, which motivated this calculation.
+
+\subt{From the interpolation matrix to an intertwiner}
+I use the odd theta convention, $\theta(x)=\theta_1(x\mid\tau)$, $p=\ee^{2\pi i\tau}$, $\omega=\ee^{2\pi i\tau_\omega}$ and $e(n)=n(n-1)/2$. The particle step is $h$ and the coupling is $\gamma$. Let $T_a$ shift $q_a$ by $h$ and $S_i$ shift $z_i$ by $-h$. On the sector $\prod_a T_a=1$ put
+\[
+ \begin{aligned}
+ V(q)&=\prod_{a<b}\theta(q_a-q_b),\qquad
+ D_r=\sum_{\sum n_a=r}\omega^{\sum_a e(n_a)}
+                    \frac{V(q+\gamma n)}{V(q)}T^n,\qquad H_r=D_0^{-1}D_r,\\
+ B_{ir}&=\sum_{\ell\in\Z}(-1)^k\omega^{r\ell+Ne(\ell)}
+                   \theta(z_i-k\gamma)S_i^k,\qquad k=r+N\ell .
+ \end{aligned}
+\]
+The matrix $B$ acts on the infinite orbit. The wave absorbs the Bloch multiplier. For $d=N-1$ I seek one transform satisfying
+\begin{equation}
+                  \sum_{r=0}^{d} B_{ir}\U H_r=0,\qquad 1\le i\le d .
+\end{equation}
+Writing $C_r=(-1)^r\det_{\rm row} B_{\widehat r}$ for the signed cofactor with column $r$ omitted gives $C_r\U=C_0\U H_r$. The left normalization is essential here. For the unnormalized modes $D_r$, the corresponding kernel is $\U D_0^{-1}$.
+
+\subt{Three particles and a shift of infinite order}
+Mark particle 1. Set $s=q_2+q_3-2q_1$, $a=q_2-q_3$, $w=z_1+z_2$, $b=z_1-z_2$ and $g=\gamma-h$. I use the same transform for both Hamiltonians.
+\begin{equation}
+             (\U F)(w,b)=\int R(b,a)\,F(w-3g,a)\,\dd a .
+\end{equation}
+Why the translation by $3g$? In $D_r$ a term shifts $s$ by $h\ell$, where $\ell=r-3n_1$. In $C_r$ the two remaining columns give $k_1+k_2=3-\ell$ on the matching term. The argument in (2) therefore becomes $w-h(3-\ell)-3g=w-3\gamma+h\ell$. This works simultaneously for $r=0,1,2$.
+
+I first interpret (2) as a sum over a lifted $h$-orbit with finitely supported inputs at each order in $\omega$. At $\omega=0$ there is an explicit density. Take $G(x+h)=\theta(x)G(x)$, using the elliptic gamma function in the odd theta normalization for $\operatorname{Im}h>0$. With $u=(a+b)/2$ and $v=(a-b)/2$,
+\begin{equation}
+ R_0(b,a)=\theta(a)\frac{G(a+\gamma)}{G(a-g)}
+            \prod_{x=u,v}\frac{G(x-g/2)}{G(x+(\gamma+h)/2)} .
+\end{equation}
+The position elliptic parameter $p$ is exact here. I specify higher coefficients through ratios of translates of $R$. I use quantum commutativity as an input to this construction. The accompanying programs check finite orders. The all-rank factorization is a proposed argument, and the existence of a global analytic transform remains open.
+\newpage
+\heading{How the kernel remembers the marking}
+\subt{A recursion in the second elliptic parameter}
+Introduce a second density $R'$ for the cleared operators $V D_r$, so that $C_r\U=\U' V D_r$ with center argument $w-3\gamma$ in $\U'$. The prime labels a different kernel. Put
+\[
+ f(c,x)=\theta((c+x)/2)\theta((c-x)/2),\qquad
+ \chi_3(n)=
+ \begin{cases}1&n\equiv1\pmod3,\\-1&n\equiv2\pmod3,\\0&3\mid n.\end{cases}
+\]
+Group particle shifts by their change in $s$ and transpose the $a$-shift in (2). For each parity $\eps=0,1$ the resulting identity, with a free center argument $c$, is
+\begin{equation}
+\begin{aligned}
+ &-(-1)^\eps\!\!\sum_{\substack{n\equiv1-\eps\ (2)\\3\nmid n}}\!
+ \chi_3(n)\,\omega^{(n^2-1-3\eps)/12}
+       f(c,b+\gamma n)\,R(b+hn,a)\\
+ &\hspace{7mm}=\sum_{n\equiv\eps\ (2)}
+ \omega^{(n^2-\eps)/4} f(c,a+gn)\theta(a+gn)\,R'(b,a-hn).
+\end{aligned}
+\end{equation}
+Only two generic evaluations in $c$ are needed for each parity, by the theta addition formula. For instance, $c=a$ in the even equation at order zero gives
+\[
+ \frac{R_0(b+h,a)}{R_0(b-h,a)}=\frac{f(a,b-\gamma)}{f(a,b+\gamma)},
+\]
+as one checks directly from (3). At each new order the even equation propagates along a row and the odd equation supplies the two neighboring rows. All longer shifts involve earlier orders.
+
+For compatibility I first consider finite cyclic representations. At $h=2/L$ for large odd $L$, the zeros of the even pencil identify the two bases. I use commutativity here, in the form $D_1D_0^{-1}D_2=D_2D_0^{-1}D_1$ (\Dref{Theorem~1.24}) and the analogous identity for the cofactors. It fixes the products of opposite edge weights in the odd pencil, leaving a cycle multiplier. This comparison lifts order by order. Each finite path discrepancy is meromorphic at $h=0$, so vanishing on these finite orbits gives path independence at generic $h$. Only the coefficient identities are continued.
+
+\subt{The classical limit}
+As $h\to0$, the ratios define a character of the parity lattice, $R(b+ih,a+jh)/R(b,a)\to\zeta^i\rho^{-j}$ for $i\equiv j\bmod2$. With $\sum q_a=0$, let $P_a$ be forward particle momenta and $\lambda_i$ backward separated momenta. Then
+\[
+ (P_1,P_2,P_3)=(\mu^{-2},\mu\rho,\mu/\rho),\qquad
+ (\lambda_1^{-1},\lambda_2^{-1})=(\mu\zeta,\mu/\zeta),\qquad w=s+3\gamma .
+\]
+For every $s,\mu$, the symbol of (1) says that the determinant vanishes at each separated point. In the oper frame with degree-three theta basis $\mathbf f$, column $j$ is
+\[
+ \sum_{n\in\Z}(-\lambda_iP_j)^n\,\omega^{e(n)}
+           \mathbf f(q_j-z_i/3+n\gamma).
+\]
+For $i=1$ the pairs $(q_j-z_i/3,\lambda_iP_j)$ for columns 2 and 3 are $(\pm a/2-\gamma/2-b/6,\rho^{\pm1}/\zeta)$. Both are independent of $s,\mu$. The first column has arguments $(-s/2-\gamma/2-b/6,\mu^{-3}/\zeta)$. Extracting the constant term in $\mu$ and varying $s$ spans the three-dimensional theta space. The other two columns must therefore be proportional. Replacing $(b,\zeta)$ by $(-b,\zeta^{-1})$ gives the second point. On the reduced chart these exhaust the retained scheme. The relative phase thus satisfies $\dd\mathcal S=\log\zeta\,\dd b-\log\rho\,\dd a$, as required by Theorem~1.10.
+\newpage
+\heading{The proposed factorization in arbitrary rank}
+The natural test of (1) is the normalized stationary affine Laumon elliptic genus $\La_{\mathbf a}$. In the full-flag cyclic chamber it is a joint eigenfunction by \Dref{Theorem~1.25}. Write $E_r$ for its energies in the odd theta normalization above, $E_0=1$. For generic continuous framing I propose the formal identity in $p,\omega$
+\begin{equation}
+       \U\La_{\mathbf a}
+        =C_{\mathbf a}(p,\omega)\prod_{i=1}^{N-1}\Bq_{i+1}(Z_i),
+ \qquad Z_i=\ee^{2\pi i z_i}.
+\end{equation}
+The scalar is independent of $Z$. All factors solve the same Baxter equation $\sum_{r=0}^{d}E_r B_{ir}\Bq_{i+1}=0$. They differ in their leading characters. Put $Q=\ee^{2\pi ih}$, $t=\ee^{2\pi i\gamma}$, and use the order $(2,3,\ldots,N,1)$. For incident forward multipliers with $\prod P_a=1$, write
+\[
+ \alpha_j=t^{\,j-(N+1)/2}P_{j+1}\quad(P_{N+1}=P_1),\qquad
+ \Bq_{i+1}=\chi_i f_i,\qquad
+ S_i\chi_i=(\sqrt t\,\alpha_i)^{-1}\chi_i .
+\]
+Here $f_i$ is formal in $Z_i,p/Z_i,\omega$ with $[Z_i^0]f_i=1$. For $N=3$ the two backward multipliers are $\sqrt t/P_2$ and $1/(\sqrt t P_3)$. No partition specialization is needed.
+
+\subt{Constructing the transform before choosing a wave}
+Set $X_i=\ee^{2\pi i(q_{i+1}-q_1)}$, $X_N=Z_N=1$. Strip the characters and take Fourier coefficients in $(X_1/X_2,\ldots,X_d,p/X_1)$ and the analogous $Z$ variables. The transform is triangular in these cyclic degrees. To clear the denominator in (1), put $\Delta_p=\prod_{i<j}\Theta_p(X_i/X_j)$ with $\Theta_p$ defined as below. For an entry of $\U(\Delta_p D_0)^{-1}$ from degree $b$ to $a\ge b$, write $(\nabla a)_i=a_i-a_{i-1}$ with $a_0=a_N$. The pivot in row $i$ at $\omega=0$ is, up to a unit,
+\[
+ \prod_{j=1}^{N}\left(1-
+           \frac{\alpha_j Q^{(\nabla b)_j}}{\alpha_i Q^{(\nabla a)_i}}\right).
+\]
+For nonresonant weights $\alpha_i/\alpha_j\notin Q^{\Z}$ for $i\ne j$ and $Q$ of infinite order, some pivot is nonzero unless $a-b=k(1,\ldots,1)$. These remaining degrees are pure powers of $p$ and allow a choice of normalization.
+
+\subt{Where the proof needs care}
+The scalar constant equation is a compatibility condition. My argument introduces one auxiliary variable and uses the commuting cofactor ratios to eliminate the other rows. The obstruction is a residue of the sum $R_{\rm ret}$ over first returns to Fourier weight zero. For a closed path $n_0=n_m=0$ the scalar part of the weight is proportional to
+\[
+ \prod_{j=1}^m
+  \frac{\Theta_\omega(\lambda Q^{n_{j-1}}t^{n_j-n_{j-1}})}
+       {\Theta_\omega(\lambda Q^{n_{j-1}})},\qquad
+ \Theta_\omega(x)=\sum_{k\in\Z}(-x)^k\omega^{e(k)}.
+\]
+The product is elliptic in $\lambda$ since the steps sum to zero. I average the cyclic cuts in $-\log(1-R_{\rm ret})$. The logarithm compensates for repeated visits to each weight. With measure $\dd\lambda/\lambda$, the residue at $\lambda=1$ reduces to the sum of the residues of the path weight on the elliptic curve, divided by $m$. This vanishes. Induction on path length then gives regularity of $R_{\rm ret}$ at $\lambda=1$.
+
+Projecting onto the particle eigenline then supplies each scalar solution. Let $W_H$ send incident monomials to their joint waves, and $W_B$ send the corresponding output monomials to the products of scalar waves with the same shifted weights. Then
+\[
+                 \U=W_B\,D\,W_H^{-1}
+\]
+solves all the rows for any diagonal Fourier multiplier $D$. Prescribing the entries of $\U$ with $a-b=k(1,\ldots,1)$ fixes $D$ recursively. This verifies compatibility of the construction above and gives (5).
+\newpage
+\heading{Can we construct a global quantum kernel?}
+\subt{The stronger normalization}
+To recover the marked classical map in arbitrary rank, I need more than (5). Write $s=\sum_{j=1}^d(q_{j+1}-q_1)$, $w=\sum_{i=1}^d z_i$ and $K=N(N-1)/2$. I want the transform to carry $s$ to $w-K(\gamma-h)$ by a single translation and to preserve the common momentum. This leaves $N-2$ relative integrations. I am still checking the argument that fixes this Fourier diagonal at every winding.
+
+With this normalization and a regular semiclassical limit of conjugation by $\U$, the three-particle argument extends directly. Put $q_{j+1}-q_1=s/d+a_j$, $z_i=w/d+b_i$, $P_{j+1}=\mu\rho_j$, $\lambda_i^{-1}=\mu\zeta_i$, with zero relative sums and unit relative products. In the limit the arguments of the retained and omitted columns are respectively
+\[
+ \left(a_j-\frac{\gamma}{2}-\frac{b_i}{N},\frac{\rho_j}{\zeta_i}\right),
+ \qquad
+ \left(-\frac{s}{d}-\frac{\gamma}{2}-\frac{b_i}{N},
+                              \frac{\mu^{-N}}{\zeta_i}\right).
+\]
+Varying $s,\mu$ now forces every maximal minor of the retained columns to vanish at each separated point. Interpolation alone puts the points on the spectral curve. This extra condition selects the marked divisor.
+
+\subt{What the Poincaré bundle gives}
+Let $X$ be the separated Abelian surface, $S=\widehat X$, $M$ the type-$(1,N)$ theta line on $S$, and $\PP$ the normalized Poincaré bundle. Write $\delta_j=(-Nq_j,\log P_j/(2\pi i))$. The retained points $\delta_2,\ldots,\delta_N$ define a scheme $Y\subset S$ of length $d$. The omitted particle is $\delta_1=-\Sigma Y$. In Picard rank one the Fourier-Mukai description in \Dref{Theorem~1.18} recovers the separated scheme $B\subset X$ by
+\[
+ \mathbf R\mathcal H om_X\!\left(\mathsf F_{\PP}(MI_Y),\mathcal O_X\right)
+       \simeq I_B\otimes L\otimes\PP_{-\delta_1}.
+\]
+Here $L$ is the determinant line. The flat twist remembers the mark. Forgetting it leaves $N^2$ possible lifts of $B$.
+
+There is a concrete difficulty with the quantum lift. For $N=3$ set $r_{ij}(b,a)=R(b+ih,a+jh)/R(b,a)$. Following the period $(b,a)\mapsto(b+\tau u,a+\tau v)$ gives
+\[
+ r_{ij}(b+\tau u,a+\tau v)
+     =\ee^{\pi i\gamma(ui-3vj)}r_{ij}(b,a),
+ \qquad u\equiv v\pmod2,\quad i\equiv j\pmod2.
+\]
+These are Poincaré multipliers for the ratios. A momentum period acts differently. On the continued branch $[2,0]$, expanding in $h$ at fixed small nonzero $\omega$, I find
+\[
+ r^{[2,0]}_{ij}(b+6\gamma,a)=\omega^i r_{ij}(b+6h,a).
+\]
+The extra translation by $6h$ suggests that the period action on the kernel should involve shift operators.
+
+\subt{Three open questions}
+\textbf{1.\quad Fay identities.} Can theta addition prove compatibility of (4) directly? Does the same identity explain the residue cancellation for closed paths?
+
+\textbf{2.\quad Descent.} Along the real and $\tau$ periods in direction $(1,1)$ the simplest scalar factors have commutator $\exp(-2\pi i\gamma/h)$. Can we retain a dynamical Picard parameter and make the position and momentum periods act consistently on the same quantum kernel?
+
+\textbf{3.\quad Analytic realization.} Can we choose an integration cycle on which all shifts in (1) can be transposed without uncanceled residues, and prove inversion there? This would connect the formal factorization to an actual spectral problem.
+\end{document}

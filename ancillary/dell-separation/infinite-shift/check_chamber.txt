@@ -1,0 +1,18 @@
+PASS rational, Q=7, sqrt(t)=3, P1=5, P2=11, P3=1/(P1 P2)
+  E1 and E2 agree for all 0 <= deg(p) <= 3, 0 <= deg(omega) <= 2
+  24 energy coefficients, 64 particle degrees, 16 degrees per separated row
+  Third separated row compatible at every tested winding
+  [p^1 omega^1] E1 = -84886819057789765041337237703168/1522998071784136379831986125
+  [p^1 omega^1] E2 = -102932844065120161308584052495872/1522998071784136379831986125
+PASS mod 1000000007, Q=7, sqrt(t)=3, P1=5, P2=11, P3=1/(P1 P2)
+  E1 and E2 agree for all 0 <= deg(p) <= 5, 0 <= deg(omega) <= 5
+  72 energy coefficients, 216 particle degrees, 36 degrees per separated row
+  Third separated row compatible at every tested winding
+  [p^1 omega^1] E1 = 983866510
+  [p^1 omega^1] E2 = 292005519
+PASS mod 1000000009, Q=13, sqrt(t)=5, P1=2, P2=7, P3=1/(P1 P2)
+  E1 and E2 agree for all 0 <= deg(p) <= 5, 0 <= deg(omega) <= 5
+  72 energy coefficients, 216 particle degrees, 36 degrees per separated row
+  Third separated row compatible at every tested winding
+  [p^1 omega^1] E1 = 167178105
+  [p^1 omega^1] E2 = 715397713

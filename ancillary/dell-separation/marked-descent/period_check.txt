@@ -1,0 +1,5 @@
+N=3  D rows=189  B rows=189  relative blocks=12  primitive pairing=-1  passed
+N=4  D rows=252  B rows=252  relative blocks=72  primitive pairing=-1  passed
+N=5  D rows=315  B rows=315  relative blocks=480  primitive pairing=-1  passed
+N=6  D rows=378  B rows=378  relative blocks=3600  primitive pairing=-1  passed
+N=7  D rows=441  B rows=441  relative blocks=30240  primitive pairing=-1  passed

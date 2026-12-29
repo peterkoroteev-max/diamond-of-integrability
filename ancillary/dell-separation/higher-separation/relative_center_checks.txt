@@ -1,0 +1,7 @@
+N=4, Q=9, t=25, field 1000000007 alpha (2, 7, 11, 915584422)
+  Full winding zero, one. Off-center entries zero: [46, 8] through omega^ 3
+  Nonzero before the first correction: 8 . Zero curls: 3
+Common retained rescaling by 13 alpha (26, 91, 143, 567553752)
+  Full winding zero, one. Off-center entries zero: [46, 8] through omega^ 3
+  Nonzero before the first correction: 8 . Zero curls: 3
+Normalized kernel agrees on 80 entries under common rescaling.

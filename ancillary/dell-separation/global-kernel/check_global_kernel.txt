@@ -1,0 +1,6 @@
+All four theta equations, orders 0..5 : 300 tests, max scaled error 6.76597e-85
+Poincare periods : 96 tests, max scaled error 1.92653e-83
+Leading gamma ratios : 6 tests, max scaled error 3.52463e-69
+Mixed momentum period reindexing : 65 tests, max scaled error 1.78556e-84
+Original rows B U H, orders 0..3 : 40 tests, max scaled error 3.38444e-85
+Classical retained minors at both points, omega=1e-8, order 7 : 6 tests, max scaled error 2.27967e-51

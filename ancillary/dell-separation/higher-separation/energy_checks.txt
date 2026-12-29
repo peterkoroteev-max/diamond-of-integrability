@@ -1,0 +1,16 @@
+N=4, Q=4, t=9, alpha=(5, 7, 11, Fraction(1, 385)), field=rationals
+  All 3 particle energies agree through p^1 omega^1.
+  Tested 84 nonconstant particle residuals, 4 extra balanced scalar coefficients.
+  [p omega] E_1 ... E_(N-1): (Fraction(6263367659346997028190360336774960497152, 1002189083538460783837839380648235), Fraction(16826994677701541718847401455378712383488, 334063027846153594612613126882745), Fraction(29431507880519506505497810998855750536704, 1002189083538460783837839380648235))
+N=4, Q=9, t=25, alpha=(2, 7, 11, 915584422), field=1000000007
+  All 3 particle energies agree through p^4 omega^3.
+  Tested 7440 nonconstant particle residuals, 20 extra balanced scalar coefficients.
+  [p omega] E_1 ... E_(N-1): (282077242, 906855705, 415211413)
+N=5, Q=25, t=4, alpha=(3, 7, 11, 13, 41625042), field=1000000009
+  All 4 particle energies agree through p^3 omega^3.
+  Tested 16320 nonconstant particle residuals, 16 extra balanced scalar coefficients.
+  [p omega] E_1 ... E_(N-1): (822058609, 379230604, 520993649, 33276847)
+N=6, Q=4, t=9, alpha=(5, 7, 11, 13, 17, 280390200), field=1000000007
+  All 5 particle energies agree through p^2 omega^2.
+  Tested 10890 nonconstant particle residuals, 9 extra balanced scalar coefficients.
+  [p omega] E_1 ... E_(N-1): (977371902, 686153376, 377045517, 136810664, 447835068)

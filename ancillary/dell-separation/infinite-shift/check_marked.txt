@@ -1,0 +1,12 @@
+p, omega, t = 3.1e-5 0.0025 1.17
+  marked points (Z, lambda) = ('0.0108523', '0.800739') ('0.402903', '1.2839')
+  relative minor residuals = 6.74893e-53 1.32801e-51
+  interpolation residual = 1.06699e-52
+  symplectic residual = 2.87919e-29
+p, omega, t = 0.00012 0.004 1.12
+  marked points (Z, lambda) = ('0.0120057', '0.779535') ('0.319471', '1.31882')
+  relative minor residuals = 1.95083e-55 3.3163e-54
+  interpolation residual = 2.12349e-55
+  symplectic residual = 6.43936e-30
+p=0, omega = 0.0  R=1e-26, leading ratio error = 4.7163e-27
+p=0, omega = 0.0025  R=1e-26, leading ratio error = 4.71925e-27

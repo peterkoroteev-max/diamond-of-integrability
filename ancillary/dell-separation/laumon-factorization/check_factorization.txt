@@ -1,0 +1,24 @@
+Q, t, center, relative = 4 9 5 7 over the rationals
+  Kernel recurrence: 150 scalar coefficient vectors; 13 forbidden entries zero
+  Geometric sum: 157 colored fixed points, stationary poles canceled
+  Stationary elliptic genus agrees with the pencil at every tested coefficient
+  Cancellation of pure U, order zero: -147456/16169 + 147456/16169 = 0 in the coefficient field
+  Passed 54 image coefficients, cyclic degrees 0.. 2 , omega 0.. 1
+  [p^1] normalization, through omega^1: (Fraction(-44295301120, 2949171849), Fraction(149371746192195712, 526736838090645))
+  [U V W^0] of normalized image, through omega^1: (Fraction(7094272, 5754177), Fraction(-60578249322496, 570958212825))
+Q, t, center, relative = 9 25 2 11 over 1000000007
+  Kernel recurrence: 810 scalar coefficient vectors; 70 forbidden entries zero
+  Geometric sum: 5526 colored fixed points, stationary poles canceled
+  Stationary elliptic genus agrees with the pencil at every tested coefficient
+  Cancellation of pure U, order zero: 7094954 + 992905053 = 0 in the coefficient field
+  Passed 500 image coefficients, cyclic degrees 0.. 4 , omega 0.. 3
+  [p^1] normalization, through omega^1: (132012504, 572178078)
+  [U V W^0] of normalized image, through omega^1: (637756075, 179671768)
+Q, t, center, relative = 25 4 7 3 over 1000000009
+  Kernel recurrence: 810 scalar coefficient vectors; 70 forbidden entries zero
+  Geometric sum: 5526 colored fixed points, stationary poles canceled
+  Stationary elliptic genus agrees with the pencil at every tested coefficient
+  Cancellation of pure U, order zero: 755032290 + 244967719 = 0 in the coefficient field
+  Passed 500 image coefficients, cyclic degrees 0.. 4 , omega 0.. 3
+  [p^1] normalization, through omega^1: (815441740, 561498506)
+  [U V W^0] of normalized image, through omega^1: (351255018, 935984909)

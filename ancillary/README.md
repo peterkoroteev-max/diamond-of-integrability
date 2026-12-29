@@ -2,6 +2,10 @@
 
 This collection includes the checks accompanying v1 and calculations prepared during work on v2. The manuscript on GitHub is v1. The newer scripts include exploratory tests and counterexamples. Section and theorem numbers in their headers refer to the drafts where the calculations originated.
 
+## DELL separation of variables
+
+The [research note and calculation index](dell-separation/) follow Section 1 of [v2](https://arxiv.org/abs/2612.14966v2). Start with the [three-particle factorization](dell-separation/laumon-factorization/check_factorization.py), the [higher-rank Fourier kernel](dell-separation/higher-separation/separation_kernel.py) or the [marked minors](dell-separation/marked-descent/marked_minors.py). The [center translation test](dell-separation/higher-separation/relative_center_checks.py) checks a separate normalization at rank four. Run all 13 programs from the repository root with `python3 -B ancillary/dell-separation/verify.py`.
+
 ## Hall current and rank bound
 
 The [v2-r4 guide](VERIFICATION-v2-r4.md) lists commands, parameter ranges and proof dependencies. For Theorem 1.48 and Lemma 10.15, the [Hall script](audit-v2-r3/check_hall_bounds.py) compares ordered minors with signed alternants, maximizes initial strip sums and tests products of forward and backward shifts. The [recorded output](audit-v2-r3/results.txt) covers 973 alternants in ranks 1 through 7, 138 strip maxima and 90 mixed shifts. This check runs separately from the 66-program suite and needs only the Python standard library.

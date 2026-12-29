@@ -1,0 +1,24 @@
+N=4, cutoff=1, omega=0..1, Q=4, t=9, alpha=(5, 7, 11, Fraction(1, 385)), field=rationals
+  Direct kernel: 81 entries, 243 row tests, all passed
+  Geometric sum: 46 colored fixed points, stationary poles canceled
+  Passed 32 image coefficients including every mixed winding in the box.
+  [p] of scalar normalization: (Fraction(13790757714951004673679268663875185769474703817459939012917129970, 17650571143620051003489300100188452954625778886009689507560399), Fraction(-74398430689578065164982317391927709665399100243585819750711966435210736933, 4186009452420931295987522411760693502719049720606057963613024226840))
+  First interior root coefficient (input, output), omega=0: 1216/351 0
+N=4, cutoff=3, omega=0..3, Q=9, t=25, alpha=(2, 7, 11, 915584422), field=1000000007
+  Direct kernel: 10000 entries, 30000 row tests, all passed
+  Geometric sum: 11493 colored fixed points, stationary poles canceled
+  Passed 1024 image coefficients including every mixed winding in the box.
+  [p] of scalar normalization: (594764921, 835104863, 517301479, 852961372)
+  First interior root coefficient (input, output), omega=0: 916363647 0
+N=5, cutoff=2, omega=0..3, Q=25, t=4, alpha=(3, 7, 11, 13, 41625042), field=1000000009
+  Direct kernel: 7776 entries, 31104 row tests, all passed
+  Geometric sum: 5164 colored fixed points, stationary poles canceled
+  Passed 972 image coefficients including every mixed winding in the box.
+  [p] of scalar normalization: (837398135, 324347930, 281299968, 94012287)
+  First interior root coefficient (input, output), omega=0: 666819859 0
+N=6, cutoff=1, omega=0..2, Q=4, t=9, alpha=(5, 7, 11, 13, 17, 280390200), field=1000000007
+  Direct kernel: 729 entries, 3645 row tests, all passed
+  Geometric sum: 321 colored fixed points, stationary poles canceled
+  Passed 192 image coefficients including every mixed winding in the box.
+  [p] of scalar normalization: (663353981, 519741450, 686707108)
+  First interior root coefficient (input, output), omega=0: 336182342 0
